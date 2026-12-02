@@ -1,59 +1,47 @@
-# The Curriculum of the River (MS Math)
-### A Living Classical Trivium in Mathematics — Grades 6, 7, and 8
+# The Curriculum of the River
 
-**Live Showcase:** [https://thecorcoran.github.io/MS-Math/](https://thecorcoran.github.io/MS-Math/)  
-**Publisher & Author:** Jonathan M. Corcoran · *Homestead Metrology · Olympia, Washington*
+A classical mathematics sequence for Grades 6 to 12.
 
----
-
-## The First Principles: Thomistic Realism & The Mathematical Logos
-
-At the heart of **The Curriculum of the River** is its **Master Foundational Charter & Architectural Constitution**, which grounds mathematical study in classical realism:
-
-> *"Mathematics is neither arbitrary symbol manipulation nor concrete trivia. It is the contemplation of immutable order abstracted from real being."*
-
-### Key Philosophical Pillars
-1. **Thomistic Epistemic Realism:** *Nihil est in intellectu quod non sit prius in sensu* ("Nothing is in the intellect that was not first in the senses"). Knowledge originates in sensible reality; the intellect abstracts intelligible form from physical experience.
-2. **The Role of the Phantasm & Conversio ad Phantasmata:** St. Thomas Aquinas affirms the intellect never thinks without an internal sensory image (*phantasma*). Even when contemplating the highest abstractions, the mind must continually return to the phantasm (*conversio ad phantasmata*, *ST* I, q. 84, a. 7). Presenting detached abstract symbols without sensory referents violates human nature as a composite of body and soul.
-3. **The Second Degree of Abstraction (*Materia Intelligibilis*):** In classical metaphysics, mathematics abstracts from sensible qualities (color, temperature, weight) while retaining intelligible matter—spatial extension, dimension, continuity, and discrete number. Grounding mathematical operations in spatial movement, balance beams, and area dissection restores mathematics to its true metaphysical degree of abstraction.
-4. **The Mathematical River (Logos):** Mathematics is not an invented social game; it is an objective reality discovered by the intellect. Creation is intelligible because it originates in the Divine Logos.
+**Live showcase:** [thecorcoran.github.io/MS-Math](https://thecorcoran.github.io/MS-Math/)
+**Author:** Jonathan M. Corcoran · Olympia, Washington
 
 ---
 
-## The Four-Stage Grounded Abstraction Framework
+## The first principle
 
-Every single broadsheet plate operationalizes this epistemology across four stages:
-1. **The Sensory Referent:** A physical, concrete phenomenon (e.g., timber joist spans, reservoir inflow, hydraulic line pressure, balance beams).
-2. **The Disciplinary Name:** Precise classical mathematical terminology tethered directly to the referent (e.g., *Additive Inverse*, *Affine Translation*, *Extreme-Mean Proportion*).
-3. **The Affixing Bridge:** Reversible operational mechanisms and algebraic checks proving structural symmetry.
-4. **The Abstract Invariant:** The universal mathematical law ($y = mx + b$, $\frac{a}{b} \div \frac{c}{d} = \frac{ad}{bc}$, $a^2 + b^2 = c^2$), independent of context and true across all spaces.
+Mathematics is neither the pushing of symbols nor a pile of useful facts. It is the contemplation of an order that does not change, drawn out of real things. A student climbs from the thing seen and handled, through its true name, to the law that holds everywhere.
 
----
+*Nihil est in intellectu quod non sit prius in sensu*: nothing is in the intellect that was not first in the senses. St. Thomas holds that the intellect never understands without an image, and must keep turning back to it (*ST* I, q. 84, a. 7). So every setting is something a family could meet: the shed, the kitchen, the garden, the road, the shore.
 
-## Repository Contents
+## How a plate is made
 
-* **`index.html`**: A static, responsive showcase site featuring an interactive plate inspector, curriculum scope roadmap, and access-request workflow.
-* **`downloads/`**: Print-ready PDF folios:
-  * **Master Foundational Charter:** *Grades 6–12 Epistemology, Pedagogy, and Production Code* (Thomistic Realism, Phantasms & Cognitive Science)
-  * **Grade 6 · Decad I (Days 1–10):** *Fraction Division & Reciprocity* (Tape diagrams, Ahmes 1650 BC, boardwalk joist blocking)
-  * **Grade 7 · Decad I (Days 1–10):** *Signed Number Operations in $\mathbb{Q}$* (Zero pairs, vector displacement, directional equilibrium)
-  * **Grade 8 · Decad I (Days 1–10):** *Linear Functions & Rate of Change* (From direct proportions to affine lines $y = mx + b$, Nicole Oresme 1360 AD)
-* **`previews/`**: Web-optimized WebP previews of anchor demonstration plates and the Foundational Charter.
-* **`.nojekyll`**: Bypasses Jekyll processing to serve all static assets directly.
+Each plate is one 17 × 11 sheet, printed on both sides, with nothing smaller than 12 pt.
 
----
+- **The front, to read and try:** *Today*, ending with the law in symbols (*In general*); a primary source where a real one exists; one worked example; one or two problems beside it; a real setting with a **Look back** to a plate 20 to 60 plates earlier; and a question for the table.
+- **The back, to work:** fitted to the work (squared paper, number lines, a record sheet) or six bordered boxes. Box 10 asks why the law must be true. The last box is the child's own.
+- **Each problem once.** Every plate has an answer key: the same sheet with the answers in the spaces.
+- **Pace:** a plate is one idea, not one day. Ten plates make a decad; ten decads make a year.
 
-## Accessing the Complete Curriculum (300 Days & LaTeX Sources)
+## The seven years
 
-The full master curriculum—including:
-* All **300 single-plate daily broadsheets** across 30 decads
-* **Semester volumes** (Volume I: Days 1–50; Volume II: Days 51–100 for each grade)
-* **Complete LaTeX (`.tex`) and TikZ/Matplotlib vector graphic source archives**
+| Grade | | |
+| --- | --- | --- |
+| 6 | Complete | Fraction division, primes and factors, decimals, ratio and rate, percent, expressions, equations, numbers below zero and the plane, area and volume, centers and spread |
+| 7 | Complete | Signed numbers; proportion and scale drawings; percent; equations (*al-jabr*) and inequalities; angles and triangles; circles; prisms; chance and data |
+| 8 | Complete | Functions; lines and slope; two equations at once; powers; roots and irrational numbers; the Pythagorean theorem; congruence and similarity; cones, pyramids, and spheres; two-variable data |
+| 9 | Planned | Euclid: constructions, proof, areas, Book II algebra and the completed square, circles, proportion |
+| 10 | Planned | Ptolemy: trigonometry from the table of chords, the turning wheel, the planets, Apollonius' conics |
+| 11 | Planned | Descartes and Pascal: coordinates, polynomials, logarithms, the arithmetical triangle, chance |
+| 12 | Planned | Archimedes to Newton: exhaustion, limits, the derivative, the integral, the Fundamental Theorem |
 
-—is available upon request for educators, classical academies, homeschool leaders, and curriculum developers.
+The order is the order in which one thing follows from another, not a list of standards.
 
-To request access to the complete Google Drive repository, contact:
-* **Jonathan M. Corcoran** — [thecorcoran@gmail.com](mailto:thecorcoran@gmail.com?subject=Curriculum%20of%20the%20River%20-%20Full%20Curriculum%20Access%20Request)
+## In this repository
 
----
-*Homestead Metrology · Olympia, Washington*
+- `index.html`: the showcase site.
+- `downloads/`: the Foundational Charter (revised December 2026) and Decad I of each grade, ten plates each.
+- `previews/`: images of the charter and of Plate 1, front and back, for each grade.
+
+## The full curriculum
+
+All 300 plates of Grades 6–8, with answer keys and LaTeX sources, are shared on request with teachers, schools, and homeschooling families. Write to [thecorcoran@gmail.com](mailto:thecorcoran@gmail.com?subject=Curriculum%20of%20the%20River%20-%20Full%20Curriculum%20Access%20Request).
