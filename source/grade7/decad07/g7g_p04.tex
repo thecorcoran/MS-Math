@@ -1,0 +1,115 @@
+\documentclass[12pt]{article}\usepackage{river}
+\usetikzlibrary{calc}
+\newcommand{\circleone}{{\color{soft}Is the triangle one of a kind, one of many, or was it impossible to draw?}}
+\begin{document}
+\masthead{7}{VII}{4}{When do three measurements fix a triangle?}
+\col{4.9in}
+\head{Today}
+A triangle has six parts: three sides and three angles. Give someone three of them and ask them to draw it. Sometimes everyone draws the same triangle. Sometimes the drawings come out different. Sometimes no one can draw it at all.
+
+Today you find out which three are enough. You will not calculate much. You will draw, with a ruler, a compass, and a protractor, and look at what you made.
+
+\head{From Euclid}
+\emph{Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one.}
+
+{\normalsize\color{soft}Euclid, \emph{Elements}, Book I, Proposition 22 (Heath translation, 1908)}
+
+\emph{In general:}\enspace three sides fix a triangle; so do two sides with the angle between them, or one side with the angles at its ends.
+
+
+\head{Worked example}
+Draw a triangle with sides 9 cm, 7 cm, and 5 cm.
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\topsep}{2pt}
+\item Draw the longest side, 9 cm. Call its ends $A$ and $B$.
+\item Open the compass to 7 cm. Point on $A$, draw an arc above the line.
+\item Open it to 5 cm. Point on $B$, draw an arc that crosses the first.
+\item Where the arcs cross is $C$. Join it to $A$ and $B$.
+\end{enumerate}
+\begin{center}\vspace{-6pt}
+\begin{tikzpicture}[x=0.5cm,y=0.5cm]
+\coordinate (A) at (0,0); \coordinate (B) at (9,0); \coordinate (C) at (5.8333,3.8696);
+\draw[soft] (A) ++(22:7) arc (22:46:7);
+\draw[soft] (B) ++(115:5) arc (115:150:5);
+\draw[thick] (A)--(B)--(C)--cycle;
+\fill (A) circle (1.5pt) node[below left] {$A$};
+\fill (B) circle (1.5pt) node[below right] {$B$};
+\fill (C) circle (1.5pt) node[above] {$C$};
+\node[below] at (4.5,0) {9 cm};
+\node[above left] at ($(A)!0.5!(C)$) {7 cm};
+\node[above right] at ($(B)!0.5!(C)$) {5 cm};
+\end{tikzpicture}
+\end{center}
+The arcs cross at only two points, one above the line and one below, and those two triangles are mirror images. So three sides allow only one triangle.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Use the space to draw your triangle. Make sure the side lengths are exact.
+
+\prob{1.} Draw a triangle with sides 6 cm, 8 cm, and 10 cm. Then try to draw a different triangle with the same lengths.
+\ifkey\par\begin{tikzpicture}[x=1cm,y=1cm,thick,river]\draw (2,0)--(10,0)--(2,6)--cycle; \draw[thin](2,0.4)--(2.4,0.4)--(2.4,0);
+\node[below,font=\normalsize]at(6,0){8}; \node[left,font=\normalsize]at(2,3){6}; \node[above right,font=\normalsize]at(6,3){10};
+\node[anchor=west,font=\normalsize\itshape,text width=3.4cm] at (10.3,3.5){One of a kind. Cut out two drawings and they match.};\end{tikzpicture}\par\vspace{0.55in}
+\else\par\vspace{3.15in}\fi
+\circleone
+
+\prob{2.} Try sides 3 cm, 4 cm, and 9 cm. What happens, and why?
+\ifkey\par\begin{tikzpicture}[x=1cm,y=1cm,thick,river]\draw (1,0)--(10,0); \draw[thin] (4,0) arc (0:90:3); \draw[thin] (6,0) arc (180:90:4);
+\node[below,font=\normalsize]at(5.5,0){9}; \node[anchor=west,font=\normalsize\itshape,text width=3.4cm] at (10.3,2){Impossible. The arcs never meet: $3 + 4 = 7$ is less than 9.};\end{tikzpicture}\par\vspace{1.0in}
+\else\par\vspace{2.75in}\fi
+\circleone
+\end{minipage}\sep
+\col{4.6in}
+\head{At the shed}
+Pin four strips of cardboard into a square at the corners. Push on one corner: it leans over into a diamond. Now pin three strips into a triangle and push. It will not move.
+
+\prob{3.} Use what you found in problem 1 to explain why the triangle cannot lean but the square can.
+\work{1.3in}{Three sides fix one triangle, so its corners cannot change. Four sides do not fix a four-sided shape.}
+
+\prob{4.} A gate made of a square frame sags at the latch. Where would you put one board to stop it, and why?
+\work{1.3in}{Corner to corner, making two triangles. Each triangle is fixed by its three sides.}
+
+\prob{5.} \emph{Look back, Grade 7, Decad IV, plate 9.}\enspace 20\% off, then 25\% off. What is the whole discount?
+\work{0.6in}{40\%: $0.8 \times 0.75 = 0.6$.}
+\head{To think about}
+Euclid's rule for three sticks: did you discover it by drawing, or could you have known it before you picked up the compass? How?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{4}{Ruler, compass, protractor, sharp pencil. The key is true size.}
+\begin{backpic}
+\def\fw{13.1}\def\fh{11.9}\def\gap{0.45}
+\panel{0}{0}{13.1}{11.9}{\bx{6}{Angles 40\textdegree, 60\textdegree, and 80\textdegree. Draw two that look different. What is the same about them, and what is different?}{}}
+\node[anchor=south west,text width=12.3cm] at (0.3,-11.7) {\circleone};
+\panel{13.55}{0}{13.1}{11.9}{\bx{7}{Sides 7 cm and 5 cm, with a 50\textdegree\ angle between them.}{}}
+\node[anchor=south west,text width=12.3cm] at (13.85,-11.7) {\circleone};
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{A side of 6 cm, with angles of 40\textdegree\ and 70\textdegree\ at its two ends.}{}}
+\node[anchor=south west,text width=12.3cm] at (27.4,-11.7) {\circleone};
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Side $AB$ is 8 cm. The angle at $A$ is 35\textdegree. Side $BC$ is 5.5 cm; the angle is not between the two sides. Draw $AB$ and the 35\textdegree\ ray from $A$, then swing a 5.5 cm arc from $B$. How many triangles do you get?}{}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why do three sides fix a triangle, while three angles do not?}{The two arcs from the ends of one side cross at one place above it, so the third corner has only one spot. Three angles say nothing about size: a triangle and its scale copy share them.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: make up three measurements that give two different triangles. Draw both.}{}}
+\ifkey
+\begin{scope}[thick,river]
+% 5: two similar triangles
+\begin{scope}[shift={(1.2,-9.6)}]\draw (0,0)--(3,0)--(40:2.638)--cycle;
+ \begin{scope}[shift={(4.2,0)}]\draw (0,0)--(6,0)--(40:5.276)--cycle;\end{scope}
+ \node[below,font=\normalsize]at(1.5,0){3}; \node[below,font=\normalsize]at(7.2,0){6};
+ \node[anchor=north west,font=\normalsize\itshape,text width=11cm] at (-0.6,8.1){One of many. Same angles, same shape; the size is not fixed.};\end{scope}
+% 6: SAS
+\begin{scope}[shift={({1*(\fw+\gap)+3},-9.4)}]\draw (0,0)--(7,0)--(3.214,3.830)--cycle; \draw[thin] (1,0) arc (0:50:1); \node[font=\normalsize] at (25:1.45){$50\text{\textdegree}$};
+ \node[below,font=\normalsize]at(3.5,0){7}; \node[left,font=\normalsize]at(1.6,2.1){5};
+ \node[anchor=north west,font=\normalsize\itshape,text width=10cm] at (-2.4,7.4){One of a kind. The third side has only one place to go.};\end{scope}
+% 7: ASA
+\begin{scope}[shift={({2*(\fw+\gap)+3.5},-9.4)}]\draw (0,0)--(6,0)--(4.596,3.857)--cycle; \draw[thin](1,0) arc(0:40:1); \draw[thin](5.2,0) arc(180:110:0.8);
+ \node[font=\normalsize] at (20:1.45){$40\text{\textdegree}$}; \node[font=\normalsize] at (4.95,0.75){$70\text{\textdegree}$}; \node[below,font=\normalsize]at(3,0){6};
+ \node[anchor=north west,font=\normalsize\itshape,text width=10cm] at (-2.9,7.4){One of a kind. The two rays cross at one point.};\end{scope}
+% 8: SSA, two triangles
+\begin{scope}[shift={(2,{-(\fh+\gap)-10.2})}]\draw (0,0)--(8,0); \draw[thin] (0,0)--(35:10.2);
+ \draw (8,0)--(7.851,5.498); \draw[dashed] (8,0)--(2.884,2.020); \draw[thin] (8,0) ++(160:5.5) arc (160:90:5.5);
+ \node[below left,font=\normalsize]at(0,0){$A$}; \node[below right,font=\normalsize]at(8,0){$B$};
+ \node[left,font=\normalsize]at(2.884,2.020){$C$}; \node[left,font=\normalsize]at(7.75,5.9){$D$}; \node[below,font=\normalsize]at(4,0){8};
+ \node[anchor=north west,font=\normalsize\itshape,text width=4.6cm] at (-1.6,7.6){Two. The arc crosses the ray twice. With $BC = 4$ cm it would miss: none.};\end{scope}
+
+\begin{scope}[shift={({2*(\fw+\gap)+0.6},{-(\fh+\gap)-3.0})}]\node[anchor=north west,text width=11.6cm,font=\normalsize\itshape,text=river] at (0,0) {Two sides and an angle that is not between them, where the side across from the angle is shorter than the other side but long enough to reach the ray. Problem 9 is one example.};\end{scope}
+\end{scope}
+\fi
+\end{backpic}
+\end{document}

@@ -1,0 +1,52 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{IV}{3}{How do two measures move together?}
+\col{4.9in}
+\head{Today}
+A walker covers 3 miles every hour. Draw two number lines, one for hours and one for miles, lined up so that matching amounts sit one above the other. This is a \emph{double number line}. Both lines start at 0 together, and the marks stay in step.
+
+\emph{In general:}\enspace if $a$ goes with $b$, then $k \times a$ goes with $k \times b$, and 0 goes with 0.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\dline{0}{0}{10}{8}{1.4}
+\foreach \k/\h/\m in {0/0/0,2/1/3,4/2/6,6/3/9,8/4/12}{\node[above] at ({10*\k/8},0.2) {\h}; \node[below] at ({10*\k/8},-1.6) {\m};}
+\node[above,river] at ({10*3/8},0.2) {1.5}; \node[below,river] at ({10*3/8},-1.6) {4.5};
+\node[left] at (-0.2,0) {hours}; \node[left] at (-0.2,-1.4) {miles};
+\end{tikzpicture}\end{center}
+In 2 hours, 6 miles. Halfway between 1 and 2 hours, at $1\frac{1}{2}$ hours, the walker has gone halfway between 3 and 6 miles: 4.5.
+
+Another pair you can carry in your pocket: 1 inch is 2.54 centimeters.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw a double number line and mark it.
+\turn{1}{A truck goes 18 miles on a gallon. How far on $3\frac{1}{2}$ gallons?}{3.1in}{63 miles.}{Do both lines start at 0 together?}
+\turn{2}{1 inch is 2.54 cm. How many centimeters are in 12 inches?}{3.1in}{30.48 cm.}{Do both lines start at 0 together?}
+\end{minipage}\sep
+\col{4.6in}
+\head{On the road and the tape}
+\prob{3.} A car goes 50 miles an hour. How long does 125 miles take?
+\work{1.1in}{2.5 hours.}
+\prob{4.} About how many inches long is a 30 cm ruler?
+\work{1.1in}{About 11.8 inches.}
+\prob{5.} \emph{Look back, Decad II, plate 3.}\enspace Which of 51, 53, 57, 59 are prime?
+\work{0.9in}{53 and 59.}
+\head{To think about}
+Why do both lines have to start at 0 together?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{3}{Label both lines, then mark what you know.}
+\begin{backpic}
+\panel{0}{0}{40.2}{11.9}{\textbf{6 to 8.}\enspace Label each pair of lines and mark the answer.}
+\node[anchor=west] at (0.4,-1.6) {\textbf{6.} 4 lb of apples cost \$6. What do 10 lb cost?};
+\dline{2}{3.0}{36}{10}{1.0}
+\node[anchor=west] at (0.4,-5.1) {\textbf{7.} 3 cups of flour make 2 loaves. How many loaves from 9 cups?};
+\dline{2}{6.5}{36}{10}{1.0}
+\node[anchor=west] at (0.4,-8.6) {\textbf{8.} 5 km is about 3.1 miles. About how many miles is 20 km?};
+\dline{2}{10.0}{36}{10}{1.0}
+\ifkey\node[river,font=\itshape,anchor=east] at (39.8,-1.6) {\$15}; \node[river,font=\itshape,anchor=east] at (39.8,-5.1) {6 loaves}; \node[river,font=\itshape,anchor=east] at (39.8,-8.6) {12.4 miles};\fi
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{1 yard is 0.9144 m. How many meters is 100 yards?}{91.44 m.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the marks stay evenly spaced on both lines?}{Each extra hour adds the same 3 miles, so equal steps on one line match equal steps on the other.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find two measures at home that move together. Draw their double number line.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,53 @@
+\documentclass[12pt]{article}\usepackage{river}
+\newcommand{\sq}[3]{\draw[thick,fill=#3] (#1,#2) rectangle +(1,1);}
+\begin{document}
+\masthead{6}{IX}{6}{What does a box look like flat?}
+\col{4.9in}
+\head{Today}
+Cut a cardboard box along some of its edges and lay it flat. The flat shape is a \emph{net}. Every face of the box is in it, once, and the faces that share an edge in the box are joined in the net, or meet again when it is folded.
+
+\emph{In general:}\enspace a net holds every face of the solid exactly once.
+
+\head{Worked example}
+A box 4 by 3 by 2.
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]
+\draw[thick,fill=groupfill] (2,2) rectangle (6,5); \node at (4,3.5) {$4 \times 3$};
+\draw[thick] (2,5) rectangle (6,7); \draw[thick] (2,0) rectangle (6,2);
+\draw[thick,fill=groupfill] (2,7) rectangle (6,10); \node at (4,8.5) {$4 \times 3$};
+\draw[thick] (0,2) rectangle (2,5); \draw[thick] (6,2) rectangle (8,5);
+\node at (4,6) {$4 \times 2$}; \node at (4,1) {$4 \times 2$}; \node[left] at (0,3.5) {$3 \times 2$}; \node[right] at (8,3.5) {$3 \times 2$};
+\end{tikzpicture}\end{center}
+Six faces, in three matching pairs: two $4 \times 3$, two $4 \times 2$, two $3 \times 2$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw a net. Label every face with its size.
+\turn{1}{A cube with edges of 2.}{3.1in}{Six $2 \times 2$ squares, for example in a cross.}{Does every face appear exactly once?}
+\turn{2}{A box 5 by 2 by 1.}{3.1in}{Two $5 \times 2$, two $5 \times 1$, two $2 \times 1$.}{Does every face appear exactly once?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Folding}
+\prob{3.} How many faces does a box have? Why do they come in pairs?
+\work{1.0in}{Six. Opposite faces are the same size.}
+\prob{4.} Will each of these fold into a cube?
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.45cm]
+\sq{1}{0}{white}\sq{0}{1}{white}\sq{1}{1}{white}\sq{2}{1}{white}\sq{3}{1}{white}\sq{1}{2}{white}\node at (2,-0.7) {A};
+\foreach \i in {0,...,5}{\sq{6+\i}{1}{white}} \node at (9,-0.7) {B};
+\end{tikzpicture}\end{center}
+\work{0.7in}{A folds into a cube; B does not: the row of six wraps around but leaves two ends open.}
+\prob{5.} \emph{Look back, Decad VI, plate 6.}\enspace Factor $7x + 7$.
+\work{0.9in}{$7(x + 1)$.}
+\head{To think about}
+In a net, some edges are cut and some are folds. Which edges of the box did you cut?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{6}{Draw on the squared paper. Cut out a net and fold it if you like.}
+\begin{backpic}
+\gbox{0}{0}{\bx{6}{Draw a net for a box 6 by 4 by 2, one square for each unit.}{Two $6 \times 4$, two $6 \times 2$, two $4 \times 2$.}}
+\gbox{1}{0}{\bx{7}{Draw two different nets of a cube.}{Any two of the eleven.}}
+\gbox{2}{0}{\bx{8}{Draw a net for a tent shape: a triangular prism.}{Two triangles and three rectangles.}}
+\gbox{0}{1}{\bx{9}{Find as many different cube nets as you can.}{There are eleven.}}
+\gbox{1}{1}{\bx{10}{Why can't a cube net be four squares in a row with two more squares on the same side of the row?}{The row of four wraps into the four sides. A square on one side of the row folds onto one end, so two on the same side both fold onto that end and leave the other open.}}
+\gbox{2}{1}{\bx{11}{Your own: open a real box along its edges and sketch its net.}{Answers will vary.}}
+\end{backpic}
+\end{document}

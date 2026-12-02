@@ -1,0 +1,37 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{VI}{2}{Why must it be true?}
+\col{4.9in}
+\head{Today}
+Make a large square with side $a + b$. Lay four copies of the triangle in it two ways. In the first, the space left is the square on $c$. In the second, it is the squares on $a$ and $b$. The same square, less the same four triangles, leaves equal remainders. Euclid gives another proof, Book I, proposition 47.
+
+\emph{In general:}\enspace if equals are taken from equals, the remainders are equal.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[thick] (0,0) rectangle (5,5);\draw[river,fill=river!12] (2,0)--(5,2)--(3,5)--(0,3)--cycle;\node at (2.5,2.5) {$c^2$};\begin{scope}[shift={(7,0)}]\draw[thick] (0,0) rectangle (5,5);\draw[river,fill=river!12] (0,0) rectangle (2,2);\draw[river,fill=river!12] (2,2) rectangle (5,5);\draw (2,0)--(5,2);\draw (2,0)--(2,2)--(5,2);\draw (0,2)--(2,5);\draw (0,2)--(0,5);\node at (1,1) {$a^2$};\node at (3.5,3.5) {$b^2$};\end{scope}\end{tikzpicture}\end{center}
+Left: four triangles and $c^2$. \ Right: four triangles, $a^2$, and $b^2$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$a = 3$, $b = 4$. The big square is 7 on a side. Take away four triangles. What is left?}{3.0in}{$49 - 4 \times 6 = 25$, so $c = 5$.}{Did you take away all four triangles?}
+\turn{2}{$a = 5$, $b = 12$. Do the same.}{3.0in}{$289 - 4 \times 30 = 169$, so $c = 13$.}{Did you take away all four triangles?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The two pictures}
+\prob{3.} In the left picture, what shape is left over?
+\work{0.6in}{A tilted square on $c$.}
+\prob{4.} In the right picture?
+\work{0.6in}{Two squares, on $a$ and on $b$.}
+\prob{5.} \emph{Look back, Grade 8, Decad III, plate 5.}\enspace Chickens and goats: 20 heads, 56 feet.
+\work{0.6in}{12 chickens, 8 goats.}
+\head{To think about}
+Is a proof by picture as sure as a proof by numbers?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{2}{Same square, same triangles.}
+\sixboxes{\bx{6}{$a = 6$, $b = 8$. Find $c$ by the big square.}{$196 - 96 = 100$: $c = 10$.}}
+{\bx{7}{$a = 1$, $b = 1$.}{$4 - 2 = 2$: $c = \sqrt{2}$.}}
+{\bx{8}{$a = 2$, $b = 3$.}{$25 - 12 = 13$: $c = \sqrt{13}$.}}
+{\bx{9}{Can $c$ ever equal $a + b$?}{No: the straight side is shorter than the two legs together.}}
+{\bx{10}{Why are the two leftover spaces equal?}{Each is the same big square with the same four triangles taken away, and equals taken from equals leave equals.}}
+{\bx{11}{Your own: cut four equal right triangles from paper and lay them in a square both ways.}{Answers will vary.}}
+\end{document}

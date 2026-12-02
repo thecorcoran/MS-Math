@@ -1,0 +1,38 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VIII}{7}{How much is one slice?}
+\col{4.9in}
+\head{Today}
+A slice of a circle, cut from the center out, is a \emph{sector}. Its curved edge is an \emph{arc}. Around the center there are 360\textdegree. A slice of 60\textdegree\ is $\frac{60}{360} = \frac{1}{6}$ of the circle, so its arc is $\frac{1}{6}$ of the way around, and its area $\frac{1}{6}$ of the area.
+
+\emph{In general:}\enspace a sector of $a$\textdegree\ is $\frac{a}{360}$ of the circle, in arc and in area.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0) circle (1.5);\fill[groupfill] (0,0)--(0:1.5) arc (0:60:1.5)--cycle;\draw[thick] (0,0)--(0:1.5) arc (0:60:1.5)--cycle;\foreach \a in {120,180,240,300}{\draw (0,0)--(\a:1.5);}\node at (30:0.85) {60\textdegree};\end{tikzpicture}\end{center}
+A pie of radius 5 in, cut in 6 equal slices.\\
+Arc: $31.4 \div 6 \approx 5.23$ in. \ Area: $78.5 \div 6 \approx 13.1$ sq in.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{A 90\textdegree\ sector of a circle with radius 4. Arc and area?}{3.0in}{$\frac{1}{4}$: 6.28 and 12.56.}{What fraction of 360\textdegree\ is it?}
+\turn{2}{A 120\textdegree\ sector of a circle with radius 6. Arc and area?}{3.0in}{$\frac{1}{3}$: 12.56 and 37.68.}{What fraction of 360\textdegree\ is it?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Sprinklers and clocks}
+\prob{3.} A sprinkler turns through 270\textdegree\ and reaches 10 ft. What area does it water?
+\work{0.7in}{$\frac{3}{4} \times 314 = 235.5$ sq ft.}
+\prob{4.} A clock's minute hand is 6 in long. How far does its tip travel in 20 minutes?
+\work{0.7in}{$\frac{1}{3} \times 37.68 = 12.56$ in.}
+\prob{5.} \emph{Look back, Grade 7, Decad V, plate 7.}\enspace $\frac{x}{3} + \frac{x}{6} = 9$
+\work{0.6in}{18.}
+\head{To think about}
+Why do we divide a circle into 360 parts, and not 100?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{7}{What fraction of 360\textdegree?}
+\sixboxes{\bx{6}{A 45\textdegree\ sector of radius 8. Arc and area?}{6.28 and 25.12.}}
+{\bx{7}{Half a circle of radius 3. Arc and area?}{9.42 and 14.13.}}
+{\bx{8}{What angle gives a sector a quarter of the circle's area?}{90\textdegree.}}
+{\bx{9}{A sector of a circle with radius 10 has area about 52.3. What is its angle?}{$\frac{52.3}{314} \approx \frac{1}{6}$: 60\textdegree.}}
+{\bx{10}{Why is a sector's share of the area the same as its share of 360\textdegree?}{Equal angles at the center cut equal slices. So the area is shared out in proportion to the angle.}}
+{\bx{11}{Your own: cut a pie or a round loaf into equal slices. Find the angle and area of one.}{Answers will vary.}}
+\end{document}

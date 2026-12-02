@@ -1,0 +1,43 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{X}{3}{What is the mean?}
+\col{4.9in}
+\head{Today}
+Four stacks of blocks are 4, 6, 2, and 8 high. Move blocks from the tall stacks to the short ones until every stack is the same height. Each ends up 5 high. That even level is the \emph{mean}: the fair share. To find it without moving blocks, add everything up and divide by how many there are.
+
+\emph{In general:}\enspace mean $= \frac{\text{total}}{\text{count}}$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \c/\h in {0/4,1/6,2/2,3/8}{\foreach \k in {1,...,\h}{\draw[fill=groupfill] (\c*0.9,{(\k-1)*0.35}) rectangle +(0.7,0.33);}}
+\draw[river,thick,dashed] (-0.2,1.75) -- (3.6,1.75); \node[right,river] at (3.6,1.75) {5};
+\end{tikzpicture}\end{center}
+$4 + 6 + 2 + 8 = 20$, and $20 \div 4 = 5$.
+
+The ten eggs from plate 2: total 580 g, so the mean is $580 \div 10 = 58$ g.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Add them up and divide. Then check by evening out a drawing.
+\turn{1}{3, 7, 5, 9, 6}{3.1in}{$30 \div 5 = 6$.}{Would every stack be this tall if you evened them out?}
+\turn{2}{The ten bean plants from plate 2.}{3.1in}{$156 \div 10 = 15.6$ cm.}{Is the mean somewhere in the middle of the dots?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Fair shares}
+\prob{3.} Eggs laid each day: 4, 5, 5, 6, 5, 4, 6, 6, 5, 3. Mean?
+\work{0.9in}{4.9 eggs a day.}
+\prob{4.} 23 mm of rain fell in a week. What was the mean per day?
+\work{0.9in}{About 3.3 mm.}
+\prob{5.} \emph{Look back, Decad VII, plate 5.}\enspace Gas is \$3.90 a gallon. You paid \$46.80. How many gallons?
+\work{0.9in}{12.}
+\head{To think about}
+Why is the mean called a fair share?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{3}{Find each mean. Check one by evening out stacks.}
+\sixboxes{\bx{6}{10, 12, 8, 14}{11.}}
+{\bx{7}{2.5, 3, 3.5, 4, 2}{3.}}
+{\bx{8}{Five numbers have a mean of 7. What is their total?}{35.}}
+{\bx{9}{Four tests averaged 85. What must the fifth score be to bring the mean to 87?}{$435 - 340 = 95$.}}
+{\bx{10}{Why does adding one more number equal to the mean leave the mean unchanged?}{It adds exactly one fair share to the total and one to the count, so the share stays the same.}}
+{\bx{11}{Your own: find the mean of the readings in your record so far.}{Answers will vary.}}
+\end{document}

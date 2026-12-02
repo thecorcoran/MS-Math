@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VI}{10}{Loading the truck}
+\col{4.9in}
+\head{Today}
+Gravel for a path is fetched in the pickup (example numbers).
+\begin{tabular}{@{}l@{}}
+$\cdot$ The truck carries at most 1{,}600 lb.\\
+$\cdot$ Two people ride: 340 lb. Tools: 60 lb.\\
+$\cdot$ Each bag of gravel weighs 50 lb.\\
+$\cdot$ A bag costs \$6.50, with 8\% tax.\\
+$\cdot$ The budget is \$150.\\
+$\cdot$ The path needs at least 18 bags.
+\end{tabular}
+
+Three limits, and the answer must keep all three.
+
+\head{Worked example}
+The weight: $50b + 400 \le 1{,}600$; \ $50b \le 1{,}200$; \ $b \le 24$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{The budget: a bag with tax costs $6.50 \times 1.08 = \$7.02$. How many bags?}{3.0in}{$7.02b \le 150$: $b \le 21.4$, so at most 21.}{Did you round the right way?}
+\turn{2}{Which numbers of bags keep all three limits?}{3.0in}{$18 \le b \le 21$.}{Does each number in your answer keep every limit?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Changing the load}
+\prob{3.} If one person, 170 lb, stays home, what is the weight limit on bags?
+\work{0.7in}{$50b + 230 \le 1{,}600$: 27.}
+\prob{4.} Does that change the answer?
+\work{0.7in}{No: the budget still allows only 21.}
+\prob{5.} \emph{Look back, Grade 7, Decad IV, plate 8.}\enspace A tape reads 9.8 m for a true 10 m. Percent error?
+\work{0.6in}{$-2\%$.}
+\head{To think about}
+When several limits hold at once, which one decides?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{10}{All three limits at once.}
+\begin{backpic}
+\lbox{0}{0}{\bx{6}{Draw the three limits on one line: at most 24, at most 21, at least 18. Mark where all three hold.}{From 18 to 21.}}{10}{30}{2}\ifkey\lseg{0}{0}{10}{30}{18}{21}{1}{1}\fi
+\panel{13.55}{0}{13.1}{11.9}{\bx{7}{If bags cost \$5.50 before tax, which limit decides?}{$5.94b \le 150$ gives 25, so the weight, 24, decides: $18 \le b \le 24$.}}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{The path turns out to need 22 bags. Can it be done at \$6.50? How much more money is needed?}{No: 22 bags cost \$154.44, \$4.44 over.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{With 21 bags aboard, how much weight is left before the limit?}{$1{,}600 - 400 - 1{,}050 = 150$ lb.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the answer lie where all the limits overlap?}{Each limit must hold at once. A number outside any one of them breaks that limit, however well it keeps the others.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: a job at home with two or more limits. Find what keeps them all.}{Answers will vary.}}
+\end{backpic}
+\end{document}

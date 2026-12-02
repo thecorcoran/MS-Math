@@ -1,0 +1,37 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VII}{7}{What do the angles of a many-sided shape add to?}
+\col{4.9in}
+\head{Today}
+From one corner of a four-sided shape, draw a line to the corner across. It splits into two triangles, so its angles add to $2 \times 180 = 360$\textdegree. A five-sided shape splits into three triangles: 540\textdegree. Each new side adds one more triangle. When all the sides and angles are equal, the shape is \emph{regular}, and each angle is the sum shared out evenly.
+
+\emph{In general:}\enspace the angles of an $n$-sided shape add to $(n - 2) \times 180$\textdegree.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\foreach \k in {0,...,4}{\coordinate (P\k) at ({90+72*\k}:1.5);}\draw[thick] (P0)--(P1)--(P2)--(P3)--(P4)--cycle;\draw[soft] (P0)--(P2);\draw[soft] (P0)--(P3);\end{tikzpicture}\end{center}
+Five sides: $3 \times 180 = 540$\textdegree. A regular one has five equal angles: $540 \div 5 = 108$\textdegree\ each.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Six sides. Find the sum, and each angle if it is regular.}{3.0in}{720\textdegree; 120\textdegree.}{How many triangles did you count?}
+\turn{2}{A four-sided shape has angles 90\textdegree, 90\textdegree, and 110\textdegree. Find the fourth.}{3.0in}{70\textdegree.}{How many triangles did you count?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Tiles and honeycomb}
+\prob{3.} Why do regular six-sided tiles fit together around a point with no gap?
+\work{0.8in}{Three of them: $3 \times 120 = 360$\textdegree.}
+\prob{4.} Can regular five-sided tiles do it?
+\work{0.8in}{No: three make 324\textdegree, four make 432\textdegree.}
+\prob{5.} \emph{Look back, Grade 7, Decad V, plate 3.}\enspace $-3x + 5 = 20$
+\work{0.6in}{$-5$.}
+\head{To think about}
+Bees build their comb in six-sided cells. What might that have to do with problem 3?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{7}{Count the triangles from one corner.}
+\sixboxes{\bx{6}{Eight sides. The sum, and each angle if regular.}{1{,}080\textdegree; 135\textdegree.}}
+{\bx{7}{A four-sided shape has angles $x$, $2x$, $3x$, $4x$. Find them.}{36\textdegree, 72\textdegree, 108\textdegree, 144\textdegree.}}
+{\bx{8}{The angles of a shape add to 1{,}260\textdegree. How many sides?}{9.}}
+{\bx{9}{A brace in a rectangular gate frame makes 37\textdegree\ with the bottom rail. Find the other angles of the triangle it makes.}{90\textdegree\ and 53\textdegree.}}
+{\bx{10}{Why does a shape with $n$ sides split into $n - 2$ triangles from one corner?}{From one corner you can draw to every other corner except itself and its two neighbors: $n - 3$ lines, which cut the shape into $n - 2$ triangles.}}
+{\bx{11}{Your own: find a many-sided shape at home. Count its sides and find the sum of its angles.}{Answers will vary.}}
+\end{document}

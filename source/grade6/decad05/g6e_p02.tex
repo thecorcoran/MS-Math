@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{V}{2}{How are distance, speed, and time related?}
+\col{4.9in}
+\head{Today}
+Speed is a rate: miles for each hour. Going 45 miles an hour for 2 hours covers 90 miles. So distance is speed times time. Turn it around and you can find the other two: time is distance divided by speed, and speed is distance divided by time.
+
+\emph{In general:}\enspace $d = s \times t$, \quad $t = d \div s$, \quad $s = d \div t$.
+
+\head{Worked example}
+A drive at 45 miles an hour for $2\frac{1}{2}$ hours.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\dline{0}{0}{10}{5}{1.4}
+\foreach \k/\h/\m in {0/0/0,2/1/45,4/2/90,5/2.5/112.5}{\node[above] at ({2*\k},0.2) {\h}; \node[below] at ({2*\k},-1.6) {\m};}
+\node[left] at (-0.2,0) {hours}; \node[left] at (-0.2,-1.4) {miles};
+\end{tikzpicture}\end{center}
+$45 \times 2.5 = 112.5$ miles.
+
+\textit{Time from distance:} 90 miles at 45 mph is $90 \div 45 = 2$ hours.\\
+\textit{Speed from distance:} 90 miles in 2 hours is $90 \div 2 = 45$ mph.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Decide which of the three you are finding. Then find it.
+\turn{1}{A ferry goes 12 miles an hour. How long does a 9-mile crossing take?}{3.1in}{$9 \div 12 = 0.75$ hour, which is 45 minutes.}{Is the answer sensible?}
+\turn{2}{A walker covers 6 miles in 2 hours. How fast is that?}{3.1in}{3 miles an hour.}{Is the answer sensible?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Getting to town}
+\prob{3.} Town is 18 miles away. At an average of 40 mph, how long is the drive?
+\work{1.0in}{0.45 hour, which is 27 minutes.}
+\prob{4.} Leaving at 8:15, when do you arrive?
+\work{0.9in}{8:42.}
+\prob{5.} \emph{Look back, Decad III, plate 2.}\enspace $12.4 - 3.75$
+\work{0.9in}{8.65.}
+\head{To think about}
+If you know any two of distance, speed, and time, you can find the third. Why?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{2}{Say which of the three you are finding.}
+\sixboxes{\bx{6}{55 mph for 3 hours. How far?}{165 miles.}}
+{\bx{7}{210 miles in $3\frac{1}{2}$ hours. How fast?}{60 mph.}}
+{\bx{8}{Walking at 4 mph, how long for 10 miles?}{2.5 hours.}}
+{\bx{9}{Two cars leave together in the same direction, at 50 and 60 mph. How far apart are they after 2 hours?}{20 miles.}}
+{\bx{10}{Why must $t = d \div s$ follow from $d = s \times t$?}{Dividing undoes multiplying. If $s \times t$ makes $d$, then $d \div s$ gives back $t$.}}
+{\bx{11}{Your own: time a trip you take often, and find your average speed.}{Answers will vary.}}
+\end{document}

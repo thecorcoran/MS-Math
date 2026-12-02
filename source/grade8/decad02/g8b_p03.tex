@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{II}{3}{Why is a line equally steep everywhere?}
+\col{4.9in}
+\head{Today}
+Draw a slope triangle under a line anywhere: a level run, then an upright rise. Any two such triangles have the same angles, so one is a scale copy of the other, as in Grade 7. Scale copies keep the same ratio of rise to run.
+
+\emph{In general:}\enspace any two slope triangles on one line are similar, so $\frac{\text{rise}}{\text{run}}$ is the same.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[gray!35] (0,0) grid (7,5);\draw[river,thick] (0,1)--(7,4.5);\draw[thick] (0,1)--(2,1)--(2,2);\draw[thick] (2,2)--(6,2)--(6,4);\fill (0,1) circle (2pt) (2,2) circle (2pt) (6,4) circle (2pt);\node[below] at (1,1) {2};\node[right] at (2,1.5) {1};\node[above] at (4.4,2) {4};\node[right] at (6,3) {2};\end{tikzpicture}\end{center}
+Small triangle: $\frac{1}{2}$. Large triangle: $\frac{2}{4} = \frac{1}{2}$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Do these points lie on one line?
+\turn{1}{$(1, 1)$, $(3, 4)$, $(7, 10)$.}{3.0in}{$\frac{3}{2}$ and $\frac{6}{4} = \frac{3}{2}$: yes.}{Did you compare the slopes of both steps?}
+\turn{2}{$(0, 0)$, $(2, 3)$, $(5, 7)$.}{3.0in}{$\frac{3}{2}$ and $\frac{4}{3}$: no.}{Did you compare the slopes of both steps?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Shadows}
+\prob{3.} A slope triangle has rise 3 and run 5. A larger one on the same line has run 15. Its rise?
+\work{0.6in}{9.}
+\prob{4.} A 4 ft post casts a 6 ft shadow. At the same moment a tree's is 45 ft. How tall is the tree?
+\work{0.6in}{30 ft.}
+\prob{5.} \emph{Look back, Grade 7, Decad IX, plate 7.}\enspace A cube is scaled by 3. Its surface? Its volume?
+\work{0.6in}{$\times 9$; $\times 27$.}
+\head{To think about}
+How is a shadow like a slope triangle?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{3}{Slope triangles are scale copies.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a line of slope $\frac{2}{3}$. Draw two slope triangles of different sizes under it.}
+\gbox{1}{0}{\textbf{7.}\enspace Draw a line falling with slope $-\frac{1}{2}$. Draw two slope triangles.}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{Are $(-2, -3)$, $(0, 0)$, and $(4, 6)$ on one line?}{$\frac{3}{2}$ and $\frac{6}{4}$: yes.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Rise 4, run 10. A similar triangle on the same line has rise 6. Its run?}{15.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why are two slope triangles on one line similar?}{Their runs are both level and their long sides lie on the same line, so their angles match; triangles with matching angles are scale copies.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: measure a post and its shadow, then use them to find the height of something taller.}{Answers will vary.}}
+\end{backpic}
+\end{document}

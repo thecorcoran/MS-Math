@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{X}{8}{How do five numbers sum up a set?}
+\col{4.9in}
+\head{Today}
+The median cuts the ordered values in half. The median of the lower half is the \emph{first quartile}; the median of the upper half is the \emph{third quartile}. With the smallest and largest, that makes five numbers. Draw them over a number line as a \emph{box plot}: a box from quartile to quartile, a line inside at the median, and whiskers out to the ends.
+
+\emph{In general:}\enspace five numbers: lowest, first quartile, median, third quartile, highest.
+
+\head{Worked example}
+The ten eggs: \quad 54, 56, \textbf{57}, 57, 58 \;|\; 58, 58, \textbf{59}, 60, 63.\\
+Lowest 54, first quartile 57, median 58, third quartile 59, highest 63.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\axisline{0}{0}{52}{64}{0.85}{2}\begin{scope}\boxplot{0}{0}{52}{0.85}{54}{57}{58}{59}{63}\end{scope}\end{tikzpicture}\end{center}
+The box holds the middle half of the eggs: 57 to 59 g. The whiskers show how far the rest reach.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Order the values. Split at the median. Find the middle of each half.
+\turn{1}{The bean plants: 12, 14, 14, 15, 15, 15, 16, 17, 17, 21.}{3.1in}{12, 14, 15, 17, 21.}{Does the box hold the middle half?}
+\turn{2}{Flock B: 48, 52, 55, 57, 58, 58, 61, 62, 64, 65.}{3.1in}{48, 55, 58, 62, 65.}{Does the box hold the middle half?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Reading a box plot}
+\prob{3.} About what fraction of the values are inside the box?
+\work{0.9in}{About half.}
+\prob{4.} One whisker is much longer than the other. What does that tell you?
+\work{1.0in}{The values on that side spread out farther.}
+\prob{5.} \emph{Look back, Decad VIII, plate 6.}\enspace Reflect $(-7, 2)$ across the east--west axis.
+\work{0.9in}{$(-7, -2)$.}
+\head{To think about}
+Why might a box plot be better than a dot plot for a thousand eggs?
+\par\vspace{6pt}{\color{soft}Problems 6 to 10 are on the back.}
+\end{minipage}
+\backhead{6}{8}{Draw each box plot above its line.}
+\begin{backpic}
+\panel{0}{0}{40.2}{14.5}{\textbf{6.}\enspace The bean plants (front, problem 1). \qquad \textbf{7.}\enspace Flock A and Flock B on the same line, one above the other. \qquad \textbf{8.}\enspace The tomatoes from plate 7.}
+\node[anchor=west] at (0.5,-3.6) {\textbf{6.}}; \axisline{2}{4.4}{10}{22}{2.9}{1}
+\node[anchor=west] at (0.5,-7.8) {\textbf{7.}}; \axisline{2}{9.4}{46}{66}{1.75}{2}
+\node[anchor=west] at (0.5,-11.8) {\textbf{8.}}; \axisline{2}{13.0}{2}{16}{2.5}{1}
+\ifkey\begin{scope}\boxplot{2}{4.4}{10}{2.9}{12}{14}{15}{17}{21}\end{scope}
+\begin{scope}\boxplot{2}{8.4}{46}{1.75}{54}{57}{58}{59}{63}\end{scope}\begin{scope}\boxplot{2}{9.4}{46}{1.75}{48}{55}{58}{62}{65}\end{scope}
+\begin{scope}\boxplot{2}{13.0}{2}{2.5}{3}{5}{7}{9}{15}\end{scope}\fi
+\panel{0}{14.95}{20.1}{9.25}{\bx{9}{In problem 7, the medians are the same. What does the box plot show that the medians do not?}{Flock B's box and whiskers are much wider: its eggs vary more.}}
+\panel{20.55}{14.95}{19.65}{9.25}{\bx{10}{Why does the box always hold about half the values?}{The median splits the values in half, and the quartiles split each half again. Between the quartiles lie the middle two quarters.}}
+\end{backpic}
+\end{document}

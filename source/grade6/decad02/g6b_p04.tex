@@ -1,0 +1,50 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{II}{4}{What is the biggest square tile that fits two lengths?}
+\col{4.9in}
+\head{Today}
+A floor is 12 units by 18 units. You want square tiles that cover it exactly, with none cut. Tiles of side 1, 2, 3, or 6 all fit. The biggest is 6.
+
+6 is the biggest number that divides both 12 and 18. It is called their \emph{greatest common factor}.
+
+\emph{In general:}\enspace $\text{GCF}(a, b)$ is the largest number that divides both $a$ and $b$.
+
+\head{Worked example}
+A 12 by 18 floor with 6 by 6 tiles:
+\begin{center}\begin{tikzpicture}[x=0.32cm,y=0.32cm]
+\draw[soft!30,step=1] (0,0) grid (18,12);
+\foreach \i in {0,6,12}{\foreach \j in {0,6}{\draw[thick,fill=groupfill,fill opacity=0.5] (\i,\j) rectangle +(6,6);}}
+\node[below] at (9,0) {18}; \node[left] at (0,6) {12};
+\end{tikzpicture}\end{center}
+Factors of 12: 1, 2, 3, 4, 6, 12. \\ Factors of 18: 1, 2, 3, 6, 9, 18. \\
+Shared: 1, 2, 3, 6. The greatest is 6.
+
+With primes: $12 = 2 \times 2 \times 3$ and $18 = 2 \times 3 \times 3$. They share $2 \times 3 = 6$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw the rectangle and find the biggest square tile that covers it exactly.
+\turn{1}{A rectangle 8 by 20.}{3.2in}{4. Factors of 8: 1, 2, 4, 8; of 20: 1, 2, 4, 5, 10, 20.}{Check: do your tiles fit with none cut?}
+\turn{2}{A rectangle 15 by 25.}{3.2in}{5.}{Check: do your tiles fit with none cut?}
+\end{minipage}\sep
+\col{4.6in}
+\head{In the shop}
+\prob{3.} Boards of 24 in. and 36 in. are both cut into equal pieces, as long as possible, with no waste. How long is each piece?
+\work{1.2in}{12 in.: 2 pieces and 3 pieces.}
+\prob{4.} 30 red and 45 yellow tulips go into matching bunches, as many bunches as possible. How many bunches, and what is in each?
+\work{1.3in}{15 bunches, each with 2 red and 3 yellow.}
+\prob{5.} \emph{Look back, Decad I, plate 6.}\enspace $\frac{9}{10} \times \frac{5}{12}$. Cancel first.
+\work{0.9in}{$\frac{3}{2} \times \frac{1}{4} = \frac{3}{8}$.}
+\head{To think about}
+Every two lengths share a tile of side 1. When is 1 the biggest square that fits?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{4}{The first three boxes have a 1 cm grid for drawing.}
+\begin{backpic}
+\foreach \c/\r/\t/\a in {0/0/{\textbf{6.}\enspace A rectangle 9 by 21.}/{3.},1/0/{\textbf{7.}\enspace A rectangle 16 by 24.}/{8.},2/0/{\textbf{8.}\enspace A rectangle 14 by 15.}/{1: they share no other factor.}}{
+ \panel{\c*13.55}{0}{13.1}{11.9}{\t\ifkey\par{\color{river}\itshape\a}\fi}
+ \gridin{\c*13.55+0.4}{1.5}{12.3}{10}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Find the greatest common factor of 48 and 60 using primes.}{$48 = 2 \times 2 \times 2 \times 2 \times 3$, $60 = 2 \times 2 \times 3 \times 5$. Shared: $2 \times 2 \times 3 = 12$.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{A square tile fits a 12 ft side and an 18 ft side exactly. Why must it also fit their difference, 6 ft?}{Take the 12 ft from the 18 ft. Whole tiles were laid along both, so the 6 ft left over is also a whole number of tiles.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find two lengths at home. What is the biggest square that would tile a rectangle of those sides?}{Answers will vary.}}
+\end{backpic}
+\end{document}

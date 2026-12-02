@@ -1,0 +1,43 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VIII}{2}{How did Archimedes pin down $\pi$?}
+\col{4.9in}
+\head{Today}
+Set a six-sided shape inside a circle, its corners on the curve. Each side equals the radius, so the way around the hexagon is 6 radii, or 3 diameters. The circle goes outside every side, so its way around is more: $\pi$ is more than 3. Set a square around the circle: its way around is 4 diameters, so $\pi$ is less than 4.
+
+\emph{In general:}\enspace $3\frac{10}{71} < \pi < 3\frac{1}{7}$.
+
+\head{From Syracuse}
+Archimedes, about 250 BC, did this with shapes of 96 sides, inside and outside, and found $\pi$ between $3\frac{10}{71}$ and $3\frac{1}{7}$ (\emph{Measurement of a Circle}, proposition 3).
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0) circle (1.5);\draw[river] (0:1.5)--(60:1.5)--(120:1.5)--(180:1.5)--(240:1.5)--(300:1.5)--cycle;\draw[soft] (-1.5,-1.5) rectangle (1.5,1.5);\end{tikzpicture}\end{center}
+Hexagon: 3 diameters. Square: 4 diameters. The circle lies between.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Write $\frac{22}{7}$ as a decimal. Does it end or repeat?}{3.0in}{$3.\overline{142857}$: it repeats.}{Is your answer between 3 and 4?}
+\turn{2}{Write $3\frac{10}{71}$ as a decimal to four places. Is 3.14 between Archimedes' two numbers?}{3.0in}{3.1408. No: 3.14 is a hair below. It is a rounded value.}{Is your answer between 3 and 4?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Two values}
+\prob{3.} Using $\frac{22}{7}$, how far around is a circle 14 in across?
+\work{0.6in}{44 in.}
+\prob{4.} Using 3.14, how far around is the same circle?
+\work{0.6in}{43.96 in.}
+\prob{5.} \emph{Look back, Grade 7, Decad II, plate 7.}\enspace $\left(-\frac{2}{3}\right) \times \frac{9}{10}$
+\work{0.6in}{$-\frac{3}{5}$.}
+\head{To think about}
+Archimedes never found $\pi$ exactly. Did he still know something true about it?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{2}{Inside and outside.}
+\begin{backpic}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace With a compass, draw a circle of radius 5 cm. Keep the same opening and step it around the circle. How many steps? Join them and measure the hexagon's way around.}
+\ifkey\begin{scope}[shift={(6.55,-7.0)}]\draw[river,thick] (0,0) circle (3.5);\draw[river] (0:3.5)--(60:3.5)--(120:3.5)--(180:3.5)--(240:3.5)--(300:3.5)--cycle;\end{scope}\node[river,font=\itshape,anchor=north west,text width=12cm] at (0.4,-10.6) {6 steps; 30 cm, against about 31.4 cm for the circle. (Drawn smaller here.)};\fi
+\panel{13.55}{0}{13.1}{11.9}{\bx{7}{Which is closer to $\pi$, $\frac{22}{7}$ or 3.14? ($\pi = 3.14159\ldots$)}{$\frac{22}{7}$: off by about 0.0013, against 0.0016.}}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{How far apart are Archimedes' two numbers?}{$\frac{1}{7} - \frac{10}{71} = \frac{1}{497}$.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{A square drawn around a circle 10 in across. How far around is the square? The circle?}{40 in; about 31.4 in.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the hexagon inside the circle have a shorter way around than the circle?}{Each side cuts straight across an arc, and the straight way between two points is the shortest.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: wrap a string around a can and lay it across. How close to $\pi$ can you get?}{Answers will vary.}}
+\end{backpic}
+\end{document}

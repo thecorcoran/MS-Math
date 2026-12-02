@@ -1,0 +1,41 @@
+# The River: how a plate is made
+
+Settled with Jon on Plate 76 (Grade 7), December 1, 2026.
+
+## What a plate is
+- One idea, asked as a plain question in the title.
+- A plate is one idea, not one day. A family stays on it as long as it takes. There are no minutes, scores, or due dates on the page.
+- Fewer problems, each worth doing. Extra practice lives on the practice plates, by choice.
+- Real things only: the shed, the kitchen, the garden, the road. No invented disasters, no aerospace, no "laws" or "theorems" named by us.
+- Standards alignment lives in a separate document and never shapes a plate.
+
+## Front (read, see, try)
+- Left column: **Today** (a few plain sentences), a **primary source** if a real one exists (quoted from a public-domain translation, cited, then said in plain words), and a **Worked example**.
+- At the end of **Today**, one line in italics, *In general:*, states the plate's rule in symbols where it has one (the charter's fourth stage, the abstract invariant).
+- Middle column: **Your turn**. One or two problems of the same kind as the worked example, with open space beside it, so a child can look back while working.
+- Right column: a real setting (**At the shed**, **In the kitchen**, ...) with questions answered in words, then **To think about**: one question for the table, said out loud.
+- Problem 5 is always a **Look back**: a short problem from 20 to 60 plates earlier, labeled with its decad and plate (the charter's cold retrieval). Decad I looks back to earlier-grade arithmetic; Decad II to Decad I.
+- Each problem appears in exactly one place.
+
+## Back (work)
+- The back fits the work of the plate: a printed grid for a sieve, timelines for cycles, squared paper for tiling. When nothing special is needed, it is six boxes.
+- Boxes, one per problem, each holding the whole problem at the top and open space below. No lines or grids: the space is for drawings, arcs, guesses, and notes.
+- Box 10 is always **why it must be true**: a question that asks why the plate's rule holds, answered in words or a drawing. On plate 10 of a decad it asks why a rule from the whole decad holds.
+- The last box is the child's own: make up a problem of the day's kind. (Plates X.1 and X.8 give that box to the child's own season record instead.)
+
+## Type and print
+- 17 x 11 landscape, two-sided. Margins: left and right at least 0.5 in, top at least 0.47 in, bottom at least 0.85 in (the charter's gripper margins); check.py fails any page with ink below 10.15 in. Palatino, nothing smaller than 12 pt, including the numbers in fractions and exponents (both set full size), headings, and labels on drawings.
+- Plain headings only. Answers appear only in the answer key, which has the same layout with answers printed in the spaces; drawings in the key are true size when the problem asks for a measured drawing.
+
+## Set aside for the puzzle shelf
+- Casting out nines (the old bookkeeper's check; Fibonacci, *Liber Abaci*, 1202). Moved from Grade 6, Decad III.
+- Saved for Decad VII (equations): Robert Recorde's 1557 reason for the equals sign, from *The Whetstone of Witte*.
+
+## Changes to the old sequence
+- Grade 6, Decad VIII: the old ten plates of inequalities are replaced by numbers below zero and the four-quadrant coordinate plane. Flipping an inequality when dividing by a negative moves to Grade 7, after negative numbers.
+
+## Where the plates depart from the 2026 charter (to be written into the charter)
+- Two-sided plates (front: read and try; back: work) instead of one side with no page turns.
+- A plate is one idea, not one day; there is no pace on the page.
+- Bordered boxes and squared paper on the back instead of unbordered dot grids; no fixed thinking field.
+- Plate 10 of each decad is one real job using every tool, closed by a why-question, rather than a separate axiomatic review plate.

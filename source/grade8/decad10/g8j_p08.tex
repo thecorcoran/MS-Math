@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{X}{8}{What if the pattern curves?}
+\col{4.9in}
+\head{Today}
+Not every pattern is a line. A car's braking distance grows faster than its speed: double the speed, and it needs about four times the road. As in Decad I, check the changes for equal steps: if they keep growing, no straight line will fit.
+
+\emph{In general:}\enspace equal steps with growing changes: the pattern curves.
+
+\head{Worked example}
+Braking distances (example):
+\begin{center}\begin{tabular}{l|cccccc}
+mph & 10 & 20 & 30 & 40 & 50 & 60\\\hline
+feet & 5 & 20 & 45 & 80 & 125 & 180
+\end{tabular}\end{center}
+Changes: 15, 25, 35, 45, 55. They grow, so it curves. The rule is $d = \frac{s^2}{20}$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{By the rule, at 70 mph?}{3.0in}{245 ft.}{Do the changes stay the same?}
+\turn{2}{From 30 to 60 mph, how many times the distance?}{3.0in}{4 times.}{Do the changes stay the same?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Too straight}
+\prob{3.} A straight line through $(10, 5)$ and $(60, 180)$ predicts what at 30 mph?
+\work{0.6in}{75 ft, far above 45.}
+\prob{4.} Where would such a line mislead most?
+\work{0.6in}{In the middle and beyond the ends.}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 1.}\enspace $(4, 6)$ by $k = \frac{1}{2}$.
+\work{0.6in}{$(2, 3)$.}
+\head{To think about}
+Why does a little more speed cost so much more road?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{8}{Growing changes, curving graph.}
+\begin{backpic}
+\panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Plot the braking distances. Draw a smooth curve through them.}
+\ggrid{2.0}{2.1}{3.2}{1.0}{7}{8}{10}{25}
+\ifkey\begin{scope}[shift={(2.0,-10.1)},x=0.32cm,y=0.04cm]\foreach \a/\b in {10/5,20/20,30/45,40/80,50/125,60/180}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick,domain=0:63,samples=40] plot (\x,{\x*\x/20});\end{scope}\fi
+\panel{27.1}{0}{13.1}{5.7}{\bx{7}{By the rule, at 25 mph?}{31.25 ft.}}
+\panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{At what speed is the distance 320 ft?}{80 mph.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Is braking distance proportional to speed?}{No: double the speed, four times the distance.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why can no straight line fit these points well?}{A line's changes are equal for equal steps, but these changes keep growing.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: roll a ball down a ramp from different heights. Does its distance make a line or a curve?}{Answers will vary.}}
+\end{backpic}
+\end{document}

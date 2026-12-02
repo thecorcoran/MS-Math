@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{VI}{1}{What is true of every right triangle?}
+\col{4.9in}
+\head{Today}
+Draw a square on each side of a right triangle. The two squares on the shorter sides, the \emph{legs}, together cover exactly as much as the square on the longest side, the \emph{hypotenuse}, which lies across from the right angle. This is the theorem named for Pythagoras, though the Babylonians used it more than a thousand years before him.
+
+\emph{In general:}\enspace $a^2 + b^2 = c^2$, \ where $c$ is the hypotenuse.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.3cm,y=0.3cm]\draw[thick] (0,0)--(4,0)--(0,3)--cycle;\draw (0,0) rectangle (4,-4);\draw (-3,0) rectangle (0,3);\draw[river] (4,0)--(7,4)--(3,7)--(0,3);\node at (2,-2) {16};\node at (-1.5,1.5) {9};\node at (3.5,3.6) {25};\end{tikzpicture}\end{center}
+Legs 3 and 4, hypotenuse 5: \ $9 + 16 = 25$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Check that each is a right triangle.
+\turn{1}{Sides 6, 8, 10.}{3.0in}{$36 + 64 = 100$.}{Is $c$ the longest side?}
+\turn{2}{Sides 5, 12, 13.}{3.0in}{$25 + 144 = 169$.}{Is $c$ the longest side?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Not every triangle}
+\prob{3.} Do 4, 5, 6 fit the rule?
+\work{0.6in}{No: $16 + 25 = 41$, not 36.}
+\prob{4.} Which side is the hypotenuse?
+\work{0.6in}{The longest, across from the right angle.}
+\prob{5.} \emph{Look back, Grade 8, Decad III, plate 3.}\enspace How many solutions: $y = 3x - 2$ and $y = 3x + 5$?
+\work{0.6in}{None: parallel.}
+\head{To think about}
+Why should squares, not lengths, be what adds up?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{1}{Squares on the sides.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a right triangle with legs 3 and 4 squares. Draw a square on each side and count.}
+\gbox{1}{0}{\textbf{7.}\enspace Draw legs of 1 and 1. What is the area of the square on the hypotenuse?}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{Sides 7, 24, 25. Right triangle?}{Yes: $49 + 576 = 625$.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Sides 5, 5, 8. Right triangle?}{No: $25 + 25 = 50$, not 64.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the hypotenuse be the longest side?}{Its square is the sum of the other two squares, so it is larger than either one.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a right angle at home. Measure the three sides and test the rule.}{Answers will vary.}}
+\end{backpic}
+\end{document}

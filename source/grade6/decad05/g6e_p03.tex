@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{V}{3}{What does ``percent'' mean?}
+\col{4.9in}
+\head{Today}
+Percent means ``out of a hundred.'' 25\% is 25 out of 100, which is the same amount as $\frac{25}{100}$, or $\frac{1}{4}$, or 0.25. A fraction, a decimal, and a percent are three names for one amount.
+
+\emph{In general:}\enspace $p\% = \frac{p}{100}$.
+
+\head{The word and the sign}
+Italian merchants figured interest ``per cento,'' for each hundred, and wrote it many ways: per 100, p 100, p cento. In an Italian arithmetic book from about 1425 it appears as a p and a c with a small o after it. Over the next two centuries the c and the o became a little circle over a bar over another circle, and the ``per'' dropped away. That is our \%.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[groupfill] (0,0) rectangle (1,5); \fill[groupfill] (1,2.5) rectangle (1.5,5);
+\foreach \k in {1,...,9}{\draw[soft!50] (\k*0.5,0)--(\k*0.5,5); \draw[soft!50] (0,\k*0.5)--(5,\k*0.5);} \draw[thick] (0,0) rectangle (5,5);
+\end{tikzpicture}\end{center}
+25 of the 100 squares are shaded: $\frac{25}{100} = \frac{1}{4} = 0.25 = 25\%$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Shade it on a hundred-square, then write all three names.
+\turn{1}{40\%}{3.1in}{40 squares; $\frac{40}{100} = \frac{2}{5}$; 0.4.}{Do your three names say the same amount?}
+\turn{2}{$\frac{3}{4}$}{3.1in}{75 squares; 0.75; 75\%.}{Do your three names say the same amount?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Same amount, three names}
+\prob{3.} Write 0.07 as a percent.
+\work{0.9in}{7\%.}
+\prob{4.} What does 120\% mean? Write it as a decimal.
+\work{1.1in}{More than the whole: 120 for every 100. 1.2.}
+\prob{5.} \emph{Look back, Decad III, plate 3.}\enspace $4{,}176 \div 8$
+\work{0.9in}{522.}
+\head{To think about}
+Is 0.5\% the same as 50\%? How much is each?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{3}{Shade the first three on the hundred-squares.}
+\begin{backpic}
+\foreach \c/\t/\a/\p/\q in {0/{\textbf{6.}\enspace Shade 30\%. Write it as a fraction and a decimal.}/{$\frac{3}{10}$, 0.3}/3/10,1/{\textbf{7.}\enspace Shade 65\%. Write it as a fraction and a decimal.}/{$\frac{13}{20}$, 0.65}/10/6.5,2/{\textbf{8.}\enspace Shade 8\%. Write it as a fraction and a decimal.}/{$\frac{2}{25}$, 0.08}/1/8}{
+ \panel{\c*13.55}{0}{13.1}{11.9}{\t\ifkey\enspace{\color{river}\itshape \a}\fi}
+ \hgrid{\c*13.55+2.55}{2.4}{8}{\p}{\q}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Write $\frac{3}{5}$ as a decimal and a percent.}{0.6; 60\%.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why are $\frac{1}{4}$, 0.25, and 25\% the same amount?}{$\frac{1}{4} = \frac{25}{100}$. 0.25 is 25 hundredths. 25\% is 25 out of 100.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a percent printed on something at home. Write it as a fraction and a decimal.}{Answers will vary.}}
+\end{backpic}
+\end{document}

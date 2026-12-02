@@ -1,0 +1,42 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{X}{2}{How do you show a set of measurements?}
+\col{4.9in}
+\head{Today}
+A list of numbers is hard to take in. Draw a number line and put a dot above it for each measurement, stacking dots that land on the same number. This is a \emph{dot plot}. At a glance it shows where the values gather, how far they spread, and whether any stand apart.
+
+\head{Worked example}
+Ten eggs from one week, in grams (example numbers):\\
+54, 56, 57, 57, 58, 58, 58, 59, 60, 63.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\dotplot{0}{0}{52}{64}{0.85}{2}{54,56,57,57,58,58,58,59,60,63}\end{tikzpicture}\end{center}
+Most eggs are 56 to 60 g. They pile up at 58. One egg, 63 g, is a little apart from the rest.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw a number line that fits the data. Then make the dot plot.
+\turn{1}{Heights of ten bean plants, in cm: 12, 14, 14, 15, 15, 15, 16, 17, 17, 21. What is typical? Does any plant stand out?}{3.1in}{They gather at 14 to 17, most at 15. The 21 cm plant stands apart.}{Does every value have its dot?}
+\turn{2}{Eggs laid each day for ten days: 4, 5, 5, 6, 5, 4, 6, 6, 5, 3.}{3.1in}{Dots at 3 (1), 4 (2), 5 (4), 6 (3). Most days, 5.}{Does every value have its dot?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Reading a dot plot}
+\prob{3.} In the egg plot, where do the dots pile up?
+\work{0.9in}{At 58 g.}
+\prob{4.} Which egg stands apart?
+\work{0.9in}{The 63 g egg.}
+\prob{5.} \emph{Look back, Decad VII, plate 4.}\enspace $\frac{2}{3}$ of the hay is 40 bales. How many bales are there?
+\work{0.9in}{60.}
+\head{To think about}
+If you weighed a hundred eggs, what do you think the dot plot would look like?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{2}{Make each dot plot on its line.}
+\begin{backpic}
+\panel{0}{0}{40.2}{14.5}{\textbf{6.}\enspace Rain on ten days, in mm (example): 0, 0, 2, 5, 0, 1, 0, 3, 0, 12. \qquad \textbf{7.}\enspace Shoe sizes in a family: 6, 7, 7, 8, 8, 8, 9, 10, 10, 11. \qquad \textbf{8.}\enspace The first readings from your own record.}
+\node[anchor=west] at (0.5,-3.0) {\textbf{6.}}; \axisline{2}{5.0}{0}{12}{2.8}{1}
+\node[anchor=west] at (0.5,-7.0) {\textbf{7.}}; \axisline{2}{9.0}{5}{12}{4.8}{1}
+\node[anchor=west] at (0.5,-11.0) {\textbf{8.}}; \draw[thick] (2,-13.0) -- (38,-13.0);
+\ifkey\begin{scope}[shift={(0,0)}]\dotplot{2}{5.0}{0}{12}{2.8}{1}{0,0,2,5,0,1,0,3,0,12}\dotplot{2}{9.0}{5}{12}{4.8}{1}{6,7,7,8,8,8,9,10,10,11}\end{scope}\fi
+\panel{0}{14.95}{13.1}{9.25}{\bx{9}{In problem 6, what is a typical day?}{No rain at all: 5 of 10 days.}}
+\panel{13.55}{14.95}{13.1}{9.25}{\bx{10}{Why does a dot plot show the spread when a list of the same numbers does not?}{Each value sits at its place on the line, so the eye sees at once where they gather and how far they reach.}}
+\panel{27.1}{14.95}{13.1}{9.25}{\bx{11}{Your own: make a dot plot of something you can count or measure ten times.}{Answers will vary.}}
+\end{backpic}
+\end{document}

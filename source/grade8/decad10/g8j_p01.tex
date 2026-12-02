@@ -1,0 +1,42 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{X}{1}{Do two measures go together?}
+\col{4.9in}
+\head{Today}
+Last year you studied one measure at a time. Now take two measures of each thing, such as each plant's hours of sun and its pounds of tomatoes. Each pair is one point. A \emph{scatter plot} of all the points shows at a glance whether the two go together.
+
+\emph{In general:}\enspace each thing measured gives one point $(x, y)$.
+
+\head{Worked example}
+Nine tomato plants (example):
+\begin{center}\begin{tikzpicture}[x=0.55cm,y=0.2cm]\draw[gray!35] (0,0) grid[xstep=1,ystep=2] (11,20);\draw[thick,->] (0,0)--(11.6,0);\node at (5.5,-3.6) {hours of sun};\draw[thick,->] (0,0)--(0,21.5) node[above right] {pounds};\foreach \t in {0,2,...,10}{\node[below] at (\t,0) {\t};}\foreach \t in {5,10,15,20}{\node[left] at (0,\t) {\t};}\foreach \a/\b in {4/6,5/8,6/9,6/11,7/12,8/13,8/15,9/16,10/18}{\fill[river] (\a,\b) circle (3.5pt);}\end{tikzpicture}\end{center}
+More sun goes with more tomatoes.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Do the pounds tend to rise with the hours of sun?}{3.0in}{Yes.}{Is each point one plant?}
+\turn{2}{The plant with 7 hours: how many pounds?}{3.0in}{12.}{Is each point one plant?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Pairs}
+\prob{3.} Name two measures of a person that might go together.
+\work{0.6in}{Such as height and shoe size.}
+\prob{4.} Two that likely do not.
+\work{0.6in}{Such as birthday and height.}
+\prob{5.} \emph{Look back, Grade 8, Decad VII, plate 4.}\enspace $(2, 5)$, a half turn.
+\work{0.6in}{$(-2, -5)$.}
+\head{To think about}
+What might make two plants with the same sun differ?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{1}{One thing, one point.}
+\begin{backpic}
+\panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Hens' ages and eggs a week (example). Age 1: 6. \ 2: 6. \ 3: 5. \ 4: 4. \ 5: 4. \ 6: 3. \ 7: 2. Plot them.}
+\ggrid{2.0}{2.1}{2.8}{1.15}{8}{7}{1}{1}
+\ifkey\begin{scope}[shift={(2.0,-10.15)},x=2.8cm,y=1.15cm]\foreach \a/\b in {1/6,2/6,3/5,4/4,5/4,6/3,7/2}{\fill[river] (\a,\b) circle (3.5pt);}\end{scope}\fi
+\panel{27.1}{0}{13.1}{5.7}{\bx{7}{As hens age, what happens to their laying?}{It falls.}}
+\panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{A 3-year-old hen lays 7 a week. Does she fit the pattern?}{No: she stands apart.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{If two measures go together, must one cause the other?}{No.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must each pair be plotted as one point?}{The two numbers belong to one thing. Plotted apart, we lose which $y$ goes with which $x$.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: measure two things about each person in your family. Plot them.}{Answers will vary.}}
+\end{backpic}
+\end{document}

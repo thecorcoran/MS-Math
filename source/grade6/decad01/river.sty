@@ -1,0 +1,40 @@
+\NeedsTeXFormat{LaTeX2e}\ProvidesPackage{river}
+\RequirePackage[paperwidth=17in,paperheight=11in,hmargin=0.6in,vmargin=0.45in]{geometry}
+\RequirePackage[T1]{fontenc}\RequirePackage{amsmath}\RequirePackage{amssymb}\RequirePackage{mathpazo}\RequirePackage{textcomp}
+\RequirePackage{tikz}\RequirePackage{xcolor}
+\let\oldfrac\frac\renewcommand{\frac}[2]{\dfrac{#1}{#2}}
+\definecolor{river}{HTML}{2F4F5F}\definecolor{soft}{HTML}{6B6B6B}\definecolor{groupfill}{HTML}{DCE6EA}
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\newif\ifkey \ifdefined\RiverKey\keytrue\fi
+\def\backfloor{23.25}
+\newcommand{\ans}[1]{\ifkey{\color{river}\itshape #1}\fi}
+\newcommand{\work}[2]{\par\noindent\begin{minipage}[t][#1][t]{\linewidth}\ifkey\leavevmode\color{river}\itshape #2\par\else\strut\fi\end{minipage}\par}
+\newcommand{\prob}[1]{\par\medskip\textbf{#1}\enspace}
+\newcommand{\head}[1]{\par\vspace{4pt}{\Large\scshape\color{river}#1}\par\vspace{-2pt}{\color{river}\rule{\linewidth}{0.4pt}}\par}
+\newcommand{\col}[1]{\begin{minipage}[t]{#1}\setlength{\parskip}{6pt}\vspace{-10pt}}
+\newcommand{\sep}{\hfill{\color{soft!40}\vrule width 0.4pt}\hfill}
+% masthead: grade, decad roman, plate, title
+\newcommand{\masthead}[4]{{\color{soft}THE RIVER \enspace$\cdot$\enspace Grade #1 \enspace$\cdot$\enspace Decad #2 \enspace$\cdot$\enspace Plate #3\hfill\ifkey ANSWER KEY\else Name \underline{\hspace{2.2in}}\enspace Date \underline{\hspace{1in}}\fi}\par
+\vspace{4pt}{\fontsize{24}{28}\selectfont #4}\par\vspace{2pt}{\color{river}\rule{\linewidth}{0.8pt}}\par\vspace{4pt}\enlargethispage{1in}}
+% a fraction bar: wholes, parts per whole, parts per group, cm per whole, groups to mark
+\newcommand{\fbar}[5]{%
+ \pgfmathtruncatemacro{\tot}{#1*#2}\pgfmathsetmacro{\pw}{#4/#2}%
+ \ifnum#5>0\foreach \g in {1,...,#5}{\pgfmathsetmacro{\xa}{(\g-1)*#3*\pw}\pgfmathsetmacro{\xb}{min(\g*#3*\pw,#1*#4)}%
+   \pgfmathtruncatemacro{\odd}{mod(\g,2)}\ifnum\odd=1 \fill[groupfill] (\xa,0) rectangle (\xb,0.8);\fi
+   \draw[river,thin] (\xa,-0.15)--(\xa,-0.3)--(\xb,-0.3)--(\xb,-0.15); \node[river,below] at ({(\xa+\xb)/2},-0.3) {\g};}\fi
+ \foreach \k in {1,...,\tot}{\draw[soft] ({\k*\pw},0)--({\k*\pw},0.8);}
+ \foreach \k in {0,...,#1}{\draw[thick] ({\k*#4},0)--({\k*#4},0.8);}
+ \draw[thick] (0,0) rectangle ({#1*#4},0.8);}
+% your-turn problem: number, text, student space, key answer, closing line
+\newcommand{\turn}[5]{\prob{#1.}#2\par\work{#3}{#4}{\color{soft}#5}\par}
+% back side: grade, plate, hint; then \boxes{n}{text}{answer} x6 inside \backside
+\newcommand{\backhead}[3]{\newpage{\color{soft}THE RIVER \enspace$\cdot$\enspace Grade #1 \enspace$\cdot$\enspace Plate #2 \enspace$\cdot$\enspace Working side\hfill\ifkey ANSWER KEY\else #3\fi}\par
+\vspace{2pt}{\color{river}\rule{\linewidth}{0.8pt}}\par\vspace{8pt}}
+\newcommand{\onebox}[3]{\begin{scope}[shift={({#1*13.55},{-#2*12.35})}]
+  \pgfmathsetmacro{\obh}{min(11.9,\backfloor-#2*12.35)}\draw[soft!60,rounded corners=3pt] (0,0) rectangle (13.1,-\obh);
+  \node[anchor=north west,text width=12.4cm] at (0.3,-0.2) {#3};\end{scope}}
+\newcommand{\sixboxes}[6]{\begin{tikzpicture}[x=1cm,y=1cm]
+\onebox{0}{0}{#1}\onebox{1}{0}{#2}\onebox{2}{0}{#3}\onebox{0}{1}{#4}\onebox{1}{1}{#5}\onebox{2}{1}{#6}
+\end{tikzpicture}}
+% one box's contents: number, problem, key answer
+\newcommand{\bx}[3]{\textbf{#1.}\enspace #2\ifkey\par\vspace{0.5cm}{\color{river}\itshape #3}\fi}

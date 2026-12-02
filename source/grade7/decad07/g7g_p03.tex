@@ -1,0 +1,41 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VII}{3}{Which three lengths make a triangle?}
+\col{4.9in}
+\head{Today}
+Not every three sticks close into a triangle. Lay two of them end to end: if together they are not longer than the third, they lie flat along it and never meet above it. Euclid proves that in every triangle any two sides together are longer than the third (Book I, proposition 20). The straight way between two points is the shortest.
+
+\emph{In general:}\enspace $a + b > c$, \ $a + c > b$, \ and \ $b + c > a$.
+
+\head{Worked example}
+3, 4, and 9: $3 + 4 = 7$, less than 9. No triangle.
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[thick] (0,0)--(9,0);\draw[river,thick] (0,0)--(60:3);\draw[river,thick] (9,0)--++(120:4);\node[below] at (4.5,0) {9};\node[left] at (0.7,1.4) {3};\node[right] at (8.1,1.8) {4};\node[soft] at (4.3,2.6) {gap};\end{tikzpicture}\end{center}
+5, 6, and 10: $5 + 6 = 11 > 10$, and the other pairs are longer still. A triangle.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Check every pair. Then try drawing it.
+\turn{1}{6, 8, 10}{3.0in}{$6 + 8 = 14 > 10$: a triangle.}{Did you check the two shortest against the longest?}
+\turn{2}{2, 3, 5}{3.0in}{$2 + 3 = 5$, not more: it lies flat. No triangle.}{Did you check the two shortest against the longest?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Sticks from the woodpile}
+\prob{3.} Two sides are 7 and 11. How long can the third be?
+\work{0.8in}{More than 4 and less than 18.}
+\prob{4.} Can 4, 4, and 8 make a triangle?
+\work{0.6in}{No: $4 + 4 = 8$.}
+\prob{5.} \emph{Look back, Grade 7, Decad IV, plate 4.}\enspace \$50 with 9\% tax.
+\work{0.6in}{\$54.50.}
+\head{To think about}
+Why does it make sense that the straight way is the shortest?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{3}{Any two together longer than the third.}
+\begin{backpic}
+\panel{0}{0}{13.1}{11.9}{\bx{6}{Can 5, 9, and 15 make a triangle?}{No: $5 + 9 = 14 < 15$.}}
+\lbox{1}{0}{\bx{7}{Two sides are 5 and 12. Write and draw the lengths the third side can have.}{$7 < c < 17$.}}{0}{20}{2}\ifkey\lseg{1}{0}{0}{20}{7}{17}{0}{0}\fi
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{With ruler and compass, draw a triangle with sides 4, 5, and 6 cm.}{One triangle; check each side with the ruler.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{A path cuts across the corner of a field. Why is it shorter than going along the two edges?}{The edges and the path make a triangle, and the path is one side: shorter than the other two together.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must any two sides of a triangle together be longer than the third?}{Going along two sides is a bent path between the same two corners as the third side. The straight path is the shortest.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find three sticks that make a triangle and three that do not.}{Answers will vary.}}
+\end{backpic}
+\end{document}

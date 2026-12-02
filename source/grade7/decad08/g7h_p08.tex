@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VIII}{8}{What about shapes made of pieces?}
+\col{4.9in}
+\head{Today}
+Many real shapes are rectangles and circles put together, or one taken out of another: a window with a round top, a track with round ends, a ring of stones. Find each piece, then add or take away. For the edge, follow it all the way around and add only the parts that are on the outside.
+
+\emph{In general:}\enspace area of the whole $=$ the pieces added, or the larger less what is taken out.
+
+\head{Worked example}
+A ring between circles of radius 5 and radius 3:
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\fill[groupfill,even odd rule] (0,0) circle (1.5) (0,0) circle (0.9);\draw[thick] (0,0) circle (1.5);\draw[thick] (0,0) circle (0.9);\draw (0,0)--(1.5,0);\node[above] at (1.2,0) {5};\draw (0,0)--(-0.9,0);\node[above] at (-0.45,0) {3};\end{tikzpicture}\end{center}
+$3.14 \times 25 - 3.14 \times 9 = 3.14 \times 16 = 50.24$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Name the pieces. Then add or take away.
+\turn{1}{A window is a 3 ft by 4 ft rectangle with a half circle 3 ft across on top. Its area?}{3.0in}{$12 + 3.53 = 15.53$ sq ft.}{Did you use the radius of the half circle?}
+\turn{2}{A track: a 100 by 60 m rectangle with a half circle 60 m across at each end. How far around?}{3.0in}{$200 + 188.4 = 388.4$ m.}{Did you use the radius of the half circle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{In the garden}
+\prob{3.} A round bed 10 ft across has a birdbath 2 ft across in the middle. How much can be planted?
+\work{0.7in}{$78.5 - 3.14 = 75.36$ sq ft.}
+\prob{4.} A quarter-circle bed fills a corner, radius 8 ft. Its area, and the length of its curved edge?
+\work{0.7in}{50.24 sq ft; 12.56 ft.}
+\prob{5.} \emph{Look back, Grade 7, Decad VI, plate 1.}\enspace $x - 6 > -2$
+\work{0.6in}{$x > 4$.}
+\head{To think about}
+Why is it easier to cut a hard shape into easy ones than to measure it whole?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{8}{Pieces added, or taken away.}
+\sixboxes{\bx{6}{A ring between circles 12 in and 8 in across. Area?}{62.8 sq in.}}
+{\bx{7}{A half circle of radius 4 on top of an 8 by 5 rectangle. Area?}{$40 + 25.12 = 65.12$.}}
+{\bx{8}{A 10 by 10 square with a circle 10 across cut out. What is left?}{21.5.}}
+{\bx{9}{How far around the outside of the shape in problem 7?}{$8 + 5 + 5 + 12.56 = 30.56$.}}
+{\bx{10}{Why can you find a ring's area by taking the small circle from the big one?}{The big circle is the ring and the hole together. Take away the hole, and the ring is what is left.}}
+{\bx{11}{Your own: a shape at home made of straight and round pieces. Find its area.}{Answers will vary.}}
+\end{document}

@@ -1,0 +1,50 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{IV}{5}{What does a ratio look like on a graph?}
+\col{4.9in}
+\head{Today}
+Each column of a ratio table is a pair of numbers, and a pair of numbers is a point on a graph. Plot the pairs and something happens: they line up. The line goes straight through 0, where nothing of one goes with nothing of the other.
+
+\emph{In general:}\enspace for every point $(x, y)$ of one ratio, $y \div x$ is the same number.
+
+\head{Worked example}
+Rice: 1 cup of rice to 2 cups of water.
+\begin{center}\begin{tikzpicture}[x=0.75cm,y=0.75cm]
+\draw[soft!30,step=1] (0,0) grid (5,9);
+\draw[thick,->] (0,0)--(5.4,0); \draw[thick,->] (0,0)--(0,9.4);
+\foreach \k in {1,...,5}{\node[below] at (\k,0) {\k};} \foreach \k in {2,4,6,8}{\node[left] at (0,\k) {\k};}
+\draw[river,thick] (0,0)--(4.5,9);
+\foreach \x/\y in {1/2,2/4,3/6,4/8}{\fill (\x,\y) circle (3pt);}
+\fill[river] (1.5,3) circle (3pt); \node[right,river] at (1.6,2.8) {(1.5, 3)};
+\node[below] at (2.5,-0.7) {cups of rice}; \node[above right] at (-0.2,9.4) {cups of water};
+\end{tikzpicture}\end{center}
+The points (1, 2), (2, 4), (3, 6), (4, 8) lie on a straight line through (0, 0). The line also shows amounts not in the table: $1\frac{1}{2}$ cups of rice takes 3 cups of water.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Make a table, plot the points, and draw the line.
+\turn{1}{A walker goes 3 miles an hour. Plot 0 to 4 hours. How far in $2\frac{1}{2}$ hours?}{3.1in}{(0,0), (1,3), (2,6), (3,9), (4,12). 7.5 miles.}{Does your line go through 0?}
+\turn{2}{Plot (2, 5), (4, 10), (6, 15). Is (8, 20) on the same line? Is (5, 13)?}{3.1in}{(8, 20) is: ratio 2 : 5. (5, 13) is not: the line gives 12.5 at 5.}{Does your line go through 0?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Reading the line}
+\prob{3.} What does the point (0, 0) mean for the rice?
+\work{1.0in}{No rice takes no water.}
+\prob{4.} One ratio line is steeper than another. What does that tell you?
+\work{1.1in}{More of the second amount for each one of the first.}
+\prob{5.} \emph{Look back, Decad II, plate 5.}\enspace Find the LCM of 9 and 12.
+\work{0.9in}{36.}
+\head{To think about}
+Why must every ratio line pass through (0, 0)?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{5}{Plot problems 6 and 7 on the same axes.}
+\begin{backpic}
+\panel{0}{0}{26.65}{24.2}{\textbf{6.}\enspace Plot the ratio 1 : 2 (across : up) for 0 to 5, and draw its line. \quad \textbf{7.}\enspace On the same axes, plot 1 : 3 and draw its line.}
+\axesgrid{2.2}{2.0}{1.9}{10}
+\ifkey\draw[river,thick] (2.2,-21)--({2.2+1.9*5},{-21+1.9*10}); \draw[river,thick,dashed] (2.2,-21)--({2.2+1.9*3.333},{-21+1.9*10});\fi
+\panel{27.1}{0}{13.1}{5.85}{\bx{8}{Which line is steeper, and why?}{1 : 3: three up for every one across, more than two.}}
+\panel{27.1}{6.1}{13.1}{5.85}{\bx{9}{A table has (2, 7), (4, 14), (6, 21). What is the unit rate? What goes with 10?}{3.5 for each 1; 35.}}
+\panel{27.1}{12.2}{13.1}{5.85}{\bx{10}{Why must every point of a ratio lie on one straight line through 0?}{Every equal step across goes the same distance up, so the points line up; and none of one goes with none of the other.}}
+\panel{27.1}{18.3}{13.1}{5.9}{\bx{11}{Your own: graph a ratio from home.}{Answers will vary.}}
+\end{backpic}
+\end{document}

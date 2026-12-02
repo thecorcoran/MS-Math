@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{X}{7}{What shape does the data make?}
+\col{4.9in}
+\head{Today}
+When there are many values, group them into equal bins and draw a bar for each bin, as tall as the count. This is a \emph{histogram}. The bars touch, because the bins run on without gaps. Look at the shape: where is it tallest, and does one side trail off farther than the other?
+
+\head{Worked example}
+Weights of 22 tomatoes, in ounces (example):\\
+3, 4, 4, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 8, 8, 9, 9, 10, 12, 13, 14, 15.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\histo{0}{0}{1.6}{0.42}{9}{3--5/6,6--8/9,9--11/3,12--14/3,15--17/1}\end{tikzpicture}\end{center}
+The tallest bar is 6 to 8 oz. The right side trails off: a few big tomatoes, no very small ones.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Count how many values fall in each bin. Then draw the bars.
+\turn{1}{Twenty morning lows, in \textdegree F (example): 28, 30, 31, 31, 32, 33, 33, 34, 34, 34, 35, 35, 36, 36, 37, 38, 39, 41, 44, 47. Bins 25--29, 30--34, 35--39, 40--44, 45--49.}{3.1in}{1, 9, 7, 2, 1. Tallest 30--34; trails off to the right.}{Do your counts add to 20?}
+\turn{2}{The bean plants from plate 2. Bins 12--13, 14--15, 16--17, 18--19, 20--21.}{2.9in}{1, 5, 3, 0, 1. One bin is empty.}{Do your counts add to 10?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Reading the shape}
+\prob{3.} In the tomato histogram, how many weigh 9 oz or more?
+\work{0.9in}{7.}
+\prob{4.} Can you tell from the histogram exactly how heavy the biggest tomato is?
+\work{1.0in}{No: only that it is 15 to 17 oz.}
+\prob{5.} \emph{Look back, Decad VII, plate 6.}\enspace A ride costs \$3 plus \$2 a mile. The fare was \$17. How many miles?
+\work{0.9in}{7.}
+\head{To think about}
+What do you gain by grouping into bins, and what do you lose?
+\par\vspace{6pt}{\color{soft}Problems 6 to 10 are on the back.}
+\end{minipage}
+\backhead{6}{7}{Draw each histogram on the grid.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw the histogram for problem 1 on the front.}
+\gbox{1}{0}{\textbf{7.}\enspace Draw the histogram for problem 2 on the front.}
+\gbox{2}{0}{\textbf{8.}\enspace Draw the tomatoes again with bins 3--4, 5--6, 7--8, and so on. Does the shape change?}
+\panel{0}{12.35}{20.1}{11.85}{\bx{9}{A histogram has one tall bar in the middle and short bars evenly on both sides. Where are the mean and median?}{Near each other, in the middle.}}
+\panel{20.55}{12.35}{19.65}{11.85}{\bx{10}{A histogram trails off far to the right. Which is larger, the mean or the median? Why?}{The mean: the far values pull it.}}
+\ifkey\node[river,fill=white,anchor=north west,font=\itshape] at (0.6,-10.3) {1, 9, 7, 2, 1};\node[river,fill=white,anchor=north west,font=\itshape] at (14.15,-10.3) {1, 5, 3, 0, 1};\node[river,fill=white,anchor=north west,font=\itshape] at (27.7,-10.3) {3, 7, 5, 3, 1, 2, 1};\fi
+\end{backpic}
+\end{document}

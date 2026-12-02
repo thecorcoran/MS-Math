@@ -1,0 +1,47 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{I}{2}{How can a function be shown?}
+\col{4.9in}
+\head{Today}
+A function can be written as a rule, laid out as a table, or drawn as a graph. All three show the same pairs. The rule gives any output at once; the table shows a few pairs plainly; the graph shows the whole shape at a glance.
+
+\emph{In general:}\enspace a rule, a table, and a graph can show one and the same function.
+
+\head{Worked example}
+A rain barrel holds 55 gallons and loses 4 a day: $g = 55 - 4d$.
+\begin{center}\begin{tabular}{c|cccccc}
+day & 0 & 1 & 2 & 3 & 4 & 5\\\hline
+gallons & 55 & 51 & 47 & 43 & 39 & 35
+\end{tabular}\end{center}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\ggrid{0}{0}{1.3}{0.55}{5}{6}{1}{10}\begin{scope}[shift={(0,-3.3)},x=1.3cm,y=0.055cm]\foreach \d in {0,...,5}{\fill[river] (\d,{55-4*\d}) circle (2.5pt);}\end{scope}\end{tikzpicture}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Make a table for $y = 3x - 2$, for $x$ from 0 to 4.}{3.0in}{$-2$, 1, 4, 7, 10.}{Do your table and rule agree?}
+\turn{2}{$x$: 0, 1, 2, 3. \ $y$: 10, 8, 6, 4. Write the rule.}{3.0in}{$y = 10 - 2x$.}{Do your table and rule agree?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The barrel}
+\prob{3.} On which day does the barrel run dry?
+\work{0.6in}{$55 \div 4 = 13.75$: during day 14.}
+\prob{4.} How much is left on day 10?
+\work{0.6in}{15 gallons.}
+\prob{5.} \emph{Look back, Grade 7, Decad VI, plate 2.}\enspace $-2 < 3$. Multiply both by $-1$.
+\work{0.6in}{$2 > -3$.}
+\head{To think about}
+Which of the three, rule, table, or graph, would you want on a wall to read at a glance?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{2}{Rule, table, graph.}
+\begin{backpic}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Graph $y = 2x + 1$ for $x$ from 0 to 5.}
+\ggrid{1.4}{1.6}{1.9}{0.75}{5}{12}{1}{1}
+\ifkey\begin{scope}[shift={(1.4,-10.6)},x=1.9cm,y=0.75cm]\draw[river,thick] (0,1)--(5,11);\foreach \p in {0,...,5}{\fill[river] (\p,{2*\p+1}) circle (2.5pt);}\end{scope}\fi
+\panel{13.55}{0}{13.1}{11.9}{\textbf{7.}\enspace Graph the table: $x$: 0, 1, 2, 3, 4; \ $y$: 1, 4, 7, 10, 13. Write its rule.}
+\ggrid{15.0}{2.1}{2.3}{1.2}{4}{7}{1}{2}
+\ifkey\begin{scope}[shift={(15.0,-10.5)},x=2.3cm,y=0.6cm]\foreach \p in {0,...,4}{\fill[river] (\p,{3*\p+1}) circle (2.5pt);}\node[river,right] at (0.2,12) {$y = 3x + 1$};\end{scope}\fi
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{A straight line goes through $(0, 2)$ and $(3, 8)$. Write its rule.}{$y = 2x + 2$.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Which of the three shows the output at $x = 2.5$ most easily?}{The rule.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why do the rule, the table, and the graph all describe one function?}{Each pairs the same inputs with the same outputs. They are three pictures of one pairing.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: a function from home. Show it as a rule, a table, and a graph.}{Answers will vary.}}
+\end{backpic}
+\end{document}

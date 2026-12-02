@@ -1,0 +1,49 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{II}{2}{Can a number be broken into primes more than one way?}
+\col{4.9in}
+\head{Today}
+A composite number can be split into two smaller factors. If either factor is composite, split it again. Keep going until every piece is prime. The drawing that grows is called a factor tree.
+
+You can start a tree in different ways. Today you find out whether you always end with the same primes.
+
+\emph{In general:}\enspace every whole number greater than 1 is a product of primes in only one way, apart from order.
+
+\head{Worked example}
+Two trees for 60:
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={inner sep=2pt}]
+\node (a) at (0,0) {60}; \node (b) at (-1,-1.1) {6}; \node (c) at (1,-1.1) {10};
+\node (d) at (-1.6,-2.2) {2}; \node (e) at (-0.4,-2.2) {3}; \node (f) at (0.4,-2.2) {2}; \node (g) at (1.6,-2.2) {5};
+\draw (a)--(b) (a)--(c) (b)--(d) (b)--(e) (c)--(f) (c)--(g);
+\begin{scope}[shift={(5.5,0)}]
+\node (a) at (0,0) {60}; \node (b) at (-1,-1.1) {4}; \node (c) at (1,-1.1) {15};
+\node (d) at (-1.6,-2.2) {2}; \node (e) at (-0.4,-2.2) {2}; \node (f) at (0.4,-2.2) {3}; \node (g) at (1.6,-2.2) {5};
+\draw (a)--(b) (a)--(c) (b)--(d) (b)--(e) (c)--(f) (c)--(g);
+\end{scope}\end{tikzpicture}\end{center}
+Both trees end with the same primes: $60 = 2 \times 2 \times 3 \times 5$. The order may change, but the primes do not.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Make two different trees for each number. Do they end with the same primes?
+\turn{1}{36}{3.17in}{For example $6 \times 6$ and $4 \times 9$. Both end $2 \times 2 \times 3 \times 3$.}{Same primes both times?}
+\turn{2}{90}{3.17in}{For example $9 \times 10$ and $3 \times 30$. Both end $2 \times 3 \times 3 \times 5$.}{Same primes both times?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Working with primes}
+\prob{3.} Write 100 as a product of primes.
+\work{1.1in}{$2 \times 2 \times 5 \times 5$.}
+\prob{4.} A number is $2 \times 3 \times 7$. What is it? Name three of its other factors.
+\work{1.2in}{42. For example 6, 14, and 21.}
+\prob{5.} \emph{Look back, Decad I, plate 7.}\enspace $2\frac{1}{4} \div \frac{3}{4}$
+\work{0.9in}{$\frac{9}{4} \div \frac{3}{4} = 3$.}
+\head{To think about}
+Every number breaks into primes in only one way. Why would that be useful to know?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{2}{Grow a factor tree until every branch ends in a prime.}
+\sixboxes{\bx{6}{Make a factor tree for 48.}{$2 \times 2 \times 2 \times 2 \times 3$.}}
+{\bx{7}{Make a factor tree for 84.}{$2 \times 2 \times 3 \times 7$.}}
+{\bx{8}{Is 97 prime? Which numbers do you need to test, and why can you stop?}{Prime. Test 2, 3, 5, 7; since $10 \times 10 = 100$, any factor pair of 97 would need one factor smaller than 10.}}
+{\bx{9}{What number is $2 \times 2 \times 2 \times 3 \times 5$?}{120.}}
+{\bx{10}{Why must every factor tree come to an end? Why can't a number keep splitting forever?}{Each split makes smaller whole numbers, each at least 2. Whole numbers cannot keep getting smaller forever, so the splitting stops at primes.}}
+{\bx{11}{Your own: make a factor tree for a number that matters to you, like a house number or a year.}{Answers will vary.}}
+\end{document}

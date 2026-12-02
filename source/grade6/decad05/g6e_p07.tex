@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{V}{7}{How do you find the whole from a part?}
+\col{4.9in}
+\head{Today}
+Sometimes you know the part and the percent, but not the whole. 6 acres of a field are planted, and that is 30\% of it. How big is the field? Work backwards: find what 1\% or 10\% is, then build the whole.
+
+\emph{In general:}\enspace whole $=$ part $\div$ percent, with the percent written as a decimal.
+
+\head{Worked example}
+6 acres is 30\% of the field.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i in {0,...,9}{\ifnum\i<3\draw[fill=groupfill] (\i,0) rectangle +(1,0.8);\else\draw (\i,0) rectangle +(1,0.8);\fi \node[font=\normalsize] at (\i+0.5,0.4) {10\%};}
+\draw[river,thin] (0,-0.15)--(0,-0.3)--(3,-0.3)--(3,-0.15); \node[below,river] at (1.5,-0.3) {6 acres};
+\end{tikzpicture}\end{center}
+3 tenths are 6 acres, so each tenth is 2 acres, and 10 tenths are 20 acres.
+
+Or divide: $6 \div 0.3 = 20$. Dividing by 0.3 undoes multiplying by 0.3.
+
+\textit{Check:} 30\% of 20 is 6.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw a bar of ten parts, or divide. Then check.
+\turn{1}{12 is 25\% of what number?}{3.1in}{48. Check: 25\% of 48 is 12.}{Check: take the percent of your answer.}
+\turn{2}{\$18 is 40\% of what?}{3.1in}{\$45.}{Check: take the percent of your answer.}
+\end{minipage}\sep
+\col{4.6in}
+\head{Working backwards}
+\prob{3.} Seed is 85\% likely to sprout. You want about 34 plants. How many seeds should you sow?
+\work{1.1in}{$34 \div 0.85 = 40$ seeds.}
+\prob{4.} 15 lb is 60\% of a bag. How heavy is the full bag?
+\work{1.0in}{25 lb.}
+\prob{5.} \emph{Look back, Decad III, plate 7.}\enspace $3.6 \div 0.4$
+\work{0.9in}{9.}
+\head{To think about}
+Part, whole, percent: any two give you the third. Write all three ways.
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{7}{Find the whole, then check.}
+\sixboxes{\bx{6}{9 is 30\% of what?}{30.}}
+{\bx{7}{14 is 70\% of what?}{20.}}
+{\bx{8}{45 is 150\% of what?}{30.}}
+{\bx{9}{The tax on a purchase is \$2.40 at 8\%. What was the price?}{\$30.}}
+{\bx{10}{Why does dividing by 0.3 undo taking 30\%?}{Taking 30\% is multiplying by 0.3, and dividing by 0.3 undoes multiplying by it.}}
+{\bx{11}{Your own: write a ``find the whole'' problem from something real, and solve it.}{Answers will vary.}}
+\end{document}

@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{VII}{9}{What if it's a limit, not an exact amount?}
+\col{4.9in}
+\head{Today}
+Sometimes the question is not ``how much exactly?'' but ``how much at most?'' A trailer can carry up to a limit. The signs $\le$ (at most) and $\ge$ (at least) say this. They are solved with the same balancing, and the answer is a whole range of numbers.
+
+\emph{In general:}\enspace if $a \le b$, then $a + c \le b + c$, and $a \times c \le b \times c$ when $c$ is positive.
+
+\head{Worked example}
+A trailer weighs 1{,}200 lb, and the limit for trailer and load is 3{,}500 lb. How many 75 lb bags can it carry?
+\[1{,}200 + 75b \le 3{,}500\]
+Take 1{,}200 from both sides: $75b \le 2{,}300$.\\
+Divide both sides by 75: $b \le 30.66\ldots$
+\begin{center}\begin{tikzpicture}[x=0.85cm,y=1cm]
+\draw[thick] (24,0)--(34,0); \foreach \k in {24,...,34}{\draw (\k,-0.1)--(\k,0.1);} \foreach \k in {25,30}{\node[below] at (\k,-0.1) {\k};}
+\draw[river,line width=2pt] (24,0)--(30.67,0); \fill[river] (30.67,0) circle (3pt); \draw[river,->,line width=2pt] (24.3,0)--(23.4,0);
+\end{tikzpicture}\end{center}
+Only whole bags can go on, so the most is 30 bags, rounded \emph{down}.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Solve, then show the answer on a number line.
+\turn{1}{$x + 8 < 20$}{3.1in}{$x < 12$: every number less than 12.}{Test a number in your range. Does it work?}
+\turn{2}{A truck bed holds 1{,}500 lb. 400 lb is already on it. How many 50 lb bags more?}{3.1in}{$400 + 50b \le 1{,}500$; $b \le 22$.}{Test a number in your range. Does it work?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Limits}
+\prob{3.} You have \$60. Each item costs \$7.50. How many can you buy?
+\work{1.0in}{$7.5n \le 60$; 8.}
+\prob{4.} You need at least 40 plants, and the seed is 80\% good. How many seeds?
+\work{1.0in}{$0.8s \ge 40$; $s \ge 50$.}
+\prob{5.} \emph{Look back, Decad V, plate 7.}\enspace 12 is 40\% of what number?
+\work{0.9in}{30.}
+\head{To think about}
+An equation usually has one answer. A limit has many. Why?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{9}{Solve, and show the range on a number line.}
+\sixboxes{\bx{6}{$3x \le 21$}{$x \le 7$.}}
+{\bx{7}{$y - 4 > 10$}{$y > 14$.}}
+{\bx{8}{$2x + 5 \ge 17$}{$x \ge 6$.}}
+{\bx{9}{An elevator holds 2{,}000 lb. If people average 160 lb, how many may ride?}{$160p \le 2{,}000$; 12.}}
+{\bx{10}{Why is the answer to $3x \le 12$ every number up to 4, and not just 4?}{Any number at or below 4 keeps $3x$ at most 12. A limit allows a whole range.}}
+{\bx{11}{Your own: find a limit at home (a weight, a budget, a time) and write it with $\le$ or $\ge$.}{Answers will vary.}}
+\end{document}

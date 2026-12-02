@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{X}{9}{How did Hooke find the law of a spring?}
+\col{4.9in}
+\head{Today}
+Robert Hooke hung weights on springs and measured their stretch. In 1676 he hid what he found in an anagram, and in 1678 he gave its answer in Latin: \emph{ut tensio, sic vis}, as the stretch, so the force. When the points lie near a line through $(0, 0)$, the two measures are proportional.
+
+\emph{In general:}\enspace a line of fit through $(0, 0)$, $y = kx$, means proportional.
+
+\head{Worked example}
+A spring (example):
+\begin{center}\begin{tabular}{l|cccccc}
+pounds & 0 & 1 & 2 & 3 & 4 & 5\\\hline
+inches & 0 & 1.1 & 1.9 & 3.0 & 4.1 & 4.9
+\end{tabular}\end{center}
+The points lie near $y = x$: about 1 in for each pound.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Predict the stretch for 3.5 lb.}{3.0in}{About 3.5 in.}{Does the line pass through $(0, 0)$?}
+\turn{2}{Predict for 40 lb. Trust it?}{3.0in}{40 in by the line, but the spring may be overstretched or break.}{Does the line pass through $(0, 0)$?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Another spring}
+\prob{3.} The spring stretches 2.5 in. About what force?
+\work{0.6in}{About 2.5 lb.}
+\prob{4.} A second spring stretches 3 in for 2 lb. Stiffer or softer?
+\work{0.6in}{Softer: 1.5 in a pound.}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 2.}\enspace Rectangles 4 by 6 and 6 by 9. Similar?
+\work{0.6in}{Yes.}
+\head{To think about}
+Why would Hooke hide his law in an anagram?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{9}{As the stretch, so the force.}
+\begin{backpic}
+\panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Plot the spring's data and draw a line of fit through $(0, 0)$.}
+\ggrid{2.0}{2.1}{3.6}{1.6}{6}{5}{1}{1}
+\ifkey\begin{scope}[shift={(2.0,-10.1)},x=3.6cm,y=1.6cm]\foreach \a/\b in {0/0,1/1.1,2/1.9,3/3.0,4/4.1,5/4.9}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (0,0)--(5.4,5.4);\end{scope}\fi
+\panel{27.1}{0}{13.1}{5.7}{\bx{7}{Which point lies farthest from $y = x$?}{$(1, 1.1)$ or $(5, 4.9)$, 0.1 off.}}
+\panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{Is a spring scale a use of Hooke's law?}{Yes.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{What does $k$ mean for a spring?}{Inches of stretch for each pound.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does a line of fit through $(0, 0)$ show proportion?}{Its rule is $y = kx$, so each $y$ is the same multiple of its $x$.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: hang cans from a rubber band. Measure the stretch and plot it.}{Answers will vary.}}
+\end{backpic}
+\end{document}

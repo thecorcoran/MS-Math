@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VII}{10}{A braced gate}
+\col{4.9in}
+\head{Today}
+A wooden gate is a frame 4 ft wide and 3 ft tall. Alone, a square frame leans and sags at the latch. One brace, corner to corner, turns it into two triangles, and a triangle cannot lean. Every tool of the decad has a job: angles that fit together, the angle sum, three sides fixing a triangle, and 3, 4, 5.
+
+\head{Worked example}
+The brace runs from the bottom corner at the hinge up to the top corner at the latch. The frame is 3 by 4, so the brace is 5 ft.
+\begin{center}\begin{tikzpicture}[x=0.9cm,y=0.9cm]\draw[thick] (0,0) rectangle (4,3);\draw[river,very thick] (0,0)--(4,3);\node[left] at (0,1.5) {hinge};\node[right] at (4,1.5) {latch};\node[below] at (2,0) {4 ft};\node[above left] at (2,1.5) {5 ft};\draw (0.7,0) arc (0:36.87:0.7);\node at (1.15,0.3) {37\textdegree};\end{tikzpicture}\end{center}
+The brace meets the bottom rail at about 37\textdegree.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{In the triangle under the brace, the corner at the latch is square. Find the angle between the brace and the latch side.}{3.0in}{$180 - 90 - 37 = 53$\textdegree.}{Do the three angles add to 180\textdegree?}
+\turn{2}{What angle does the brace make with the hinge side, at the bottom corner?}{3.0in}{$90 - 37 = 53$\textdegree: the complement.}{Do the three angles add to 180\textdegree?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Which way?}
+\prob{3.} Should the brace run from the bottom at the hinge to the top at the latch, or the other way? Why?
+\work{1.0in}{Bottom hinge to top latch: it pushes the latch corner up, so the gate cannot sag.}
+\prob{4.} Why does the brace need no other support to keep the gate square?
+\work{0.7in}{It makes triangles, and triangles are fixed.}
+\prob{5.} \emph{Look back, Grade 7, Decad V, plate 6.}\enspace $3(x + 1) = x + 9$
+\work{0.6in}{3.}
+\head{To think about}
+Where else do you see triangles holding something square?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{10}{The gate, to scale.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw the gate and its brace at 1 square $=$ $\frac{1}{2}$ ft. Measure the brace angle.}
+\ifkey\draw[river,very thick] (2.55,-10.35) rectangle (10.55,-4.35);\draw[river,very thick] (2.55,-10.35)--(10.55,-4.35);\node[river,fill=white,font=\itshape] at (6.5,-3.4) {about 37\textdegree};\fi
+\panel{13.55}{0}{13.1}{11.9}{\bx{7}{A gate 4 ft by 4 ft. What angle does its brace make with the bottom rail?}{45\textdegree.}}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{A gate 6 ft by 4.5 ft. How long is its brace?}{7.5 ft: 3, 4, 5 scaled by 1.5.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{A 4 by 3 gate with two braces crossing in an X. One angle at the crossing is about 74\textdegree. Find the other three.}{About 106\textdegree, 74\textdegree, 106\textdegree.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does one brace keep the gate from sagging, when the frame alone cannot?}{The brace makes two triangles. Three sides fix a triangle, so its corners cannot change and the frame cannot lean.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: look at a gate, a fence, or a shelf bracket at home. Draw where its triangles are.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{VIII}{7}{How far apart are two points?}
+\col{4.9in}
+\head{Today}
+When two points share their first number, they lie on one north--south line, and the distance between them is how far apart their second numbers are. When they share the second number, use the first. If the line crosses zero, add the two distances from zero. If both are on the same side, take the smaller from the larger.
+
+\emph{In general:}\enspace from $-3$ to $4$ is $3 + 4$; from $2$ to $7$ is $7 - 2$.
+
+\head{Worked example}
+$(2, 5)$ to $(2, -3)$: one is 5 above the axis, the other 3 below. The distance is $5 + 3 = 8$.
+
+$(-6, 1)$ to $(-2, 1)$: both are west of the axis, 6 and 2 away. The distance is $6 - 2 = 4$.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\qplane{0}{0}{0.55}{6}
+\draw[river,line width=2pt] ({3.3+0.55*2},{-3.3+0.55*5})--({3.3+0.55*2},{-3.3-0.55*3});
+\draw[river,line width=2pt] ({3.3-0.55*6},{-3.3+0.55*1})--({3.3-0.55*2},{-3.3+0.55*1});
+\end{tikzpicture}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Plot both points and count, then check with absolute values.
+\turn{1}{$(-4, 3)$ to $(5, 3)$}{3.1in}{$4 + 5 = 9$.}{Did the line cross an axis? Add or subtract?}
+\turn{2}{$(1, -2)$ to $(1, -7)$}{3.1in}{$7 - 2 = 5$.}{Did the line cross an axis? Add or subtract?}
+\end{minipage}\sep
+\col{4.6in}
+\head{On the place}
+Each grid unit is 10 feet.
+\prob{3.} The woodshed is at $(-2, 1)$ and the garden gate at $(-2, -4)$. How far apart in feet?
+\work{0.9in}{5 units: 50 ft.}
+\prob{4.} The house is at $(0, 0)$ and the barn door at $(3, 0)$. How far?
+\work{0.9in}{30 ft.}
+\prob{5.} \emph{Look back, Decad VI, plate 3.}\enspace $20 - 12 \div 4 \times 2$
+\work{0.9in}{$20 - 6 = 14$.}
+\head{To think about}
+Why does crossing zero mean adding?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{7}{Plot, count, and check.}
+\sixboxes{\bx{6}{$(-3, -2)$ to $(4, -2)$}{7.}}
+{\bx{7}{$(0, 6)$ to $(0, -6)$}{12.}}
+{\bx{8}{$(-8, 5)$ to $(-3, 5)$}{5.}}
+{\bx{9}{$(2.5, 1)$ to $(-1.5, 1)$}{4.}}
+{\bx{10}{Why do you add the distances from zero when the two points are on opposite sides?}{The path between them passes through zero: first one distance to zero, then the other beyond it.}}
+{\bx{11}{Your own: put two places from home on a grid, and find how far apart they are.}{Answers will vary.}}
+\end{document}

@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{X}{3}{Are two groups really different?}
+\col{4.9in}
+\head{Today}
+Two flocks' eggs have different means. Is the difference real, or just ordinary variety? Compare it with the spread you learned in Grade 6, the MAD. If the means are several MADs apart, the groups clearly differ. If they are less than one MAD apart, the two groups overlap so much that the difference may mean little.
+
+\emph{In general:}\enspace measure the difference of the means in MADs.
+
+\head{Worked example}
+Flock A: mean 58 g, MAD 1.6 g.\\
+Flock C (example): mean 63 g, MAD 1.6 g.\\
+$63 - 58 = 5$, and $5 \div 1.6 \approx 3$ MADs. Flock C clearly lays heavier eggs.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\dotplot{0}{0}{52}{68}{0.7}{2}{54,56,57,57,58,58,58,59,60,63}\begin{scope}[shift={(0,-2.2)}]\dotplot{0}{0}{52}{68}{0.7}{2}{59,61,62,62,63,63,63,64,65,68}\end{scope}\node[left] at (0,0.4) {A};\node[left] at (0,-1.8) {C};\end{tikzpicture}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Beans in two beds: mean 15.6 cm (MAD 1.7) and 16.1 cm (MAD 1.8). Clearly different?}{3.0in}{0.5 cm is less than one MAD: no.}{How many MADs apart?}
+\turn{2}{Two tomato kinds: mean 7 oz and 11 oz, each with MAD 2. Clearly different?}{3.0in}{2 MADs apart: likely.}{How many MADs apart?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Two places}
+\prob{3.} Winter lows: 34\textdegree F (MAD 3) by the water, 41\textdegree F (MAD 3) in town. How many MADs apart?
+\work{0.6in}{About 2.3.}
+\prob{4.} Why isn't half a centimeter enough to say one bed grows taller beans?
+\work{0.7in}{The plants in each bed vary by more than that.}
+\prob{5.} \emph{Look back, Grade 7, Decad V, plate 6.}\enspace $2(x - 4) = x + 1$
+\work{0.6in}{9.}
+\head{To think about}
+Two neighbors' gardens give different yields. What else besides the seed could cause it?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{3}{How many MADs apart?}
+\sixboxes{\bx{6}{Group A: 5, 6, 6, 7, 7, 7, 8, 9. Find the mean and the MAD.}{6.875 and about 0.91.}}
+{\bx{7}{Group B is each of A's values plus 3. Its mean and MAD?}{9.875 and about 0.91.}}
+{\bx{8}{How many MADs apart are A and B? Clearly different?}{About 3.3: yes.}}
+{\bx{9}{Two hayfields: 52 and 55 bales an acre, each with MAD 6. Clearly different?}{No: half a MAD.}}
+{\bx{10}{Why must a difference of means be measured against the spread?}{If members of each group vary by more than the difference, many of the lower group beat the higher, and the difference could be chance.}}
+{\bx{11}{Your own: measure ten of two kinds of something. Are they clearly different?}{Answers will vary.}}
+\end{document}

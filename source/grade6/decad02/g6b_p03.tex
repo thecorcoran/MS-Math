@@ -1,0 +1,70 @@
+\documentclass[12pt]{article}\usepackage{river}
+\newcommand{\sievegrid}[4]{% x, y, cell cm, max ; key marks
+ \foreach \n in {1,...,#4}{\pgfmathtruncatemacro{\r}{floor((\n-1)/10)}\pgfmathtruncatemacro{\c}{mod(\n-1,10)}
+  \draw[soft!70] ({#1+\c*#3},{-#2-\r*#3}) rectangle +(#3,-#3);
+  \node at ({#1+(\c+0.5)*#3},{-#2-(\r+0.5)*#3}) {\n};}}
+\newcommand{\primesto}[1]{2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97}
+\begin{document}
+\masthead{6}{II}{3}{How do you find all the primes up to 100?}
+\col{4.9in}
+\head{Today}
+Testing every number one at a time is slow. There is an older and better way. Write the numbers in order. Keep 2, and cross out every other multiple of 2. Keep 3, and cross out the multiples of 3. Do the same for 5 and for 7. The numbers left are the primes.
+
+The method is called a \emph{sieve}, because the composite numbers fall through and the primes stay.
+
+\emph{In general:}\enspace to sieve up to $N$, you only need the primes whose square is no bigger than $N$. For 100: 2, 3, 5, 7.
+
+\head{From Greece}
+Nicomachus of Gerasa described this method about AD 100 in his \emph{Introduction to Arithmetic} (Book I, chapter 13). He credited it to Eratosthenes, the librarian of Alexandria who also measured the size of the earth. Nicomachus wrote out only the odd numbers, starting from 3; you will use them all.
+
+\head{Worked example}
+The sieve up to 30. Crossed out: multiples of 2, 3, and 5.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \n in {1,...,30}{\pgfmathtruncatemacro{\r}{floor((\n-1)/10)}\pgfmathtruncatemacro{\c}{mod(\n-1,10)}
+ \draw[soft!70] ({\c*1.1},{-\r*1.1}) rectangle +(1.1,-1.1); \node at ({(\c+0.5)*1.1},{-(\r+0.5)*1.1}) {\n};}
+\foreach \n in {4,6,8,9,10,12,14,15,16,18,20,21,22,24,25,26,27,28,30}{\pgfmathtruncatemacro{\r}{floor((\n-1)/10)}\pgfmathtruncatemacro{\c}{mod(\n-1,10)}
+ \draw[soft] ({(\c+0.15)*1.1},{-(\r+0.85)*1.1}) -- ({(\c+0.85)*1.1},{-(\r+0.15)*1.1});}
+\foreach \n in {2,3,5,7,11,13,17,19,23,29}{\pgfmathtruncatemacro{\r}{floor((\n-1)/10)}\pgfmathtruncatemacro{\c}{mod(\n-1,10)}
+ \draw[river,thick] ({(\c+0.5)*1.1},{-(\r+0.5)*1.1}) circle (0.42);}
+\end{tikzpicture}\end{center}
+Left standing: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Write the numbers from 31 to 50 in a row. Cross out the multiples of 2, 3, 5, and 7. Which are left?}{3.1in}{31, 37, 41, 43, 47.}{Check one: is it really prime?}
+\turn{2}{To sieve up to 100, you can stop after crossing out the multiples of 7. Why don't you need 11?}{3.1in}{Any multiple of 11 below 100 is 11 times something less than 10, so it was already crossed out. The first new one would be $11 \times 11 = 121$.}{What is the first number 11 would cross out on its own?}
+\end{minipage}\sep
+\col{4.6in}
+\head{After the sieve}
+Do the sieve on the back first.
+\prob{3.} How many primes are there below 100?
+\work{1.0in}{25.}
+\prob{4.} Primes that differ by 2, like 11 and 13, are called twin primes. List every pair below 50.
+\work{1.3in}{3 and 5, 5 and 7, 11 and 13, 17 and 19, 29 and 31, 41 and 43.}
+\prob{5.} \emph{Look back, Decad I, plate 5.}\enspace $\frac{6}{7}$ of a pan of bread is shared among 3. How much does each get?
+\work{0.9in}{$\frac{2}{7}$ of the pan.}
+\head{To think about}
+The primes thin out as the numbers grow. Do they ever run out?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{3}{Circle 2, then cross out its multiples. Do the same for 3, 5, and 7.}
+\begin{backpic}
+\panel{0}{0}{26.65}{24.2}{\textbf{6.}\enspace The sieve of Eratosthenes. Circle each prime as you reach it, and cross out its multiples.}
+\begin{scope}[shift={(2.1,-1.3)}]
+\foreach \n in {1,...,100}{\pgfmathtruncatemacro{\r}{floor((\n-1)/10)}\pgfmathtruncatemacro{\c}{mod(\n-1,10)}
+ \draw[soft!70] ({\c*2.1},{-\r*2.1}) rectangle +(2.1,-2.1); \node at ({(\c+0.5)*2.1},{-(\r+0.5)*2.1}) {\Large \n};}
+\ifkey\foreach \n in {2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97}{\pgfmathtruncatemacro{\r}{floor((\n-1)/10)}\pgfmathtruncatemacro{\c}{mod(\n-1,10)}
+ \draw[river,thick] ({(\c+0.5)*2.1},{-(\r+0.5)*2.1}) circle (0.8);}\fi
+\end{scope}
+\panel{27.1}{0}{13.1}{4.45}{\textbf{7.}\enspace Look down the columns of your grid. Which columns have no primes at all, apart from 2 or 5 at the top? Why?}
+\panel{27.1}{4.65}{13.1}{4.45}{\textbf{8.}\enspace Which numbers did 7 cross out that 2, 3, and 5 had missed?}
+\panel{27.1}{9.3}{13.1}{4.45}{\bx{9}{Is there any even prime besides 2? Why not?}{No. Every other even number is a multiple of 2.}}
+\panel{27.1}{13.95}{13.1}{4.45}{\bx{10}{Why is sieving with 2, 3, 5, and 7 enough to reach 100?}{A composite number up to 100 has a factor of 10 or less: if both factors were over 10, the product would pass 100. The primes up to 10 are 2, 3, 5, 7.}}
+\panel{27.1}{18.6}{13.1}{4.45}{\textbf{11.}\enspace Your own: carry the sieve on from 101 to 120. Which primes do you find?}
+\ifkey
+\node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-2.2) {The columns ending in 2, 4, 6, 8, 0 (all even) and 5 (all multiples of 5).};
+\node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-6.35) {49, 77, and 91.};
+\node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-20.4) {101, 103, 107, 109, 113.};
+\fi
+\end{backpic}
+\end{document}

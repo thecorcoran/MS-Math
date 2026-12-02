@@ -1,0 +1,41 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{X}{3}{How do you draw a line of fit?}
+\col{4.9in}
+\head{Today}
+When points lie near a line, draw one through their middle, with about as many above as below. Then the line gives a rule, with a slope and an intercept as in Decad II, for predicting.
+
+\emph{In general:}\enspace a line of fit runs through the middle of the points.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.55cm,y=0.2cm]\draw[gray!35] (0,0) grid[xstep=1,ystep=2] (11,20);\draw[thick,->] (0,0)--(11.6,0);\node at (5.5,-3.6) {hours of sun};\draw[thick,->] (0,0)--(0,21.5) node[above right] {pounds};\foreach \t in {0,2,...,10}{\node[below] at (\t,0) {\t};}\foreach \t in {5,10,15,20}{\node[left] at (0,\t) {\t};}\foreach \a/\b in {4/6,5/8,6/9,6/11,7/12,8/13,8/15,9/16,10/18}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (3,4)--(10.5,19);\end{tikzpicture}\end{center}
+Through $(4, 6)$ and $(10, 18)$: slope 2, so $y = 2x - 2$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Predict the pounds for 9.5 hours of sun.}{3.0in}{17.}{Is the prediction inside the data?}
+\turn{2}{Predict for 3 hours.}{3.0in}{4: outside the data, so less sure.}{Is the prediction inside the data?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Too far}
+\prob{3.} Predict for 20 hours of sun. Sensible?
+\work{0.6in}{38 lb by the line, but no day has 20 hours of sun.}
+\prob{4.} The line says 14 lb at 8 hours. One plant gave 15. How far above?
+\work{0.6in}{1 lb.}
+\prob{5.} \emph{Look back, Grade 8, Decad VII, plate 6.}\enspace Sides 8, 8, 8 and 8, 8, 8. Congruent?
+\work{0.6in}{Yes: SSS.}
+\head{To think about}
+Could two people draw different lines of fit? Which is right?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{3}{Through the middle.}
+\begin{backpic}
+\panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Plot the hens again: age 1 to 7, eggs 6, 6, 5, 4, 4, 3, 2. Draw a line of fit and write its rule.}
+\ggrid{2.0}{2.1}{2.8}{1.15}{8}{7}{1}{1}
+\ifkey\begin{scope}[shift={(2.0,-10.15)},x=2.8cm,y=1.15cm]\foreach \a/\b in {1/6,2/6,3/5,4/4,5/4,6/3,7/2}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (0,7)--(8,1.4);\node[river] at (6.2,5.5) {about $y = 7 - 0.7x$};\end{scope}\fi
+\panel{27.1}{0}{13.1}{5.7}{\bx{7}{By your line, eggs at age 5?}{About 3.5.}}
+\panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{At age 11? Sensible?}{About $-0.7$: no, a hen cannot lay fewer than none.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{What does the slope say about hens?}{About 0.7 fewer eggs a week each year.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why balance the points above and below the line?}{Then the misses on one side cancel those on the other, and the line runs through the middle of the data.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: plot data you collected and draw a line of fit.}{Answers will vary.}}
+\end{backpic}
+\end{document}

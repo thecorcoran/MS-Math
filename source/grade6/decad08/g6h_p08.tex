@@ -1,0 +1,49 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{VIII}{8}{What shape do these points make?}
+\col{4.9in}
+\head{Today}
+Corner points on a grid outline a shape. When the sides run along the grid lines, each side is a distance from plate 7, and the perimeter and area follow.
+
+\emph{In general:}\enspace a rectangle whose sides run along the grid has area length $\times$ width, each found as on plate 7.
+
+\head{Worked example}
+A garden has corners $(-3, 2)$, $(4, 2)$, $(4, -1)$, $(-3, -1)$.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\qplane{0}{0}{0.55}{5}
+\draw[river,thick,fill=groupfill,fill opacity=0.6] ({2.75-0.55*3},{-2.75+0.55*2}) rectangle ({2.75+0.55*4},{-2.75-0.55*1});
+\end{tikzpicture}\end{center}
+Width: $3 + 4 = 7$. Height: $2 + 1 = 3$.\\
+Perimeter: $7 + 3 + 7 + 3 = 20$ units. Area: $7 \times 3 = 21$ square units.
+
+If each unit is 2 ft, the garden is 14 ft by 6 ft: 84 square feet.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Plot the corners. Find the sides, the perimeter, and the area.
+\turn{1}{$(-2, -1)$, $(3, -1)$, $(3, 4)$, $(-2, 4)$}{3.1in}{A 5 by 5 square: perimeter 20, area 25.}{Did you count across zero correctly?}
+\turn{2}{$(1, 1)$, $(6, 1)$, $(6, -3)$, $(1, -3)$}{3.1in}{5 by 4: perimeter 18, area 20.}{Did you count across zero correctly?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Corners}
+\prob{3.} Three corners of a rectangle are $(-4, 3)$, $(2, 3)$, and $(2, -1)$. Where is the fourth?
+\work{0.9in}{$(-4, -1)$.}
+\prob{4.} A triangle has corners $(0, 0)$, $(4, 0)$, $(0, 3)$. What is its area?
+\work{1.0in}{Half of a 4 by 3 rectangle: 6.}
+\prob{5.} \emph{Look back, Decad VI, plate 4.}\enspace Write the perimeter of an $x$ by 5 bed.
+\work{0.9in}{$2x + 10$.}
+\head{To think about}
+Decad IX finds areas of other shapes. Which shapes would be easy to measure on this grid, and which would be hard?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{8}{Plot each shape. Find its sides, perimeter, and area.}
+\begin{backpic}
+\panel{0}{0}{26.65}{24.2}{\textbf{6.}\enspace Plot $(-5, -2)$, $(1, -2)$, $(1, 3)$, $(-5, 3)$. \quad \textbf{7.}\enspace Plot the triangle $(-2, -4)$, $(3, -4)$, $(-2, 1)$.}
+\qplane{3.3}{1.9}{1.0}{10}
+\ifkey\draw[river,thick] (8.3,-13.9) rectangle (14.3,-8.9); \draw[river,thick,dashed] (11.3,-15.9)--(16.3,-15.9)--(11.3,-10.9)--cycle;
+\node[river,font=\itshape,anchor=west,fill=white] at (14.5,-7) {6: 6 by 5, perimeter 22, area 30.}; \node[river,font=\itshape,anchor=west,fill=white] at (16.5,-17.5) {7: area 12.5.};\fi
+\panel{27.1}{0}{13.1}{5.85}{\bx{8}{Three corners of a rectangle: $(-1, -1)$, $(-1, 4)$, $(3, 4)$. The fourth?}{$(3, -1)$.}}
+\panel{27.1}{6.1}{13.1}{5.85}{\bx{9}{A square has opposite corners $(-2, -2)$ and $(2, 2)$. Name the other two and the area.}{$(-2, 2)$, $(2, -2)$; area 16.}}
+\panel{27.1}{12.2}{13.1}{5.85}{\bx{10}{Why must the top and bottom of such a rectangle have the same second number?}{They run straight east--west, so every point on each stays at one north--south height.}}
+\panel{27.1}{18.3}{13.1}{5.9}{\bx{11}{Your own: plan a garden on the grid with its corners as points.}{Answers will vary.}}
+\end{backpic}
+\end{document}

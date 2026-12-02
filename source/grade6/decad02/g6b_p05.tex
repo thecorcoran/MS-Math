@@ -1,0 +1,56 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{II}{5}{When do two cycles line up again?}
+\col{4.9in}
+\head{Today}
+The hens' water is changed every 4 days and their bedding every 6 days. Both were done today. When will both fall on the same day again?
+
+Count by 4s: 4, 8, 12, 16, 20, 24. Count by 6s: 6, 12, 18, 24. The first number on both lists is 12. It is the \emph{least common multiple} of 4 and 6.
+
+\emph{In general:}\enspace $\text{LCM}(a, b)$ is the smallest number that both $a$ and $b$ divide.
+
+\head{Worked example}
+Every 4 days above the line, every 6 days below:
+\begin{center}\begin{tikzpicture}[x=0.42cm,y=1cm]
+\draw[thick] (0,0)--(24,0); \foreach \k in {0,...,24}{\draw (\k,-0.08)--(\k,0.08);}
+\foreach \k in {0,4,...,24}{\fill[river] (\k,0.3) circle (3pt);}
+\foreach \k in {0,6,...,24}{\fill[soft] (\k,-0.3) circle (3pt);}
+\foreach \k in {0,12,24}{\node[below] at (\k,-0.45) {\k};\draw[river] (\k,0.3)--(\k,-0.3);}
+\node[left] at (0,0.3) {water}; \node[left] at (0,-0.3) {bedding};
+\end{tikzpicture}\end{center}
+They meet on day 12, and again on day 24.
+
+With primes: $4 = 2 \times 2$ and $6 = 2 \times 3$. The smallest number both divide needs $2 \times 2 \times 3 = 12$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw a timeline and mark both cycles. When do they first meet?
+\turn{1}{One chore every 3 days, another every 5 days.}{3.2in}{Day 15.}{Check: does 15 divide evenly by both?}
+\turn{2}{One chore every 6 days, another every 8 days.}{3.2in}{Day 24. (Not 48: that is a later meeting.)}{Check: does your day divide evenly by both?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Around the place}
+\prob{3.} Two gears touch at a marked tooth: one has 12 teeth, the other 18. After how many teeth do the marks meet again? How many turns has each gear made?
+\work{1.3in}{36 teeth: 3 turns of the small gear, 2 of the large.}
+\prob{4.} Hot dogs come 10 to a pack and buns 8 to a bag. What is the fewest of each you can buy to have no extras?
+\work{1.2in}{40 of each: 4 packs and 5 bags.}
+\prob{5.} \emph{Look back, Decad I, plate 8.}\enspace How many $\frac{3}{4}$ lb servings are in a 5 lb bag, and how much is left?
+\work{0.9in}{6 servings, and $\frac{1}{2}$ lb left.}
+\head{To think about}
+Multiplying the two numbers always gives a day when they meet. Why is it not always the first day?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{5}{Mark each cycle on its timeline. Circle the first day they meet.}
+\begin{backpic}
+\panel{0}{0}{40.2}{11.9}{\textbf{6 to 8.}\enspace Mark one cycle above the line and the other below. Circle the first day both land on.}
+\node[anchor=west] at (0.4,-2.4) {\textbf{6.} Every 4 and every 10 days};
+\numline{1.2}{3.9}{0.62}{60}
+\node[anchor=west] at (0.4,-5.6) {\textbf{7.} Every 9 and every 12 days};
+\numline{1.2}{7.1}{0.62}{60}
+\node[anchor=west] at (0.4,-8.8) {\textbf{8.} Every 2, every 3, and every 5 days};
+\numline{1.2}{10.3}{0.62}{60}
+\ifkey\node[river,font=\itshape,anchor=east] at (39.8,-2.4) {Day 20}; \node[river,font=\itshape,anchor=east] at (39.8,-5.6) {Day 36}; \node[river,font=\itshape,anchor=east] at (39.8,-8.8) {Day 30};\fi
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Find the least common multiple of 12 and 18 using primes.}{$12 = 2 \times 2 \times 3$, $18 = 2 \times 3 \times 3$. It needs $2 \times 2 \times 3 \times 3 = 36$.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why is the LCM of two different primes always the two multiplied?}{A common multiple must have both primes as factors. The smallest number that does is the two multiplied.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find two things at home that repeat on different schedules. When do they line up?}{Answers will vary.}}
+\end{backpic}
+\end{document}

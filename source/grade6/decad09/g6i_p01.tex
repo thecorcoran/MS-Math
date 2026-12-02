@@ -1,0 +1,50 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{IX}{1}{Why is a parallelogram's area base times height?}
+\col{4.9in}
+\head{Today}
+A parallelogram leans, but its area does not depend on the lean. Cut a triangle off one end and slide it to the other, and the parallelogram becomes a rectangle with the same base and the same height. Nothing was added and nothing lost.
+
+\emph{In general:}\enspace $A = bh$.
+
+\head{From Euclid}
+\emph{Parallelograms which are on the same base and in the same parallels are equal to one another.}
+
+{\color{soft}Euclid, \emph{Elements}, Book I, Proposition 35 (Heath translation, 1908)}
+
+In plain words: same base and same height, same area, however much they lean.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.7cm,y=0.7cm]
+\draw[thick,fill=groupfill] (0,0)--(8,0)--(11,4)--(3,4)--cycle; \draw[dashed] (3,4)--(3,0); \draw[dashed,river] (11,4)--(11,0)--(8,0);
+\node[below] at (4,0) {base 8}; \node[left] at (3,2) {4}; \node[above left] at (1.5,2) {5};
+\end{tikzpicture}\end{center}
+Move the left triangle to the right end: a rectangle 8 by 4. Area $= 8 \times 4 = 32$. The slanted side, 5, is not used.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw it, cut, and move the triangle. Then multiply.
+\turn{1}{Base 10, height 3, slanted side 4.}{3.1in}{$10 \times 3 = 30$.}{Did you use the height, not the slanted side?}
+\turn{2}{Base 6.5, height 4.}{3.1in}{26.}{Did you use the height, not the slanted side?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Between two paths}
+\prob{3.} A bed between two angled paths is a parallelogram with base 12 ft and height 5 ft. What is its area?
+\work{0.9in}{60 sq ft.}
+\prob{4.} Why not multiply the base by the slanted side?
+\work{1.0in}{The slanted side is longer than the height, so it would count area that is not there.}
+\prob{5.} \emph{Look back, Decad VI, plate 1.}\enspace A bag of feed weighs 50 lb. Write the weight of $b$ bags. What do 7 bags weigh?
+\work{0.9in}{$50b$; 350 lb.}
+\head{To think about}
+If you kept leaning a parallelogram over, what would happen to its slanted sides? To its area?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{1}{The first three boxes have squared paper.}
+\begin{backpic}
+\gbox{0}{0}{\bx{6}{Draw a parallelogram with base 7 and height 3. Find its area.}{21.}}
+\gbox{1}{0}{\bx{7}{Draw one with base 9 and height $2\frac{1}{2}$. Find its area.}{22.5.}}
+\gbox{2}{0}{\bx{8}{A parallelogram has area 48 and base 12. Draw it. What is its height?}{4.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Is a rectangle a parallelogram? Does the rule still work?}{Yes; its height is its side, so base times height.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why doesn't the lean change the area, as long as the base and height stay the same?}{The triangle cut from one end fills the gap at the other. The pieces are only moved, so the area is the rectangle's, $bh$.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a parallelogram shape at home (a tile, a gate brace, a pattern) and estimate its area.}{Answers will vary.}}
+\end{backpic}
+\end{document}

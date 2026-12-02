@@ -1,0 +1,51 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{VIII}{9}{What range is allowed?}
+\col{4.9in}
+\head{Today}
+A limit can sit below zero too. A clam beach is worth digging only when the tide is at or below $-1$ ft: $t \le -1$. A freezer should stay between $-20$ and $-15$ degrees: $-20 \le t \le -15$. On a number line, a filled dot means the number is included; an open dot means it is not.
+
+\emph{In general:}\enspace $t \le -1$ includes $-1$; $t < -1$ does not.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\znumline{0}{0}{0.6}{5}
+\draw[river,line width=2pt,->] ({0.6*4},0)--(-0.4,0); \fill[river] ({0.6*4},0) circle (3.5pt);
+\node[river,anchor=west] at ({0.6*10.5},0.5) {$t \le -1$};
+\znumline{0}{1.6}{0.6}{5}
+\draw[river,line width=2pt] ({0.6*3},-1.6)--({0.6*8},-1.6); \fill[river] ({0.6*3},-1.6) circle (3.5pt); \draw[river,fill=white,thick] ({0.6*8},-1.6) circle (3.5pt);
+\node[river,anchor=west] at ({0.6*10.5},-1.1) {$-2 \le x < 3$};
+\end{tikzpicture}\end{center}
+The first: every tide at or below $-1$. The second: from $-2$, included, up to 3, not included.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw each on a number line. Filled or open dot?
+\turn{1}{$x > -3$}{3.1in}{Open dot at $-3$, shaded to the right.}{Test one number inside your range.}
+\turn{2}{$-2 \le x \le 3$}{3.1in}{Filled dots at $-2$ and 3, shaded between.}{Test one number inside your range.}
+\end{minipage}\sep
+\col{4.6in}
+\head{Tides and freezers}
+\prob{3.} Digging tides are $t \le -1$. Which of these qualify: $-1.5$, $-0.5$, $-1.0$, 0.3?
+\work{1.0in}{$-1.5$ and $-1.0$.}
+\prob{4.} Is $-17$ degrees inside the freezer range $-20 \le t \le -15$?
+\work{0.9in}{Yes.}
+\prob{5.} \emph{Look back, Decad VI, plate 5.}\enspace Write $6(x + 3)$ without parentheses.
+\work{0.9in}{$6x + 18$.}
+\head{To think about}
+Why does it matter whether the end of a range is included?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{9}{Draw each range on its number line.}
+\begin{backpic}
+\panel{0}{0}{40.2}{14}{\textbf{6 to 9.}\enspace Draw each range.}
+\foreach \y/\t in {2.6/{\textbf{6.}\ \ $x < 2$},5.6/{\textbf{7.}\ \ $x \ge -4$},8.6/{\textbf{8.}\ \ $-5 < x < 1$},11.6/{\textbf{9.}\ \ $x \le -2.5$}}{\node[anchor=west] at (0.5,-\y+0.9) {\t}; \znumline{6}{\y}{1.5}{10}}
+\ifkey
+\draw[river,line width=2pt,->] (24,-2.6)--(5.6,-2.6); \draw[river,fill=white,thick] (24,-2.6) circle (4pt);
+\draw[river,line width=2pt,->] (15,-5.6)--(36.4,-5.6); \fill[river] (15,-5.6) circle (4pt);
+\draw[river,line width=2pt] (13.5,-8.6)--(22.5,-8.6); \draw[river,fill=white,thick] (13.5,-8.6) circle (4pt); \draw[river,fill=white,thick] (22.5,-8.6) circle (4pt);
+\draw[river,line width=2pt,->] (17.25,-11.6)--(5.6,-11.6); \fill[river] (17.25,-11.6) circle (4pt);
+\fi
+\panel{0}{14.45}{19.85}{9.75}{\bx{10}{Why can't you list every number with $t \le -1$, and must draw them instead?}{Between any two of them there are more: $-1$, $-1.5$, $-1.25$, and on without end.}}
+\panel{20.35}{14.45}{19.85}{9.75}{\bx{11}{Your own: find a real range below zero (a freezer, a tide, a winter night) and write it with signs.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,48 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{IX}{5}{How do you find the area of a shape on a grid?}
+\col{4.9in}
+\head{Today}
+When a shape's corners are points on a grid, its sides and heights can be counted, as on plate VIII.7. Choose a base that runs along a grid line, and the height is a straight count to the opposite corner.
+
+\emph{In general:}\enspace with the base along a grid line, the height is a straight count to the opposite corner.
+
+\head{Worked example}
+Triangle $(-2, -1)$, $(4, -1)$, $(1, 3)$.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\qplane{0}{0}{0.55}{5}
+\draw[river,thick,fill=groupfill,fill opacity=0.6] ({2.75-0.55*2},{-2.75-0.55*1})--({2.75+0.55*4},{-2.75-0.55*1})--({2.75+0.55*1},{-2.75+0.55*3})--cycle;
+\draw[dashed] ({2.75+0.55*1},{-2.75+0.55*3})--({2.75+0.55*1},{-2.75-0.55*1});
+\end{tikzpicture}\end{center}
+The base runs along $y = -1$ from $-2$ to 4: 6 units. The height runs from $-1$ up to 3: 4 units. Area $= \frac{1}{2} \times 6 \times 4 = 12$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Plot the shape. Choose a base on a grid line.
+\turn{1}{Triangle $(0, 0)$, $(6, 0)$, $(6, 4)$.}{3.1in}{12.}{Did you count across zero correctly?}
+\turn{2}{Parallelogram $(-4, -1)$, $(2, -1)$, $(4, 3)$, $(-2, 3)$.}{3.1in}{Base 6, height 4: 24.}{Did you count across zero correctly?}
+\end{minipage}\sep
+\col{4.6in}
+\head{On the lot map}
+Each unit is 10 ft.
+\prob{3.} A corner lot has corners $(0, 0)$, $(8, 0)$, $(0, 5)$. Its area in square feet?
+\work{1.0in}{20 square units; each is 100 sq ft: 2{,}000 sq ft.}
+\prob{4.} A house outline has corners $(-2, 0)$, $(2, 0)$, $(2, 3)$, $(0, 5)$, $(-2, 3)$. Its area in square units?
+\work{1.0in}{$12 + 4 = 16$.}
+\prob{5.} \emph{Look back, Decad VI, plate 5.}\enspace $9 \times 26$, in your head.
+\work{0.9in}{$9 \times 20 + 9 \times 6 = 234$.}
+\head{To think about}
+Why is one square unit on this map 100 square feet, and not 10?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{5}{Plot problems 6 and 7 on the grid.}
+\begin{backpic}
+\panel{0}{0}{26.65}{24.2}{\textbf{6.}\enspace Triangle $(-5, -3)$, $(3, -3)$, $(-1, 4)$. \quad \textbf{7.}\enspace Trapezoid $(-6, 1)$, $(0, 1)$, $(-2, 6)$, $(-5, 6)$. Find both areas.}
+\qplane{3.3}{1.9}{1.0}{10}
+\ifkey\draw[river,thick] (8.3,-14.9)--(16.3,-14.9)--(12.3,-7.9)--cycle; \draw[river,thick,dashed] (7.3,-10.9)--(13.3,-10.9)--(11.3,-5.9)--(8.3,-5.9)--cycle;
+\node[river,font=\itshape,anchor=west,fill=white] at (16.5,-4.5) {6: 28. \ 7: 22.5.};\fi
+\panel{27.1}{0}{13.1}{5.85}{\bx{8}{Rectangle with opposite corners $(1, -2)$ and $(7, -6)$. Area?}{24.}}
+\panel{27.1}{6.1}{13.1}{5.85}{\bx{9}{The house outline in problem 4 is drawn with each unit 2 ft. Real area?}{64 sq ft.}}
+\panel{27.1}{12.2}{13.1}{5.85}{\bx{10}{Why is the height counted straight across, and not along a slanted side?}{Height is the distance straight out from the base. A slanted side is longer, and it does not measure how far the shape reaches.}}
+\panel{27.1}{18.3}{13.1}{5.9}{\bx{11}{Your own: draw a field or yard on the grid and find its area.}{Answers will vary.}}
+\end{backpic}
+\end{document}

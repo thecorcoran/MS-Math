@@ -1,0 +1,48 @@
+\documentclass[12pt]{article}\usepackage{river}
+\newcommand{\xs}[2]{\draw[fill=groupfill] (#1,#2) rectangle +(0.4,1.6);}
+\newcommand{\us}[2]{\draw (#1,#2) rectangle +(0.4,0.4);}
+\begin{document}
+\masthead{6}{VI}{7}{Which terms can be added together?}
+\col{4.9in}
+\head{Today}
+3 bags and 5 bags make 8 bags. But 3 bags and 5 bales do not make 8 of anything. The same is true of terms: $3x + 5x = 8x$, but $3x + 5$ stays as it is. Terms with the same variable part are \emph{like terms}, and only like terms combine.
+
+\emph{In general:}\enspace $ax + bx = (a + b)x$.
+
+\head{Worked example}
+Long strips are $x$; small squares are 1.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i in {0,1,2}{\xs{\i*0.55}{0}} \foreach \i in {0,...,4}{\us{1.9+\i*0.55}{0}}
+\node at (5.0,0.8) {$+$};
+\foreach \i in {0,1}{\xs{5.5+\i*0.55}{0}} \us{6.8}{0}
+\node[below] at (1.9,-0.1) {$3x + 5$}; \node[below] at (6.3,-0.1) {$2x + 1$};
+\end{tikzpicture}\end{center}
+Strips with strips, squares with squares:
+\[3x + 5 + 2x + 1 = 5x + 6.\]
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw strips and squares if it helps. Combine like terms.
+\turn{1}{$4x + 2 + 3x + 7$}{3.1in}{$7x + 9$.}{Check with a number for $x$.}
+\turn{2}{$6y + 4 - 2y - 1$}{3.1in}{$4y + 3$.}{Check with a number for $y$.}
+\end{minipage}\sep
+\col{4.6in}
+\head{Bags and bales}
+\prob{3.} Monday: 3 bags of feed and 2 bales of hay. Tuesday: 4 bags and 1 bale. Write the total with $b$ for a bag and $h$ for a bale.
+\work{1.1in}{$7b + 3h$.}
+\prob{4.} Can $2x + 3y$ be written as one term?
+\work{0.9in}{No: $x$ and $y$ are different things.}
+\prob{5.} \emph{Look back, Decad IV, plate 7.}\enspace Concrete is 1 : 2 : 3. A batch is 24 shovels in all. How many shovels of gravel?
+\work{0.9in}{12.}
+\head{To think about}
+How is combining like terms the same as adding 3 tens and 5 tens?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{7}{Combine like terms. Check one with a number.}
+\sixboxes{\bx{6}{$9a + 2a$}{$11a$.}}
+{\bx{7}{$5x + 3 + x$}{$6x + 3$.}}
+{\bx{8}{$2(x + 4) + 3x$}{$5x + 8$.}}
+{\bx{9}{$7y - 3 - 2y + 8$}{$5y + 5$.}}
+{\bx{10}{Why does $3x + 5x = 8x$ follow from the distributive property?}{$3x + 5x = (3 + 5)x = 8x$. It is plate 5 read backwards.}}
+{\bx{11}{Your own: write a sum with two kinds of terms from your chores, and simplify it.}{Answers will vary.}}
+\end{document}

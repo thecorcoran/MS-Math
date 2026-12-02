@@ -1,0 +1,48 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{III}{4}{What does the graph of a proportion show?}
+\col{4.9in}
+\head{Today}
+Plot each pair of a proportional relationship and the points fall on one straight line through $(0, 0)$. Above $x = 1$ the line is at height $k$, so the point $(1, k)$ shows the unit rate. A larger $k$ makes a steeper line.
+
+\emph{In general:}\enspace a proportional relationship is a straight line through $(0, 0)$ and $(1, k)$.
+
+\head{Worked example}
+The walker, $y = 3x$:
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\ggrid{0}{0}{1.6}{1.6}{4}{4}{1}{3}
+\begin{scope}[shift={(0,-6.4)},x=1.6cm,y=0.5333cm]\draw[river,thick] (0,0)--(4,12);\foreach \p in {0,1,2,3,4}{\fill[river] (\p,3*\p) circle (2.5pt);}\node[river,right] at (1,3) {\enspace$(1, 3)$};\end{scope}\end{tikzpicture}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{A line goes through $(0, 0)$ and $(4, 10)$. What is $k$? Which point shows it?}{3.0in}{$k = 2.5$; the point $(1, 2.5)$.}{Is $k$ the height above 1?}
+\turn{2}{Which line is steeper, $y = 2x$ or $y = 0.5x$? Why?}{3.0in}{$y = 2x$: it rises 2 for each 1 across.}{Is $k$ the height above 1?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Reading lines}
+\prob{3.} A straight line goes through $(0, 2)$ and $(3, 8)$. Is it proportional?
+\work{0.8in}{No: it does not go through $(0, 0)$.}
+\prob{4.} A line through $(0, 0)$ passes $(5, 2)$. What is $k$?
+\work{0.7in}{0.4.}
+\prob{5.} \emph{Look back, Grade 7, Decad I, plate 4.}\enspace $7 - (-5)$
+\work{0.7in}{12.}
+\head{To think about}
+Why must the line be straight, and not curve?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{4}{Plot the pairs. Mark $(1, k)$.}
+\begin{backpic}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Graph apples at \$1.50 a pound, from 0 to 6 lb.}
+\ggrid{1.4}{1.6}{1.75}{0.9}{6}{9}{1}{1}
+\panel{13.55}{0}{13.1}{11.9}{\textbf{7.}\enspace Graph $y = 3x$ and $y = 0.5x$ on the same grid. Which is steeper?}
+\ggrid{15.0}{1.6}{2.6}{0.75}{4}{12}{1}{1}
+\panel{27.1}{0}{13.1}{11.9}{\textbf{8.}\enspace Plot $(1, 4)$, $(2, 8)$, $(3, 12)$, $(4, 15)$. Are they proportional? Which point is off?}
+\ggrid{28.5}{2.1}{2.1}{1.05}{5}{8}{1}{2}
+\ifkey
+\begin{scope}[shift={(1.4,-9.7)},x=1.75cm,y=0.9cm]\draw[river,thick] (0,0)--(6,9);\fill[river] (1,1.5) circle (2.5pt);\node[river,right] at (1,1.5) {$(1, 1.5)$};\end{scope}
+\begin{scope}[shift={(15.0,-10.6)},x=2.6cm,y=0.75cm]\draw[river,thick] (0,0)--(4,12);\draw[river,thick] (0,0)--(4,2);\node[river,left] at (3,9) {$3x$, steeper};\end{scope}
+\begin{scope}[shift={(28.5,-10.5)},x=2.1cm,y=0.525cm]\foreach \p/\q in {1/4,2/8,3/12,4/15}{\fill[river] (\p,\q) circle (3pt);}\draw[river,dashed] (0,0)--(4.5,18);\node[river,right] at (4,15) {off: $(4, 15)$};\end{scope}
+\fi
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{From your line in problem 6, what do 3.5 lb cost?}{\$5.25.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the line of a proportional relationship pass through $(1, k)$?}{$y = kx$, and when $x = 1$, $y = k$.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: graph a rate from home. Mark $(1, k)$.}{Answers will vary.}}
+\end{backpic}
+\end{document}

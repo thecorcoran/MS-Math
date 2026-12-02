@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{IX}{3}{What about a trapezoid?}
+\col{4.9in}
+\head{Today}
+A trapezoid has two parallel sides of different lengths. Make a copy, turn it upside down, and fit it beside the first. Together they make a parallelogram whose base is the two parallel sides added. The trapezoid is half of that.
+
+\emph{In general:}\enspace $A = \frac{1}{2}(a + b)h$, where $a$ and $b$ are the parallel sides.
+
+\head{Worked example}
+Parallel sides 6 and 10, height 4.
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]
+\draw[thick,fill=groupfill] (0,0)--(10,0)--(8,4)--(2,4)--cycle;
+\draw[thick,dashed] (10,0)--(16,0)--(18,4)--(8,4);
+\node[below] at (5,0) {10}; \node[above] at (5,4) {6}; \node[below] at (13,0) {6}; \node[above] at (13,4) {10};
+\end{tikzpicture}\end{center}
+The parallelogram has base $10 + 6 = 16$ and height 4: area 64. The trapezoid is half: 32.
+\[\text{Area} = \tfrac{1}{2} \times (\text{top} + \text{bottom}) \times \text{height}.\]
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Draw two copies, make the parallelogram, take half.
+\turn{1}{Parallel sides 5 and 9, height 4.}{3.1in}{$\frac{1}{2}(14)(4) = 28$.}{Did you add the two parallel sides?}
+\turn{2}{Parallel sides 7 and 11, height 3.}{3.1in}{27.}{Did you add the two parallel sides?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Roof and yard}
+\prob{3.} One side of a hip roof is a trapezoid 12 ft along the bottom, 8 ft along the top, 6 ft high. Its area?
+\work{0.9in}{60 sq ft.}
+\prob{4.} A lot is 40 ft along the road, 60 ft along the back, and 50 ft deep. Its area?
+\work{0.9in}{2{,}500 sq ft.}
+\prob{5.} \emph{Look back, Decad VI, plate 3.}\enspace $24 \div 4 \times 2$
+\work{0.9in}{12: left to right.}
+\head{To think about}
+What happens to the rule if the top side shrinks all the way to 0?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{3}{The first three boxes have squared paper.}
+\begin{backpic}
+\gbox{0}{0}{\bx{6}{Draw a trapezoid with parallel sides 4 and 10, height 5. Area?}{35.}}
+\gbox{1}{0}{\bx{7}{Parallel sides 3.5 and 6.5, height 4.}{20.}}
+\gbox{2}{0}{\bx{8}{A trapezoid has area 45 and parallel sides 7 and 8. Draw it. What is its height?}{6.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{If the two parallel sides are equal, what shape is it? Does the rule still work?}{A parallelogram: $\frac{1}{2}(a + a)h = ah$.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does the trapezoid rule still work for a triangle? Let the top be 0.}{$\frac{1}{2}(0 + b)h = \frac{1}{2}bh$, the triangle's area.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a trapezoid shape at home and find its area.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,42 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{III}{2}{Where do two lines cross?}
+\col{4.9in}
+\head{Today}
+Each equation of a system has a line for its graph. Every point of the first line makes the first equation true; every point of the second line, the second. Only where they cross are both true. A careful graph shows the solution; a rough one only estimates it.
+
+\emph{In general:}\enspace the solution of a system is where its graphs cross.
+
+\head{Worked example}
+$y = x + 1$ and $y = -x + 5$.
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[gray!35] (0,0) grid (6,6);\draw[thick,->] (0,0)--(6.4,0);\draw[thick,->] (0,0)--(0,6.4);\draw[river,thick] (0,1)--(5,6);\draw[river,thick] (0,5)--(5,0);\fill[river] (2,3) circle (3pt);\node[right,fill=white,inner sep=1pt] at (5.3,3) {$(2, 3)$};\draw[->,gray] (5.3,3)--(2.25,3);\end{tikzpicture}\end{center}
+They cross at $(2, 3)$. Check: $3 = 2 + 1$ and $3 = -2 + 5$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Where do $y = 2x$ and $y = x + 3$ cross?}{3.0in}{$(3, 6)$.}{Did you check the point in both equations?}
+\turn{2}{Where do $y = -x + 6$ and $y = \frac{1}{2}x$ cross?}{3.0in}{$(4, 2)$.}{Did you check the point in both equations?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Estimates}
+\prob{3.} Why might a graph give only an estimate?
+\work{0.6in}{The lines may cross between grid lines.}
+\prob{4.} How can you tell if an estimate is exact?
+\work{0.6in}{Check it in both equations.}
+\prob{5.} \emph{Look back, Grade 7, Decad VII, plate 6.}\enspace The two far inside angles are 45\textdegree\ and 75\textdegree. The exterior angle?
+\work{0.6in}{120\textdegree.}
+\head{To think about}
+Which is surer, a graph or a calculation?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{2}{Find the crossing.}
+\begin{backpic}
+\panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Graph $y = 2x + 1$ and $y = -x + 10$. Where do they cross?}
+\ggrid{2.0}{1.9}{2.8}{0.85}{8}{10}{1}{1}
+\ifkey\begin{scope}[shift={(2.0,-10.4)},x=2.8cm,y=0.85cm]\draw[river,thick] (0,1)--(4.5,10);\draw[river,thick] (0,10)--(8,2);\fill[river] (3,7) circle (3pt);\node[river,right] at (3.15,7.2) {$(3, 7)$};\end{scope}\fi
+\panel{27.1}{0}{13.1}{5.7}{\bx{7}{Estimate where $y = x$ and $y = -2x + 7$ cross. Then find it exactly.}{About $(2.3, 2.3)$; exactly $\left(\frac{7}{3}, \frac{7}{3}\right)$.}}
+\panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{Check your answer to problem 6 in both equations.}{$7 = 6 + 1$; $7 = -3 + 10$.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Do $y = 3$ and $x = -2$ cross? Where?}{Yes, at $(-2, 3)$.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why is the crossing the only point that makes both equations true?}{Each line holds every point true for its own equation and no other; only the shared point is on both.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: choose two lines that cross at $(1, 4)$. Write their rules.}{Answers will vary.}}
+\end{backpic}
+\end{document}

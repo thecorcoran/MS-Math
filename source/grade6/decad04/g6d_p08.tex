@@ -1,0 +1,43 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{IV}{8}{Which mix is stronger?}
+\col{4.9in}
+\head{Today}
+Juice A is 2 cans of concentrate to 3 cans of water. Juice B is 3 cans of concentrate to 5 cans of water. B has more concentrate, but it also has more water. Which tastes stronger? To compare, put the two mixes on the same footing.
+
+\emph{In general:}\enspace compare $a : b$ and $c : d$ as shares of the whole: $\frac{a}{a + b}$ and $\frac{c}{c + d}$.
+
+\head{Worked example}
+\textit{Way 1: part of the whole.} A is 2 of 5 cans, $\frac{2}{5} = 0.4$. B is 3 of 8 cans, $\frac{3}{8} = 0.375$. A is stronger.
+
+\textit{Way 2: same amount of water.} Grow both to 15 cans of water. A becomes 10 : 15. B becomes 9 : 15. A has more concentrate for the same water.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i in {0,1}{\draw[fill=groupfill] (\i*0.8,0) rectangle +(0.7,0.7);} \foreach \i in {2,3,4}{\draw (\i*0.8,0) rectangle +(0.7,0.7);} \node[left] at (-0.1,0.35) {A};
+\foreach \i in {0,1,2}{\draw[fill=groupfill] (\i*0.8,-1.1) rectangle +(0.7,0.7);} \foreach \i in {3,...,7}{\draw (\i*0.8,-1.1) rectangle +(0.7,0.7);} \node[left] at (-0.1,-0.75) {B};
+\end{tikzpicture}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Compare two ways. Which is stronger?
+\turn{1}{1 can concentrate to 3 water, or 2 to 5?}{3.1in}{$\frac{1}{4} = 0.25$ and $\frac{2}{7} \approx 0.29$: 2 to 5 is stronger.}{Do both ways agree?}
+\turn{2}{3 to 4, or 5 to 7?}{3.1in}{$\frac{3}{7} \approx 0.43$ and $\frac{5}{12} \approx 0.42$: 3 to 4 is stronger, just barely.}{Do both ways agree?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Feeding the garden}
+\prob{3.} Plant food: 1 tablespoon per gallon, or 3 tablespoons per 2 gallons. Which is stronger?
+\work{1.1in}{The second: 1.5 tablespoons per gallon.}
+\prob{4.} Coffee: 2 scoops for 10 oz, or 3 scoops for 16 oz?
+\work{1.1in}{0.2 vs 0.1875 scoop per oz: the first.}
+\prob{5.} \emph{Look back, Decad II, plate 8.}\enspace Find the GCF and LCM of 8 and 12. Multiply them.
+\work{0.9in}{4 and 24: $4 \times 24 = 96 = 8 \times 12$.}
+\head{To think about}
+Is 3 : 5 stronger than 2 : 3 because 3 is bigger than 2? Why not?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{8}{Compare on the same footing.}
+\sixboxes{\bx{6}{4 to 6, or 6 to 9?}{The same: both are 2 : 3.}}
+{\bx{7}{1 to 4, or 3 to 10?}{0.2 vs about 0.23: 3 to 10 is stronger.}}
+{\bx{8}{Draw 2 : 3 and 3 : 5 with squares, and shade the concentrate.}{Drawings will vary.}}
+{\bx{9}{Blue paint: 5 blue to 2 white, or 7 blue to 3 white. Which is darker?}{$\frac{5}{7} \approx 0.71$ vs $0.7$: the first, just barely.}}
+{\bx{10}{Why can't you tell which juice is stronger by comparing the cans of concentrate alone?}{B has more water too. Strength is the concentrate in each can of the whole mix.}}
+{\bx{11}{Your own: mix two drinks at different ratios. Predict which is stronger, then taste.}{Answers will vary.}}
+\end{document}

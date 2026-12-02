@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{VI}{6}{How do you undo distributing?}
+\col{4.9in}
+\head{Today}
+Plate 5 started with a rectangle's sides and found its area in pieces. Factoring goes the other way: start with the pieces and find the sides. Look for the biggest number that divides every term. That is the greatest common factor from Decad II.
+
+\emph{In general:}\enspace $ab + ac = a(b + c)$.
+
+\head{Worked example}
+Factor $12x + 18$.
+
+The greatest common factor of 12 and 18 is 6. So 6 can be one side of the rectangle:
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[thick,fill=groupfill] (0,0) rectangle (5,2.2); \draw[thick] (5,0) rectangle (7.5,2.2);
+\node[left] at (0,1.1) {6}; \node at (2.5,1.1) {$12x$}; \node at (6.25,1.1) {18};
+\node[above] at (2.5,2.2) {$2x$}; \node[above] at (6.25,2.2) {3};
+\end{tikzpicture}\end{center}
+\[12x + 18 = 6(2x + 3).\]
+\textit{Check by distributing:} $6 \times 2x + 6 \times 3 = 12x + 18$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Find the greatest common factor, then the other side.
+\turn{1}{$8x + 12$}{3.1in}{$4(2x + 3)$.}{Distribute to check.}
+\turn{2}{$15y - 10$}{3.1in}{$5(3y - 2)$.}{Distribute to check.}
+\end{minipage}\sep
+\col{4.6in}
+\head{Seeing the factor}
+\prob{3.} Find $24 + 36$ by writing it as $12(2 + 3)$.
+\work{0.9in}{60.}
+\prob{4.} $12x + 18$ could also be written $2(6x + 9)$. Why use 6 instead?
+\work{1.1in}{6 is the greatest common factor, so nothing more can be taken out.}
+\prob{5.} \emph{Look back, Decad IV, plate 6.}\enspace 3 cups of flour make 2 loaves. How much flour for 5 loaves?
+\work{0.9in}{$7\frac{1}{2}$ cups.}
+\head{To think about}
+Factoring is reading the rectangle backwards. What do you know, and what are you finding?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{6}{Factor each, then distribute to check.}
+\sixboxes{\bx{6}{$6x + 9$}{$3(2x + 3)$.}}
+{\bx{7}{$20a + 30$}{$10(2a + 3)$.}}
+{\bx{8}{$14 - 21y$}{$7(2 - 3y)$.}}
+{\bx{9}{$x^2 + 5x$}{$x(x + 5)$.}}
+{\bx{10}{Why must the number you take out divide every term?}{Every term becomes that number times something. If it did not divide a term, that piece of the rectangle could not have that side.}}
+{\bx{11}{Your own: write an expression with a common factor, and factor it.}{Answers will vary.}}
+\end{document}

@@ -1,0 +1,44 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{VIII}{4}{How much space is inside a circle?}
+\col{4.9in}
+\head{Today}
+Cut a circle into many thin slices, like a pie, and lay them point up, point down, side by side. They make a shape very close to a rectangle. Its long side is half the way around, $\pi r$, and its short side is the radius, $r$. The more slices, the closer it comes. So the area is $\pi r \times r$.
+
+\emph{In general:}\enspace $A = \pi r^2$.
+
+\head{From Syracuse}
+Archimedes proved the same thing another way: a circle has the area of a right triangle whose two short sides are the radius and the way around (\emph{Measurement of a Circle}, proposition 1). Half of $r \times 2\pi r$ is $\pi r^2$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0) circle (1.2);\foreach \a in {0,30,...,330}{\draw (0,0)--(\a:1.2);}
+\begin{scope}[shift={(2.0,-1.2)}]\foreach \k in {0,...,5}{\draw[thick] ({\k*0.62},0) arc (180:0:0.31) -- ({\k*0.62+0.31},2.4) -- cycle;}\foreach \k in {0,...,5}{\draw[thick,fill=groupfill] ({\k*0.62+0.31},2.4) arc (180:360:0.31) -- ({\k*0.62+0.62},0) -- cycle;}\node[below] at (1.95,-0.05) {about $\pi r$};\node[right] at (4.1,1.2) {$r$};\end{scope}\end{tikzpicture}\end{center}
+A circle of radius 5 in: $3.14 \times 5 \times 5 = 78.5$ sq in.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Radius 3 ft. Area?}{3.0in}{28.26 sq ft.}{Did you square the radius, not the diameter?}
+\turn{2}{Diameter 10 in. Area?}{3.0in}{Radius 5: 78.5 sq in.}{Did you square the radius, not the diameter?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Tables and squares}
+\prob{3.} A round table is 4 ft across. What is its area?
+\work{0.6in}{12.56 sq ft.}
+\prob{4.} A square 4 ft on a side fits around the same table. What part of the square does the table cover?
+\work{0.7in}{$12.56 \div 16 \approx 0.785$: about 79\%.}
+\prob{5.} \emph{Look back, Grade 7, Decad III, plate 6.}\enspace At 1 in $=$ 3 ft, how long is a $4\frac{1}{2}$ in line?
+\work{0.6in}{13.5 ft.}
+\head{To think about}
+No square fits a circle exactly. How can a circle's area be counted in squares?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{4}{Area is $\pi$ times the radius times itself.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 4 squares. Count the squares inside, counting part squares as halves.}
+\ifkey\draw[river,very thick] (6.55,-6.85) circle (4);\node[river,fill=white,font=\itshape] at (6.55,-6.85) {about 50};\fi
+\panel{13.55}{0}{13.1}{11.9}{\bx{7}{Radius 2.5 cm. Area?}{19.625 sq cm.}}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{Diameter 12 in. Area?}{113.04 sq in.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{In problem 6, what does $\pi r^2$ give? How close was your count?}{50.24 squares.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does the rearranged circle have area $\pi r \times r$?}{The slices line up with half the curved edge along the top and half along the bottom, each $\pi r$ long, and the height is the radius.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: cut a paper circle into 16 slices and lay them out. Measure the shape.}{Answers will vary.}}
+\end{backpic}
+\end{document}

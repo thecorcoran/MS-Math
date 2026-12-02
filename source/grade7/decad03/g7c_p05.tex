@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{III}{5}{Proportional or not?}
+\col{4.9in}
+\head{Today}
+Many real costs have a fixed part: a delivery fee, a rental fee, a starting amount. In Grade 6 the posts cost $12p + 25$. Its graph is a straight line, but it starts at $(0, 25)$, not at $(0, 0)$. Doubling the posts does not double the cost. A straight line is proportional only if it goes through $(0, 0)$.
+
+\emph{In general:}\enspace $y = kx$ is proportional; $y = kx + b$, with $b$ not 0, is not.
+
+\head{Worked example}
+\begin{tabular}{c|cccc}
+posts & 0 & 1 & 2 & 4\\\hline
+$12p + 25$ & 25 & 37 & 49 & 73
+\end{tabular}
+
+From 2 posts to 4, the posts double, but the cost goes from 49 to 73, not to 98. Not proportional.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Test it: does doubling one amount double the other?
+\turn{1}{A trailer rents for \$30 plus \$8 an hour. Proportional?}{3.0in}{2 hours \$46, 4 hours \$62: not doubled. No.}{What happens at 0?}
+\turn{2}{Gas at \$3.90 a gallon, with no fee. Proportional?}{3.0in}{Yes: $c = 3.9g$, and 0 gallons cost \$0.}{What happens at 0?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Which is which?}
+\prob{3.} Mailing a package costs \$4 for the first pound and \$1 for each pound after. Proportional?
+\work{0.9in}{No: 1 lb \$4, 2 lb \$5.}
+\prob{4.} A recipe uses 3 eggs a batch. Are eggs and batches proportional?
+\work{0.7in}{Yes: $e = 3b$.}
+\prob{5.} \emph{Look back, Grade 7, Decad I, plate 5.}\enspace How far is it from $-6$ to 9?
+\work{0.7in}{15.}
+\head{To think about}
+Is a fixed fee ever fair? What does it pay for?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{5}{Does the line go through (0, 0)?}
+\begin{backpic}
+\panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Graph two ways to pay for posts, from 0 to 5 posts: \ $12p + 25$, \ and \ $17p$ with free delivery. Where do the lines meet?}
+\ggrid{2.0}{1.9}{4.4}{0.95}{5}{9}{1}{10}
+\ifkey\begin{scope}[shift={(2.0,-10.45)},x=4.4cm,y=0.095cm]\draw[river,thick] (0,25)--(5,85);\draw[river,thick] (0,0)--(5,85);\fill[river] (5,85) circle (3pt);\node[river,left] at (4.9,85) {meet at 5 posts, \$85};\node[river,right] at (2.5,55) {$12p + 25$};\node[river,right] at (3,48) {$17p$};\end{scope}\fi
+\panel{27.1}{0}{13.1}{5.7}{\bx{7}{Which way is cheaper for 3 posts?}{$17p$: \$51 against \$61.}}
+\panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{Which way is cheaper for 8 posts?}{$12p + 25$: \$121 against \$136.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{$x$: 1, 2, 3. \ $y$: 7, 12, 17. Proportional? Find a rule for it.}{No. $y = 5x + 2$.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the graph of a proportional relationship go through $(0, 0)$?}{$y = k \times 0 = 0$: none of one goes with none of the other.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: a cost with a fixed fee. Is it ever cheaper than a plain rate?}{Answers will vary.}}
+\end{backpic}
+\end{document}

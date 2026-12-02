@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{I}{3}{What can you read from a graph?}
+\col{4.9in}
+\head{Today}
+A graph shows at a glance where a function rises, falls, or holds steady, and where it is highest or lowest. It also shows whether it is a function at all. Run an up-and-down line across it: if the line ever meets the graph twice, one input has two outputs, and it is not a function.
+
+\emph{In general:}\enspace a graph is a function when no up-and-down line meets it more than once.
+
+\head{Worked example}
+Temperature through one day (example):
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\ggrid{0}{0}{0.85}{0.5}{6}{6}{3}{10}\begin{scope}[shift={(0,-3.0)},x=0.2833cm,y=0.05cm]\draw[river,thick] (0,38) .. controls (3,44) .. (6,52) .. controls (8,55) .. (9,55) .. controls (11,54) .. (12,48) .. controls (14,44) .. (15,42);\foreach \t/\v in {0/38,3/47,6/52,9/55,12/48,15/42}{\fill[river] (\t,\v) circle (2.5pt);}\end{scope}\node[below] at (2.55,-3.5) {hours after 6 a.m.};\end{tikzpicture}\end{center}
+It rises all morning, is warmest at 3 p.m. (hour 9), and falls in the evening.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Is a circle drawn on a grid the graph of a function? Why?}{3.0in}{No: an up-and-down line through it meets it twice.}{Did you try an up-and-down line?}
+\turn{2}{In the worked example, between which two readings did it warm fastest?}{3.0in}{6 to 9 a.m.: up 9\textdegree.}{Did you try an up-and-down line?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The tide}
+\prob{3.} The tide rises and falls twice a day. Is height a function of time?
+\work{0.6in}{Yes: one height at each moment.}
+\prob{4.} Is time a function of height?
+\work{0.7in}{No: the water stands at one height several times a day.}
+\prob{5.} \emph{Look back, Grade 7, Decad VI, plate 5.}\enspace $2x + 7 \le 5x - 2$
+\work{0.6in}{$x \ge 3$.}
+\head{To think about}
+What does a graph show that a table of numbers hides?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{3}{Draw it. Test it.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a graph that is not a function.}
+\gbox{1}{0}{\textbf{7.}\enspace Draw a function that rises, holds flat, then falls.}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{Is a straight up-and-down line the graph of a function?}{No: one input, every output.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Is a level line the graph of a function?}{Yes: every input has the same one output.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does an up-and-down line meeting a graph twice show it is not a function?}{The two points lie above the same input, so that input has two outputs.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: graph the temperature at your place through a day.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{IX}{1}{Why is volume the base times the height?}
+\col{4.9in}
+\head{Today}
+A \emph{prism} is a solid with the same shape all the way up: every slice level with its base, as in Decad VII, is a copy of the base. Fill the bottom with unit cubes: one layer holds as many cubes as the base has square units, $B$. Each unit of height adds another layer. So the volume is the base area times the height.
+
+\emph{In general:}\enspace $V = Bh$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0) rectangle (3,2.5);\draw[thick] (0,2.5)--(1,3.2)--(4,3.2)--(3,2.5);\draw[thick] (3,0)--(4,0.7)--(4,3.2);\foreach \y in {1,2}{\draw[soft] (0,\y)--(3,\y)--(4,{\y+0.7});}\node[below] at (1.5,0) {3 ft};\node[right] at (3.55,0.25) {2 ft};\node[left] at (0,1.25) {2.5 ft};\end{tikzpicture}\end{center}
+A feed bin with a 3 by 2 ft base, 2.5 ft deep.\\
+$B = 6$ sq ft. \ $V = 6 \times 2.5 = 15$ cu ft.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Find $B$ first. Then multiply by the height.
+\turn{1}{A box 4 by 3 by 5 in.}{3.0in}{$B = 12$; $V = 60$ cu in.}{Are your units cubic?}
+\turn{2}{A prism whose base has area 12 sq in, 7.5 in tall.}{3.0in}{90 cu in.}{Are your units cubic?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The woodbox}
+A woodbox beside the stove is 4 ft long, 2 ft wide, and 2.5 ft high.
+\prob{3.} What is its volume?
+\work{0.6in}{20 cu ft.}
+\prob{4.} How many 1 ft cubes would fit in one layer on the bottom? How many layers?
+\work{0.7in}{8; two and a half.}
+\prob{5.} \emph{Look back, Grade 7, Decad III, plate 3.}\enspace $\frac{3}{4}$ mile in $\frac{1}{4}$ hour. Miles an hour?
+\work{0.6in}{3.}
+\head{To think about}
+Why does it not matter which face of a box you call the base?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{1}{Base times height.}
+\sixboxes{\bx{6}{Base area 20 sq cm, height 6 cm.}{120 cu cm.}}
+{\bx{7}{A box $5\frac{1}{2}$ by 4 by 2 ft.}{44 cu ft.}}
+{\bx{8}{A box holds 96 cu in. Its base is 4 by 6 in. How tall?}{4 in.}}
+{\bx{9}{A cube 1.5 ft on each edge.}{3.375 cu ft.}}
+{\bx{10}{Why is the volume of any prism its base area times its height?}{Every level slice is the same as the base, so each unit of height adds one more layer of $B$ unit cubes.}}
+{\bx{11}{Your own: measure a box, bin, or drawer at home and find its volume.}{Answers will vary.}}
+\end{document}

@@ -1,0 +1,50 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{VIII}{6}{What happens when you reflect a point?}
+\col{4.9in}
+\head{Today}
+Fold the map along the east--west axis, and every point lands on its mirror image. The east--west number stays the same, and the north--south number becomes its opposite. Fold along the north--south axis, and it is the other way around.
+
+\emph{In general:}\enspace across the east--west axis, $(x, y)$ goes to $(x, -y)$; across the north--south axis, to $(-x, y)$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\qplane{0}{0}{0.7}{4}
+\qpt{0}{0}{0.7}{4}{3}{-2}{$(3,-2)$}
+\qpt{0}{0}{0.7}{4}{3}{2}{$(3,2)$}
+\qpt{0}{0}{0.7}{4}{-3}{-2}{$(-3,-2)$}
+\qpt{0}{0}{0.7}{4}{-3}{2}{$(-3,2)$}
+\end{tikzpicture}\end{center}
+$(3, -2)$ reflected across the east--west axis is $(3, 2)$.\\
+Across the north--south axis it is $(-3, -2)$.\\
+Across both, one after the other, it is $(-3, 2)$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Plot the point and its reflection.
+\turn{1}{$(4, 1)$ across the north--south axis.}{3.1in}{$(-4, 1)$.}{Which number changed sign?}
+\turn{2}{$(-2, -5)$ across the east--west axis.}{3.1in}{$(-2, 5)$.}{Which number changed sign?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Matching beds}
+\prob{3.} A bed has a corner at $(2, 3)$. A matching bed is built across the north--south path. Where is its matching corner?
+\work{1.0in}{$(-2, 3)$.}
+\prob{4.} A point is $(5, 4)$. Its reflection across the east--west axis is how far below the axis?
+\work{0.9in}{4 units: $(5, -4)$.}
+\prob{5.} \emph{Look back, Decad VI, plate 2.}\enspace Write ``5 more than three times $n$.''
+\work{0.9in}{$3n + 5$.}
+\head{To think about}
+Which points do not move at all when you reflect them across the east--west axis?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{6}{Plot each point and its reflection.}
+\begin{backpic}
+\panel{0}{0}{26.65}{24.2}{\textbf{6.}\enspace Reflect $A(2, 4)$ across each axis and across both. \quad \textbf{7.}\enspace Reflect the triangle $(1, 1)$, $(4, 1)$, $(1, 3)$ across the north--south axis.}
+\qplane{3.3}{1.9}{1.0}{10}
+\ifkey\qpt{3.3}{1.9}{1.0}{10}{2}{4}{A}\qpt{3.3}{1.9}{1.0}{10}{2}{-4}{}\qpt{3.3}{1.9}{1.0}{10}{-2}{4}{}\qpt{3.3}{1.9}{1.0}{10}{-2}{-4}{}
+\draw[river,thick] (14.3,-10.9)--(17.3,-10.9)--(14.3,-8.9)--cycle; \draw[river,thick,dashed] (12.3,-10.9)--(9.3,-10.9)--(12.3,-8.9)--cycle;\fi
+\panel{27.1}{0}{13.1}{5.85}{\bx{8}{Reflect $(0, 6)$ across the north--south axis.}{It stays at $(0, 6)$.}}
+\panel{27.1}{6.1}{13.1}{5.85}{\bx{9}{Where must a point be if reflecting it across the east--west axis leaves it in place?}{On that axis: its second number is 0.}}
+\panel{27.1}{12.2}{13.1}{5.85}{\bx{10}{Why does folding across the east--west axis change only the second number?}{The point moves straight north or south, to the same distance on the other side. Its east--west place does not move.}}
+\panel{27.1}{18.3}{13.1}{5.9}{\bx{11}{Your own: draw a simple shape on the grid and its mirror image.}{Answers will vary.}}
+\end{backpic}
+\end{document}

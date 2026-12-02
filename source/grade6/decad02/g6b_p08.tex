@@ -1,0 +1,48 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{II}{8}{Why does GCF $\times$ LCM equal the two numbers multiplied?}
+\col{4.9in}
+\head{Today}
+Break two numbers into primes and sort the primes into two groups: the ones they share and the ones they do not. The greatest common factor (GCF) and the least common multiple (LCM) both come out of that sorting, and so does a surprise.
+
+\emph{In general:}\enspace $\text{GCF}(a, b) \times \text{LCM}(a, b) = a \times b$.
+
+\head{Worked example}
+$12 = 2 \times 2 \times 3$ and $18 = 2 \times 3 \times 3$.
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[thick] (0,0) circle (1.8); \draw[thick] (2.2,0) circle (1.8);
+\node at (-1.1,1.95) {12}; \node at (3.3,1.95) {18};
+\node at (-0.6,0) {2}; \node at (1.1,0.35) {2}; \node at (1.1,-0.35) {3}; \node at (2.8,0) {3};
+\end{tikzpicture}\end{center}
+\textit{Shared} (the middle): $2 \times 3 = 6$. That is the GCF.\\
+\textit{Everything once} (all three parts): $2 \times 2 \times 3 \times 3 = 36$. That is the LCM.
+
+$6 \times 36 = 216$, and $12 \times 18 = 216$.
+
+The middle primes are counted twice in $12 \times 18$: once in each number. GCF $\times$ LCM counts them twice too: once in each.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Sort the primes into the circles. Find the GCF and LCM, and test the rule.
+\turn{1}{8 and 20}{3.2in}{$8 = 2 \times 2 \times 2$, $20 = 2 \times 2 \times 5$. GCF 4, LCM 40. $4 \times 40 = 160 = 8 \times 20$.}{Does GCF $\times$ LCM equal the two numbers multiplied?}
+\turn{2}{9 and 15}{3.2in}{$9 = 3 \times 3$, $15 = 3 \times 5$. GCF 3, LCM 45. $3 \times 45 = 135 = 9 \times 15$.}{Does GCF $\times$ LCM equal the two numbers multiplied?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Using it}
+\prob{3.} The GCF of 24 and 36 is 12. Find their LCM without listing multiples.
+\work{1.2in}{$24 \times 36 \div 12 = 72$.}
+\prob{4.} Two numbers multiply to 300, and their GCF is 5. What is their LCM?
+\work{1.1in}{$300 \div 5 = 60$.}
+\prob{5.} \emph{Look back, Decad I, plate 4.}\enspace $\frac{5}{6} \div \frac{2}{9}$
+\work{0.9in}{$\frac{5}{6} \times \frac{9}{2} = \frac{45}{12} = 3\frac{3}{4}$.}
+\head{To think about}
+Explain the rule to someone using the circles, without any numbers.
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{8}{Draw the two circles, sort the primes, and test the rule.}
+\sixboxes{\bx{6}{6 and 10}{GCF 2, LCM 30. $2 \times 30 = 60 = 6 \times 10$.}}
+{\bx{7}{14 and 21}{GCF 7, LCM 42. $7 \times 42 = 294 = 14 \times 21$.}}
+{\bx{8}{16 and 24}{GCF 8, LCM 48. $8 \times 48 = 384 = 16 \times 24$.}}
+{\bx{9}{45 and 60}{GCF 15, LCM 180. $15 \times 180 = 2700 = 45 \times 60$.}}
+{\bx{10}{Why must the GCF times the LCM equal the two numbers multiplied? Use $12 = 2 \times 2 \times 3$ and $18 = 2 \times 3 \times 3$.}{GCF $= 2 \times 3$. LCM $= 2 \times 3 \times 2 \times 3$. Together they use every prime of 12 and of 18 exactly once: $6 \times 36 = 216 = 12 \times 18$.}}
+{\bx{11}{Your own: pick two numbers, sort their primes, and test the rule.}{Answers will vary.}}
+\end{document}

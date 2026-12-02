@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{8}{V}{9}{Where does $\sqrt{2}$ sit on the number line?}
+\col{4.9in}
+\head{Today}
+In Plato's \emph{Meno}, Socrates draws a square in the sand and asks a servant boy to double it. The boy first doubles the side, and gets four times the square. At last he sees that the square drawn on the diagonal is the double. So the diagonal of a 1 by 1 square is $\sqrt{2}$, and a compass can carry it onto the line.
+
+\emph{In general:}\enspace the diagonal of a square of side $s$ is $s\sqrt{2}$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=2cm,y=2cm]\draw[thick] (-0.2,0)--(2.2,0);\foreach \t in {0,1,2}{\draw (\t,0.05)--(\t,-0.05) node[below] {\t};}\draw (0,0) rectangle (1,1);\draw[river,thick] (0,0)--(1,1);\draw[river,dashed] (1,1) arc (45:0:1.4142);\fill[river] (1.4142,0) circle (2pt) node[above right] {$\sqrt{2}$};\end{tikzpicture}\end{center}
+Swing the diagonal down from 0: it lands at about 1.414.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Between which two tenths does $\sqrt{2}$ land?}{3.0in}{1.4 and 1.5.}{Did you place it by its square?}
+\turn{2}{A coin 1 in across rolls along a line through one turn. Where does it stop?}{3.0in}{At $\pi$, about 3.14 in.}{Did you place it by its square?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Diagonals}
+\prob{3.} Order: $\sqrt{3}$, \ 1.7, \ $\frac{7}{4}$.
+\work{0.6in}{1.7, $\sqrt{3}$, $\frac{7}{4}$.}
+\prob{4.} The diagonal of a square with side 2?
+\work{0.6in}{$2\sqrt{2} \approx 2.83$.}
+\prob{5.} \emph{Look back, Grade 8, Decad III, plate 2.}\enspace Where do $y = 2x$ and $y = x + 3$ cross?
+\work{0.6in}{$(3, 6)$.}
+\head{To think about}
+Did the boy learn something new, or see what he already knew?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{8}{9}{The square on the diagonal is the double.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a square 4 squares on a side. Draw the square on its diagonal. Count its area.}
+\gbox{1}{0}{\textbf{7.}\enspace Mark $\sqrt{2}$, 1.5, $\frac{7}{5}$, and $\pi$ on a number line from 0 to 4.}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{The diagonal of a square with side 5?}{$5\sqrt{2} \approx 7.07$.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{Name a rational number between 1.41 and 1.42.}{Such as 1.415.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why is the square on the diagonal of a square twice the square?}{The diagonals cut the large square into four half-squares, while the small square holds only two.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: with string and a square tile, mark $\sqrt{2}$ on a ruler.}{Answers will vary.}}
+\end{backpic}
+\end{document}

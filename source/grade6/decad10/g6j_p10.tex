@@ -1,0 +1,45 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{X}{10}{What did your season look like?}
+\col{4.9in}
+\head{Today}
+Your twenty readings from plate 1 are a small piece of the world that you measured yourself. Today you summarize them: a picture, the middle, the spread, and a sentence saying what you see.
+
+\head{Worked example}
+Twenty morning lows, \textdegree F, in date order (example):\\
+34, 36, 33, 31, 28, 30, 32, 35, 38, 41, 44, 47, 39, 36, 34, 33, 31, 35, 34, 37.
+
+Total 708, mean 35.4. Ordered, the median is 34.5.\\
+Five numbers: 28, 32.5, 34.5, 37.5, 47.\\
+Range 19. MAD about 3.5.
+
+\emph{Most mornings were in the low to mid thirties. A warm spell in the middle of the record reached 47.}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Use your own twenty readings.
+\turn{1}{Put them in order. Find the median and the quartiles.}{3.1in}{Answers will vary.}{Did you count twenty?}
+\turn{2}{Find the mean, the range, and the MAD.}{3.1in}{Answers will vary.}{Is the mean near the median? If not, why?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Looking back}
+\prob{3.} Which summary describes your season best? Why?
+\work{1.1in}{Answers will vary.}
+\prob{4.} Was any reading far from the others? What happened that day?
+\work{1.0in}{Answers will vary.}
+\prob{5.} \emph{Look back, Decad VII, plate 8.}\enspace In $y = 3x + 4$, what is $x$ when $y = 16$?
+\work{0.9in}{4.}
+\head{To think about}
+The example went from 34 to 36, then down to 33: up 2, down 3. Next year, Grade 7 begins with changes like these, up and down.
+\par\vspace{6pt}{\color{soft}Problems 6 to 10 are on the back.}
+\end{minipage}
+\backhead{6}{10}{Your season, on one page.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a dot plot or a histogram of your twenty readings.}
+\panel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Mark a number line that fits your readings. Draw the box plot above it.}
+\draw[thick] (15.5,-8.5) -- (38.5,-8.5);
+\panel{0}{12.35}{20.1}{11.85}{\bx{8}{Write the day-to-day changes for your first ten days: how much each reading went up or down from the day before.}{Example: up 2, down 3, down 2, down 3, up 2, \ldots}}
+\foreach \r [evaluate=\r as \s using int(\r+1)] in {1,...,9}{\node[anchor=west] at (1.0,{-15.3-(\r-1)*0.95}) {day \r\ to day \s:}; \draw[soft!60] (5.2,{-15.55-(\r-1)*0.95}) -- (12.5,{-15.55-(\r-1)*0.95});}
+\panel{20.55}{12.35}{19.65}{5.3}{\bx{9}{In a few sentences, tell what your record shows. Name one number and say why you chose it.}{Answers will vary.}}
+\panel{20.55}{17.9}{19.65}{5.35}{\bx{10}{Why can two seasons have the same mean and still feel very different?}{The spread can differ: one season steady, the other swinging from cold to warm. The mean alone cannot show it.}}
+\end{backpic}
+\end{document}

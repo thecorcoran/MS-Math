@@ -1,0 +1,44 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{7}{III}{8}{What happens to area when you scale?}
+\col{4.9in}
+\head{Today}
+Double every length of a rectangle, and the area becomes 4 times as big, not 2. Triple every length, and it becomes 9 times as big. Each square unit becomes a square of side $r$, which holds $r \times r$ small squares. In Grade 6 you saw this with the woodshed doubled.
+
+\emph{In general:}\enspace when lengths are multiplied by $r$, areas are multiplied by $r^2$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[step=1,soft!50] (0,0) grid (2,1);\draw[thick] (0,0) rectangle (2,1);\draw[step=1,soft!50] (4,0) grid (10,3);\draw[thick] (4,0) rectangle (10,3);\node[below] at (1,0) {2 by 1};\node[below] at (7,0) {6 by 3};\end{tikzpicture}\end{center}
+Lengths times 3: area from 2 squares to 18, times 9.
+
+The woodshed plan, 4 in by 2 in at 1 in $=$ 2 ft, covers 8 sq in. Each square inch stands for $2 \times 2 = 4$ sq ft. Real floor: $8 \times 4 = 32$ sq ft, and $8 \times 4 = 32$. It checks.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{A 3 by 5 rectangle is scaled by 3. Find the new area two ways.}{3.0in}{9 by 15 is 135; and $15 \times 9 = 135$.}{Did you multiply the area by $r^2$?}
+\turn{2}{A plan at 1 in $=$ 10 ft shows a lawn of 6 sq in. What is its real area?}{3.0in}{$6 \times 100 = 600$ sq ft.}{Did you multiply the area by $r^2$?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Maps and pictures}
+\prob{3.} A picture is enlarged so each side is 1.5 times as long. How many times as much area?
+\work{0.8in}{2.25 times.}
+\prob{4.} On a map at 1 in $=$ 2 miles, a lake covers 3 sq in. What is its real area?
+\work{0.7in}{12 square miles.}
+\prob{5.} \emph{Look back, Grade 7, Decad I, plate 8.}\enspace $31 + (-14) + (-31) + 6$
+\work{0.7in}{$-8$.}
+\head{To think about}
+If a hen were twice as tall in every way, would she need twice as much feed, or more?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{7}{8}{Count the squares before and after.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a 2 by 3 rectangle, and the same rectangle scaled by 3. Count the squares in each.}
+\gbox{1}{0}{\textbf{7.}\enspace Draw a right triangle with legs 2 and 4, and the same triangle scaled by 2. Compare the areas.}
+\gbox{2}{0}{\textbf{8.}\enspace Draw a 4 by 4 square, and the same square scaled by $\frac{1}{2}$. Compare the areas.}
+\ifkey\draw[river,very thick] (1.55,-3.35) rectangle +(2,-3);\draw[river,very thick] (4.55,-2.35) rectangle +(6,-9);\node[river,fill=white] at (2.55,-7) {6};\node[river,fill=white] at (7.55,-7) {54};
+\draw[river,very thick] (15.1,-10.35)--(17.1,-10.35)--(15.1,-6.35)--cycle;\draw[river,very thick] (19.1,-10.35)--(23.1,-10.35)--(19.1,-2.35)--cycle;\node[river,fill=white] at (17,-3.5) {4 and 16};
+\draw[river,very thick] (28.65,-3.35) rectangle +(4,-4);\draw[river,very thick] (34.65,-3.35) rectangle +(2,-2);\node[river,fill=white] at (34,-9) {16 and 4};\fi
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{A plan at 1 in $=$ 4 ft shows a garden of 15 sq in. What is its real area?}{240 sq ft.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does multiplying lengths by $r$ multiply area by $r^2$, and not by $r$?}{Area is length times width, and both are multiplied by $r$: $r \times r$. Each unit square becomes $r$ by $r$.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find something at home that is a scaled copy of something else. Compare lengths and areas.}{Answers will vary.}}
+\end{backpic}
+\end{document}

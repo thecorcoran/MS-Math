@@ -1,0 +1,127 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=17in,paperheight=11in,hmargin=0.6in,vmargin=0.45in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{mathpazo}
+\usepackage{textcomp}
+\let\oldfrac\frac\renewcommand{\frac}[2]{\dfrac{#1}{#2}}
+\usepackage{tikz}
+\usepackage{xcolor}
+\definecolor{river}{HTML}{2F4F5F}
+\definecolor{soft}{HTML}{6B6B6B}
+\definecolor{groupfill}{HTML}{DCE6EA}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newif\ifkey \ifdefined\RiverKey\keytrue\fi
+\newcommand{\work}[2]{\par\noindent\begin{minipage}[t][#1][t]{\linewidth}\ifkey\leavevmode\color{river}\itshape #2\par\else\strut\fi\end{minipage}\par}
+\newcommand{\prob}[1]{\par\medskip\textbf{#1}\enspace}
+\newcommand{\head}[1]{\par\vspace{4pt}{\Large\scshape\color{river}#1}\par\vspace{-2pt}{\color{river}\rule{\linewidth}{0.4pt}}\par}
+\newcommand{\col}[1]{\begin{minipage}[t]{#1}\setlength{\parskip}{6pt}\vspace{-10pt}}
+% \fbar{wholes}{parts per whole}{parts per group}{cm per whole}{groups to shade}: a bar cut into equal parts, groups shaded in turn
+\newcommand{\fbar}[5]{%
+ \pgfmathtruncatemacro{\tot}{#1*#2}\pgfmathsetmacro{\pw}{#4/#2}%
+ \foreach \g in {1,...,#5}{\pgfmathsetmacro{\xa}{(\g-1)*#3*\pw}\pgfmathsetmacro{\xb}{min(\g*#3*\pw,#1*#4)}%
+   \pgfmathtruncatemacro{\odd}{mod(\g,2)}\ifnum\odd=1 \fill[groupfill] (\xa,0) rectangle (\xb,0.8);\fi
+   \draw[river,thin] (\xa,-0.15)--(\xa,-0.3)--(\xb,-0.3)--(\xb,-0.15); \node[river,below] at ({(\xa+\xb)/2},-0.3) {\g};}
+ \foreach \k in {1,...,\tot}{\draw[soft] ({\k*\pw},0)--({\k*\pw},0.8);}
+ \foreach \k in {0,...,#1}{\draw[thick] ({\k*#4},0)--({\k*#4},0.8);}
+ \draw[thick] (0,0) rectangle ({#1*#4},0.8);}
+\begin{document}
+% =================== FRONT ===================
+{\color{soft}THE RIVER \enspace$\cdot$\enspace Grade 6 \enspace$\cdot$\enspace Decad I \enspace$\cdot$\enspace Plate 1\hfill\ifkey ANSWER KEY\else Name \underline{\hspace{2.2in}}\enspace Date \underline{\hspace{1in}}\fi}\par
+\vspace{4pt}
+{\fontsize{24}{28}\selectfont How many times does a fraction fit?}\par
+\vspace{2pt}{\color{river}\rule{\linewidth}{0.8pt}}\par
+\vspace{4pt}
+\enlargethispage{1in}
+\col{4.9in}
+\head{Today}
+Division asks one of two questions. $12 \div 3$ can mean ``share 12 among 3,'' or it can mean ``how many 3s fit in 12?'' Both give 4.
+
+When you divide by a fraction, the second question is the one that makes sense. $6 \div \frac{3}{4}$ asks: how many $\frac{3}{4}$-cup scoops does it take to measure 6 cups?
+
+Today you answer questions like that by drawing the wholes, cutting them into equal parts, and counting how many times the piece fits.
+
+\emph{In general:}\enspace if $a \div b = q$, then $q \times b = a$: the pieces put back together make the whole.
+
+\head{Worked example}
+How many $\frac{3}{4}$s fit in 3?
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\topsep}{2pt}
+\item Draw 3 wholes as a bar.
+\item Cut each whole into fourths. There are 12 fourths.
+\item Mark off groups of 3 fourths, one after another.
+\item Count the groups: 4.
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fbar{3}{4}{3}{3.9}{4}
+\end{tikzpicture}
+\end{center}
+So $3 \div \frac{3}{4} = 4$. Notice that 12 fourths $\div$ 3 fourths is just $12 \div 3$.
+
+\medskip Check by multiplying back: 4 scoops of $\frac{3}{4}$ make $\frac{12}{4} = 3$.
+\end{minipage}%
+\hfill{\color{soft!40}\vrule width 0.4pt}\hfill
+\col{5.6in}
+\head{Your turn}
+Draw a bar for each one. Cut the wholes into equal parts, mark the groups, and count.
+
+\prob{1.} How many $\frac{1}{4}$s fit in 2? Write it as a division and answer it.
+\ifkey\par\begin{tikzpicture}[x=1cm,y=1cm]\fbar{2}{4}{1}{5}{8}\end{tikzpicture}\par
+{\color{river}\itshape $2 \div \frac{1}{4} = 8$. Check: $8 \times \frac{1}{4} = 2$.}\par\vspace{1.73in}
+\else\par\vspace{3.08in}\fi
+{\color{soft}Check by multiplying back. Do you land on 2?}
+
+\prob{2.} How many $\frac{2}{3}$s fit in 4?
+\ifkey\par\begin{tikzpicture}[x=1cm,y=1cm]\fbar{4}{3}{2}{3}{6}\end{tikzpicture}\par
+{\color{river}\itshape $4 \div \frac{2}{3} = 6$. Twelve thirds, in groups of 2 thirds. Check: $6 \times \frac{2}{3} = 4$.}\par\vspace{1.68in}
+\else\par\vspace{3.08in}\fi
+{\color{soft}Check by multiplying back. Do you land on 4?}
+\end{minipage}%
+\hfill{\color{soft!40}\vrule width 0.4pt}\hfill
+\col{4.6in}
+\head{In the barn and the shop}
+\prob{3.} A goat gets $\frac{3}{4}$ lb of grain each day. How many days will a 9 lb sack last?
+\work{1.5in}{$9 \div \frac{3}{4} = 12$ days. (36 fourths in groups of 3.)}
+
+\prob{4.} A board is 8 ft long. How many $\frac{2}{3}$ ft pieces can be cut from it? (Ignore the width of the saw cut.)
+\work{1.5in}{$8 \div \frac{2}{3} = 12$ pieces. (24 thirds in groups of 2.)}
+
+\prob{5.} \emph{Look back.}\enspace $84 \div 7$. Check by multiplying.
+\work{0.9in}{12, and $12 \times 7 = 84$.}
+\head{To think about}
+Dividing 3 by $\frac{3}{4}$ gave an answer bigger than 3. Is that strange? When does dividing make a number smaller, and when does it make it bigger?
+
+\vspace{4pt}
+{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+% =================== BACK ===================
+\newpage
+{\color{soft}THE RIVER \enspace$\cdot$\enspace Grade 6 \enspace$\cdot$\enspace Plate 1 \enspace$\cdot$\enspace Working side\hfill\ifkey ANSWER KEY\else Draw a bar, cut it into equal parts, and count.\fi}\par
+\vspace{2pt}{\color{river}\rule{\linewidth}{0.8pt}}\par\vspace{8pt}
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round]
+\def\fw{13.1}\def\fh{10.9}\def\gap{0.45}
+\newcommand{\frm}[3]{%
+  \begin{scope}[shift={({#1*(\fw+\gap)},{-#2*(\fh+\gap)})}]
+  \draw[soft!60,rounded corners=3pt] (0,0) rectangle (\fw,-\fh);
+  \node[anchor=north west,font=\bfseries] at (0.2,-0.2) {#3};
+  \end{scope}}
+\newcommand{\ptext}[3]{\node[anchor=north west,text width=11.7cm] at ({#1*(\fw+\gap)+0.95},{-#2*(\fh+\gap)-0.2}) {#3};}
+\frm{0}{0}{6.} \ptext{0}{0}{How many $\frac{1}{3}$s fit in 5?}
+\frm{1}{0}{7.} \ptext{1}{0}{How many $\frac{1}{8}$s fit in $\frac{3}{4}$? Draw one whole cut into eighths.}
+\frm{2}{0}{8.} \ptext{2}{0}{How many $\frac{1}{2}$s fit in $2\frac{1}{2}$?}
+\frm{0}{1}{9.} \ptext{0}{1}{How many $\frac{2}{5}$s fit in 3? This one does not come out even. What does the leftover piece mean?}
+\frm{1}{1}{10.} \ptext{1}{1}{Why must dividing by a number less than 1 give an answer bigger than the number you started with?}
+\frm{2}{1}{11.} \ptext{2}{1}{Your own: make up a question about something in your house that asks how many times a fraction fits. Draw it and answer it.}
+\ifkey
+\begin{scope}[river]
+\begin{scope}[shift={(0.6,-7)}]\fbar{5}{3}{1}{2.3}{15}\node[anchor=west,font=\itshape] at (0,2){$5 \div \frac{1}{3} = 15$.};\end{scope}
+\begin{scope}[shift={({1*(\fw+\gap)+0.6},-7)}]\fbar{1}{8}{1}{11.6}{6}\node[anchor=west,font=\itshape,text width=11cm] at (0,2.2){$\frac{3}{4} = \frac{6}{8}$, so $\frac{3}{4} \div \frac{1}{8} = 6$.};\end{scope}
+\begin{scope}[shift={({2*(\fw+\gap)+0.6},-7)}]\begin{scope}\clip (-0.1,-1.2) rectangle (9.52,1);\fbar{3}{2}{1}{3.8}{5}\end{scope}\draw[thick] (9.5,0)--(9.5,0.8);\node[anchor=west,font=\itshape] at (0,2){$2\frac{1}{2} \div \frac{1}{2} = 5$.};\end{scope}
+\begin{scope}[shift={(0.6,{-(\fh+\gap)-7.5})}]\fbar{3}{5}{2}{3.9}{8}\node[anchor=west,font=\itshape,text width=11.6cm] at (0,2.6){$3 \div \frac{2}{5} = 7\frac{1}{2}$: 7 full groups of $\frac{2}{5}$, and the last $\frac{1}{5}$ is half a group.};\end{scope}
+\node[anchor=north west,text width=11.6cm,font=\itshape] at ({1*(\fw+\gap)+0.6},{-(\fh+\gap)-3.4}) {The piece is smaller than one whole, so more than one piece fits in each whole.};
+\node[anchor=north west,text width=11.6cm,font=\itshape] at ({2*(\fw+\gap)+0.6},{-(\fh+\gap)-3.4}) {For example: a 2-gallon watering can filled with a $\frac{1}{2}$-gallon jug takes 4 jugs.};
+\end{scope}
+\fi
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,56 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{II}{6}{How did Euclid find the greatest common factor?}
+\col{4.9in}
+\head{Today}
+Factoring big numbers is slow. Euclid found the greatest common factor another way: take the smaller number away from the larger, again and again, until the two are equal. That number is the answer.
+
+\emph{In general:}\enspace when $a$ is larger than $b$, $\text{GCF}(a, b) = \text{GCF}(a - b, b)$.
+
+\head{From Euclid}
+\emph{Given two numbers not prime to one another, to find their greatest common measure.}
+
+{\color{soft}Euclid, \emph{Elements}, Book VII, Proposition 2 (Heath translation, 1908)}
+
+In plain words: how to find the biggest number that divides both.
+
+\head{Worked example}
+21 and 15.\quad $21 - 15 = 6$.\quad $15 - 6 = 9$.\quad $9 - 6 = 3$.\quad $6 - 3 = 3$. Now both are 3, so the greatest common factor is 3.
+
+As a drawing: cut the largest square you can from a 21 by 15 rectangle, then from what is left, until only squares remain.
+\begin{center}\begin{tikzpicture}[x=0.3cm,y=0.3cm]
+\draw[thick] (0,0) rectangle (21,15);
+\draw[fill=groupfill] (0,0) rectangle (15,15); \node at (7.5,7.5) {15};
+\draw (15,0) rectangle (21,6); \node at (18,3) {6}; \draw (15,6) rectangle (21,12); \node at (18,9) {6};
+\draw (15,12) rectangle (18,15); \draw (18,12) rectangle (21,15); \node at (16.5,13.5) {\normalsize 3}; \node at (19.5,13.5) {\normalsize 3};
+\end{tikzpicture}\end{center}
+The smallest squares are 3 by 3.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+Subtract the smaller from the larger until the two are equal.
+\turn{1}{24 and 18}{3.2in}{$24 - 18 = 6$; $18 - 6 = 12$; $12 - 6 = 6$. The answer is 6.}{Check: does your answer divide both?}
+\turn{2}{35 and 14}{3.2in}{$35 - 14 = 21$; $21 - 14 = 7$; $14 - 7 = 7$. The answer is 7.}{Check: does your answer divide both?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Why it works}
+\prob{3.} If a number divides both 21 and 15, why must it also divide $21 - 15$?
+\work{1.3in}{If 21 and 15 are both made of equal pieces of that size, so is what is left after taking one from the other.}
+\prob{4.} Find the greatest common factor of 1071 and 462. (Take 462 away as many times as you can.)
+\work{1.3in}{$1071 - 2 \times 462 = 147$; $462 - 3 \times 147 = 21$; $147 = 7 \times 21$. The answer is 21.}
+\prob{5.} \emph{Look back, Decad I, plate 2.}\enspace How many $\frac{1}{8}$-inch marks are in $3\frac{1}{2}$ inches?
+\work{0.9in}{28.}
+\head{To think about}
+What tells you it is time to stop subtracting?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{6}{Subtract the smaller from the larger until the two are equal.}
+\begin{backpic}
+\panel{0}{0}{13.1}{11.9}{\bx{6}{48 and 36}{12.}}
+\panel{13.55}{0}{13.1}{11.9}{\bx{7}{56 and 21}{7.}}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{17 and 12. What does your answer tell you?}{1: they share no factor but 1.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{252 and 105}{$252 - 2 \times 105 = 42$; $105 - 2 \times 42 = 21$; $42 = 2 \times 21$. The answer is 21.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must $\text{GCF}(a, b)$ equal $\text{GCF}(a - b, b)$? Think of a square tile that fits both lengths.}{A tile that fits $a$ and $b$ fits $a - b$. A tile that fits $a - b$ and $b$ fits $a$. So both pairs have the same common factors, and the same greatest one.}}
+\gridin{13.95}{14.4}{12.3}{8.5}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: pick two numbers over 50 and find their greatest common factor Euclid's way. Check by factoring.}{Answers will vary.}}
+\end{backpic}
+\end{document}

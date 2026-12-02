@@ -1,0 +1,46 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{6}{III}{5}{Why does multiplying decimals give more decimal places?}
+\col{4.9in}
+\head{Today}
+A tenth of a tenth is a hundredth. That one fact explains how to multiply decimals. On a square cut into 100 small squares, each small square is $0.1 \times 0.1 = 0.01$.
+
+\emph{In general:}\enspace $0.1 \times 0.1 = 0.01$: tenths times tenths are hundredths, so the decimal places add.
+
+\head{Worked example}
+$0.3 \times 0.4$
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[groupfill] (0,2.4) rectangle (1.2,4); \draw[soft!50,step=0.4] (0,0) grid (4,4); \draw[thick] (0,0) rectangle (4,4);
+\draw[river,thick] (0,2.4) rectangle (1.2,4);
+\node[above] at (0.6,4) {0.3}; \node[left] at (0,3.2) {0.4};
+\end{tikzpicture}\end{center}
+3 tenths across, 4 tenths down: the overlap is $3 \times 4 = 12$ small squares, each a hundredth. So $0.3 \times 0.4 = 0.12$.
+
+The same idea for bigger numbers: $1.2 \times 3.5$. Multiply $12 \times 35 = 420$. Tenths times tenths make hundredths, so the answer is 420 hundredths, which is 4.20.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$0.5 \times 0.6$. Shade it on a hundred-square.}{3.1in}{30 small squares: 0.30.}{Is your answer smaller than both numbers? Why?}
+\turn{2}{$2.5 \times 1.4$}{3.1in}{$25 \times 14 = 350$ hundredths $= 3.50$.}{Estimate first: about $2\frac{1}{2} \times 1\frac{1}{2}$.}
+\end{minipage}\sep
+\col{4.6in}
+\head{In the garden}
+\prob{3.} A bed is 2.4 m by 1.5 m. What is its area?
+\work{1.1in}{3.6 square meters.}
+\prob{4.} Seed packets cost \$1.25. What do 6 cost?
+\work{1.1in}{\$7.50.}
+\prob{5.} \emph{Look back, Decad I, plate 6.}\enspace $\frac{8}{15} \times \frac{5}{12}$. Cancel first.
+\work{0.9in}{$\frac{2}{3} \times \frac{1}{3} = \frac{2}{9}$.}
+\head{To think about}
+Count the decimal places in the two numbers and in the answer. Why do they add?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{6}{5}{Shade the first three on the hundred-squares.}
+\begin{backpic}
+\foreach \c/\t/\a/\p/\q in {0/{\textbf{6.}\enspace $0.2 \times 0.7$}/{0.14}/2/7,1/{\textbf{7.}\enspace $0.9 \times 0.9$}/{0.81}/9/9,2/{\textbf{8.}\enspace $0.8 \times 0.3$}/{0.24}/8/3}{
+ \panel{\c*13.55}{0}{13.1}{11.9}{\t\ifkey\enspace{\color{river}\itshape = \a}\fi}
+ \hgrid{\c*13.55+2.55}{1.6}{8}{\p}{\q}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{$3.6 \times 0.5$}{1.8.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does $0.3 \times 0.04$ have three decimal places? Write each as a fraction.}{$\frac{3}{10} \times \frac{4}{100} = \frac{12}{1000} = 0.012$. Tenths times hundredths are thousandths.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find the area of something at home measured in decimal meters or feet.}{Answers will vary.}}
+\end{backpic}
+\end{document}

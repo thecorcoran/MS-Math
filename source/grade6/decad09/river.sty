@@ -1,0 +1,80 @@
+\NeedsTeXFormat{LaTeX2e}\ProvidesPackage{river}
+\RequirePackage[paperwidth=17in,paperheight=11in,hmargin=0.6in,vmargin=0.45in]{geometry}
+\RequirePackage[T1]{fontenc}\RequirePackage{amsmath}\RequirePackage{amssymb}\RequirePackage{mathpazo}\RequirePackage{textcomp}
+\RequirePackage{tikz}\RequirePackage{xcolor}
+\DeclareMathSizes{12}{12}{12}{12}\let\oldfrac\frac\renewcommand{\frac}[2]{\dfrac{#1}{#2}}
+\definecolor{river}{HTML}{2F4F5F}\definecolor{soft}{HTML}{6B6B6B}\definecolor{groupfill}{HTML}{DCE6EA}
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\newif\ifkey \ifdefined\RiverKey\keytrue\fi
+\def\backfloor{23.25}
+\newcommand{\ans}[1]{\ifkey{\color{river}\itshape #1}\fi}
+\newcommand{\work}[2]{\par\noindent\begin{minipage}[t][#1][t]{\linewidth}\ifkey\leavevmode\color{river}\itshape #2\par\else\strut\fi\end{minipage}\par}
+\newcommand{\prob}[1]{\par\medskip\textbf{#1}\enspace}
+\newcommand{\head}[1]{\par\vspace{4pt}{\Large\scshape\color{river}#1}\par\vspace{-2pt}{\color{river}\rule{\linewidth}{0.4pt}}\par}
+\newcommand{\col}[1]{\begin{minipage}[t]{#1}\setlength{\parskip}{6pt}\vspace{-10pt}}
+\newcommand{\sep}{\hfill{\color{soft!40}\vrule width 0.4pt}\hfill}
+% masthead: grade, decad roman, plate, title
+\newcommand{\masthead}[4]{{\color{soft}THE RIVER \enspace$\cdot$\enspace Grade #1 \enspace$\cdot$\enspace Decad #2 \enspace$\cdot$\enspace Plate #3\hfill\ifkey ANSWER KEY\else Name \underline{\hspace{2.2in}}\enspace Date \underline{\hspace{1in}}\fi}\par
+\vspace{4pt}{\fontsize{24}{28}\selectfont #4}\par\vspace{2pt}{\color{river}\rule{\linewidth}{0.8pt}}\par\vspace{4pt}\enlargethispage{1in}}
+% a fraction bar: wholes, parts per whole, parts per group, cm per whole, groups to mark
+\newcommand{\fbar}[5]{%
+ \pgfmathtruncatemacro{\tot}{#1*#2}\pgfmathsetmacro{\pw}{#4/#2}%
+ \ifnum#5>0\foreach \g in {1,...,#5}{\pgfmathsetmacro{\xa}{(\g-1)*#3*\pw}\pgfmathsetmacro{\xb}{min(\g*#3*\pw,#1*#4)}%
+   \pgfmathtruncatemacro{\odd}{mod(\g,2)}\ifnum\odd=1 \fill[groupfill] (\xa,0) rectangle (\xb,0.8);\fi
+   \draw[river,thin] (\xa,-0.15)--(\xa,-0.3)--(\xb,-0.3)--(\xb,-0.15); \node[river,below] at ({(\xa+\xb)/2},-0.3) {\g};}\fi
+ \foreach \k in {1,...,\tot}{\draw[soft] ({\k*\pw},0)--({\k*\pw},0.8);}
+ \foreach \k in {0,...,#1}{\draw[thick] ({\k*#4},0)--({\k*#4},0.8);}
+ \draw[thick] (0,0) rectangle ({#1*#4},0.8);}
+% your-turn problem: number, text, student space, key answer, closing line
+\newcommand{\turn}[5]{\prob{#1.}#2\par\work{#3}{#4}{\color{soft}#5}\par}
+% back side: grade, plate, hint; then \boxes{n}{text}{answer} x6 inside \backside
+\newcommand{\backhead}[3]{\newpage{\color{soft}THE RIVER \enspace$\cdot$\enspace Grade #1 \enspace$\cdot$\enspace Plate #2 \enspace$\cdot$\enspace Working side\hfill\ifkey ANSWER KEY\else #3\fi}\par
+\vspace{2pt}{\color{river}\rule{\linewidth}{0.8pt}}\par\vspace{8pt}}
+\newcommand{\onebox}[3]{\begin{scope}[shift={({#1*13.55},{-#2*12.35})}]
+  \pgfmathsetmacro{\obh}{min(11.9,\backfloor-#2*12.35)}\draw[soft!60,rounded corners=3pt] (0,0) rectangle (13.1,-\obh);
+  \node[anchor=north west,text width=12.4cm] at (0.3,-0.2) {#3};\end{scope}}
+\newcommand{\sixboxes}[6]{\begin{tikzpicture}[x=1cm,y=1cm]
+\onebox{0}{0}{#1}\onebox{1}{0}{#2}\onebox{2}{0}{#3}\onebox{0}{1}{#4}\onebox{1}{1}{#5}\onebox{2}{1}{#6}
+\end{tikzpicture}}
+% one box's contents: number, problem, key answer
+\newcommand{\bx}[3]{\textbf{#1.}\enspace #2\ifkey\par\vspace{0.5cm}{\color{river}\itshape #3}\fi}
+% ---- flexible backs: everything in cm, (x,y) = top-left corner, y measured downward
+\newcommand{\panel}[5]{\pgfmathsetmacro{\pbot}{min(#2+#4,\backfloor)}\draw[soft!60,rounded corners=3pt] (#1,-#2) rectangle ({#1+#3},-\pbot);
+  \node[anchor=north west,text width={(#3-0.7)*1cm}] at ({#1+0.3},{-#2-0.2}) {#5};}
+\newcommand{\gridin}[5][1]{\pgfmathtruncatemacro{\gnx}{floor(#4/#1)}\pgfmathtruncatemacro{\gny}{floor(#5/#1)}\pgfmathsetmacro{\gox}{#2+(#4-\gnx*#1)/2}\pgfmathsetmacro{\goy}{#3+(#5-\gny*#1)/2}
+  \foreach \k in {0,...,\gnx}{\draw[soft!25] ({\gox+\k*#1},{-\goy}) -- ({\gox+\k*#1},{-\goy-\gny*#1});}
+  \foreach \k in {0,...,\gny}{\draw[soft!25] ({\gox},{-\goy-\k*#1}) -- ({\gox+\gnx*#1},{-\goy-\k*#1});}}
+\newcommand{\numline}[4]{% x, y, cm per unit, max
+  \draw[thick] (#1,-#2) -- ({#1+#3*#4},-#2);
+  \foreach \k in {0,...,#4}{\draw ({#1+#3*\k},{-#2-0.12}) -- ({#1+#3*\k},{-#2+0.12});}
+  \foreach \k in {0,5,...,#4}{\draw[thick] ({#1+#3*\k},{-#2-0.22}) -- ({#1+#3*\k},{-#2+0.22}); \node[below] at ({#1+#3*\k},{-#2-0.2}) {\k};}}
+\newenvironment{backpic}{\begin{tikzpicture}[x=1cm,y=1cm]}{\end{tikzpicture}}
+\newcommand{\cn}[1]{\tikz[baseline=(c.base)]\node[draw,circle,inner sep=1pt,minimum size=1.3em](c){#1};}
+\newcommand{\hgrid}[5]{\ifkey\fill[groupfill] (#1,-#2) rectangle ({#1+#3*#4/10},{-#2-#3*#5/10});\fi\foreach \k in {1,...,9}{\draw[soft!50] ({#1+#3*\k/10},-#2) -- ({#1+#3*\k/10},{-#2-#3}); \draw[soft!50] (#1,{-#2-#3*\k/10}) -- ({#1+#3},{-#2-#3*\k/10});} \draw[thick] (#1,{-#2-#3}) rectangle ({#1+#3},-#2);}
+% double number line: x, y (top line), length, number of ticks, gap
+\newcommand{\dline}[5]{\draw[thick] (#1,-#2)--({#1+#3},-#2); \draw[thick] (#1,{-#2-#5})--({#1+#3},{-#2-#5});
+ \foreach \k in {0,...,#4}{\draw ({#1+#3*\k/#4},{-#2-0.18})--({#1+#3*\k/#4},{-#2+0.18}); \draw ({#1+#3*\k/#4},{-#2-#5-0.18})--({#1+#3*\k/#4},{-#2-#5+0.18});}}
+% axes on a grid: x, y (top-left), cm per unit, units
+\newcommand{\axesgrid}[4]{\foreach \k in {1,...,#4}{\draw[soft!30] ({#1+#3*\k},{-#2-#3*#4})--({#1+#3*\k},-#2); \draw[soft!30] (#1,{-#2-#3*#4+#3*\k})--({#1+#3*#4},{-#2-#3*#4+#3*\k});}
+ \draw[thick,->] (#1,{-#2-#3*#4})--({#1+#3*#4+0.4},{-#2-#3*#4}); \draw[thick,->] (#1,{-#2-#3*#4})--(#1,{-#2+0.4});
+ \foreach \k in {0,...,#4}{\node[below] at ({#1+#3*\k},{-#2-#3*#4}) {\k}; \ifnum\k>0\node[left] at (#1,{-#2-#3*#4+#3*\k}) {\k};\fi}}
+% balance scale: bags left, units left, units right
+\newcommand{\scale}[3]{\begin{tikzpicture}[x=1cm,y=1cm]
+ \draw[thick] (0,0)--(8,0); \draw[thick] (4,0)--(4,-1.2); \draw[thick] (3.2,-1.2)--(4.8,-1.2); \fill (4,0) circle (2pt);
+ \ifnum#1>0 \foreach \i in {1,...,#1}{\draw[fill=groupfill,rounded corners=2pt] ({0.3+(\i-1)*0.75},0) rectangle +(0.65,0.9); \node at ({0.625+(\i-1)*0.75},0.45) {$x$};}\fi
+ \ifnum#2>0 \foreach \i in {1,...,#2}{\pgfmathsetmacro{\c}{mod(\i-1,6)}\pgfmathsetmacro{\r}{floor((\i-1)/6)}\draw ({0.3+#1*0.75+\c*0.45},{\r*0.45}) rectangle +(0.4,0.4);}\fi
+ \ifnum#3>0 \foreach \i in {1,...,#3}{\pgfmathsetmacro{\c}{mod(\i-1,8)}\pgfmathsetmacro{\r}{floor((\i-1)/8)}\draw ({4.4+\c*0.42},{\r*0.45}) rectangle +(0.38,0.4);}\fi
+\end{tikzpicture}}
+% four-quadrant plane: x, y (top-left, cm), cm per unit, n (axes run -n..n); center is at (cx,cy)
+\newcommand{\qplane}[4]{\begin{scope}[shift={({#1+#3*#4},{-#2-#3*#4})}]
+ \foreach \k in {-#4,...,#4}{\draw[soft!30] ({#3*\k},{-#3*#4})--({#3*\k},{#3*#4}); \draw[soft!30] ({-#3*#4},{#3*\k})--({#3*#4},{#3*\k});}
+ \draw[thick,<->] ({-#3*#4-0.3},0)--({#3*#4+0.3},0); \draw[thick,<->] (0,{-#3*#4-0.3})--(0,{#3*#4+0.3});
+ \foreach \k in {-#4,...,#4}{\ifnum\k=0\else\node[below,font=\normalsize] at ({#3*\k},0) {$\k$}; \node[left,font=\normalsize] at (0,{#3*\k}) {$\k$};\fi}
+ \end{scope}}
+% point on a plane drawn by \qplane with same args: x0,y0,unit,n,px,py,label
+\newcommand{\qpt}[7]{\fill[river] ({#1+#3*#4+#3*#5},{-#2-#3*#4+#3*#6}) circle (3pt); \node[above right,river,fill=white,inner sep=1pt] at ({#1+#3*#4+#3*#5},{-#2-#3*#4+#3*#6}) {#7};}
+% number line from -n to n: x, y, cm per unit, n
+\newcommand{\znumline}[4]{\draw[thick,<->] ({#1-0.3},-#2)--({#1+2*#3*#4+0.3},-#2);
+ \foreach \k in {-#4,...,#4}{\draw ({#1+#3*(\k+#4)},{-#2-0.15})--({#1+#3*(\k+#4)},{-#2+0.15}); \node[below] at ({#1+#3*(\k+#4)},{-#2-0.15}) {$\k$};}}
+% box with squared paper under its text: column, row, content
+\newcommand{\gbox}[3]{\pgfmathsetmacro{\gbx}{#1*13.55}\pgfmathsetmacro{\gby}{#2*12.35}\panel{\gbx}{\gby}{13.1}{11.9}{#3}\pgfmathsetmacro{\gbx}{#1*13.55+0.4}\pgfmathsetmacro{\gby}{#2*12.35+2.2}\pgfmathsetmacro{\gbh}{min(9.3,\backfloor-0.3-\gby)}\gridin{\gbx}{\gby}{12.3}{\gbh}}
