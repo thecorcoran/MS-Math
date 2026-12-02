@@ -41,7 +41,9 @@ The order is the order in which one thing follows from another, not a list of st
 - `index.html`: the showcase site.
 - `downloads/`: the Foundational Charter (revised December 2026) and Decad I of each grade, ten plates each.
 - `previews/`: images of the charter and of Plate 1, front and back, for each grade.
+- `plates/`: every plate of Grades 6–8 with its answer key, one PDF per decad and one per year.
+- `source/`: the LaTeX for every plate and the charter, with build notes.
 
 ## The full curriculum
 
-All 300 plates of Grades 6–8, with answer keys and LaTeX sources, are shared on request with teachers, schools, and homeschooling families. Write to [thecorcoran@gmail.com](mailto:thecorcoran@gmail.com?subject=Curriculum%20of%20the%20River%20-%20Full%20Curriculum%20Access%20Request).
+All 300 plates of Grades 6–8, with answer keys and LaTeX sources, are in `plates/` and `source/`. For questions, write to [thecorcoran@gmail.com](mailto:thecorcoran@gmail.com?subject=Curriculum%20of%20the%20River%20-%20Full%20Curriculum%20Access%20Request).
