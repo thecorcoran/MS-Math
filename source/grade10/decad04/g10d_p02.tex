@@ -1,0 +1,38 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{IV}{2}{Why is Ptolemy's theorem true?}
+\col{4.9in}
+\head{Today}
+Ptolemy proves it with one well-chosen point. On the diagonal $AC$, mark $E$ so that $\angle ABE$ equals $\angle DBC$. That makes two pairs of similar triangles, by III.21: angles standing on one arc are equal. Each pair gives one of the rectangles; added, they give the whole.
+
+\emph{In general:}\enspace $AC \times BD = AB \times CD + AD \times BC$, for every four-sided figure in a circle.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.85cm,y=0.85cm]\draw[thick] (0,0) circle (2.6);\draw (-2.44,-0.89)--(-0.89,2.44)--(2.36,1.1)--(0.67,-2.51)--cycle;\draw[soft] (-2.44,-0.89)--(2.36,1.1);\draw[soft] (-0.89,2.44)--(0.67,-2.51);\draw[river] (-0.89,2.44)--(0.16,0.19);\fill (0.16,0.19) circle (2pt);\node[left] at (-2.44,-0.89) {$A$};\node[above] at (-0.89,2.44) {$B$};\node[right] at (2.36,1.1) {$C$};\node[below] at (0.67,-2.51) {$D$};\node[below right] at (0.16,0.19) {$E$};\end{tikzpicture}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Why are triangles $ABE$ and $DBC$ similar?}{3.0in}{$\angle ABE = \angle DBC$ by choice; $\angle BAE = \angle BDC$, both on arc $BC$ (III.21).}{Which angles are equal, and why?}
+\turn{2}{Which rectangle does that pair give?}{3.0in}{$AE : AB = CD : BD$, so $AE \times BD = AB \times CD$.}{Which angles are equal, and why?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The second pair}
+\prob{3.} Why is $\angle ABD = \angle EBC$?
+\work{0.6in}{Each is the chosen angle with $\angle EBD$ added.}
+\prob{4.} Why do $AE$ and $EC$ add to $AC$?
+\work{0.6in}{$E$ lies on $AC$.}
+\prob{5.} \emph{Look back, Grade 9, Decad VIII, plate 5.}\enspace A centre angle of 110\textdegree. The rim angle on the same arc?
+\work{0.5in}{55\textdegree.}
+\head{To think about}
+How did Ptolemy know where to put $E$?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{2}{Ptolemy's proof.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a four-sided figure in a circle. Measure its diagonals and sides, and check the theorem.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove Ptolemy's theorem.}{{mark $E$ on $AC$ with $\angle ABE = \angle DBC$}/{copying an angle (I.23)},{$\triangle ABE \sim \triangle DBC$; \ $AE \times BD = AB \times CD$}/{$\angle BAE = \angle BDC$ (III.21); VI.4},{$\angle ABD = \angle EBC$ and $\angle ADB = \angle ECB$}/{add $\angle EBD$; III.21},{$\triangle ABD \sim \triangle EBC$; \ $EC \times BD = AD \times BC$}/{VI.4},{$AC \times BD = AB \times CD + AD \times BC$}/{added: $AE + EC = AC$}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A trapezoid in a circle: parallel sides 8 and 14, legs 5. Its diagonals?}{$\sqrt{137} \approx 11.70$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{In the proof, $AB = 6$, $CD = 5$, $BD = 10$. $AE$?}{3.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must the corners lie on a circle?}{The proof uses III.21, which needs the points on a circle.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: explain Ptolemy's proof to someone, with a drawing.}{Answers will vary.}}
+\end{backpic}
+\end{document}

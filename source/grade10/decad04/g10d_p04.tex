@@ -1,0 +1,38 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{IV}{4}{What is the sine of a difference?}
+\col{4.9in}
+\head{Today}
+Divide Ptolemy's rule through by $120 \times 120$, and it speaks in sines. A chord over 120 is the sine of half its arc; its partner chord over 120 is the cosine of that half. With $A$ and $B$ for the half arcs, the chord rule becomes the sine of a difference. The cosine of a difference follows by the same road.
+
+\emph{In general:}\enspace $\sin(A - B) = \sin A \cos B - \cos A \sin B$; \ $\cos(A - B) = \cos A \cos B + \sin A \sin B$.
+
+\head{Worked example}
+$\sin 15\text{\textdegree} = \sin(45\text{\textdegree} - 30\text{\textdegree}) = \tfrac{\sqrt{2}}{2} \cdot \tfrac{\sqrt{3}}{2} - \tfrac{\sqrt{2}}{2} \cdot \tfrac{1}{2} = \tfrac{\sqrt{6} - \sqrt{2}}{4} \approx 0.2588$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$\cos 15\text{\textdegree} = \cos(45\text{\textdegree} - 30\text{\textdegree})$?}{3.0in}{$\tfrac{\sqrt{6} + \sqrt{2}}{4} \approx 0.9659$.}{Minus for the sine, plus for the cosine?}
+\turn{2}{$\sin 6\text{\textdegree} = \sin(36\text{\textdegree} - 30\text{\textdegree})$, with $\sin 36\text{\textdegree} \approx 0.5878$, $\cos 36\text{\textdegree} \approx 0.8090$.}{3.0in}{$0.5090 - 0.4045 \approx 0.1045$.}{Minus for the sine, plus for the cosine?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Checks}
+\prob{3.} Check the sine rule with $B = A$.
+\work{0.6in}{$\sin A \cos A - \cos A \sin A = 0 = \sin 0$\textdegree.}
+\prob{4.} $\cos(90\text{\textdegree} - A)$ by the rule?
+\work{0.6in}{$0 \cdot \cos A + 1 \cdot \sin A = \sin A$.}
+\prob{5.} \emph{Look back, Grade 9, Decad IX, plate 2.}\enspace Same height, bases 6 and 15; the larger is 50. The smaller?
+\work{0.5in}{20.}
+\head{To think about}
+Is the sine rule new, or Ptolemy's rule in new clothes?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{4}{Sine of a difference.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 10. Mark 45\textdegree\ and 30\textdegree; measure the height at 15\textdegree.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Turn the chord rule into the sine rule.}{{crd $\theta \div 120 = \sin\tfrac{\theta}{2}$}/{Decad III, plate 2},{crd$(180\text{\textdegree} - \theta) \div 120 = \cos\tfrac{\theta}{2}$}/{the sine of the complement},{divide plate 3's rule by $120 \times 120$}/{equals divided by equals},{$\sin(A - B) = \sin A \cos B - \cos A \sin B$}/{$A = \tfrac{\alpha}{2}$, $B = \tfrac{\beta}{2}$}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$\sin 24\text{\textdegree} = \sin(60\text{\textdegree} - 36\text{\textdegree})$?}{About 0.4067.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$\cos 6\text{\textdegree} = \cos(36\text{\textdegree} - 30\text{\textdegree})$?}{About 0.9945.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is a partner chord over 120 a cosine?}{crd$(180\text{\textdegree} - \theta) \div 120 = \sin(90\text{\textdegree} - \tfrac{\theta}{2}) = \cos\tfrac{\theta}{2}$.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find the sine of an angle you can write as a difference.}{Answers will vary.}}
+\end{backpic}
+\end{document}
