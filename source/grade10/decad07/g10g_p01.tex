@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{VII}{1}{How did Ptolemy make a planet wander?}
+\col{4.9in}
+\head{Today}
+Mars, Jupiter, and Saturn creep east among the stars, but now and then stop, go back west for weeks or months, and turn east again. Ptolemy, needing to predict them, carried each planet on a small circle, the \emph{epicycle}, whose centre rides round the earth on a large circle, the \emph{deferent}. The planet's place is two turning arms added together: Decad VI's circle, used twice.
+
+\emph{In general:}\enspace with deferent radius $R$ at angle $a$ and epicycle radius $r$ at angle $b$, the planet is at $(R\cos a + r\cos b,\ R\sin a + r\sin b)$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.28cm,y=0.28cm]\draw[soft] (0,0) circle (10);\fill[river] (0,0) circle (3pt);\node[below] at (0,-0.4) {earth};\draw (8.66,5) circle (4);\draw[soft] (0,0)--(8.66,5);\draw[river] (8.66,5)--(8.66,9);\fill (8.66,9) circle (3pt);\node[right] at (8.7,9.3) {planet};\end{tikzpicture}\end{center}
+$R = 10$, $r = 4$, $a = 30$\textdegree, $b = 90$\textdegree: \ $(8.66, 9.0)$; \ direction $\tan^{-1}\tfrac{9.0}{8.66} \approx 46.1$\textdegree.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{With $R = 10$ and $r = 4$ again: $a = 0$\textdegree, $b = 0$\textdegree: where, and how far from the earth?}{3.0in}{$(14, 0)$: 14, the farthest.}{Which arm is which?}
+\turn{2}{$a = 0$\textdegree, $b = 180$\textdegree?}{3.0in}{$(6, 0)$: 6, the nearest.}{Which arm is which?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Two arms}
+\prob{3.} $R = 10$, $r = 4$, $a = 30$\textdegree, $b = 210$\textdegree: the place and direction?
+\work{0.6in}{About $(5.20, 3.00)$; 30\textdegree.}
+\prob{4.} How far from the earth is it in 3?
+\work{0.6in}{6.}
+\prob{5.} \emph{Look back, Grade 10, Decad I, plate 1.}\enspace Similar to 3, 4, 5 with hypotenuse 25. Its legs?
+\work{0.5in}{15 and 20.}
+\head{To think about}
+Was Ptolemy describing the heavens or only predicting them?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{1}{Circles on circles.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a deferent of radius 5 squares and an epicycle of radius 2 at $a = 30$\textdegree. Mark the planet at $b = 90$\textdegree.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Find the planet's place.}{{the epicycle's centre is at $(R\cos a, R\sin a)$}/{Decad VI, plate 1, on radius $R$},{from that centre the planet is $(r\cos b, r\sin b)$ away}/{the same, on radius $r$},{moves across and up add}/{two steps make one},{the planet is at $(R\cos a + r\cos b, R\sin a + r\sin b)$}/{added}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$a = 10$\textdegree, $b = 180$\textdegree: the place and direction?}{About $(5.85, 1.74)$; about 16.5\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{With $R = 10$, $r = 4$: the greatest and least distance from the earth?}{14 and 6.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why do the coordinates add?}{The planet's place is the epicycle's centre moved by the small arm; moves across and up add.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: a point on a bicycle pedal as the bicycle goes round a track. Describe its two circles.}{Answers will vary.}}
+\end{backpic}
+\end{document}

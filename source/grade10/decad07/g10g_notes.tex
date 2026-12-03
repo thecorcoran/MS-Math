@@ -1,0 +1,328 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad VII: The order of the planets}
+\end{center}
+
+\subsection*{What this decad is for}
+Five lights wander among the stars. Mars, Jupiter and Saturn creep east, stop, go back west for weeks or months, and turn east again. Ptolemy, in the second century, predicted them with circles riding on circles, but nothing in his model fixed how far away any planet was. In 1543 Copernicus kept the circles and put the sun at the centre, and the planets fell into one order: the slower, the farther out. Kepler, working from Tycho Brahe's observations, found the rule tying the distances to the periods in 1618: $P^2 = a^3$.
+
+The decad uses the tools your student already has. Decad VI's turning arm, used twice, gives Ptolemy's epicycle and the backward loop. A right triangle gives the distance of Venus (by the sine, from its greatest angle from the sun) and of Mars (by the cosine, from the run between opposition and quadrature). A little arithmetic of turns untangles the period we see (synodic) from the true one (sidereal). Then Kepler's rule is checked against the table and used in both directions, and the last plate lays the whole system out on the field beside the barn. The question to keep in view: why should the farthest planet be the slowest?
+
+\subsection*{Pacing}
+About twenty days. Plates 2, 5 and 7 may each take three. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Protractor, compass, ruler, squared paper, and a clock face with hands (plate 5).
+\item A calculator with sin, cos, tan and their inverses, a degree mode, and a power key ($y^x$ or \verb|^|) for squares, cubes, square roots and cube roots.
+\item For plate 10, if you build the model: chalk or string, stakes or a post, and a long tape measure.
+\item Optional: a sky chart or planetarium app, to find Venus and the planets that are up (plates 4 and 6).
+\end{itemize}
+\textbf{About the calculator.} Every angle in this decad is in degrees. Before each lesson, have your student type $\sin 30$; if it does not show $0.5$, switch to degree mode. For a cube root, type the number, then $y^x$, then $(1 \div 3)$; for $a^{3/2}$, use $y^x$ with $1.5$. Have your student test the key on $27$ (cube root 3) and $4^{1.5}$ (which is 8).
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Calculator in radian mode.} See above.
+\item \textbf{The direction in the wrong quarter.} $\tan^{-1}(y \div x)$ gives an angle between $-90\dg$ and $90\dg$. If the run $x$ is negative, add $180\dg$. Ask: ``Is the point left or right of the earth?''
+\item \textbf{Days and years mixed.} The synodic rule $\tfrac1P = 1 \mp \tfrac1S$ needs $S$ in years: divide days by $365.25$ first. Kepler's rule needs $P$ in years and $a$ in units (sun--earth distances).
+\item \textbf{The wrong rule for the planet.} Outer planets (Mars, Jupiter, Saturn): $\tfrac1P = 1 - \tfrac1S$. Inner (Mercury, Venus): $\tfrac1P = 1 + \tfrac1S$. A quick check: an outer planet's $P$ comes out longer than a year, an inner one's shorter.
+\item \textbf{Sine or cosine?} Find the right angle first. For Venus (plate 4) the right angle is at Venus, and the sun--earth line is the hypotenuse: $r = \sin E$. For Mars (plate 7) the right angle is at the earth, and the sun--Mars line is the hypotenuse: $r = 1 \div \cos(\text{angle at the sun})$.
+\item \textbf{Square and cube the wrong way round.} The period is squared, the distance cubed. From a distance: $P = \sqrt{a^3}$. From a period: $a = \sqrt[3]{P^2}$.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{How did Ptolemy make a planet wander?}
+\point Ptolemy's planet rides on a small circle (the epicycle) whose centre goes round the earth on a large one (the deferent); its place is two turning arms added: $(R\cos a + r\cos b,\ R\sin a + r\sin b)$.
+\watch Adding the radii and then taking one cosine, instead of adding the two moves. Giving the direction in the wrong quarter when the run is negative. Mixing up which angle goes with which arm: $a$ with $R$ (the big circle), $b$ with $r$ (the small one).
+
+\begin{enumerate}
+\item $a = 0\dg$, $b = 0\dg$: $(10\cos 0\dg + 4\cos 0\dg,\ 10\sin 0\dg + 4\sin 0\dg) = (10 + 4, 0) = (14, 0)$. Both arms point the same way, so this is the farthest: 14.
+\item $a = 0\dg$, $b = 180\dg$: $(10 + 4\cos 180\dg,\ 0) = (10 - 4, 0) = (6, 0)$. The small arm points back at the earth: the nearest, 6.
+\item $a = 30\dg$, $b = 210\dg$. The centre is at $(10\cos 30\dg, 10\sin 30\dg) = (8.66, 5)$, and the small arm adds $(4\cos 210\dg, 4\sin 210\dg) = (-3.46, -2)$. Sum $(5.20, 3.00)$. Direction $\tan^{-1}(3.00 \div 5.20) = 30\dg$. (The small arm points straight back toward the earth, so the planet lies on the same line as the centre.)
+\item $\sqrt{5.20^2 + 3.00^2} = \sqrt{27.04 + 9} = \sqrt{36} = 6$. Or: $10 - 4 = 6$, since the arms point opposite ways.
+\item \emph{Look back to Grade 10, Decad I, plate 1: similar triangles.} $25 \div 5 = 5$, so every side is 5 times as long: legs $3 \times 5 = 15$ and $4 \times 5 = 20$.
+\item \emph{Drawing.} A circle of radius 5 squares about the earth. The arm at $30\dg$ ends at the epicycle's centre, about $(4.3, 2.5)$. A circle of radius 2 about that point. The arm at $90\dg$ from the centre points straight up: the planet is at about $(4.3, 4.5)$, about $6.2$ squares from the earth, in the direction of about $46\dg$. Readings within a tenth or two of a square are fine.
+\item \emph{Proof panel: find the planet's place.}
+\begin{itemize}
+\item The epicycle's centre is at $(R\cos a, R\sin a)$. Reason: Decad VI, plate 1, on radius $R$.
+\item From that centre the planet is $(r\cos b, r\sin b)$ away. Reason: the same, on radius $r$.
+\item Moves across and up add. Reason: two steps make one.
+\item The planet is at $(R\cos a + r\cos b,\ R\sin a + r\sin b)$. Reason: added.
+\end{itemize}
+To count, the student's wording must say that each arm gives its own run and rise by Decad VI's rule (scaled by its radius), and that the runs add and the rises add because the planet is reached in two steps.
+\item $a = 10\dg$, $b = 180\dg$. Centre $(9.848, 1.736)$; small arm $(-4, 0)$. Sum $(5.85, 1.74)$. Direction $\tan^{-1}(1.74 \div 5.85) \approx 16.5\dg$.
+\item Greatest $10 + 4 = 14$ (arms pointing the same way); least $10 - 4 = 6$ (opposite ways).
+\item \emph{Why do the coordinates add?} The planet's place is the epicycle's centre moved by the small arm, and a move made in two steps comes to the sum of the steps across and the sum of the steps up. A weaker answer says ``there are two circles'' without saying that one motion is laid on top of the other, starting where the first one ends.
+\item \emph{Your own.} Sample: ``The big circle is the track: the bicycle's crank goes round it once a lap. The small circle is the pedal going round the crank. The pedal's place is the crank's place on the track plus the pedal arm.'' Look for the large circle carrying the centre of the small one, and the pedal's place as the two added.
+\end{enumerate}
+
+%==================================================
+\plate{2}{Why does a planet go backward?}
+\point On the inner side of the epicycle, if the small circle carries the planet backward faster than the large one carries it forward, its direction from the earth runs back for a while: the backward loop.
+\watch Comparing turning angles instead of speeds along the path (the epicycle's $60\dg$ is on radius 4; the deferent's $10\dg$ is on radius 10). Losing the quarter of the direction. On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
+
+\begin{enumerate}
+\item Step 2: $a = 20\dg$, $b = 300\dg$. Centre $(9.397, 3.420)$; small arm $(4\cos 300\dg, 4\sin 300\dg) = (2.000, -3.464)$. Sum about $(11.40, -0.04)$. Direction $\tan^{-1}(-0.04 \div 11.40) \approx -0.2\dg$. Forward since step 1 (from $-12.4\dg$ up to $-0.2\dg$).
+\item Step 3: $a = 30\dg$, $b = 360\dg$. Centre $(8.660, 5)$; small arm $(4, 0)$. Sum $(12.66, 5.00)$. Direction $\tan^{-1}(5.00 \div 12.66) \approx 21.6\dg$. Forward.
+\item The direction went $0\dg$, $-12.4\dg$, $-0.2\dg$, $21.6\dg$. It fell only between steps 0 and 1.
+\item On the inner side of the epicycle, nearest the earth (at step 0 it is 6 from the earth, the least possible).
+\item \emph{Look back to Grade 10, Decad I, plate 5: the half equilateral triangle.} Side 2, half-side 1, height $\sqrt{4 - 1} = \sqrt3$. $\sin 60\dg = \tfrac{\sqrt3}{2} \approx 0.866$.
+\item Step 4: $a = 40\dg$, $b = 60\dg$. Centre $(7.660, 6.428)$; small arm $(2.000, 3.464)$. Sum about $(9.66, 9.89)$. Direction $\tan^{-1}(9.89 \div 9.66) \approx 45.7\dg$.
+\item Step 5: $a = 50\dg$, $b = 120\dg$. Centre $(6.428, 7.660)$; small arm $(-2.000, 3.464)$. Sum about $(4.43, 11.12)$. Direction $\tan^{-1}(11.12 \div 4.43) \approx 68.3\dg$.
+\item Yes. Going backward happens on the inner side of the epicycle, and there the planet is $10 - 4 = 6$ from the earth, its least distance.
+\item No. On the inner side the epicycle's speed is $4 \times 20 = 80$ against the deferent's $10 \times 10 = 100$ (radius times degrees a step): the backward pull is the weaker. (Check: the directions at steps 0, 1, 2 come out $0\dg$, $3.5\dg$, $7.6\dg$, always forward.)
+\item \emph{Why only on the inner side?} On the inner side the small circle's motion points opposite to the large circle's, so it subtracts; on the outer side it points the same way and adds. A weaker answer says ``because it is closer'' without saying which way the small circle is moving there.
+\item \emph{Your own.} Sample: ``Driving past a slowly turning water wheel, I watched a bright bucket. When it was on the side nearest the road, coming down toward me, it seemed to slide back against the trees behind; on the far side it went forward with the car.'' Look for the backward look happening on the near side, when the wheel's motion there runs against the forward motion.
+\end{enumerate}
+
+%==================================================
+\plate{3}{What changed when the sun stood still?}
+\point With the sun at the centre, the backward step needs no epicycle: it is the faster earth overtaking a slower outer planet, which then seems to slide back against the stars.
+\watch Measuring the direction from the sun instead of from the earth: the line of sight is Mars's place minus the earth's. Forgetting that Mars turns more slowly ($360 \times t \div 1.88$ degrees, not $360t$).
+
+\begin{enumerate}
+\item $t = 0.2$: the earth at $72\dg$, $(0.309, 0.951)$; Mars at $360 \times 0.2 \div 1.88 \approx 38.3\dg$, $(1.177, 0.930)$. From earth to Mars about $(0.868, -0.021)$. Direction $\tan^{-1}(-0.021 \div 0.868) \approx -1.4\dg$. Forward since $t = 0.1$ (from $-9.0\dg$ to $-1.4\dg$).
+\item $t = 0.3$: the earth at $108\dg$, $(-0.309, 0.951)$; Mars at about $57.4\dg$, $(0.807, 1.264)$. From earth to Mars about $(1.116, 0.313)$. Direction $\approx 15.7\dg$. Forward.
+\item Near it: the backward step comes while the earth is passing Mars, around the time when sun, earth and Mars line up (opposition).
+\item At opposition the earth is between the sun and the planet and moving past it on the inside track, so the planet slides back against the stars just then.
+\item \emph{Look back to Grade 10, Decad I, plate 8: Aristarchus.} At the half moon the right angle is at the moon, and the angle at the earth is $85\dg$. Sun's distance $\div$ moon's $= 1 \div \cos 85\dg = 1 \div 0.0872 \approx 11.5$.
+\item \emph{Drawing.} Circles of radius 4 and 6 squares about the sun. Earth (angles $0\dg$, $36\dg$, $72\dg$, $108\dg$) at about $(4, 0)$, $(3.2, 2.4)$, $(1.2, 3.8)$, $(-1.2, 3.8)$. Mars (angles $0\dg$, $19.1\dg$, $38.3\dg$, $57.4\dg$) at about $(6, 0)$, $(5.7, 2.0)$, $(4.7, 3.7)$, $(3.2, 5.1)$. The four lines of sight, earth to Mars, point at about $0\dg$, $-9\dg$, $-1\dg$, $16\dg$: drawn with a ruler they should tip down at $t = 0.1$, then swing up. Carrying the lines on past Mars toward the edge of the page shows the backward step against the ``stars''.
+\item \emph{Proof panel: explain the backward step.}
+\begin{itemize}
+\item At opposition, sun, earth and Mars stand in a line. Reason: both start at $0\dg$.
+\item The earth, on the inner circle, moves faster across our line of sight. Reason: a shorter year on a smaller circle.
+\item The line from earth to Mars swings backward against the stars. Reason: the earth gains on Mars.
+\item After the earth passes, the line swings forward again. Reason: the earth curves away.
+\end{itemize}
+To count, the student's wording must say that the earth is the faster of the two (shorter year, smaller circle) and is passing Mars at opposition, and that the backward look is the line of sight swinging as the earth overtakes, not Mars itself turning back.
+\item $t = 0.05$: the earth at $18\dg$, $(0.951, 0.309)$; Mars at $9.6\dg$, $(1.479, 0.249)$. From earth to Mars about $(0.528, -0.060)$. Direction $\approx -6.4\dg$.
+\item $t = 0.4$: the earth at $144\dg$, $(-0.809, 0.588)$; Mars at $76.6\dg$, $(0.348, 1.459)$. From earth to Mars about $(1.157, 0.871)$. Direction $\approx 37.0\dg$.
+\item \emph{Why does a sun-centred model need no epicycle for the loop?} We watch from the moving earth, and the earth's own circle does the epicycle's work: the loop is our motion seen in the planet. A weaker answer says ``because the sun is in the middle'' without saying that it is the earth's motion, now real, that makes the loop.
+\item \emph{Your own.} Sample: ``On the highway we passed a slow truck. While we drew alongside, the truck seemed to slide backward against the hills far behind it, though it was going forward the whole time.'' Look for the slower car seeming to go backward against the far-off background while being passed.
+\end{enumerate}
+
+%==================================================
+\plate{4}{How far is Venus?}
+\point At Venus's greatest angle $E$ from the sun, the line of sight touches its circle, the right angle is at Venus (III.18), and the sun--earth line of 1 unit is the hypotenuse: $r = \sin E$.
+\watch Using the cosine (the right angle is at Venus, not at the earth). Treating any angle from the sun as the greatest: only at the greatest angle is there a right angle.
+
+\begin{enumerate}
+\item $\sin 23\dg \approx 0.391$: about $0.39$ unit.
+\item $0.72 \times 93 \approx 67$ million miles. (With $\sin 46\dg = 0.719$: $66.9$.)
+\item $\sin 18\dg \approx 0.309$ and $\sin 28\dg \approx 0.469$: about $0.31$ to $0.47$ unit. Its distance from the sun changes: its circle is off-centre.
+\item $\sin E = 0.5$, so $E = \sin^{-1}(0.5) = 30\dg$.
+\item \emph{Look back to Grade 10, Decad II, plate 1: a side from the hypotenuse and an angle.} $a = 20\sin 25\dg \approx 20 \times 0.4226 \approx 8.45$.
+\item \emph{Drawing.} The sun and the earth 10 squares apart. From the earth, a line at $46\dg$ to the sun line. Venus's circle, about the sun, has radius $10\sin 46\dg \approx 7.2$ squares; it just touches the line about $10\cos 46\dg \approx 6.9$ squares from the earth. A good drawing marks the right angle where the radius meets the line, and shows that a circle any larger would cut the line.
+\item \emph{Proof panel: prove $r = \sin E$.}
+\begin{itemize}
+\item At the greatest angle, the line of sight touches Venus's circle. Reason: the angle can grow no more.
+\item The radius to Venus is square to that line. Reason: III.18.
+\item Sun to earth, 1 unit, is the hypotenuse. Reason: opposite the right angle.
+\item $r = 1 \times \sin E$. Reason: opposite over hypotenuse.
+\end{itemize}
+To count, the student's wording must say why the line touches (it is the greatest angle), name III.18 for the right angle at Venus, and identify the sun--earth line as the hypotenuse, so that the opposite side $r$ is $\sin E$.
+\item $\sin 40\dg \approx 0.643$: about $0.64$ unit.
+\item Nearest, when Venus is between the earth and the sun: $1 - 0.72 = 0.28$ unit. Farthest, beyond the sun: $1 + 0.72 = 1.72$ units.
+\item \emph{Why must the line touch the circle at the greatest angle?} If the line cut the circle, part of the circle would lie beyond it, at a greater angle from the sun, and so this would not be the greatest. A weaker answer says ``it just does'' or ``the picture shows it'', without the argument that a cutting line leaves points farther out.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Just after sunset in March, Venus was bright in the west. My outstretched fist is about $10\dg$; Venus was about four fists from where the sun had set, so about $40\dg$. That gives $\sin 40\dg \approx 0.64$, less than 0.72, so it was not at its greatest angle.'' Look for a rough angle, measured by hand or with a protractor, and the recognition that only the greatest angle gives the distance.
+\end{enumerate}
+
+%==================================================
+\plate{5}{What is a planet's true period?}
+\point What we see is the synodic period $S$, from one lining up to the next; the true period $P$ comes from the earth's gain of one whole turn in that time: $\tfrac1P = 1 - \tfrac1S$ (outer), $\tfrac1P = 1 + \tfrac1S$ (inner), in years.
+\watch Leaving $S$ in days. Using the outer rule for Venus or Mercury. Forgetting to turn $\tfrac1P$ back into $P$ at the end.
+
+\begin{enumerate}
+\item Jupiter, outer. $S = 399 \div 365.25 \approx 1.0924$ years; $\tfrac1S \approx 0.9154$. $\tfrac1P = 1 - 0.9154 = 0.0846$. $P \approx 11.8$ years.
+\item Venus, inner. $S = 584 \div 365.25 \approx 1.599$ years; $\tfrac1S \approx 0.6254$. $\tfrac1P = 1.6254$. $P \approx 0.6152$ year $\times 365.25 \approx 225$ days.
+\item Saturn, outer. $S = 378 \div 365.25 \approx 1.0349$; $\tfrac1S \approx 0.9663$; $\tfrac1P \approx 0.0337$; $P \approx 29.6$ years.
+\item Mercury, inner. $S = 116 \div 365.25 \approx 0.3176$; $\tfrac1S \approx 3.149$; $\tfrac1P \approx 4.149$; $P \approx 0.2410$ year $\approx 88$ days.
+\item \emph{Look back to Grade 10, Decad II, plate 4: a width across a river.} Width $= 50\tan 60\dg \approx 50 \times 1.732 \approx 86.6$ ft.
+\item \emph{Drawing.} A clock face with both hands at 12. They next line up a little after 1 o'clock: at $\tfrac{12}{11}$ hour, about 1:05:27, with both hands about $32.7\dg$ past 12 (the minute hand about 5.5 minutes past 12, just beyond the 1). A correct drawing has both hands together, a little past the 1.
+\item \emph{Proof panel: prove $\tfrac1P = 1 - \tfrac1S$ for an outer planet.}
+\begin{itemize}
+\item In a year the earth turns once; the planet $\tfrac1P$ of a turn. Reason: their periods.
+\item Each year the earth gains $1 - \tfrac1P$ of a turn. Reason: equals taken from equals.
+\item It gains a whole turn in $S$ years. Reason: the meaning of the synodic period.
+\item $S\left(1 - \tfrac1P\right) = 1$, so $\tfrac1P = 1 - \tfrac1S$. Reason: divide by $S$.
+\end{itemize}
+To count, the student's wording must give the yearly gain as the difference of the two rates, and must say that between two meetings the faster has gained exactly one whole turn.
+\item The minute hand turns 1 a hour, the hour hand $\tfrac1{12}$. Gain $1 - \tfrac1{12} = \tfrac{11}{12}$ turn an hour, so one whole turn in $\tfrac{12}{11}$ hour $\approx 1.0909$ h $\approx$ 1 h $5.5$ min.
+\item $\tfrac1P = 1 - \tfrac12 = \tfrac12$, so $P = 2$ years. (A planet with a two-year period is caught every two years: in that time the earth goes round twice, the planet once.)
+\item \emph{Why does the faster gain exactly one turn between meetings?} They start in line; they are in line again only when the faster has gone round exactly once more than the slower. Less than a whole turn and it has not caught up; more and they met earlier. A weaker answer says ``because it is faster'', which explains why it catches up but not why the gain is exactly one turn.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``On a 400 m track, I run a lap in 80 s and my brother in 100 s. Each second I do $\tfrac1{80}$ lap, he $\tfrac1{100}$; I gain $\tfrac1{80} - \tfrac1{100} = \tfrac1{400}$ lap a second, so I lap him every 400 s.'' Look for the gain as the difference of the two rates (laps per second, not seconds per lap), and one whole lap gained.
+\end{enumerate}
+
+%==================================================
+\plate{6}{In what order do the planets stand?}
+\point With the sun at the centre, the planets stand in one order, Mercury, Venus, Earth, Mars, Jupiter, Saturn, and the period grows faster than the distance: the farther out, the slower in every sense.
+\watch Reading ``farther means longer'' as ``proportional''. Confusing period (time for a turn) with speed (distance a year). On this plate, problems 6 and 7 are short problems.
+
+\begin{enumerate}
+\item No. Jupiter is $5.20$ times as far as the earth, but its period is $11.86$ years: $11.9$ times as long. If period were proportional to distance, period $\div$ distance would be the same for all.
+\item Mars: $1.88 \div 1.52 \approx 1.24$. Saturn: $29.46 \div 9.54 \approx 3.09$. It grows as we go out.
+\item Saturn's circle is $2\pi \times 9.54 \approx 59.9$ units; $59.9 \div 29.46 \approx 2.03$ units a year. The earth's: $2\pi \times 1 \div 1 \approx 6.28$.
+\item Mercury: $2\pi \times 0.39 \div 0.24 \approx 10.2$ units a year, the most of any; it is both nearest and quickest.
+\item \emph{Look back to Grade 10, Decad II, plate 8: Eratosthenes.} $6\dg$ is $\tfrac{6}{360} = \tfrac1{60}$ of a turn. Circumference $= 400 \times 60 = 24{,}000$ miles.
+\item Speed $= 2\pi a \div P$; the earth's is $2\pi$, so the multiple is $a \div P$. From the table's figures, $0.72 \div 0.62 \approx 1.16$. The plate's answer is 1.16. With the closer values $0.723$ and $0.615$ a student gets $\approx 1.18$; accept that too, with the working shown.
+\item $5.20 \div 11.86 \approx 0.44$.
+\item Mars.
+\item Whether Venus and Mercury lay nearer than the sun or beyond it.
+\item \emph{Why does the sun at the centre settle the order?} With the sun at the centre, each planet's distance can be worked out from what we see (plates 4 and 7), and when the planets are lined up by those distances, the periods fall in the same order. Ptolemy's model fixed no distances, so it could not decide. A weaker answer says ``because the sun is the centre'' without saying that the distances now come from measurement and agree with the periods.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Tonight Jupiter is high in the east after dark and Saturn low in the south-west; Venus is the morning star. In the order, Venus is next inside the earth, Jupiter and Saturn the two farthest out.'' Look for the planets placed correctly in Copernicus's order, and the inner planet (Venus or Mercury) seen near the sun, at dawn or dusk.
+\end{enumerate}
+
+%==================================================
+\plate{7}{How far is Mars?}
+\point From opposition to quadrature, the earth and Mars each turn by an amount known from its period; the difference is the angle at the sun, the right angle is at the earth, and $r = 1 \div \cos(\text{angle at the sun})$.
+\watch Using the sine or multiplying by the cosine. Adding the two turns instead of taking the difference. Using 365 days for Mars's period (it is 687).
+
+\begin{enumerate}
+\item Earth: $360 \times \tfrac{87.4}{365.25} \approx 86.1\dg$. Jupiter: $360 \times \tfrac{87.4}{4333} \approx 7.3\dg$. Angle at the sun $\approx 78.9\dg$. $r = 1 \div \cos 78.9\dg \approx 1 \div 0.193 \approx 5.2$ units.
+\item $1.52 \times 93 \approx 141$ million miles.
+\item At quadrature the sun and the planet stand $90\dg$ apart as seen from the earth, and that is the angle at the earth in the triangle sun--earth--planet.
+\item $r = 1 \div \cos 60\dg = 1 \div 0.5 = 2$ units.
+\item \emph{Look back to Grade 10, Decad III, plate 5: chords of angles that make $180\dg$.} $50\dg + 130\dg = 180\dg$, so the two chords meet at a right angle on a diameter of 120 (III.31, I.47). crd $130\dg = \sqrt{120^2 - 50.71^2} = \sqrt{14400 - 2571.5} \approx \sqrt{11828.5} \approx 108.76$. (Check: $120\sin 65\dg \approx 108.76$.)
+\item \emph{Drawing.} The sun, and the earth's circle of radius 5 squares. The earth on the circle; from the sun, a line at $49\dg$ to the sun--earth line. From the earth, a line square to the sun--earth line (the right angle at the earth). Where they meet is Mars: about $5 \div \cos 49\dg \approx 7.6$ squares from the sun, and about $5\tan 49\dg \approx 5.75$ squares from the earth. $7.6 \div 5 \approx 1.52$ units.
+\item \emph{Proof panel: find the angle at the sun, then $r$.}
+\begin{itemize}
+\item The earth turns $360 \times \tfrac{t}{365.25}$ degrees. Reason: its period.
+\item Mars turns $360 \times \tfrac{t}{687}$ degrees. Reason: its period.
+\item The angle between them at the sun is the difference. Reason: both started in line.
+\item The triangle has its right angle at the earth. Reason: quadrature.
+\item $\cos(\text{angle}) = \tfrac1r$. Reason: adjacent over hypotenuse.
+\end{itemize}
+To count, the student's wording must find each turn from its period, take the difference because they started in line at opposition, put the right angle at the earth, and use the cosine with the sun--earth line (1) adjacent and the sun--Mars line ($r$) the hypotenuse. For 106 days: $104.5 - 55.5 = 49.0\dg$, $r = 1 \div 0.656 \approx 1.52$.
+\item $r = 1 \div \cos 70\dg = 1 \div 0.342 \approx 2.92$ units.
+\item Earth: $360 \times \tfrac{88.2}{365.25} \approx 86.9\dg$. Saturn: $360 \times \tfrac{88.2}{10759} \approx 2.95\dg$. Angle at the sun $\approx 84.0\dg$. $r = 1 \div \cos 84\dg \approx 9.5$ to $9.6$ units: the answer is very sensitive to the angle, so accept either.
+\item \emph{Why does the time give the angle?} Each goes round the sun at a steady rate known from its period, so in a given time each turns a known angle; since they started in line, the angle between their radii is the difference. A weaker answer says ``they both move'' without saying that the rates are steady and known, and that the start in line makes the difference the angle.
+\item \emph{Your own.} Sample: ``I would watch Mars rise each night. At opposition it rises as the sun sets, exactly opposite. Then I would watch for the night when Mars stands due south at sunrise, a right angle from the sun, and count the days between.'' Look for the two events defined by what can be seen (opposite the sun; $90\dg$ from it) and the days counted between them.
+\end{enumerate}
+
+%==================================================
+\plate{8}{What rule ties period to distance?}
+\point Kepler's third rule: the squares of the periods are as the cubes of the mean distances; with $P$ in years and $a$ in units, $P^2 = a^3$.
+\watch Cubing the period and squaring the distance. Expecting exact equality: the measured figures agree to about one part in a thousand, not perfectly.
+
+\begin{enumerate}
+\item $11.86^2 \approx 140.7$; $5.203^3 \approx 140.9$. Close agreement.
+\item $0.241^2 \approx 0.0581$; $0.387^3 \approx 0.0580$.
+\item The earth's year is the unit of time and its distance is the unit of length, so $P = 1$, $a = 1$, and $1^2 = 1^3$.
+\item $P^2 = 4^3 = 64$, so $P = 8$ years.
+\item \emph{Look back to Grade 10, Decad IV, plate 1: Ptolemy's theorem.} In a rectangle, the product of the diagonals equals the sum of the products of opposite sides: $d \times d = 9 \times 9 + 12 \times 12 = 81 + 144 = 225$. $d = 15$.
+\item \emph{Drawing.} Two squares to 1 on both axes; across $a^3$, up $P^2$. From the table: Mercury $(0.059, 0.058)$, Venus $(0.373, 0.384)$, Earth $(1, 1)$, Mars $(3.51, 3.53)$. In squares: about $(0.1, 0.1)$, $(0.75, 0.75)$, $(2, 2)$, $(7, 7)$. They lie on the straight line through the origin at $45\dg$, the line $P^2 = a^3$. Mercury and Venus crowd near the corner; that is expected.
+\item \emph{Proof panel: show the rule in Kepler's words.}
+\begin{itemize}
+\item $P_1^2 = a_1^3$ and $P_2^2 = a_2^3$. Reason: the rule for each planet.
+\item $\tfrac{P_1^2}{P_2^2} = \tfrac{a_1^3}{a_2^3}$. Reason: equals divided by equals.
+\item The squares of the periods are as the cubes of the distances. Reason: a proportion.
+\item And $P = a\sqrt a$. Reason: the square root of $a^3$.
+\end{itemize}
+To count, the student's wording must divide the two equations to reach a proportion that holds whatever units are used, and must take $P = \sqrt{a^3} = a\sqrt a$ correctly.
+\item $P^2 = 9^3 = 729$; $P = \sqrt{729} = 27$ years. (Or $9\sqrt9 = 27$.)
+\item $a^3 = 8^2 = 64$; $a = \sqrt[3]{64} = 4$ units.
+\item \emph{Why is the constant 1 in years and units?} In general $P^2 = k\,a^3$ for some constant $k$; the earth itself has $P = 1$ and $a = 1$, so $1 = k$. A weaker answer says ``because the earth is 1'' without seeing that the earth is one of the planets the rule must fit, and so fixes $k$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Io: period $1.77$ days, distance $422{,}000$ km. Europa: $3.55$ days, $671{,}000$ km. Periods: $(3.55 \div 1.77)^2 \approx 4.02$. Distances: $(671 \div 422)^3 \approx 4.02$. They agree.'' Look for the ratio form (Kepler's own words), since the moons' units are not years and sun--earth distances.
+\end{enumerate}
+
+%==================================================
+\plate{9}{How do you use Kepler's rule?}
+\point Kepler's rule runs both ways: from a distance, $P = \sqrt{a^3}$; from a period, $a = \sqrt[3]{P^2}$.
+\watch Taking the square root where a cube root is needed, or the reverse. Forgetting that $P$ must be in years. On this plate, problems 6 and 7 are short problems.
+
+\begin{enumerate}
+\item $P^2 = 84^2 = 7056$. $a = \sqrt[3]{7056} \approx 19.2$ units.
+\item $a^3 = 30^3 = 27{,}000$. $P = \sqrt{27000} \approx 164$ years.
+\item $76^2 = 5776$. $a = \sqrt[3]{5776} \approx 17.9$ units (a mean: Halley swings in close to the sun and far out).
+\item No. $P = \sqrt{2^3} = \sqrt8 \approx 2.83$ years.
+\item \emph{Look back to Grade 10, Decad IV, plate 6: the double angle.} $\sin 2A = 2\sin A\cos A = 2 \times 0.6 \times 0.8 = 0.96$.
+\item $27^2 = 729$; $a = \sqrt[3]{729} = 9$ units.
+\item $0.25^3 = 0.015625$; $P = \sqrt{0.015625} = 0.125$ year. $0.125 \times 365.25 \approx 46$ days.
+\item $2.5^3 = 15.625$; $P = \sqrt{15.625} \approx 3.95$ years.
+\item $a = 2$: $P = \sqrt8 \approx 2.83$ years.
+\item \emph{Why is $a$ the cube root of the square of $P$?} $P^2 = a^3$ says $a^3$ is $P^2$; the number whose cube is $P^2$ is, by definition, $\sqrt[3]{P^2}$. A weaker answer recites the steps (``square it, then cube root'') without saying that undoing a cube is a cube root.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Encke's comet has a period of about 3.3 years. $3.3^2 = 10.89$; $\sqrt[3]{10.89} \approx 2.22$ units, a little inside Ceres.'' Look for the period squared first, then the cube root, and the answer placed among the planets.
+\end{enumerate}
+
+%==================================================
+\plate{10}{A walking model in the field}
+\point The decad's tools together lay out the planets on the field beside the barn at one scale ($45 \div 9.54 \approx 4.72$ ft to a unit), and tell a child how far to walk each planet each month.
+\watch Using a different scale for different planets. Dividing the period into $360\dg$ instead of into the earth's $30\dg$ a month (the earth's month is $30\dg$, so a planet's is $30 \div P$).
+
+\begin{enumerate}
+\item Venus: $0.72 \times 4.72 \approx 3.4$ ft. Mercury: $0.39 \times 4.72 \approx 1.8$ ft. Tool: one scale (similar figures).
+\item Mars: $30 \div 1.88 \approx 16.0\dg$ a month. Jupiter: $30 \div 11.86 \approx 2.5\dg$. Tool: the periods (plate 6), as shares of the earth's turn.
+\item The synodic period: 780 days. $780 \div 30.44 \approx 25.6$ months. (Or by the model: the earth gains $30 - 16.0 = 14.0\dg$ a month, and $360 \div 14.0 \approx 25.6$.)
+\item $30 \div 29.46 \approx 1.02\dg$ a month. Yes: 1 degree is close enough.
+\item \emph{Look back to Grade 10, Decad V, plate 5: the law of cosines.} $c^2 = 49 + 64 - 2 \times 7 \times 8 \times \cos 60\dg = 113 - 56 = 57$. $c = \sqrt{57} \approx 7.55$.
+\item \emph{Drawing.} One square to 4 ft. The sun post in the middle; circles of radius about $4.72 \div 4 \approx 1.2$ squares (the earth), $7.17 \div 4 \approx 1.8$ squares (Mars), and $24.5 \div 4 \approx 6.1$ squares (Jupiter). The three circles should be nested about the one post, Jupiter's far larger than the other two. A good drawing labels the radii in feet.
+\item \emph{Proof panel: place Mars's circle from its seen period alone.}
+\begin{itemize}
+\item $S = 780$ days gives $P \approx 1.88$ years. Reason: plate 5.
+\item $a = \sqrt[3]{1.88^2} \approx 1.52$ units. Reason: Kepler's rule (plate 9).
+\item Times 4.72 ft a unit. Reason: the model's scale.
+\item Mars's circle $\approx 7.2$ ft. Reason: multiplied.
+\end{itemize}
+To count, the student's wording must use the outer-planet rule with $S$ in years ($780 \div 365.25 \approx 2.136$), Kepler's rule in the period-to-distance direction (square, then cube root), and the same scale as every other circle.
+\item Nearest, in line on the same side: $(1.52 - 1) \times 4.72 \approx 2.5$ ft. Farthest, on opposite sides: $(1.52 + 1) \times 4.72 \approx 11.9$ ft.
+\item $2\pi \times 45 \approx 282.7$ ft.
+\item \emph{Why must one scale serve every planet?} Only with one scale do the model's distances keep the same ratios as the real ones, as similar figures do (Decad VI); with two scales, the order and the nearest and farthest distances between planets come out wrong. A weaker answer says ``so it is accurate'' without naming the ratios that one scale keeps.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our yard has 20 ft of clear lawn, so the sun stake goes in the middle, and Mars's circle, the largest, can be 9 ft: $9 \div 1.52 \approx 5.9$ ft to a unit. Mercury $0.39 \times 5.9 \approx 2.3$ ft, Venus $4.2$ ft, the earth $5.9$ ft.'' Look for the largest circle chosen to fit the space, one scale found from it, and every radius worked out at that scale.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $(10\cos 0\dg + 3\cos 90\dg,\ 10\sin 0\dg + 3\sin 90\dg) = (10, 3)$.
+\item $(10\cos 90\dg + 3\cos 0\dg,\ 10\sin 90\dg + 3\sin 0\dg) = (3, 10)$.
+\item $\tan^{-1}(8 \div 8) = \tan^{-1} 1 = 45\dg$.
+\item Greatest $12 + 5 = 17$; least $12 - 5 = 7$.
+\item $\sin 30\dg = 0.5$ unit.
+\item $\sin 40\dg \approx 0.64$ unit.
+\item $\sin E = 0.8$; $E = \sin^{-1} 0.8 \approx 53.1\dg$.
+\item $\tfrac1P = 1 - \tfrac1{2.1} \approx 1 - 0.476 = 0.524$; $P \approx 1.91$ years.
+\item $\tfrac1P = 1 + \tfrac1{1.5} = 1 + 0.667 = 1.667$; $P = 0.6$ year.
+\item $\tfrac1S = 1 - \tfrac1P = 1 - 0.25 = 0.75$; $S \approx 1.33$ years.
+\item The minute hand gains $1 - \tfrac1{60} = \tfrac{59}{60}$ of a turn each minute on the second hand's one. A whole turn in $\tfrac{60}{59}$ minute $\approx 1.02$ min.
+\item $1 \div \cos 60\dg = 2$ units.
+\item $1 \div \cos 75\dg = 1 \div 0.2588 \approx 3.86$ units.
+\item $P = \sqrt{4^3} = \sqrt{64} = 8$ years.
+\item $P = \sqrt{16^3} = \sqrt{4096} = 64$ years.
+\item $a = \sqrt[3]{1000^2} = \sqrt[3]{1{,}000{,}000} = 100$ units.
+\item $a = \sqrt[3]{125^2} = \sqrt[3]{15625} = 25$ units.
+\item $P = \sqrt{1.5^3} = \sqrt{3.375} \approx 1.84$ years.
+\item $a = \sqrt[3]{0.25} \approx 0.63$ unit.
+\item $P$ goes as $a\sqrt a$: $4 \times \sqrt4 = 8$.
+\item $a$ goes as $\sqrt[3]{P^2}$: $\sqrt[3]{27^2} = \sqrt[3]{729} = 9$.
+\item $1.52 \times 93 \approx 141$ million miles.
+\item $1 - 0.72 = 0.28$ unit.
+\item On the far side of the sun: $5.2 + 1 = 6.2$ units.
+\item $9.54 \times 4.72 \approx 45$ ft.
+\item $360 \div 365.25 \approx 0.986\dg$.
+\item $360 \div 687 \approx 0.524\dg$.
+\item Earth $100 \times 0.9856 \approx 98.6\dg$; Mars $100 \times 0.5240 \approx 52.4\dg$. Difference $\approx 46.2\dg$.
+\end{enumerate}
+
+\end{document}
