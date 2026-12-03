@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{VI}{1}{What is a sine past 90\textdegree?}
+\col{4.9in}
+\head{Today}
+Hipparchus followed the sun all the way round the sky, and a wheel turns past 90\textdegree\ every time. No right triangle holds an angle of 150\textdegree, so the ratios need a new home. Put a circle of radius 1 at the centre and turn an arm from the east line by the angle $\theta$. For an acute angle the arm's tip is at $(\cos\theta, \sin\theta)$, since the radius is the hypotenuse. For every other angle, that becomes the definition.
+
+\emph{In general:}\enspace on the circle of radius 1, the arm at angle $\theta$ ends at $(\cos\theta, \sin\theta)$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=2cm,y=2cm]\draw[soft,->] (-1.4,0)--(1.4,0);\draw[soft,->] (0,-0.4)--(0,1.4);\draw[thick] (1,0) arc (0:180:1);\draw[river,thick] (0,0)--(0.866,0.5);\draw[river,thick] (0,0)--(-0.866,0.5);\draw[soft,dashed] (0.866,0.5)--(0.866,0);\draw[soft,dashed] (-0.866,0.5)--(-0.866,0);\node[right] at (0.87,0.55) {30\textdegree};\node[left] at (-0.87,0.55) {150\textdegree};\end{tikzpicture}\end{center}
+At 150\textdegree\ the tip mirrors 30\textdegree's across the upright line: $(-0.866, 0.5)$. So $\sin 150\text{\textdegree} = 0.5$ and $\cos 150\text{\textdegree} \approx -0.866$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Where is the tip at 120\textdegree?}{3.0in}{The mirror of 60\textdegree: $(-0.5, 0.866)$.}{Which point is its mirror?}
+\turn{2}{At 180\textdegree?}{3.0in}{$(-1, 0)$: the mirror of the tip at 0\textdegree.}{Which point is its mirror?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Round the circle}
+\prob{3.} At 90\textdegree: the tip, the sine, the cosine?
+\work{0.6in}{$(0, 1)$: sine 1, cosine 0.}
+\prob{4.} At 270\textdegree?
+\work{0.6in}{$(0, -1)$.}
+\prob{5.} \emph{Look back, Grade 9, Decad X, plate 1.}\enspace Each angle of a regular pentagon?
+\work{0.5in}{108\textdegree.}
+\head{To think about}
+Is a sine a side of a triangle, or a place on a circle?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{1}{The circle of radius 1.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares. Draw arms at 30\textdegree, 150\textdegree, 210\textdegree, 330\textdegree; read each tip, divided by 5.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show the new definition agrees with the old for acute $\theta$.}{{an arm of length 1 at acute $\theta$; drop its tip square to the east line}/{I.12},{a right triangle with hypotenuse 1}/{the arm is the radius},{height $= \sin\theta$, run $= \cos\theta$}/{opposite and adjacent over 1},{the tip is $(\cos\theta, \sin\theta)$}/{run across, height up}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{The tip at 135\textdegree?}{About $(-0.707, 0.707)$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{The tip at 210\textdegree?}{About $(-0.866, -0.5)$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the new definition agree with the old for acute angles?}{With hypotenuse 1, opposite over hypotenuse is just the height, and adjacent over hypotenuse just the run.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: mark a spoke on a wheel at home and follow its tip round.}{Answers will vary.}}
+\end{backpic}
+\end{document}

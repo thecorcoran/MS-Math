@@ -44,3 +44,17 @@ Settled with Jon on Plate 76 (Grade 7), December 1, 2026.
 - Proof plates: the back carries a two-column proof panel (`\proofpanel`), "What we say" | "Why". The key fills each row. Every reason is a definition, postulate, common notion, or earlier proposition.
 - On a proposition plate, the *In general* line is the proposition itself, in symbols where it has them.
 - Euclid is quoted from Heath (1908), public domain; Proclus is described in our own words.
+
+## From Grade 10, Decad VI on (Dec 3)
+
+**History does work.** A person appears on a plate because of a problem they had. Each Today opens with the need, then the one who met it. Test: could a student ask "why is this here?" and find the answer on the page? If a name or date could be cut without loss, cut it or give it its problem.
+
+**Every decad has four parts:**
+1. An opening sheet (two sides). Front: Who was stuck, What they had, What had to be built, Where it led, Pacing, This decad (the ten plate titles), and one question to keep. Back: "The river so far", a timeline of the people met so far, each with what they handed on and a line saying why each is there, and a "You are here" box.
+2. The ten plates, as before.
+3. A practice sheet (two sides, 28 short problems) for the skills that need repetition. Answers in the key edition.
+4. Teacher's notes (US letter): the decad's purpose, pacing, what to have on hand, common stumbles; then, for every plate, the point, what to watch for, and worked steps for all eleven problems, including what a proof answer must contain; then the practice problems worked.
+
+**Pacing.** About twenty days a decad; heavier plates are named on the opening sheet. A family may take Grade 10 over a year and a half.
+
+**Review.** Each decad's plates, practice sheet, opening sheet and notes are checked by a separate reviewer before release.

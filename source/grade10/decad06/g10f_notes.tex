@@ -1,0 +1,332 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad VI: The turning wheel}
+\end{center}
+
+\subsection*{What this decad is for}
+Until now your student has met sine, cosine and tangent inside a right triangle, so only for angles under $90\dg$. But Hipparchus, on Rhodes in the second century before Christ, wanted the sun's place on every day of the year, and the sun goes all the way round. A wheel does too. This decad gives the ratios a new home that works for any angle: a circle of radius 1. In 1748 Euler set the radius at 1 and treated sine and cosine as functions of the turn. The arm at angle $\theta$ ends at the point $(\cos\theta, \sin\theta)$.
+
+From there the decad builds, one plate at a time: the signs in each quarter of the circle, the rule $\sin^2\theta + \cos^2\theta = 1$, the tangent as $\sin\theta \div \cos\theta$, the radian, and then waves. Anything that turns, watched from the side, rises and falls like a sine: a bucket on a waterwheel, daylight through the year, the tide. The last plate uses every tool on a barn's noon shadow and a garden bed. The question to keep in view: why should a turning wheel and the sun's year make the same curve?
+
+\subsection*{Pacing}
+About twenty days. Plates 3, 5 and 7 may each take three. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Protractor, compass, ruler, squared paper, and a piece of string (plate 5).
+\item A calculator with sin, cos, tan and their inverses, and a degree/radian switch.
+\end{itemize}
+\textbf{About the calculator mode.} Almost every plate works in degrees. A calculator left in radian mode gives answers that look reasonable but are wrong: $\sin 30$ shows $-0.988$ instead of $0.5$. Before each lesson, have your student type $\sin 30$. If it does not show $0.5$, switch to degree mode (often marked DEG, or a MODE or DRG key). On plate 5 radians are the subject, but the conversions there are done by multiplying, not by switching modes.
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Calculator in radian mode.} See above. A quick test is $\sin 90 = 1$.
+\item \textbf{Forgetting the sign from the quarter.} The size of a sine or cosine comes from the matching acute angle; the sign comes from where the arm points. Ask each time: ``Is the tip left or right of centre? Above or below?''
+\item \textbf{Mixing degrees and radians in arc $= r\theta$.} The rule only works with $\theta$ in radians. Radius 10 and $60\dg$ does not give an arc of 600; change $60\dg$ to $1.047$ first.
+\item \textbf{Mixing up the numbers in $y = C + A\sin(Bt)$.} $C$ is the middle height, $A$ is how far above and below the middle it goes, and the period is $360 \div B$, not $B$ itself.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{What is a sine past 90$\dg$?}
+\point On a circle of radius 1, the arm at angle $\theta$ ends at $(\cos\theta, \sin\theta)$; this is now the definition of sine and cosine for every angle.
+\watch Writing the point as (sine, cosine) instead of (cosine, sine): the run across comes first. Forgetting that left of centre makes the cosine negative.
+
+\begin{enumerate}
+\item The tip at $120\dg$. It mirrors $60\dg$ across the upright line. At $60\dg$ the tip is $(0.5, 0.866)$. The mirror keeps the height and flips the run: $(-0.5, 0.866)$.
+\item At $180\dg$. The arm points due west. Its mirror is the arm at $0\dg$, whose tip is $(1, 0)$. Flip the run: $(-1, 0)$.
+\item At $90\dg$ the arm points straight up: the tip is $(0, 1)$. So $\sin 90\dg = 1$ and $\cos 90\dg = 0$.
+\item At $270\dg$ the arm points straight down: $(0, -1)$.
+\item \emph{Look back to Grade 9, Decad X, plate 1: the angles of a regular polygon.} A pentagon's angles add to $(5-2) \times 180\dg = 540\dg$. Each is $540 \div 5 = 108\dg$.
+\item \emph{Drawing.} A circle of radius 5 squares, centre marked, with arms from the centre at $30\dg$, $150\dg$, $210\dg$, $330\dg$, measured from the east line with a protractor. The tips should read about $(4.3, 2.5)$, $(-4.3, 2.5)$, $(-4.3, -2.5)$, $(4.3, -2.5)$ in squares. Divided by 5: $(0.866, 0.5)$, $(-0.866, 0.5)$, $(-0.866, -0.5)$, $(0.866, -0.5)$. Readings within about $0.05$ are fine. The four tips should make a rectangle, the same size in every quarter, only the signs changing.
+\item \emph{Proof panel: the new definition agrees with the old for acute $\theta$.}
+\begin{itemize}
+\item Draw an arm of length 1 at an acute angle and drop a line from its tip square (at right angles) to the east line. Reason: Euclid I.12, dropping a perpendicular.
+\item This makes a right triangle whose hypotenuse is 1. Reason: the arm is a radius, and the radius is 1.
+\item The height is $\sin\theta$ and the run is $\cos\theta$. Reason: opposite over hypotenuse is opposite over 1, and adjacent over hypotenuse is adjacent over 1.
+\item So the tip is $(\cos\theta, \sin\theta)$. Reason: a point is written run across, then height up.
+\end{itemize}
+To count, the student's wording must say that the hypotenuse is 1 (because it is the radius), and that dividing by 1 leaves the height as the sine and the run as the cosine.
+\item The tip at $135\dg$. It mirrors $45\dg$, whose tip is $(0.707, 0.707)$. Flip the run: about $(-0.707, 0.707)$.
+\item The tip at $210\dg$. This is $30\dg$ past due west, so it mirrors $30\dg$ through the centre: both run and height flip. From $(0.866, 0.5)$: about $(-0.866, -0.5)$.
+\item \emph{Why must it be true?} With a hypotenuse of 1, opposite over hypotenuse is just the height, and adjacent over hypotenuse is just the run. A weaker answer says ``because it is the same triangle'' without saying why dividing changes nothing: the point is that the divisor is 1.
+\item \emph{Your own.} Sample: ``I marked a spoke on my bike wheel at the valve. Starting at the right, it went up to the top, left to the far side, down to the bottom, and back. Its height went from 0 up to the radius, back to 0, down to minus the radius, and back.'' Look for the idea that the height and the run each go positive and negative as the spoke goes round.
+\end{enumerate}
+
+%==================================================
+\plate{2}{Which signs, in which quarter?}
+\point Every arm has a mirror in the first quarter (its reference angle) with the same height and run; the quarter decides only the signs, so one table of acute angles serves the whole circle.
+\watch Getting the reference angle wrong (for $240\dg$ it is $60\dg$, not $40\dg$). Using the right size but the wrong sign.
+
+\begin{enumerate}
+\item $\sin 135\dg$. Second quarter, where the sine is positive. Reference angle $180 - 135 = 45\dg$. $\sin 45\dg \approx 0.707$, so $\sin 135\dg \approx 0.707$.
+\item $\cos 240\dg$. Third quarter, where the cosine is negative. Reference angle $240 - 180 = 60\dg$. $\cos 60\dg = 0.5$, so $\cos 240\dg = -0.5$.
+\item $\sin 330\dg$. Fourth quarter, sine negative. Reference angle $360 - 330 = 30\dg$. $\sin 30\dg = 0.5$, so $\sin 330\dg = -0.5$.
+\item Both negative: the tip is left of centre and below it. That is the third quarter.
+\item \emph{Look back to Grade 9, Decad X, plate 4: the area of a regular polygon is half the border times the apothem.} Border $= 4 \times 6 = 24$. Area $= \tfrac12 \times 24 \times 3 = 36$. (Check: $6 \times 6 = 36$.)
+\item \emph{Drawing.} A circle of radius 5 with arms at $40\dg$, $140\dg$, $220\dg$, $320\dg$. The tips are at about $(3.8, 3.2)$, $(-3.8, 3.2)$, $(-3.8, -3.2)$, $(3.8, -3.2)$. The arms at $40\dg$ and $140\dg$ share a height (about $3.2$ squares up); the arms at $220\dg$ and $320\dg$ share a height (about $3.2$ down). The drawing should show the four tips as corners of a rectangle.
+\item \emph{Proof panel: $\sin(180\dg - \theta) = \sin\theta$.}
+\begin{itemize}
+\item The arm at $\theta$ makes angle $\theta$ with the east line; the arm at $180\dg - \theta$ makes angle $\theta$ with the west line. Reason: angles on a straight line add to $180\dg$.
+\item Drop each tip square to the line. Reason: I.12.
+\item The two right triangles are equal. Reason: each has hypotenuse 1 and the same angles, so they match (I.26).
+\item They have the same height, and runs equal in size but opposite in direction. Reason: matching sides of equal triangles.
+\item So $\sin(180\dg - \theta) = \sin\theta$ and $\cos(180\dg - \theta) = -\cos\theta$. Reason: the definitions from plate 1.
+\end{itemize}
+To count, the student's wording must name two equal right triangles (and say why they are equal: same hypotenuse 1 and same angle) and conclude that the heights match while the runs point opposite ways.
+\item $\cos 150\dg$. Second quarter, cosine negative. Reference $30\dg$, $\cos 30\dg \approx 0.866$. So about $-0.866$.
+\item $\sin 240\dg$. Third quarter, sine negative. Reference $60\dg$, $\sin 60\dg \approx 0.866$. So about $-0.866$.
+\item \emph{Why must it be true?} Every arm has a mirror in the first quarter with the same height and run; only the signs change. A weaker answer says ``the pattern repeats'' without naming the mirror, or forgets that the signs must be supplied.
+\item \emph{Your own.} Sample: ``At 4 o'clock and 8 o'clock the hand is the same distance below the centre. At 10 o'clock it is above.'' (In the plate's terms, 4 o'clock is $-30\dg$ or $330\dg$, 8 o'clock is $210\dg$, 10 o'clock is $150\dg$; the heights are $-0.5$, $-0.5$, $0.5$.) Look for 4 and 8 paired, and a reason: they mirror each other across the upright line.
+\end{enumerate}
+
+%==================================================
+\plate{3}{What do sine and cosine always share?}
+\point The tip is always 1 from the centre, so by I.47 $\sin^2\theta + \cos^2\theta = 1$ for every angle; knowing one gives the other, all but its sign.
+\watch Taking the square root and forgetting the sign from the quarter. Writing $\sin^2\theta$ as $\sin(\theta^2)$: it means $(\sin\theta)^2$.
+
+\begin{enumerate}
+\item $\cos\theta = 0.28$, fourth quarter. $\sin^2\theta = 1 - 0.28^2 = 1 - 0.0784 = 0.9216$. $\sqrt{0.9216} = 0.96$. In the fourth quarter the sine is negative: $\sin\theta = -0.96$.
+\item At $150\dg$: $\sin 150\dg = 0.5$, so $\sin^2 = 0.25$. $\cos 150\dg \approx -0.866$, so $\cos^2 \approx 0.75$ (exactly $\tfrac34$). $0.25 + 0.75 = 1$.
+\item $\sin\theta = 1$. $\cos^2\theta = 1 - 1 = 0$, so $\cos\theta = 0$.
+\item $0.8^2 + 0.8^2 = 0.64 + 0.64 = 1.28$, which is not 1. So no.
+\item \emph{Look back to Grade 9, Decad X, plate 6: which regular polygons can be built with compass and straightedge.} Yes: build the 12-sided figure, then bisect each of its arcs to double it to 24 sides.
+\item \emph{Drawing.} A circle of radius 5, arms at $25\dg$ and $205\dg$ (the second points exactly opposite the first). Runs about $4.5$ and $-4.5$; heights about $2.1$ and $-2.1$. Squares: $4.5^2 + 2.1^2 = 20.25 + 4.41 = 24.66$, close to $25 = 5^2$. Exact values give $4.53^2 + 2.11^2 = 25$. Anything from about 24 to 26 shows the idea. Divided by 25 (because the radius is 5, not 1), it comes to about 1. Both arms give the same sum.
+\item \emph{Proof panel: $\sin^2\theta + \cos^2\theta = 1$.}
+\begin{itemize}
+\item The tip $(\cos\theta, \sin\theta)$ is 1 from the centre. Reason: the radius is 1.
+\item Its run and height are the legs of a right triangle. Reason: drop the tip square to the line (I.12).
+\item $\cos^2\theta + \sin^2\theta = 1$. Reason: I.47, the Pythagorean theorem: leg squared plus leg squared is hypotenuse squared, and $1^2 = 1$.
+\item It holds in every quarter. Reason: a negative number squared is positive, so the squares are the same as for the mirror angle.
+\end{itemize}
+To count, the student's wording must name I.47 (or Pythagoras) on the triangle with hypotenuse 1, and must say why negative runs or heights do not spoil it.
+\item $\sin\theta = \tfrac{5}{13}$, first quarter. $\cos^2\theta = 1 - \tfrac{25}{169} = \tfrac{144}{169}$. $\cos\theta = \tfrac{12}{13}$, positive in the first quarter.
+\item $\cos\theta = -0.6$, third quarter. $\sin^2\theta = 1 - 0.36 = 0.64$, so $\sin\theta = \pm 0.8$. In the third quarter the sine is negative: $-0.8$.
+\item \emph{Why must it be true?} A negative number squared is positive, so each square is the same as for the mirror angle. A weaker answer says ``squares are always positive'' without connecting it to the mirror angle in the first quarter, where the rule was already proved.
+\item \emph{Your own.} Sample: $\theta = 70\dg$. $\sin 70\dg \approx 0.940$, $\cos 70\dg \approx 0.342$. $0.940^2 + 0.342^2 \approx 0.884 + 0.117 = 1.001$. Look for a correct calculator check, and an honest remark that rounding makes it come out a hair off 1.
+\end{enumerate}
+
+%==================================================
+\plate{4}{What is the tangent all the way round?}
+\point The tangent is the slope of the arm, $\sin\theta \div \cos\theta$, for every angle; it has no value where the arm is upright.
+\watch Getting the sign wrong: the tangent is positive in the first and third quarters (signs agree) and negative in the second and fourth. Trying to divide by zero at $90\dg$ and $270\dg$ instead of saying there is no value.
+
+\begin{enumerate}
+\item $\tan 120\dg = \dfrac{\sin 120\dg}{\cos 120\dg} = \dfrac{0.866}{-0.5} \approx -1.732$.
+\item $\tan 90\dg = \dfrac{1}{0}$: there is none. The run is 0.
+\item Negative where sine and cosine have opposite signs: the second quarter (sine $+$, cosine $-$) and the fourth (sine $-$, cosine $+$).
+\item $\tan\theta = 1$ where sine and cosine are equal, same sign: $45\dg$ (both $0.707$) and $180 + 45 = 225\dg$ (both $-0.707$).
+\item \emph{Look back to Grade 9, Decad X, plate 9: the long diagonal of a box, by I.47 twice.} Floor diagonal: $\sqrt{3^2 + 4^2} = \sqrt{25} = 5$. Long diagonal: $\sqrt{5^2 + 12^2} = \sqrt{169} = 13$.
+\item \emph{Drawing.} A circle of radius 5 with an upright line touching it at its east point, $(5, 0)$. Arms at $30\dg$ and $60\dg$ carried on past the circle until they meet that line. The $30\dg$ arm meets it about $2.9$ squares up; the $60\dg$ arm about $8.7$ squares up (the page must be tall enough). Divided by 5: $0.577$ and $1.732$, which are $\tan 30\dg$ and $\tan 60\dg$. This is where the name \emph{tangent} comes from: the touching line.
+\item \emph{Proof panel: $\tan\theta = \sin\theta \div \cos\theta$.}
+\begin{itemize}
+\item The slope of a line is its rise over its run. Reason: Grade 8.
+\item For the arm, the rise is $\sin\theta$ and the run is $\cos\theta$. Reason: the tip is $(\cos\theta, \sin\theta)$ and the arm starts at the centre.
+\item So $\tan\theta = \sin\theta \div \cos\theta$. Reason: the tangent is defined as the arm's slope.
+\item For acute $\theta$ this is opposite over adjacent, the old tangent. Reason: sine and cosine are opposite and adjacent each divided by the hypotenuse, and the hypotenuses cancel.
+\end{itemize}
+To count, the student's wording must say the tangent is the arm's slope, that rise and run are sine and cosine, and that it matches the old opposite over adjacent.
+\item $\tan 300\dg = \dfrac{\sin 300\dg}{\cos 300\dg} = \dfrac{-0.866}{0.5} \approx -1.732$.
+\item $\tan\theta = \dfrac{0.6}{-0.8} = -0.75$.
+\item \emph{Why must it be true?} At $90\dg$ the arm is upright: its run is 0, and an upright line has no slope. A weaker answer says only ``you can't divide by zero'' without saying what the zero is (the run) or what it means for the arm.
+\item \emph{Your own.} Sample: at 2 o'clock the hand points $30\dg$ above east, slope $\tan 30\dg \approx 0.577$. At 5 o'clock it points $60\dg$ below east ($300\dg$), slope about $-1.732$. At 7 o'clock it points $60\dg$ below west ($240\dg$), slope about $1.732$. Look for the change from clock positions to angles from the east line, and the right signs.
+\end{enumerate}
+
+%==================================================
+\plate{5}{How does a wheel measure its own turning?}
+\point A radian is the angle whose arc equals the radius; with $\theta$ in radians, arc $= r\theta$ and sector $= \tfrac12 r^2\theta$, and $180\dg = \pi$ radians.
+\watch Multiplying by the wrong fraction when converting (degrees to radians is times $\tfrac{\pi}{180}$; radians to degrees is times $\tfrac{180}{\pi}$). Using degrees in arc $= r\theta$.
+
+\begin{enumerate}
+\item $90\dg \times \dfrac{\pi}{180} = \dfrac{\pi}{2} \approx 1.571$ radians.
+\item $2.5 \times \dfrac{180}{\pi} = \dfrac{450}{3.1416} \approx 143.2\dg$.
+\item Arc $= r\theta = 10 \times 0.8 = 8$. Sector $= \tfrac12 r^2\theta = \tfrac12 \times 100 \times 0.8 = 40$.
+\item One turn is $360\dg = 2\pi \approx 6.283$ radians.
+\item \emph{Look back to Grade 10, Decad I, plate 2: the sine as opposite over hypotenuse.} Height $= 200 \times \sin 35\dg \approx 200 \times 0.574 = 114.8$ ft.
+\item \emph{Drawing.} A circle of radius 5 squares, and a string cut to 5 squares. Laid round the rim, 6 lengths fit, with a small piece left over (about $0.28$ of a length). So a whole turn is a little more than 6 radians: $2\pi \approx 6.28$. Each piece makes an angle of about $57\dg$ at the centre.
+\item \emph{Proof panel: arc $= r\theta$ and sector $= \tfrac12 r^2\theta$.}
+\begin{itemize}
+\item A whole turn has arc $2\pi r$ and angle $2\pi$. Reason: the circumference, and the definition of a radian.
+\item Arcs and sectors go as their angles. Reason: Grade 9, Decad VIII, plate 9.
+\item Arc $= 2\pi r \times \dfrac{\theta}{2\pi} = r\theta$. Reason: the arc is its angle's share of the whole turn.
+\item Sector $= \pi r^2 \times \dfrac{\theta}{2\pi} = \tfrac12 r^2\theta$. Reason: the sector is the same share of the whole circle's area.
+\end{itemize}
+To count, the student's wording must use the share $\dfrac{\theta}{2\pi}$ of the whole circle, applied to circumference for the arc and to area for the sector.
+\item $45\dg \times \dfrac{\pi}{180} = \dfrac{\pi}{4} \approx 0.785$.
+\item $\theta = \dfrac{\text{arc}}{r} = \dfrac{88}{14} \approx 6.29$ radians. That is about one turn ($2\pi \approx 6.28$).
+\item \emph{Why must it be true?} The ground rolled is the radius times the angle, with no 360 or $\pi$ in between. A weaker answer says ``radians are more natural'' without saying why: the distance comes straight from one multiplication.
+\item \emph{Your own.} Sample: ``Our bike wheel is 26 in across, so the radius is 13 in. In one radian it rolls 13 in.'' Look for the radius (half the measured width) as the answer: one radian rolls one radius.
+\end{enumerate}
+
+%==================================================
+\plate{6}{What curve does a turning wheel make?}
+\point Plot the height of a turning arm against the angle and you get the sine wave, which repeats every $360\dg$ and stays between $-1$ and 1.
+\watch Confusing where the wave crosses zero with where it peaks. Thinking $\sin 390\dg$ is undefined or needs a new table.
+
+\begin{enumerate}
+\item The sine is 0 when the tip is on the east--west line: at $0\dg$, $180\dg$ and $360\dg$.
+\item The cosine (the run) is greatest when the arm points due east: at $0\dg$ and $360\dg$.
+\item Yes: the cosine wave is the sine wave moved $90\dg$ to the left. (The sine reaches 1 at $90\dg$; the cosine reaches it at $0\dg$.)
+\item $390\dg = 360\dg + 30\dg$, so the arm is back where $30\dg$ is: $\sin 390\dg = \sin 30\dg = 0.5$.
+\item \emph{Look back to Grade 10, Decad I, plate 6: reading between two table entries.} The two values are $\sin 40\dg$ and $\sin 50\dg$. Halfway: $(0.643 + 0.766) \div 2 = 1.409 \div 2 = 0.7045$, about $0.705$. The true value is $0.707$.
+\item \emph{Drawing.} Across: 12 squares from $0\dg$ to $360\dg$. Up: 4 squares for 1. The points, in squares: $0\dg$: 0; $30\dg$: 2; $60\dg$: 3.5; $90\dg$: 4; $120\dg$: 3.5; $150\dg$: 2; $180\dg$: 0; $210\dg$: $-2$; $240\dg$: $-3.5$; $270\dg$: $-4$; $300\dg$: $-3.5$; $330\dg$: $-2$; $360\dg$: 0. A correct drawing joins them with a smooth curve, rounded at the top and bottom (not pointed), crossing zero at 0, 6 and 12 squares across.
+\item \emph{Proof panel: the wave repeats every $360\dg$.}
+\begin{itemize}
+\item A turn of $360\dg$ brings the arm back where it was. Reason: that is a full turn.
+\item The tip is in the same place. Reason: it is the same arm.
+\item $\sin(\theta + 360\dg) = \sin\theta$. Reason: the definition (the sine is the tip's height).
+\item The graph repeats every $360\dg$. Reason: every value returns.
+\end{itemize}
+To count, the student's wording must say that adding a full turn puts the arm in the same place, so the height (the sine) is the same.
+\item $750\dg = 2 \times 360\dg + 30\dg$. So $\sin 750\dg = \sin 30\dg = 0.5$.
+\item At $180\dg$ the tip is at $(-1, 0)$, so $\cos 180\dg = -1$.
+\item \emph{Why must it be true?} The tip is never more than 1 from the centre, so its height can never pass 1. A weaker answer says ``because $\sin 90\dg = 1$'', which names the top but does not say why nothing goes higher.
+\item \emph{Your own.} Sample: ``A pedal on a bike, turning steadily. Its height rises and falls in a smooth wave, once for each turn of the crank.'' Look for a smooth, repeating curve and a sense of what one full wave stands for (one turn).
+\end{enumerate}
+
+%==================================================
+\plate{7}{How do you fit a wave to a real wheel?}
+\point A real wheel gives $y = C + A\sin(Bt)$: $C$ the axle's height (midline), $A$ the radius (amplitude), and $360 \div B$ the time for one turn (period).
+\watch Using $B$ as the period instead of $360 \div B$. Adding $A$ and $C$ the wrong way round, or forgetting $C$ entirely.
+
+\begin{enumerate}
+\item $h = 10 + 8\sin(30 \times 1) = 10 + 8\sin 30\dg = 10 + 8 \times 0.5 = 14$ ft.
+\item Period $= 360 \div 45 = 8$ seconds.
+\item Highest: $6 + 2 \times 1 = 8$. Lowest: $6 + 2 \times (-1) = 4$.
+\item Radius 4 is $A$; axle 6 is $C$; a turn every 20 s means $B = 360 \div 20 = 18$ degrees a second. So $h = 6 + 4\sin(18t)$.
+\item \emph{Look back to Grade 10, Decad II, plate 3: a height from two sightings.} Let $x$ be the distance from the nearer point to the foot. Then height $= x\tan 60\dg = (x + 50)\tan 30\dg$. So $1.732x = 0.577x + 28.87$, $1.155x = 28.87$, $x = 25$. Height $= 25 \times 1.732 \approx 43.3$ ft.
+\item \emph{Drawing.} Across: 12 squares, one per second. Up: one square to 2 ft, so 9 squares to reach 18 ft. The values: $t = 0$: 10 ft; 1: 14; 2: 16.9; 3: 18; 4: 16.9; 5: 14; 6: 10; 7: 6; 8: 3.1; 9: 2; 10: 3.1; 11: 6; 12: 10. A correct drawing is a smooth wave with its middle at 10 ft (5 squares up), top 18 ft at $t = 3$, bottom 2 ft at $t = 9$, and one full wave in 12 seconds.
+\item \emph{Proof panel: derive the bucket's rule.}
+\begin{itemize}
+\item After $t$ seconds the wheel has turned $30t$ degrees. Reason: $360\dg$ every 12 s is $30\dg$ a second.
+\item The bucket is $8\sin(30t)$ above the axle. Reason: plate 1, on a radius of 8 instead of 1.
+\item The axle is 10 ft up. Reason: given.
+\item $h = 10 + 8\sin(30t)$. Reason: the heights add.
+\end{itemize}
+To count, the student's wording must explain where 30 comes from ($360 \div 12$), why the radius multiplies the sine, and why the axle's height is added.
+\item $10 + 8\sin(30t) = 14$, so $\sin(30t) = 0.5$. The first angle with sine $0.5$, rising, is $30\dg$: $30t = 30$, $t = 1$.
+\item $10 + 8\sin(30t) = 6$, so $8\sin(30t) = -4$, $\sin(30t) = -0.5$. The first such angle is $210\dg$: $30t = 210$, $t = 7$.
+\item \emph{Why must it be true?} The bucket rises and falls at most one radius from the axle. A weaker answer says ``$A$ is the number in front of the sine'', which is how to find it, not why.
+\item \emph{Your own.} Sample: ``A ceiling fan blade tip, radius 2 ft, centre 8 ft up, one turn a second: $h = 8 + 2\sin(360t)$.'' Look for $A$ = radius, $C$ = height of the centre, and $B = 360 \div$ (seconds per turn).
+\end{enumerate}
+
+%==================================================
+\plate{8}{How does daylight change through the year?}
+\point Daylight through the year is a wave: $D = 12.2 + 3.8\sin(0.986(d - 80))$ hours near $47\dg$ north (example numbers), with $d$ the day of the year.
+\watch Forgetting to subtract 80 before multiplying by $0.986$. Multiplying $3.8$ by the angle instead of by its sine. On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
+
+\begin{enumerate}
+\item $d = 80$: $0.986 \times (80 - 80) = 0$, $\sin 0\dg = 0$, $D = 12.2 + 0 = 12.2$ hours.
+\item $d = 263$: $263 - 80 = 183$; $0.986 \times 183 \approx 180.4$; $\sin 180.4\dg \approx -0.008$; $3.8 \times (-0.008) \approx -0.03$; $D \approx 12.2$ hours.
+\item Longest: $12.2 + 3.8 = 16.0$. Shortest: $12.2 - 3.8 = 8.4$. Difference: $16.0 - 8.4 = 7.6$ hours (twice the amplitude).
+\item $d = 126$: $126 - 80 = 46$; $0.986 \times 46 \approx 45.4$; $\sin 45.4\dg \approx 0.711$; $3.8 \times 0.711 \approx 2.70$; $D \approx 12.2 + 2.7 = 14.9$ hours.
+\item \emph{Look back to Grade 10, Decad II, plate 7: a grade as a tangent.} A 10\% grade rises 10 in 100, so $\tan\theta = 0.1$. $\theta = \tan^{-1}(0.1) \approx 5.7\dg$.
+\item $d = 35$: $35 - 80 = -45$; $0.986 \times (-45) \approx -44.4$; $\sin(-44.4\dg) \approx -0.699$; $3.8 \times (-0.699) \approx -2.66$; $D \approx 12.2 - 2.66 = 9.5$ hours.
+\item Longest when the angle is $90\dg$: $0.986(d - 80) = 90$, $d - 80 = 90 \div 0.986 \approx 91.3$, $d \approx 171$. That is June 20 or 21.
+\item Amplitude $3.8$ hours; midline $12.2$ hours.
+\item Smaller: near the equator daylight stays close to 12 hours all year.
+\item \emph{Why must it be true?} Daylight follows the sun's yearly turning, and anything that turns, measured one way, gives a sine. A weaker answer says ``it goes up and down'', which many things do without being a sine; the reason is the turning.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``For Olympia: March 21 about 12 h 10 min, June 21 about 16 h, Sept 21 about 12 h 10 min, Dec 21 about 8 h 25 min. The rule gives 12.2, 16.0, 12.2, 8.4.'' Look for four dates about three months apart, daylight worked out as sunset minus sunrise, and a comparison with the rule. Close agreement (within a quarter hour or so) is a good result.
+\end{enumerate}
+
+%==================================================
+\plate{9}{How do the tides rise and fall?}
+\point The tide is a wave too: $h = 6 + 5\sin(29t)$ ft (example numbers), with a period of $360 \div 29 \approx 12.4$ hours.
+\watch Solving $\sin(29t) = $ something and finding only one angle in a turn. Forgetting to divide by 29 at the end. On this plate, problems 6 and 7 are short problems.
+
+\begin{enumerate}
+\item $t = 2$: $29 \times 2 = 58$; $\sin 58\dg \approx 0.848$; $5 \times 0.848 \approx 4.24$; $h \approx 6 + 4.24 \approx 10.2$ ft.
+\item Back at the midline when the sine is 0 again: $29t = 180$, $t = 180 \div 29 \approx 6.2$ hours.
+\item Below 4 ft: $6 + 5\sin(29t) < 4$, so $\sin(29t) < -0.4$. $\sin^{-1}(-0.4) \approx -23.6\dg$, so the sine is $-0.4$ at $180 + 23.6 = 203.6\dg$ and $360 - 23.6 = 336.4\dg$, and below $-0.4$ between them. $203.6 \div 29 \approx 7.0$ h; $336.4 \div 29 \approx 11.6$ h. So from about 7.0 h to 11.6 h.
+\item $360 \div 29 \approx 12.4$ hours.
+\item \emph{Look back to Grade 10, Decad III, plate 2: Ptolemy's chord, crd $2\theta = 120\sin\theta$ on a circle of radius 60.} $\sin 40\dg \approx 0.6428$; $120 \times 0.6428 \approx 77.13$.
+\item $t = 5$: $29 \times 5 = 145$; $\sin 145\dg \approx 0.574$; $5 \times 0.574 \approx 2.87$; $h \approx 8.9$ ft.
+\item Highest $6 + 5 = 11$ ft; lowest $6 - 5 = 1$ ft.
+\item Range $= 11 - 1 = 10$ ft.
+\item A week is $7 \times 24 = 168$ hours. $168 \div 12.4 \approx 13.5$. So about 13 or 14 high waters.
+\item \emph{Why must it be true?} The angle counts the tide's turning; past a full turn the wave simply starts over, as on plate 6. A weaker answer says ``angles can be any size'' without tying it to the repeat.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Budd Inlet, one day: high 14.2 ft at 3:10 am, low 2.1 ft at 9:40 am, high 12.8 ft at 3:30 pm. Range about 12 ft; high to high about 12 h 20 min.'' Look for a range taken from high minus low, and a period taken from one high to the next (about 12.4 hours). Real tides are uneven; noticing that is a good sign.
+\end{enumerate}
+
+%==================================================
+\plate{10}{The noon sun and the garden}
+\point The decad's tools together: a yearly wave for the noon sun, $S = 43 + 23.4\sin(0.986(d - 80))$, and shadow $= 20 \div \tan S$, decide when the barn's noon shadow reaches the bed 30 ft away.
+\watch Dividing by $\tan S$ wrongly (shadow $= \text{height} \div \tan S$, not height $\times \tan S$). Finding only one of the two days when solving for a sine.
+
+\begin{enumerate}
+\item $d = 80$: $S = 43 + 0 = 43\dg$. $\tan 43\dg \approx 0.933$. Shadow $= 20 \div 0.933 \approx 21.4$ ft.
+\item Shadow 30 ft: $20 \div \tan S = 30$, so $\tan S = \tfrac{20}{30} = \tfrac23$, and $S = \tan^{-1}(0.667) \approx 33.7\dg$. Then $43 + 23.4\sin(\ldots) = 33.7$, so $\sin(\ldots) = (33.7 - 43) \div 23.4 \approx -0.397$. The angle is about $-23.4\dg$ or $180 + 23.4 = 203.4\dg$. Divide by $0.986$: $-23.7$ and $206.3$. Add 80: $d \approx 56$ (Feb 25) and $d \approx 286$ (Oct 13).
+\item Highest: $43 + 23.4 = 66.4\dg$. Lowest: $43 - 23.4 = 19.6\dg$.
+\item The shadow reaches the bed when it is 30 ft or more, which is when the sun is lower than $33.7\dg$. From problem 2, that is from about $d = 286$ (Oct 13) through winter to $d = 56$ (Feb 25).
+\item \emph{Look back to Grade 10, Decad IV, plate 9: the angle between two lines from their slopes.} $\tan^{-1}(1) = 45\dg$; $\tan^{-1}(0.5) \approx 26.6\dg$. Difference: $45 - 26.6 \approx 18.4\dg$.
+\item \emph{Drawing.} Across: 12 squares, one per month. Up: one square per $5\dg$. Using day numbers 21, 52, 80, 111, 141, 172, 202, 233, 264, 294, 325, 355, the values are about: Jan $23.1\dg$, Feb $32.2\dg$, Mar $43.0\dg$, Apr $54.9\dg$, May $63.3\dg$, Jun $66.4\dg$, Jul $63.2\dg$, Aug $54.4\dg$, Sep $42.4\dg$, Oct $30.9\dg$, Nov $22.4\dg$, Dec $19.6\dg$. A correct graph is a smooth hump, highest in June (about 13 squares up), lowest in December (about 4 squares), crossing $43\dg$ in March and September. A good drawing also marks the line at $33.7\dg$; the months below it are the shaded ones.
+\item \emph{Proof panel: find the days the shadow is 30 ft.}
+\begin{itemize}
+\item Shadow $= 20 \div \tan S$. Reason: in the right triangle of barn, shadow and sunbeam, $\tan S$ is opposite (20) over adjacent (the shadow).
+\item The shadow is 30 ft when $\tan S = \tfrac23$, so $S \approx 33.7\dg$. Reason: the inverse tangent.
+\item $\sin(0.986(d - 80)) \approx -0.397$. Reason: the yearly wave, solved for the sine.
+\item $0.986(d - 80) \approx -23.4\dg$ or $203.4\dg$. Reason: the sine is negative in two quarters, the third and fourth (plate 2).
+\item $d \approx 56$ or $286$. Reason: divide by $0.986$, then add 80.
+\end{itemize}
+To count, the student's wording must show the tangent step giving $S$, the sine step, and must find both angles (and so both days), saying why there are two.
+\item $d = 126$: $0.986 \times 46 \approx 45.4$; $\sin 45.4\dg \approx 0.711$; $23.4 \times 0.711 \approx 16.6$; $S \approx 43 + 16.6 = 59.6\dg$. $\tan 59.6\dg \approx 1.704$. Shadow $= 20 \div 1.704 \approx 11.7$ ft.
+\item Shortest at the highest sun: $10 \div \tan 66.4\dg = 10 \div 2.289 \approx 4.4$ ft. Longest at the lowest: $10 \div \tan 19.6\dg = 10 \div 0.356 \approx 28.1$ ft.
+\item \emph{Why must it be true?} The sine takes each value twice in a turn (plate 2), once as the sun climbs and once as it falls, so each noon height comes twice a year. A weaker answer says ``the year is symmetric'' without pointing to the sine's two angles.
+\item \emph{Your own.} Sample: ``Our fence is 6 ft high on the south side of the vegetable bed. On Dec 21 the sun is at $19.6\dg$, so the shadow is $6 \div 0.356 \approx 16.9$ ft. The first 16 ft of the bed is shaded at noon in winter.'' Look for a measured height, the winter sun's angle, the shadow length, and a clear statement of which beds fall inside it.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $(\cos 60\dg, \sin 60\dg) = (0.5, 0.866)$.
+\item $240\dg$ is $60\dg$ past due west: both flip. $(-0.5, -0.866)$.
+\item Third quarter, reference $30\dg$: $\sin 210\dg = -\sin 30\dg = -0.5$.
+\item Second quarter, reference $45\dg$: $\cos 135\dg = -\cos 45\dg \approx -0.707$.
+\item Sine positive means above; cosine negative means left. The second quarter.
+\item $360 - 300 = 60\dg$.
+\item $\cos^2\theta = 1 - 0.64 = 0.36$; $\sqrt{0.36} = 0.6$; negative in the second quarter: $-0.6$.
+\item $\sin^2\theta = 1 - \tfrac{25}{169} = \tfrac{144}{169}$; $\sqrt{\ } = \tfrac{12}{13}$; negative in the fourth quarter: $-\tfrac{12}{13}$.
+\item $\tan 225\dg = \dfrac{-0.707}{-0.707} = 1$.
+\item $\tan 330\dg = \dfrac{-0.5}{0.866} \approx -0.577$.
+\item The tip is at $(0, -1)$, straight down: $270\dg$.
+\item $\sin 30\dg = 0.5$, and its mirror $180 - 30 = 150\dg$ has the same sine: $30\dg$ and $150\dg$.
+\item $120 \times \dfrac{\pi}{180} = \dfrac{2\pi}{3} \approx 2.094$.
+\item $\dfrac{3\pi}{4} \times \dfrac{180}{\pi} = \dfrac{540}{4} = 135\dg$.
+\item $1 \times \dfrac{180}{\pi} \approx 57.3\dg$.
+\item Arc $= r\theta = 6 \times 1.5 = 9$.
+\item Sector $= \tfrac12 r^2\theta = \tfrac12 \times 16 \times \tfrac{\pi}{2} = 4\pi \approx 12.57$.
+\item $\theta = 10 \div 2 = 5$ radians.
+\item $\sin 270\dg = -1$.
+\item Highest $3 + 2 = 5$; lowest $3 - 2 = 1$.
+\item Period $= 360 \div 90 = 4$.
+\item $30 \times 4 = 120$; $\sin 120\dg \approx 0.866$; $6 \times 0.866 \approx 5.2$; $10 + 5.2 = 15.2$.
+\item Midline 7, amplitude 3.
+\item $B = 360 \div 24 = 15$: $h = 8 + 5\sin(15t)$.
+\item 1, by the rule of plate 3. (Check: $0.766^2 + 0.643^2 \approx 0.587 + 0.413 = 1$.)
+\item $155 = 180 - 25$, so $\sin 155\dg = \sin 25\dg \approx 0.423$.
+\item $200 = 180 + 20$, so $\cos 200\dg = -\cos 20\dg \approx -0.940$.
+\item The tangent is $-1$ where sine and cosine have the same size but opposite signs. In the second quarter that is $180 - 45 = 135\dg$.
+\end{enumerate}
+
+\end{document}

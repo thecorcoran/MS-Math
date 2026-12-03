@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{VI}{6}{What curve does a turning wheel make?}
+\col{4.9in}
+\head{Today}
+Follow one bucket on a waterwheel. As the wheel turns, its height above the axle is the radius times the sine of the turn. Plot height against turn, and a wave appears: up to 1, back through 0, down to $-1$, and back, every 360\textdegree. Anything turning, watched from the side, makes this curve.
+
+\emph{In general:}\enspace $y = \sin\theta$ repeats every 360\textdegree\ ($2\pi$); its highest is 1 and its lowest $-1$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.02cm,y=1.4cm]\draw[soft,->] (0,0)--(380,0);\draw[soft] (0,-1.1)--(0,1.1);\draw[river,thick,domain=0:360,samples=60,smooth] plot (\x,{sin(\x)});\foreach \a in {90,180,270,360}{\node[below] at (\a,-1.1) {\a};\draw[soft] (\a,-0.05)--(\a,0.05);}\node[left] at (0,1) {1};\node[left] at (0,-1) {$-1$};\end{tikzpicture}\end{center}
+At 0, 30, 60, 90, \dots: \ 0, 0.5, 0.87, 1, 0.87, 0.5, 0, $-0.5$, \dots
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Where, from 0\textdegree\ to 360\textdegree, does the wave cross zero?}{3.0in}{At 0\textdegree, 180\textdegree, and 360\textdegree.}{Where is the bucket then?}
+\turn{2}{The cosine wave: where is it highest?}{3.0in}{At 0\textdegree\ and 360\textdegree.}{Where is the bucket then?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The wave}
+\prob{3.} Is the cosine wave the sine wave moved?
+\work{0.6in}{Yes: 90\textdegree\ to the left.}
+\prob{4.} $\sin 390\text{\textdegree}$?
+\work{0.6in}{0.5, as $\sin 30\text{\textdegree}$.}
+\prob{5.} \emph{Look back, Grade 10, Decad I, plate 6.}\enspace Estimate $\sin 45\text{\textdegree}$ halfway between 0.643 and 0.766.
+\work{0.5in}{About 0.705 (true 0.707).}
+\head{To think about}
+Why should a circle, unrolled, make a wave?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{6}{The sine wave.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Graph $y = \sin\theta$ from 0\textdegree\ to 360\textdegree, one square to 30\textdegree\ across, 4 squares to 1 up.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the wave repeats every 360\textdegree.}{{a turn of 360\textdegree\ brings the arm back where it was}/{a full turn},{the tip is in the same place}/{the same arm},{$\sin(\theta + 360\text{\textdegree}) = \sin\theta$}/{the definition},{the graph repeats every 360\textdegree}/{every value returns}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$\sin 750\text{\textdegree}$?}{0.5.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$\cos 180\text{\textdegree}$?}{$-1$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the wave's highest 1?}{The tip is never more than 1 from the centre.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: something at home that turns. Sketch its height against time.}{Answers will vary.}}
+\end{backpic}
+\end{document}
