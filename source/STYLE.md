@@ -39,3 +39,8 @@ Settled with Jon on Plate 76 (Grade 7), December 1, 2026.
 - A plate is one idea, not one day; there is no pace on the page.
 - Bordered boxes and squared paper on the back instead of unbordered dot grids; no fixed thinking field.
 - Plate 10 of each decad is one real job using every tool, closed by a why-question, rather than a separate axiomatic review plate.
+
+## Grades 9–12 (from December 2, 2026)
+- Proof plates: the back carries a two-column proof panel (`\proofpanel`), "What we say" | "Why". The key fills each row. Every reason is a definition, postulate, common notion, or earlier proposition.
+- On a proposition plate, the *In general* line is the proposition itself, in symbols where it has them.
+- Euclid is quoted from Heath (1908), public domain; Proclus is described in our own words.

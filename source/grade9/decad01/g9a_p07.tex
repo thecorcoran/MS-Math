@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{I}{7}{How do you carry a length to a new place?}
+\col{4.9in}
+\head{Today}
+Euclid I.2: ``To place at a given point (as an extremity) a straight line equal to a given straight line.'' His third postulate draws a circle about a centre through a point, not with a width carried from elsewhere. So he shows how a length can be moved, using I.1.
+
+\emph{In general:}\enspace $AL = DL - DA = DG - DB = BG = BC$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.8cm,y=0.8cm]\draw[soft,dashed] (3,0) circle (2);\draw[soft] (1.5,2.598) ++(-130:5) arc (-130:-50:5);\draw[thick] (0,0)--(3,0)--(1.5,2.598)--cycle;\draw (1.5,2.598)--(4,-1.732);\draw (1.5,2.598)--(-1,-1.732);\draw[river,very thick] (3,0)--(4.6,1.2);\draw[river,very thick] (0,0)--(-1,-1.732);\node[left] at (0,0) {$A$};\node at (2.75,-0.4) {$B$};\node[right] at (4.6,1.2) {$C$};\node[above] at (1.5,2.6) {$D$};\node[below right] at (4,-1.732) {$G$};\node[below left] at (-1,-1.732) {$L$};\end{tikzpicture}\end{center}
+Join $AB$; build equilateral $DAB$ (I.1). The circle about $B$ through $C$ meets $DB$ extended at $G$; the circle about $D$ through $G$ meets $DA$ extended at $L$. Then $AL = BC$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Why not just open the compass to $BC$ and carry it to $A$?}{3.0in}{The postulate does not grant carrying a width; I.2 proves that it can be done.}{Which earlier step does it rest on?}
+\turn{2}{In the proof, which notion gives $AL = BG$?}{3.0in}{The third: equals ($DA$, $DB$) taken from equals ($DL$, $DG$).}{Which earlier step does it rest on?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Compasses}
+\prob{3.} Today's compass holds its width. Is I.2 then useless?
+\work{0.6in}{No: it shows that holding a width is lawful from the postulates.}
+\prob{4.} Which earlier proposition does I.2 use?
+\work{0.6in}{I.1.}
+\prob{5.} \emph{Look back, Grade 8, Decad VII, plate 2.}\enspace Slide $(2, -1)$ 5 left and 2 up.
+\work{0.6in}{$(-3, 1)$.}
+\head{To think about}
+Why would Euclid prove something so plain?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{7}{Carry the length, with reasons.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Mark a point $A$ and a segment $BC$. Follow I.2 to place a length equal to $BC$ at $A$.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $AL = BC$.}{{$DA = DB$}/{sides of the equilateral triangle},{$DL = DG$}/{radii of the circle about $D$},{$AL = BG$}/{equals taken from equals},{$BG = BC$}/{radii of the circle about $B$},{$AL = BC$}/{equal to the same thing, $BG$}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{What is given? What is to be shown?}{A point $A$ and a line $BC$; a line at $A$ equal to $BC$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Is I.2 a construction or a theorem?}{A construction.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is $AL$ equal to $BG$?}{$DL = DG$ and $DA = DB$; taking equals from equals leaves equals.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: carry a length across a room with only a string you may not knot.}{Answers will vary.}}
+\end{backpic}
+\end{document}

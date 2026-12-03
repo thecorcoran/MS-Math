@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{I}{9}{Why does the radius go around six times?}
+\col{4.9in}
+\head{Today}
+Euclid makes his figures; he never reads a number off a ruler. Step the radius around a circle and it closes after exactly six steps: the regular hexagon, which he proves in Book IV, proposition 15. Each step makes, with the centre, an equilateral triangle.
+
+\emph{In general:}\enspace six chords each equal to the radius go once around the circle.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[soft] (0,0) circle (1.5);\draw[thick] (0:1.5)--(60:1.5)--(120:1.5)--(180:1.5)--(240:1.5)--(300:1.5)--cycle;\foreach \a in {0,60,...,300}{\draw[soft] (0,0)--(\a:1.5);}\fill (0,0) circle (2pt) node[below=3pt,fill=white,inner sep=1pt] {$O$};\end{tikzpicture}\end{center}
+$OA = OB$ (radii) and $AB = OA$ (so stepped): each triangle is equilateral, so each angle at $O$ is 60\textdegree, and six make 360\textdegree.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{How do you construct a 60\textdegree\ angle?}{3.0in}{Build an equilateral triangle (I.1); take one of its angles.}{Did you construct, not measure?}
+\turn{2}{How do you construct a rhombus on $AB$?}{3.0in}{Equilateral triangles on both sides of $AB$.}{Did you construct, not measure?}
+\end{minipage}\sep
+\col{4.6in}
+\head{No protractor}
+\prob{3.} How could you make a 30\textdegree\ angle?
+\work{0.6in}{Halve a 60\textdegree\ angle (next decad).}
+\prob{4.} Why is a protractor no reason in a proof?
+\work{0.7in}{Its marks rest on measuring, not on the postulates.}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 2.}\enspace Rectangles 4 by 6 and 6 by 9. Similar?
+\work{0.5in}{Yes.}
+\head{To think about}
+Why does the circle hold exactly six, and not six and a bit?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{9}{Make it, do not measure it.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Construct a regular hexagon in a circle of radius 4 cm.}
+\gbox{1}{0}{\textbf{7.}\enspace Draw six circles of the same radius, each centred on the first circle, through its centre.}
+\panel{27.1}{0}{13.1}{11.9}{\bx{8}{How do you get an equilateral triangle from the hexagon?}{Join every other corner.}}
+\panel{0}{12.35}{13.1}{11.9}{\bx{9}{How many equilateral triangles meet at the centre of the hexagon?}{6.}}
+\panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why do exactly six radii fit around the circle?}{Each step makes an equilateral triangle with the centre, so each angle there is 60\textdegree, and $6 \times 60 = 360$.}}
+\panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a hexagon in nature or in your house. Is it regular?}{Answers will vary.}}
+\end{backpic}
+\end{document}

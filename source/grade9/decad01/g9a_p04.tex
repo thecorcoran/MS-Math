@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{I}{4}{How do you build a triangle with three equal sides?}
+\col{4.9in}
+\head{Today}
+Euclid's first proposition: ``On a given finite straight line to construct an equilateral triangle.'' Draw the circle about $A$ through $B$, and the circle about $B$ through $A$. Where they meet, call it $C$, and join $CA$ and $CB$.
+
+\emph{In general:}\enspace $AC = AB$ and $BC = AB$, so $AB = BC = CA$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[soft] (0,0) circle (1.5);\draw[soft] (1.5,0) circle (1.5);\draw[thick] (0,0)--(1.5,0)--(0.75,1.299)--cycle;\node[below left] at (0,0) {$A$};\node[below right] at (1.5,0) {$B$};\node[above] at (0.75,1.3) {$C$};\end{tikzpicture}\end{center}
+$AC = AB$: both are radii of the first circle. $BC = BA$: both are radii of the second. So $AC = BC$, by the first common notion. All three sides are equal.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Construct an equilateral triangle on a 4 cm line. Measure its sides to check.}{3.0in}{Each side 4 cm.}{Is every step a postulate or a notion?}
+\turn{2}{The circles meet again, below $AB$, at $D$. What is $ABD$?}{3.0in}{Another equilateral triangle, for the same reasons.}{Is every step a postulate or a notion?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Bracing}
+\prob{3.} Why will a frame of three equal sticks not wobble?
+\work{0.6in}{Three sides settle a triangle.}
+\prob{4.} Each angle of the triangle?
+\work{0.6in}{60\textdegree.}
+\prob{5.} \emph{Look back, Grade 8, Decad VI, plate 3.}\enspace Legs 9 and 12.
+\work{0.6in}{15.}
+\head{To think about}
+Euclid never proves that the two circles meet. Is that a gap?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{4}{Construct, then prove.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Construct an equilateral triangle on a 6 cm line.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Write the proof of Euclid I.1, a step in each row.}{{$AC = AB$}/{radii of the circle about $A$},{$BC = BA$}/{radii of the circle about $B$},{$AC = BC$}/{equal to the same thing, $AB$},{$AB = BC = CA$}/{so the triangle is equilateral}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Is $ABD$ equilateral too?}{Yes, for the same reasons.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{What shape is $ACBD$?}{A rhombus: four equal sides.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must $AC$ equal $BC$?}{Each equals $AB$, and things equal to the same thing are equal.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: build an equilateral triangle from string and three sticks.}{Answers will vary.}}
+\end{backpic}
+\end{document}
