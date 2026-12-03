@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{V}{9}{How do you measure across without a right angle?}
+\col{4.9in}
+\head{Today}
+A surveyor need not lay out a right angle. From the two ends of a baseline $AB$, sight a tree $T$ across the river and read both angles. The third angle comes from I.32, the law of sines gives the far sides, and the distance across is a height.
+
+\emph{In general:}\enspace a baseline and the two angles at its ends fix a far point.
+
+\head{Worked example}
+$AB = 200$ ft, $A = 70$\textdegree, $B = 60$\textdegree: \ $T = 50$\textdegree.\\
+$AT = \tfrac{200 \sin 60\text{\textdegree}}{\sin 50\text{\textdegree}} \approx 226.1$; \ across $= AT \sin 70\text{\textdegree} \approx 212.5$ ft.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$AB = 300$ ft, $A = 50$\textdegree, $B = 55$\textdegree. $AT$?}{3.0in}{$T = 75$\textdegree: about 254.4 ft.}{Which angle faces which side?}
+\turn{2}{The distance across?}{3.0in}{$254.4 \sin 50\text{\textdegree} \approx 194.9$ ft.}{Which angle faces which side?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Sightings}
+\prob{3.} Why need the baseline not be square to the river?
+\work{0.6in}{Two angles and a side settle the triangle (I.26).}
+\prob{4.} What if the two angles add to nearly 180\textdegree?
+\work{0.6in}{The angle at $T$ is tiny; a small error in sighting makes a large error across.}
+\prob{5.} \emph{Look back, Grade 10, Decad I, plate 9.}\enspace 100 ft from a tree, elevation 30\textdegree, eye 5 ft. Its height?
+\work{0.5in}{About 62.7 ft.}
+\head{To think about}
+Why do surveyors keep their angles away from very small?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{9}{Across, by any triangle.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw the worked example to scale, $AB$ as 10 squares. Measure across.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove across $= \tfrac{AB \sin B \sin A}{\sin T}$.}{{$T = 180\text{\textdegree} - A - B$}/{I.32},{$AT = \tfrac{AB \sin B}{\sin T}$}/{the law of sines},{the distance across is the height from $T$ to $AB$}/{the line square to $AB$ (I.12)},{that height $= AT \sin A$}/{it faces $A$ in a right triangle}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$AB = 100$ ft, $A = B = 80$\textdegree. $AT$?}{About 287.9 ft.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{And across?}{About 283.6 ft.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is across $AT \sin A$?}{It is the height from $T$; in the right triangle with hypotenuse $AT$, it faces $A$.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure a distance across with a baseline and two angles.}{Answers will vary.}}
+\end{backpic}
+\end{document}

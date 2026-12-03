@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{V}{8}{How large is a triangle from its sides alone?}
+\col{4.9in}
+\head{Today}
+With three sides alone, Heron of Alexandria found the area. In his \emph{Metrica}, he takes half the perimeter, $s$, and the three amounts by which it exceeds each side. Their product with $s$ is the square of the area. Al-Bīrūnī later credited the rule to Archimedes.
+
+\emph{In general:}\enspace area $= \sqrt{s(s - a)(s - b)(s - c)}$, \ $s = \tfrac{a + b + c}{2}$.
+
+\head{Worked example}
+Sides 13, 14, 15: \ $s = 21$.\\
+area $= \sqrt{21 \times 8 \times 7 \times 6} = \sqrt{7056} = 84$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Sides 5, 5, 6?}{3.0in}{12.}{Did you halve the perimeter first?}
+\turn{2}{Sides 7, 8, 9?}{3.0in}{About 26.83.}{Did you halve the perimeter first?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Heron}
+\prob{3.} 3, 4, 5 by Heron and by half base times height?
+\work{0.6in}{6 both ways.}
+\prob{4.} An equilateral triangle of side 10?
+\work{0.6in}{About 43.30.}
+\prob{5.} \emph{Look back, Grade 10, Decad I, plate 5.}\enspace $\tan 30\text{\textdegree}$?
+\work{0.5in}{$\tfrac{1}{\sqrt{3}} \approx 0.577$.}
+\head{To think about}
+Why would a land measurer want this rule?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{8}{Heron's rule.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle 13, 14, 15 (one square to 1). Measure the height to 14; find the area.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Sketch why Heron's rule holds.}{{$\text{area}^2 = \tfrac{1}{4}a^2b^2\sin^2 C$}/{plate 1},{$\sin^2 C = 1 - \cos^2 C$; \ $\cos C$ from three sides}/{I.47; plate 6},{$16 \cdot \text{area}^2 = (2ab)^2 - (a^2 + b^2 - c^2)^2$}/{the two lines above},{that factors}/{difference of squares, twice},{it is $(a + b + c)(b + c - a)(a + c - b)(a + b - c)$}/{the factors regrouped},{$\text{area}^2 = s(s - a)(s - b)(s - c)$}/{divide by 16}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Sides 20, 21, 29?}{210.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A lot 150, 200, 250 ft?}{15{,}000 sq ft.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must $s$ exceed each side?}{Each side is less than the other two together (I.20), so less than half the perimeter.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: tape the three sides of a triangle at home and find its area.}{Answers will vary.}}
+\end{backpic}
+\end{document}

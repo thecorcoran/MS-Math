@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{V}{7}{What if the angle is obtuse?}
+\col{4.9in}
+\head{Today}
+Euclid's II.12: when the angle is obtuse, the square across from it exceeds the squares on the other two by twice a rectangle. For an obtuse angle, take $\cos C = -\cos(180\text{\textdegree} - C)$; Decad VI will show why. Then the same law of cosines adds where before it took away. One test on three sides tells right, acute, and obtuse.
+
+\emph{In general:}\enspace if $c^2 > a^2 + b^2$, $C$ is obtuse; if less, acute; if equal, right.
+
+\head{Worked example}
+$a = 5$, $b = 3$, $C = 120$\textdegree: \ $\cos C = -0.5$.\\
+$c^2 = 25 + 9 + 15 = 49$, \ $c = 7$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$a = 6$, $b = 8$, $C = 130$\textdegree\ ($\cos 50\text{\textdegree} \approx 0.643$). $c$?}{3.0in}{About 12.72.}{Does the square exceed or fall short?}
+\turn{2}{3, 5, 7: the angle across from 7?}{3.0in}{$\cos = -0.5$: 120\textdegree.}{Does the square exceed or fall short?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Trusses}
+\prob{3.} Is 4, 5, 7 obtuse?
+\work{0.6in}{Yes: $49 > 41$.}
+\prob{4.} A truss 10, 10, 16: the peak angle?
+\work{0.6in}{$\cos = -0.28$: about 106.3\textdegree.}
+\prob{5.} \emph{Look back, Grade 9, Decad X, plate 8.}\enspace A cube's corners, edges, and faces?
+\work{0.5in}{8, 12, 6.}
+\head{To think about}
+Why should a cosine be negative past 90\textdegree?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{7}{Euclid II.12.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw sides of 5 and 3 squares at 120\textdegree. Measure the third side.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove II.12 for an obtuse $C$.}{{the height from $B$ falls outside, beyond $C$, at $D$}/{$C$ is obtuse},{$c^2 = BD^2 + (b + CD)^2$}/{I.47},{$BD^2 + CD^2 = a^2$}/{I.47},{$c^2 = a^2 + b^2 + 2b \cdot CD$}/{square of a sum (II.4)},{the square exceeds by twice $b \cdot CD$}/{the line above: II.12}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{6, 8, 10: obtuse, acute, or right?}{Right.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{5, 6, 7?}{Acute: $49 < 61$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the square exceed when the angle is obtuse?}{The height's foot falls outside, so the base is lengthened by $CD$.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: test three triangles at home for right, acute, or obtuse.}{Answers will vary.}}
+\end{backpic}
+\end{document}
