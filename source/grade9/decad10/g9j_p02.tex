@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{X}{2}{How do you fit a figure in a circle?}
+\col{4.9in}
+\head{Today}
+Book IV fits regular figures in and around circles. The hexagon is the easiest (IV.15): its side equals the radius, as the six compass steps showed in Decad I. Join every other corner for the equilateral triangle (IV.2). Two diameters at right angles give the square (IV.6).
+
+\emph{In general:}\enspace in a circle of radius $r$, the hexagon's side is $r$, the square's $r\sqrt{2}$, the triangle's $r\sqrt{3}$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.45cm]\draw[thick] (0,0) circle (3);\draw[river] (0:3)--(60:3)--(120:3)--(180:3)--(240:3)--(300:3)--cycle;\draw (60:3)--(180:3)--(300:3)--cycle;\draw[soft] (0,0)--(0:3);\fill (0,0) circle (2pt);\node[above,fill=white,inner sep=1pt] at (1.5,0) {$r$};\end{tikzpicture}\end{center}
+$r = 10$: hexagon side 10; square about 14.14; triangle about 17.32.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$r = 6$: the square's side?}{3.0in}{About 8.49.}{Which proposition gives it?}
+\turn{2}{A square of side 10 in a circle. The radius?}{3.0in}{About 7.07.}{Which proposition gives it?}
+\end{minipage}\sep
+\col{4.6in}
+\head{In circles}
+\prob{3.} The largest square cut from a round top 4 ft across?
+\work{0.6in}{Side about 2.83 ft.}
+\prob{4.} In a circle of radius 1, the hexagon's border against the circle's?
+\work{0.6in}{6 against about 6.28.}
+\prob{5.} \emph{Look back, Grade 9, Decad VI, plate 8.}\enspace How many answers has $x^2 + 4x - 7 = 0$?
+\work{0.5in}{Two.}
+\head{To think about}
+Why does the hexagon come out so neatly, and the others with roots?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{Euclid IV.2, IV.6, IV.15.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares. Step the radius around; draw the hexagon, then the triangle.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the hexagon's side equals the radius.}{{six equal angles of 60\textdegree\ at the centre}/{$360 \div 6$},{each triangle has two radii for sides}/{radii are equal},{its other angles are equal, each 60\textdegree}/{I.5 and I.32},{all three sides are equal: side $= r$}/{I.6}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$r = 8$: the triangle's side?}{About 13.86.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$r = 12$: the hexagon's border?}{72.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the square's side $r\sqrt{2}$?}{It joins two radii at right angles: $r^2 + r^2 = 2r^2$ (I.47).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: draw a hexagon with a compass and nothing else.}{Answers will vary.}}
+\end{backpic}
+\end{document}

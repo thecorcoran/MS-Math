@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{X}{5}{How did Euclid draw the pentagon?}
+\col{4.9in}
+\head{Today}
+The pentagon is the hardest figure of Book IV. Euclid first builds a triangle whose base angles are each twice its top angle (IV.10): 72\textdegree, 72\textdegree, 36\textdegree, made from the golden cut of II.11. Fitted in a circle, its corners mark out the pentagon (IV.11). The pentagon's diagonal is to its side as $\phi$.
+
+\emph{In general:}\enspace in a regular pentagon, diagonal : side $= \phi \approx 1.618$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[thick] (90:3)--(162:3)--(234:3)--(306:3)--(18:3)--cycle;\draw[river] (90:3)--(234:3);\draw[river] (90:3)--(306:3);\node[above] at (90:3) {$A$};\node[below left] at (234:3) {$C$};\node[below right] at (306:3) {$D$};\end{tikzpicture}\end{center}
+Side 10: diagonal about 16.18. Triangle $ACD$: 36\textdegree, 72\textdegree, 72\textdegree.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Side 6: the diagonal?}{3.0in}{About 9.71.}{Multiply or divide by $\phi$?}
+\turn{2}{Diagonal 20: the side?}{3.0in}{About 12.36.}{Multiply or divide by $\phi$?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The pentagon}
+\prob{3.} Why is $\angle CAD = 36$\textdegree?
+\work{0.6in}{It is a rim angle on an arc of 72\textdegree\ (III.20).}
+\prob{4.} How many diagonals has a pentagon?
+\work{0.6in}{5.}
+\prob{5.} \emph{Look back, Grade 9, Decad VII, plate 1.}\enspace How far does a stone fall in 4 s?
+\work{0.5in}{256 ft.}
+\head{To think about}
+Why should the golden cut be hiding in a pentagon?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{5}{Euclid IV.10 and IV.11.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace With a protractor, draw a triangle 72\textdegree, 72\textdegree, 36\textdegree. Halve a base angle and measure the pieces.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove diagonal : side $= \phi$.}{{$\triangle ACD$ has angles 36\textdegree, 72\textdegree, 72\textdegree}/{III.20; I.32},{halve $\angle C$; it meets $AD$ at $G$}/{I.9},{$CG = CD = s$, and $AG = CG = s$}/{equal angles, equal sides (I.6)},{$\triangle CDG$ and $\triangle ACD$ are similar}/{equal angles},{$d : s = s : (d - s)$, so $d : s = \phi$}/{VI.4; Decad IX, plate 8}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Side 1: the diagonal to three places?}{1.618.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{The angle at each point of the five-pointed star?}{36\textdegree.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is $CG = CD$?}{In $\triangle CDG$ the angles at $D$ and $G$ are both 72\textdegree, so the sides opposite are equal (I.6).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: draw a pentagon and its star; measure a diagonal and a side.}{Answers will vary.}}
+\end{backpic}
+\end{document}
