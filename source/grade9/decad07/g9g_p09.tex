@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VII}{9}{How do you know a quadratic from a table?}
+\col{4.9in}
+\head{Today}
+Subtract each output from the next: these are the \emph{first differences}. For a line they are all the same. For $y = x^2$ they are 1, 3, 5, 7: Galileo's odd numbers again. Subtract once more, and the \emph{second differences} are all 2. A table with equal second differences comes from a quadratic.
+
+\emph{In general:}\enspace a linear rule has equal first differences; a quadratic has equal second differences.
+
+\head{Worked example}
+$x$: \ 0, 1, 2, 3, 4\\
+$y = x^2$: \ 0, 1, 4, 9, 16\\
+first: \ 1, 3, 5, 7 \quad second: \ 2, 2, 2
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$y = 3x + 1$ for $x$ from 0 to 4: the differences?}{3.0in}{1, 4, 7, 10, 13: first differences all 3.}{Which differences are equal?}
+\turn{2}{$y = 2x^2$ for $x$ from 0 to 4: the second differences?}{3.0in}{0, 2, 8, 18, 32; first 2, 6, 10, 14; second all 4.}{Which differences are equal?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Which kind?}
+\prob{3.} 5, 8, 13, 20, 29: which kind?
+\work{0.6in}{First 3, 5, 7, 9; second 2: quadratic.}
+\prob{4.} 2, 6, 18, 54: line or quadratic?
+\work{0.6in}{Neither: each is 3 times the last.}
+\prob{5.} \emph{Look back, Grade 9, Decad IV, plate 6.}\enspace Legs 6 and 8, hypotenuse 10: the rectangle under the big square equal to the square on 6 is 10 by what?
+\work{0.5in}{3.6.}
+\head{To think about}
+Why would a second difference matter in the world?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{9}{Differences.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Make a table of $y = x^2 + x$ for $x$ from 0 to 6, with both rows of differences.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the second differences of $y = x^2$ are all 2.}{{$(n + 1)^2 - n^2 = 2n + 1$}/{difference of squares},{the next is $(n + 2)^2 - (n + 1)^2 = 2n + 3$}/{the same, one step on},{$(2n + 3) - (2n + 1) = 2$}/{equals taken from equals},{every second difference is 2}/{it holds for every $n$}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Second differences of $y = ax^2$?}{$2a$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Falls of 0, 16, 64, 144 ft: second differences?}{32.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are a line's first differences equal?}{Each step in $x$ adds the same amount: the slope.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: a table of numbers at home. Which kind is it?}{Answers will vary.}}
+\end{backpic}
+\end{document}

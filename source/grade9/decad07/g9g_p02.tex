@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VII}{2}{What does $y = x^2$ look like?}
+\col{4.9in}
+\head{Today}
+A rule that gives one output for each input is a \emph{function}; we write $f(x) = x^2$ and read ``$f$ of $x$.'' Its graph is a curve called a \emph{parabola}. Since $(-3)^2 = 9$ just as $3^2 = 9$, the curve is its own mirror in the $y$-axis. Its lowest point, $(0, 0)$, is its \emph{vertex}.
+
+\emph{In general:}\enspace for $f(x) = x^2$, \ $f(-x) = f(x)$: the graph is symmetric about the $y$-axis.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.22cm]\draw[soft,->] (-3.6,0)--(3.6,0);\draw[soft,->] (0,-0.5)--(0,10);\draw[river,thick,domain=-3:3,smooth] plot (\x,{\x*\x});\foreach \x in {-3,...,3}{\fill ({\x},{\x*\x}) circle (2pt);}\node[below] at (3,0) {3};\node[below] at (-3,0) {$-3$};\node[left] at (0,9) {9};\end{tikzpicture}\end{center}
+\begin{center}\begin{tabular}{l|ccccccc}$x$ & $-3$ & $-2$ & $-1$ & 0 & 1 & 2 & 3\\\hline $f(x)$ & 9 & 4 & 1 & 0 & 1 & 4 & 9\end{tabular}\end{center}
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$f(5)$ and $f(-5)$?}{3.0in}{25 and 25.}{Did the sign of $x$ matter?}
+\turn{2}{For which $x$ is $f(x) = 49$?}{3.0in}{7 or $-7$.}{Did the sign of $x$ matter?}
+\end{minipage}\sep
+\col{4.6in}
+\head{On the curve}
+\prob{3.} Is the graph straight from $(1, 1)$ to $(2, 4)$?
+\work{0.6in}{No: $f(1.5) = 2.25$, below the midpoint 2.5.}
+\prob{4.} Which are on it: $(4, 16)$, $(-2, -4)$, $(0.5, 0.25)$?
+\work{0.6in}{The first and third.}
+\prob{5.} \emph{Look back, Grade 9, Decad III, plate 5.}\enspace How many parallels to a line pass through a point not on it?
+\work{0.5in}{One.}
+\head{To think about}
+Why is the graph a curve, and not a line?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{The parabola.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Graph $f(x) = x^2$ for $x$ from $-3$ to 3, one square a unit. Mark the vertex.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the graph is its own mirror.}{{$(-x)^2 = (-x)(-x)$}/{what a square means},{$(-x)(-x) = x^2$}/{negative times negative is positive},{$(x, y)$ and $(-x, y)$ are both on the graph}/{$f(-x) = f(x)$},{each point has its mirror point}/{the $y$-axis halves the line between them}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$f(-1.5)$?}{2.25.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$g(x) = x^2 + 1$. Its lowest point?}{$(0, 1)$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is $(0, 0)$ the lowest point?}{A square is never negative, and only 0 squares to 0.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: a rule at home that gives one output for each input.}{Answers will vary.}}
+\end{backpic}
+\end{document}
