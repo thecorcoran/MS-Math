@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{4}{Why do three sides settle a triangle?}
+\col{4.9in}
+\head{Today}
+Euclid I.8: if two triangles have all three sides equal, their angles are equal too. Lay base on base. If the top corner did not fall on its partner, there would be two points on the same side of the base at the same two distances from its ends. Euclid shows just before, in I.7, that this cannot happen.
+
+\emph{In general:}\enspace $AB = DE$, $BC = EF$, $CA = FD$ \ give \ $\angle A = \angle D$, $\angle B = \angle E$, $\angle C = \angle F$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(2.4,0)--(0.8,1.5)--cycle;\draw[thick] (3,0)--(5.4,0)--(3.8,1.5)--cycle;\node[below left] at (0,0) {$B$};\node[below right] at (2.4,0) {$C$};\node[above] at (0.8,1.5) {$A$};\node[below left] at (3,0) {$E$};\node[below right] at (5.4,0) {$F$};\node[above] at (3.8,1.5) {$D$};\end{tikzpicture}\end{center}
+Set $BC$ on $EF$. $A$ is $BA$ from $B$ and $CA$ from $C$; so is $D$ from $E$ and $F$. By I.7, $A$ falls on $D$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Sides 5, 6, 7 in two triangles. What must be equal?}{3.0in}{All three pairs of angles.}{What does I.7 forbid?}
+\turn{2}{Two points on the same side of $EF$, each 4 from $E$ and 5 from $F$. How many can there be?}{3.0in}{Only one, by I.7.}{What does I.7 forbid?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Frames}
+\prob{3.} Why will a triangle of three bolted rods hold its shape?
+\work{0.6in}{Its sides settle its angles, by I.8.}
+\prob{4.} Does I.8 hold for four-sided frames?
+\work{0.6in}{No: a square of rods can lean into a rhombus.}
+\prob{5.} \emph{Look back, Grade 8, Decad VII, plate 3.}\enspace $(2, 5)$ over the line $y = x$.
+\work{0.5in}{$(5, 2)$.}
+\head{To think about}
+Why does a gate need a brace and a triangle none?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{4}{Three sides, three angles.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Construct a triangle with sides 5, 6, and 7 cm, using circles. Construct a second the same way. Compare.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.8.}{{lay $BC$ on $EF$}/{$BC = EF$},{$A$ falls on $D$}/{else two points on one side at equal distances (I.7)},{$BA$ on $ED$, $CA$ on $FD$}/{one straight line joins two points},{the triangles coincide}/{each part on its partner},{$\angle A = \angle D$, and so on}/{things that coincide are equal}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Sides 8, 8, 8 and 8, 8, 8. Each angle?}{60\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Which earlier construction builds a triangle from three lengths?}{I.22 (Grade 7), with two circles.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why can there not be two such points on one side of the base?}{Euclid I.7: the distances from the ends could not both stay equal, as shown by I.5 in the triangle joining the points.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: build a three-stick and a four-stick frame. Push each.}{The triangle holds; the four-sided frame leans.}}
+\end{backpic}
+\end{document}

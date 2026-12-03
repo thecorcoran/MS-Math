@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{9}{Why do two angles and a side settle a triangle?}
+\col{4.9in}
+\head{Today}
+Euclid I.26: if two triangles have two angles equal and one side equal, they are equal in every part. Proclus reports that Eudemus credited Thales with this theorem, because Thales used it to find how far ships stood out at sea. One way he may have done it: from a tower, sight the ship, then turn and sight a point on land at the same angle.
+
+\emph{In general:}\enspace $\angle B = \angle E$, $\angle C = \angle F$, $BC = EF$ \ give \ congruent triangles.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (-3.2,0)--(3.2,0);\draw[thick] (0,0)--(0,1.2);\draw (0,1.2)--(-3,0);\draw (0,1.2)--(3,0);\node[below] at (-3,0) {ship $S$};\node[below] at (3,0) {mark $P$};\node[below] at (0,0) {$A$};\node[above] at (0,1.2) {$T$};\end{tikzpicture}\end{center}
+Triangles $TAS$ and $TAP$: equal angles at $T$, right angles at $A$, and $TA$ shared. By I.26, $AS = AP$: pace off $AP$ on land.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Angles 40\textdegree\ and 65\textdegree\ with a side of 8 between, in two triangles. Congruent?}{3.0in}{Yes, by I.26.}{Which two angles, and which side?}
+\turn{2}{$AP$ paces off at 410 ft. How far is the ship?}{3.0in}{410 ft.}{Which two angles, and which side?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Across the water}
+\prob{3.} Two angles of 50\textdegree\ and 60\textdegree\ and a side of 5 opposite the 60\textdegree, in two triangles. Congruent?
+\work{0.6in}{Yes: the third angles are both 70\textdegree, so I.26 applies.}
+\prob{4.} Three angles equal. Congruent?
+\work{0.6in}{Not settled: the sizes may differ.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 2.}\enspace A cone with radius 2 and height 6.
+\work{0.5in}{25.12.}
+\head{To think about}
+How much did Thales need to trust before he trusted his number?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{9}{Two angles and a side.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a 6 cm base with 40\textdegree\ and 70\textdegree\ at its ends. Draw a second. Compare.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show by I.26 that the ship is as far as the mark.}{{$\angle STA = \angle PTA$}/{sighted at the same angle},{$\angle TAS = \angle TAP$}/{both right; all right angles are equal},{$TA = TA$}/{shared},{$\triangle TAS = \triangle TAP$}/{two angles and a side (I.26)},{$AS = AP$}/{equal sides of equal triangles}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Name the four ways to settle a triangle so far.}{SAS (I.4), SSS (I.8), ASA and AAS (I.26).}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Why does a side opposite an angle work as well as one between?}{The third angles match too, since each set makes 180\textdegree.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why do two angles and the side between settle the triangle?}{The side fixes two corners, and the angles fix the directions of the other sides, which can cross at only one point.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure the distance to a tree across a creek with Thales' method.}{Answers will vary.}}
+\end{backpic}
+\end{document}

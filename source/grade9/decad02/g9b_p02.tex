@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{2}{Why are the base angles equal?}
+\col{4.9in}
+\head{Today}
+Euclid I.5: in a triangle with two equal sides, the angles at the base are equal. Medieval students called it the \emph{pons asinorum}, the bridge of asses, because it stopped so many. Proclus tells of a short proof from Pappus: compare the triangle with itself, turned over, and use I.4.
+
+\emph{In general:}\enspace if $AB = AC$, then $\angle B = \angle C$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(2.4,0)--(1.2,2)--cycle;\draw (0.45,0) arc (0:59:0.45);\draw (1.95,0) arc (180:121:0.45);\node[below left] at (0,0) {$B$};\node[below right] at (2.4,0) {$C$};\node[above] at (1.2,2) {$A$};\end{tikzpicture}\end{center}
+Triangles $ABC$ and $ACB$: $AB = AC$, $AC = AB$, and angle $A$ is the same angle. By I.4 they are equal in every part, so $\angle ABC = \angle ACB$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$AB = AC$ and $\angle B = 70$\textdegree. Find $\angle C$ and $\angle A$.}{3.0in}{70\textdegree\ and 40\textdegree.}{Which angles stand on the base?}
+\turn{2}{In Pappus's proof, which part of I.4 gives $\angle B = \angle C$?}{3.0in}{The remaining angles are equal.}{Which angles stand on the base?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Rafters}
+\prob{3.} Two rafters of equal length meet at the ridge. Are the angles at the eaves equal?
+\work{0.6in}{Yes, by I.5.}
+\prob{4.} Each angle of an equilateral triangle, by I.5?
+\work{0.6in}{All three equal, so 60\textdegree.}
+\prob{5.} \emph{Look back, Grade 8, Decad VI, plate 7.}\enspace The diagonal of a box 2 by 3 by 6.
+\work{0.6in}{7.}
+\head{To think about}
+Why would this proof stop so many students?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{The bridge of asses.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle with two sides of 7 cm. Measure the base angles.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.5 as Pappus did.}{{$AB = AC$}/{given},{$AC = AB$}/{the same, read the other way},{$\angle BAC = \angle CAB$}/{the same angle},{$\triangle ABC = \triangle ACB$}/{two sides and the angle between (I.4)},{$\angle ABC = \angle ACB$}/{the remaining angles are equal}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$AB = AC$ and $\angle A = 36$\textdegree. The base angles?}{72\textdegree\ each.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Is every equilateral triangle also isosceles?}{Yes: it has two equal sides (and a third).}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why may a triangle be compared with itself?}{Read in a new order it is a second triangle whose parts are given, and I.4 needs nothing more.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find an isosceles triangle in a building and check its base angles.}{Answers will vary.}}
+\end{backpic}
+\end{document}

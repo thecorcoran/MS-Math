@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{6}{How do you find the middle of a line?}
+\col{4.9in}
+\head{Today}
+Euclid I.10: ``To bisect a given finite straight line.'' On $AB$ build an equilateral triangle $ABC$ (I.1). Bisect the angle at $C$ by $CD$ (I.9). Then $D$ is the middle of $AB$, by two sides and the angle between (I.4).
+
+\emph{In general:}\enspace if $CA = CB$ and $\angle ACD = \angle BCD$, then $AD = DB$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(3,0)--(1.5,2.598)--cycle;\draw[river,thick] (1.5,2.598)--(1.5,0);\node[below left] at (0,0) {$A$};\node[below right] at (3,0) {$B$};\node[above] at (1.5,2.6) {$C$};\node[below] at (1.5,0) {$D$};\end{tikzpicture}\end{center}
+$CA = CB$ (equilateral), $CD$ shared, and the angles at $C$ equal (bisected). By I.4, $AD = DB$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Bisect a 9 cm line. How long is each half?}{3.0in}{4.5 cm.}{Which proposition gives each step?}
+\turn{2}{Which earlier propositions does I.10 rest on?}{3.0in}{I.1, I.9, and I.4.}{Which proposition gives each step?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Gates and shelves}
+\prob{3.} The centre post of a 12 ft gate. Where?
+\work{0.6in}{6 ft from either end.}
+\prob{4.} Bisect twice. What part of the line is each piece?
+\work{0.6in}{A quarter.}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 3.}\enspace The angle corresponding to 72\textdegree?
+\work{0.5in}{72\textdegree.}
+\head{To think about}
+Could you find the middle of a board without measuring?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{6}{The middle, by construction.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a line 10 cm long. Bisect it by I.10, then bisect each half.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $AD = DB$.}{{$CA = CB$}/{sides of the equilateral triangle (I.1)},{$\angle ACD = \angle BCD$}/{bisected (I.9)},{$CD = CD$}/{shared},{$\triangle ACD = \triangle BCD$}/{two sides and the angle between (I.4)},{$AD = DB$}/{the bases are equal}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{In the worked example, what angles does $CD$ make with $AB$?}{Two equal angles: right angles.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{On a grid, the middle of $(2, 3)$ and $(8, 11)$?}{$(5, 7)$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is $D$ the middle?}{Triangles $ACD$ and $BCD$ are equal by I.4, so their bases $AD$ and $DB$ are equal.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find the middle of a board with a string and two nails.}{Answers will vary.}}
+\end{backpic}
+\end{document}

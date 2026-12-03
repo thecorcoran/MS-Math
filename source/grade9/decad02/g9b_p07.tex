@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{7}{How do you raise a line square to another?}
+\col{4.9in}
+\head{Today}
+Euclid defines a right angle: when a line standing on a line makes the adjacent angles equal, each is right. I.11 raises such a line at a point $C$: cut equal lengths $CD$ and $CE$ along the line, build an equilateral triangle $DEF$, and join $FC$. The two angles at $C$ are equal, so each is right.
+
+\emph{In general:}\enspace if $DC = CE$ and $FD = FE$, then $FC$ is perpendicular to $DE$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (-0.5,0)--(4.5,0);\draw (1,0)--(2,1.732)--(3,0);\draw[river,thick] (2,1.732)--(2,0);\draw (2,0.25)--(2.25,0.25)--(2.25,0);\node[below] at (1,0) {$D$};\node[below] at (2,0) {$C$};\node[below] at (3,0) {$E$};\node[above] at (2,1.75) {$F$};\end{tikzpicture}\end{center}
+$DC = CE$, $FD = FE$, $FC$ shared: three sides equal, so $\angle FCD = \angle FCE$. Equal adjacent angles are right.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Raise a perpendicular at a point 4 cm along a line.}{3.0in}{Constructed as above.}{Are the two angles at $C$ equal?}
+\turn{2}{Two adjacent angles are equal. What are they, and why?}{3.0in}{Right angles, by the definition; they make a straight line, 180\textdegree.}{Are the two angles at $C$ equal?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Fence corners}
+\prob{3.} A fence must leave a road square. How do you mark it with rope?
+\work{0.7in}{Equal lengths each way along the road; equal ropes from both marks meet at a point; run the fence through it.}
+\prob{4.} Which postulate says all right angles are equal?
+\work{0.5in}{The fourth.}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 5.}\enspace Angles 50\textdegree, 70\textdegree\ and 70\textdegree, 60\textdegree. Similar?
+\work{0.5in}{Yes.}
+\head{To think about}
+Is ``square'' a measurement or a relation?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{7}{Square, by construction.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a line and mark $C$ on it. Raise a perpendicular at $C$ by I.11.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $FC$ is perpendicular to $DE$.}{{$DC = CE$}/{cut equal (I.3)},{$FD = FE$}/{equilateral triangle (I.1)},{$FC = FC$}/{shared},{$\angle FCD = \angle FCE$}/{three sides equal (I.8)},{each is a right angle}/{definition of a right angle}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Is this the same line as the bisector in I.10?}{It is the line square to $DE$ at its middle.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Lines of slope 2 and $-\frac{1}{2}$ meet. At what angle? (Grade 8's quarter turn.)}{A right angle: their slopes multiply to $-1$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are the two angles at $C$ right?}{They are equal by I.8, and equal adjacent angles are right by definition.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: lay out a square corner in the yard with rope by I.11.}{Answers will vary.}}
+\end{backpic}
+\end{document}

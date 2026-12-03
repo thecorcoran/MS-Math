@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{3}{If the base angles are equal, are the sides?}
+\col{4.9in}
+\head{Today}
+Euclid I.6 proves the converse of I.5. He argues by contradiction, as you did with $\sqrt{2}$: suppose the sides are not equal, follow the supposition, and reach something impossible. Here the impossible thing is a part equal to its whole.
+
+\emph{In general:}\enspace if $\angle B = \angle C$, then $AB = AC$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(2.4,0)--(1.2,2)--cycle;\draw (0.72,1.2)--(2.4,0);\node[below left] at (0,0) {$B$};\node[below right] at (2.4,0) {$C$};\node[above] at (1.2,2) {$A$};\node[left] at (0.72,1.2) {$D$};\end{tikzpicture}\end{center}
+Suppose $AB$ is greater. Cut off $DB = AC$ (I.3). Triangles $DBC$ and $ACB$ have $DB = AC$, $BC$ shared, and equal angles at $B$ and $C$; so by I.4 they are equal. But $DBC$ is part of $ACB$. The part cannot equal the whole.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$\angle B = \angle C = 55$\textdegree\ and $AB = 9$. Find $AC$.}{3.0in}{9, by I.6.}{What did we suppose, and what went wrong?}
+\turn{2}{Which common notion is broken in the proof?}{3.0in}{The fifth: the whole is greater than the part.}{What did we suppose, and what went wrong?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Both ways}
+\prob{3.} A triangle has three equal angles. What about its sides?
+\work{0.6in}{All equal, by I.6 twice.}
+\prob{4.} I.5 and I.6 together say what?
+\work{0.6in}{Two sides equal exactly when their opposite angles are equal.}
+\prob{5.} \emph{Look back, Grade 8, Decad VI, plate 10.}\enspace 40 ft east and 30 ft north. Straight?
+\work{0.5in}{50 ft.}
+\head{To think about}
+Why does supposing the false lead to the true?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{3}{Suppose the opposite.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a 6 cm base with 50\textdegree\ at each end. Measure the two sides.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.6 by contradiction.}{{suppose $AB > AC$}/{to be refuted},{cut off $DB = AC$}/{I.3},{$\triangle DBC = \triangle ACB$}/{$DB = AC$, $BC$ shared, $\angle B = \angle C$ (I.4)},{a part equals its whole}/{$DBC$ lies within $ACB$},{this is impossible}/{the whole is greater than the part},{$AB = AC$}/{neither can be greater}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$\angle B = \angle C$ and $AB = 4x - 3$, $AC = x + 9$. Find $x$.}{$x = 4$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Why was it enough to suppose $AB$ greater, and not also $AC$ greater?}{The same proof, with the letters swapped, refutes that too.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does a contradiction prove the opposite of what was supposed?}{A true statement cannot lead to an impossible one, so the supposition was false.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: argue by contradiction about something in daily life.}{Answers will vary.}}
+\end{backpic}
+\end{document}

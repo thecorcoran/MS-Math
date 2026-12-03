@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{II}{5}{How do you halve an angle?}
+\col{4.9in}
+\head{Today}
+Euclid I.9: ``To bisect a given rectilineal angle.'' On the arms of angle $A$, cut off equal lengths $AD$ and $AE$ (I.3). On $DE$, away from $A$, build an equilateral triangle $DEF$ (I.1). The line $AF$ halves the angle, by three equal sides (I.8).
+
+\emph{In general:}\enspace if $AD = AE$ and $DF = EF$, then $\angle DAF = \angle EAF$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.35cm,y=1.35cm]\draw[thick] (3,0)--(0,0)--(1.93,2.30);\draw[soft] (1.5,0) arc (0:50:1.5);\draw (1.5,0)--(2.227,1.038)--(0.964,1.149)--cycle;\draw[river,thick] (0,0)--(2.9,1.35);\node[left] at (0,0) {$A$};\node[below] at (1.5,0) {$D$};\node[above left] at (0.964,1.149) {$E$};\node[right] at (2.25,1.0) {$F$};\end{tikzpicture}\end{center}
+$AD = AE$ (cut equal), $DF = EF$ (equilateral), $AF$ shared: the triangles $ADF$ and $AEF$ have three sides equal, so their angles at $A$ are equal.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Bisect a 60\textdegree\ angle. What angle results?}{3.0in}{30\textdegree.}{Which earlier propositions did you use?}
+\turn{2}{Why must $F$ be on the side of $DE$ away from $A$?}{3.0in}{Otherwise $F$ might fall on $A$, and there would be no line $AF$.}{Which earlier propositions did you use?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Mitres}
+\prob{3.} A picture frame's corner is 90\textdegree. At what angle is each piece cut?
+\work{0.6in}{45\textdegree: the corner bisected.}
+\prob{4.} Halve the angle twice. What part of it is each piece?
+\work{0.6in}{A quarter.}
+\prob{5.} \emph{Look back, Grade 8, Decad VII, plate 8.}\enspace $(0, 1)$ over $x = 1$, then over $x = 4$.
+\work{0.5in}{$(6, 1)$.}
+\head{To think about}
+Can an angle be cut in three equal parts with these tools?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{5}{Halve it, with reasons.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw an angle. Bisect it by I.9. Then bisect one half.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $AF$ bisects $\angle DAE$.}{{$AD = AE$}/{cut off equal (I.3)},{$DF = EF$}/{sides of an equilateral triangle (I.1)},{$AF = AF$}/{shared},{$\triangle ADF = \triangle AEF$}/{three sides equal (I.8)},{$\angle DAF = \angle EAF$}/{equal angles of equal triangles}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Bisect a straight angle, 180\textdegree. What do you get?}{Two right angles.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Bisect the angles of an equilateral triangle. Where do the bisectors meet?}{At one point, the centre.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are the two angles at $A$ equal?}{Triangles $ADF$ and $AEF$ have three sides equal, so by I.8 their angles are equal.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: fold a paper angle in half. Is the fold a bisector? Why?}{Answers will vary.}}
+\end{backpic}
+\end{document}
