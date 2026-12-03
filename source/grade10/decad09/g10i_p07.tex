@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{IX}{7}{Where did the lightning strike?}
+\col{4.9in}
+\head{Today}
+Sometimes what we know is not a sum of distances but a difference. Two farms 4{,}000 ft apart hear the same thunder, one 2 seconds before the other. Sound goes about 1{,}125 ft a second, so the strike was 2{,}250 ft nearer the first farm. Every point with that difference lies on one branch of a \emph{hyperbola}, Apollonius's third curve, with the farms as its foci.
+
+\emph{In general:}\enspace every point $P$ of a hyperbola has $|PF_1 - PF_2| = 2a$; \ $\tfrac{x^2}{a^2} - \tfrac{y^2}{b^2} = 1$ with $b^2 = c^2 - a^2$.
+
+\head{Worked example}
+$2a = 2{,}250$: $a = 1{,}125$; foci at $\pm 2{,}000$: $c = 2{,}000$.\\
+$b = \sqrt{4{,}000{,}000 - 1{,}265{,}625} \approx 1{,}654$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{The same farms, a 1-second difference. $a$ and $b$?}{3.0in}{$a = 562.5$; \ $b \approx 1{,}919$.}{Sum or difference?}
+\turn{2}{A point 3{,}000 ft from the nearer farm. How far from the other, in the worked example?}{3.0in}{5{,}250 ft.}{Sum or difference?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Thunder}
+\prob{3.} No difference at all: where is the strike?
+\work{0.6in}{On the line square to the farms' join through its middle.}
+\prob{4.} Why can the difference not exceed 4{,}000 ft?
+\work{0.6in}{$PB < PA + AB$ (I.20), so $PB - PA < 4{,}000$.}
+\prob{5.} \emph{Look back, Grade 10, Decad IV, plate 7.}\enspace $\sin 22.5\text{\textdegree}$ from $\cos 45\text{\textdegree}$?
+\work{0.5in}{About 0.3827.}
+\head{To think about}
+How would a third farm find the very point?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{7}{The hyperbola.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Mark foci 8 squares apart. Find six points whose distances differ by 4; draw both branches.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show the strike lies on a hyperbola.}{{the thunder reaches farm $A$ 2 s before farm $B$}/{heard},{the strike $P$ is $1{,}125 \times 2$ ft nearer $A$}/{sound's steady speed},{$PB - PA = 2{,}250$}/{the same for every such strike},{such points make a hyperbola with foci $A$ and $B$}/{the definition}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$\tfrac{x^2}{9} - \tfrac{y^2}{16} = 1$: $a$, $b$, $c$?}{3, 4, 5.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{On it, at $x = 5$?}{$y = \pm\tfrac{16}{3} \approx \pm 5.33$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is $b^2 = c^2 - a^2$ here, but $a^2 - c^2$ for the ellipse?}{For the hyperbola $c$ is greater than $a$, for the ellipse less; $b$ is defined so the square comes out positive.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: count seconds from flash to thunder; how far off was the strike?}{Answers will vary.}}
+\end{backpic}
+\end{document}

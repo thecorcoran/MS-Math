@@ -1,0 +1,339 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad IX: Ellipse and hyperbola}
+\end{center}
+
+\subsection*{What this decad is for}
+In 1600 Tycho Brahe gave the young Johannes Kepler the orbit of Mars to work out. Tycho had twenty years of measurements, good to a minute or two of arc. Kepler tried circle after circle, with the sun off centre and an equant point as Ptolemy had used, and his best still missed Tycho's positions by eight minutes of arc, about a quarter of the moon's width. A lesser astronomer would have blamed the instrument. Kepler trusted it, and threw out the circle. The curve that fitted was the ellipse, one of the three Apollonius had cut from the cone eighteen centuries before, with the sun at one focus. He published that, and the rule of equal areas, in the \emph{Astronomia Nova} of 1609.
+
+The decad follows that road and then widens it. Plates 1 to 3 build the ellipse three ways: with pegs and a string, as the rule $\tfrac{x^2}{a^2} + \tfrac{y^2}{b^2} = 1$, and as a circle squashed, which gives its area $\pi ab$. Plates 4 to 6 are Kepler's: how far from round (eccentricity), where the sun sits (at a focus, so a planet is nearer and farther), and how fast it goes (equal areas, so faster when near). Plates 7 and 8 turn to the hyperbola, the curve of a fixed \emph{difference} of distances: the thunder heard at two farms, the asymptotes, and Boyle's air. Plate 9 is Pascal's hexagon, one theorem for every conic, seen as the shadow of a circle. Plate 10 lays out a garden bed with all of it. The question to keep in view: why would eight minutes of arc be worth overturning two thousand years?
+
+\subsection*{Pacing}
+About twenty days. Plates 2, 6 and 9 may each take three: plate 2 has the most algebra, plate 6 asks the student to think about speed and area together, and plate 9 asks for careful drawing. Plates 3 and 4 are lighter and can share days. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Compass, ruler, protractor and squared paper.
+\item A calculator with a square root key, $\pi$, and sin and cos in degree mode (for the look-back problems).
+\item For plates 1, 2 and 9: a piece of corkboard or thick cardboard, two pins or thumbtacks, a loop of strong thread, and a pencil.
+\item For plate 3: a round plate and a camera or phone (or simply the eye held still). For plate 9: a round lid and a lamp with a bare bulb, or a flashlight.
+\item A calendar (plate 6); a plastic syringe with its tip capped (no needle) and a kitchen scale (plate 8); two stakes, a rope, a tape measure and a stick (plate 10).
+\end{itemize}
+\textbf{About the calculator.} Most of this decad is square roots, $\pi$, and plain arithmetic. The look-back problems use sin and cos: before plate 4, have your student type $\sin 30$; if it does not show $0.5$, switch to degree mode.
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Whole or half.} ``Foci 8 apart'' means $c = 4$; ``$2a = 10$'' means $a = 5$; a bed 20 ft long has $a = 10$. Most wrong answers in this decad are a doubled or halved number.
+\item \textbf{Which side of $b^2$ gets the minus.} For the ellipse $a$ is the largest, so $b^2 = a^2 - c^2$; for the hyperbola $c$ is the largest, so $b^2 = c^2 - a^2$. A quick test: in each case, the largest of the three goes alone on one side of $(\text{largest})^2 = (\text{other})^2 + (\text{other})^2$.
+\item \textbf{The loop is not $2a$.} The string from the stick to the two pegs is $2a$; a closed loop that also goes round both pegs is $2a + 2c$.
+\item \textbf{The sun at the centre.} The sun is at a focus, $c$ from the centre, so the nearest distance is $a - c$, not $a$ or $b$.
+\item \textbf{The speed ratio upside down.} Speed times distance is the same at both ends of the long axis, so the speed at perihelion over the speed at aphelion is the aphelion distance over the perihelion distance. Nearer is faster.
+\item \textbf{Area and perimeter.} The area of an ellipse is exactly $\pi ab$; there is no such simple rule for its length round, which is why plate 10 uses Ramanujan's.
+\item \textbf{Sum and difference.} Ellipse: the distances to the foci \emph{add} to $2a$. Hyperbola: they \emph{differ} by $2a$. The asymptotes of $\tfrac{x^2}{a^2} - \tfrac{y^2}{b^2} = 1$ are $y = \pm\tfrac{b}{a}x$, not $\pm\tfrac{a}{b}x$.
+\end{enumerate}
+
+
+%==================================================
+\plate{1}{How does a gardener draw an ellipse?}
+\point For every point $P$ of an ellipse, $PF_1 + PF_2 = 2a$, the length of the long axis. With the foci $2c$ apart, the half-width is $b = \sqrt{a^2 - c^2}$: at the top of the curve the two strings are equal, each $a$, and with the half-gap $c$ they make a right triangle.
+\hist Kepler needed a curve that was not a circle and yet was as simply made; a curve no one could draw would not have convinced anyone. The string method was already old. Apollonius proved in the \emph{Conics} (III.52) that the two distances to the foci add to the long axis, and Anthemius of Tralles, the architect of Hagia Sophia, described the pins and the string in the sixth century, in a book on burning mirrors.
+\watch Taking $c$ as the whole distance between the pegs. Answering problem 2 with $10 + 7$: the two distances \emph{add} to $2a$, so the other is $2a$ minus the one. In problem 5, using a radius of 60 out of habit: this circle has radius 30.
+
+\begin{enumerate}
+\item Foci 6 apart, so $c = 3$; $2a = 10$, so $a = 5$. At the top each string is 5: half-width $= \sqrt{5^2 - 3^2} = \sqrt{16} = 4$.
+\item $10 - 7 = 3$.
+\item A circle: both strings run to the same point, so the stick stays the same distance, $a$, from it.
+\item No. Two sides of the triangle $PF_1F_2$ must together be longer than the third (I.20), so $2a$ must be more than $F_1F_2$; otherwise the string could not reach round. (If $2a$ is exactly the gap, the string lies flat along the segment and the ``ellipse'' collapses into it.)
+\item \emph{Look back to Grade 10, Decad III, plate 1: chords.} crd $90\dg$ is the side of the square in the circle: $\sqrt{30^2 + 30^2} = 30\sqrt2 \approx 42.43$.
+\item \emph{Drawing.} Foci at $(-4, 0)$ and $(4, 0)$, so $c = 4$, $a = 5$. Split 10 into two distances and swing compass arcs about each focus: $5 + 5$ gives the top and bottom, $(0, \pm3)$; $2 + 8$ gives $(\pm3.75, \pm1.98)$; $3 + 7$ gives $(\pm2.5, \pm2.60)$; $4 + 6$ gives $(\pm1.25, \pm2.90)$; $1 + 9$ gives the ends, $(\pm5, 0)$. Each split gives two points, above and below, and swapping the two distances gives their mirror images on the other side. Look for the curve smooth at the ends (not pointed) and 10 squares long by 6 squares wide.
+\item \emph{Proof panel: show $PF_1 + PF_2$ is the same everywhere.}
+\begin{itemize}
+\item A loop of fixed length goes round both pegs and the stick. Reason: the method.
+\item The tight loop runs straight from peg to peg to stick. Reason: a taut string lies straight.
+\item $PF_1 + PF_2 + F_1F_2 = $ the loop. Reason: the loop's three straight parts.
+\item $PF_1 + PF_2 = $ loop $- F_1F_2$, the same everywhere. Reason: equals taken from equals.
+\end{itemize}
+To count, the student's wording must say that the tight loop makes a triangle $PF_1F_2$ whose three sides together are the loop; that the loop and the gap between the pegs never change; and so that the sum of the two sides to the stick, being the one taken from the other, never changes either (Common Notion 3).
+\item Foci 10 apart: $c = 5$; $2a = 26$: $a = 13$. Half-width $\sqrt{169 - 25} = \sqrt{144} = 12$.
+\item The loop is the two strings plus the gap: $2a + 2c = 10 + 8 = 18$.
+\item \emph{Why is the half-width $\sqrt{a^2 - c^2}$?} At the top of the curve, straight above the centre, the stick is equally far from both pegs; the two strings add to $2a$, so each is $a$. The string to one peg, the half-gap $c$ along the axis, and the half-width $b$ up from the centre make a right triangle with hypotenuse $a$, so $a^2 = b^2 + c^2$ (I.47). A weaker answer says ``by Pythagoras'' without saying why each string is $a$ at the top, which is the step that needs the string rule.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Pins 4 in apart and a loop of 14 in. The string from pin to pencil to pin is $14 - 4 = 10$ in, so $a = 5$, $c = 2$, $b = \sqrt{21} \approx 4.6$. My ellipse measured 10 in long and $9\tfrac14$ in wide.'' Look for the loop and the gap both measured, the long axis compared with $2a$, and the student noticing that pins close together give a nearly round curve.
+\end{enumerate}
+
+%==================================================
+\plate{2}{What is the ellipse's rule?}
+\point With the centre at the origin and the foci at $(\pm c, 0)$, the string condition becomes $\tfrac{x^2}{a^2} + \tfrac{y^2}{b^2} = 1$ with $b^2 = a^2 - c^2$. The two shares, $\tfrac{x^2}{a^2}$ and $\tfrac{y^2}{b^2}$, always add to 1.
+\hist A string can draw a curve, but it cannot be checked against a table of numbers. Kepler needed to compute where Mars would be and compare it with Tycho's positions, so he needed the curve as a relation between distances. Apollonius had stated it as a relation of areas; the letters and the origin came with Descartes and Fermat in the 1630s.
+\watch Dividing by $a$ and $b$ instead of $a^2$ and $b^2$. Forgetting the $\pm$ on $y$. Reading $a$, $b$ from $\tfrac{x^2}{100} + \tfrac{y^2}{36}$ as 100 and 36. In problem 9, writing $25$ under $y^2$ (that is $c^2$, not $b^2$).
+
+\begin{enumerate}
+\item $\tfrac{y^2}{9} = 1 - \tfrac{16}{25} = \tfrac{9}{25}$, so $y^2 = \tfrac{81}{25}$ and $y = \pm\tfrac95 = \pm1.8$.
+\item To $(4, 0)$: straight down, $1.8$. To $(-4, 0)$: run 8, rise $1.8$, so $\sqrt{64 + 3.24} = \sqrt{67.24} = 8.2$. Together $1.8 + 8.2 = 10 = 2a$.
+\item $a = \sqrt{100} = 10$, $b = \sqrt{36} = 6$, $c = \sqrt{100 - 36} = 8$.
+\item $\tfrac{x^2}{a^2} + \tfrac{y^2}{a^2} = 1$: multiply by $a^2$, $x^2 + y^2 = a^2$, the circle of radius $a$. Then $c = 0$: both foci at the centre.
+\item \emph{Look back to Grade 10, Decad III, plate 4: sixtieths.} $1 + \tfrac{2}{60} + \tfrac{50}{3600} \approx 1 + 0.0333 + 0.0139 = 1.0472$. (It is Ptolemy's crd $1\dg$, and very nearly $\tfrac{\pi}{3}$.)
+\item \emph{Drawing.} $x = 0$: $y = \pm3$. $x = \pm3$: $y = \pm2.4$. $x = \pm4$: $y = \pm1.8$. $x = \pm5$: $y = 0$. Ten points, joined smoothly: 10 squares long, 6 squares high. If your student drew plate 1's problem 6, it is the same curve: lay one over the other.
+\item \emph{Proof panel: show $b^2 = a^2 - c^2$.}
+\begin{itemize}
+\item At the top $(0, b)$, $PF_1 = PF_2$. Reason: the curve is its own mirror.
+\item Each is $a$. Reason: together they make $2a$.
+\item $a^2 = b^2 + c^2$. Reason: I.47 on the half-gap and the half-width.
+\item $b^2 = a^2 - c^2$. Reason: equals taken from equals.
+\end{itemize}
+To count, the student's wording must say why the two distances at the top are equal (the top is straight above the centre, which is midway between the foci; the figure is the same on both sides of the upright axis), halve $2a$ to get each, name the right triangle with legs $b$ and $c$ and hypotenuse $a$, and take $c^2$ from both sides.
+\item $\tfrac{y^2}{16} = 1 - \tfrac{16}{36} = \tfrac{20}{36}$, so $y^2 = \tfrac{80}{9} \approx 8.889$ and $y \approx \pm2.98$.
+\item $b^2 = 169 - 25 = 144$: $\tfrac{x^2}{169} + \tfrac{y^2}{144} = 1$. (Plate 1, problem 8, is the same ellipse.)
+\item \emph{Why must $b$ be less than $a$?} $b^2 = a^2 - c^2$, and for an ellipse that is not a circle the foci are apart, so $c$ is more than 0 and $b^2$ is less than $a^2$. Or, from the picture: the string to the top is $a$, the hypotenuse of a right triangle whose leg is $b$, and a leg is shorter than the hypotenuse. A weaker answer says ``because $a$ is the long one'' without a reason why the long axis is the one through the foci.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Pins 6 in apart, $c = 3$; my ellipse is 10 in long, $a = 5$. Then $b$ should be 4; I measured the half-width as $3\tfrac{15}{16}$ in. At $x = 3$, the rule gives $y = 4\sqrt{1 - \tfrac{9}{25}} = 3.2$; I measured $3\tfrac18$.'' Look for $a$ and $c$ measured, $b$ worked out and measured, and one more point tested; agreement within an eighth of an inch is good for thread and pins.
+\end{enumerate}
+
+%==================================================
+\plate{3}{How is an ellipse a squashed circle?}
+\point Multiply every height of a circle of radius $a$ by $\tfrac{b}{a}$, and you get the ellipse with half-axes $a$ and $b$. Every thin upright strip shrinks by the same factor, so the area does too: $\pi a^2 \times \tfrac{b}{a} = \pi ab$.
+\hist Painters needed to draw a wheel or a round table seen at an angle, and astronomers needed to know how a circle looks when it is not faced square on. A circle seen at a slant is an ellipse, squashed in one direction only. Archimedes, in \emph{On Conoids and Spheroids}, proved that the area of an ellipse is to the area of the circle on its long axis as the short axis is to the long, which is the plate's rule.
+\watch Using $\pi a^2$ or $\pi b^2$. Taking the whole axes: a tabletop of radius 2 has $a = 2$, not 4. In problem 4, thinking that because the area shrinks by $\tfrac{b}{a}$, the perimeter must too.
+
+\begin{enumerate}
+\item $\pi \times 10 \times 6 = 60\pi \approx 188.5$.
+\item $a = 2$; it looks 3 ft from front to back, so the half-depth is $b = 1.5$. Area $\pi \times 2 \times 1.5 = 3\pi \approx 9.4$ sq ft. Watch for students who use 3 as $b$ (giving 18.8): $b$ is a half-axis.
+\item Half the circle's: $\tfrac{b}{a} = \tfrac12$.
+\item No. At the two ends of the long axis the curve runs nearly upright, and squashing heights shortens those parts a great deal; near the top it runs nearly level, and level lengths are not shortened at all. Different parts shrink by different amounts, so no single factor works. (Radius 5: $31.4$; $a = 5$, $b = 3$: about $25.5$, which is $0.81$ of it, not $0.6$.)
+\item \emph{Look back to Grade 10, Decad III, plate 7: small chords.} crd $9\dg = 120\sin 4.5\dg \approx 120 \times 0.07846 \approx 9.42$ (more closely $9.415$).
+\item \emph{Drawing.} Circle of radius 5 squares. At $x = 0$ the height 5 becomes 3; at $x = \pm3$, 4 becomes $2.4$; at $x = \pm4$, 3 becomes $1.8$; at $x = \pm5$, 0 stays 0. Below the axis, the same. These are exactly the points of plate 2's problem 6: the squashed circle is the ellipse $\tfrac{x^2}{25} + \tfrac{y^2}{9} = 1$.
+\item \emph{Proof panel: show the area is $\pi ab$.}
+\begin{itemize}
+\item Squash the circle of radius $a$: every height times $\tfrac{b}{a}$. Reason: the ellipse is the squashed circle.
+\item Cut both into thin upright strips. Reason: the same widths.
+\item Each strip's area is times $\tfrac{b}{a}$. Reason: same width, height times $\tfrac{b}{a}$.
+\item The whole area: $\pi a^2 \times \tfrac{b}{a} = \pi ab$. Reason: the strips together.
+\end{itemize}
+To count, the student's wording must say that each strip of the ellipse stands on the same base as a strip of the circle and is $\tfrac{b}{a}$ as tall, so (as rectangles, near enough, and more nearly the thinner they are) it has $\tfrac{b}{a}$ of the area; and that what holds for every strip holds for the sum of them.
+\item $\pi \times 6 \times 4 = 24\pi \approx 75.4$.
+\item $\pi \times 5 \times b = 20\pi$, so $5b = 20$ and $b = 4$.
+\item \emph{Why does squashing heights scale area but not perimeter?} Area is built from strips, and each strip's area is its width times its height; only the height changes, always by $\tfrac{b}{a}$, so every strip and the whole shrink alike. The curve's length is built from small pieces that slant at every angle: an upright piece shrinks by $\tfrac{b}{a}$, a level piece not at all, and a slanting one by something between. A weaker answer says ``because area is two-dimensional'' without saying which pieces of the length do not shrink.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our dinner plate is 10 in across. In the photo, held at the plate's distance, it measured 10 in wide and 4 in from front to back: $a = 5$, $b = 2$, squashed to $0.4$. Its apparent area is $\pi \times 5 \times 2 \approx 31.4$ sq in, against $78.5$ for the plate faced square on.'' Look for $a$ and $b$ as halves of the measured widths, and the squash factor $\tfrac{b}{a}$ stated. (The far edge also looks a little shorter than the near one, by perspective; the shape is still very nearly an ellipse, as plate 9 will say.)
+\end{enumerate}
+
+%==================================================
+\plate{4}{How round? Eccentricity.}
+\point The eccentricity $e = \tfrac{c}{a}$ measures how far the foci have moved apart compared with the long axis: 0 for a circle, near 1 for a long, thin ellipse.
+\hist Kepler needed a way to say \emph{how} nearly round an orbit is. The word is Greek, ``out of the centre'': before Kepler it meant the distance of an off-centre circle's centre from the earth or sun. Kepler kept the word for the distance of the sun from the ellipse's centre. Here is the thing worth showing your student: for Mars, $e = 0.093$ but $\tfrac{b}{a} = \sqrt{1 - e^2} \approx 0.9957$. The orbit is squashed by less than half a percent; what is large is the sun's distance from the centre. That is why a circle placed off centre came so close, and why the eight minutes were all that was left to find.
+\watch Dividing $b$ by $a$ instead of $c$ by $a$. Using the whole axis ($2a$). In turn 1, forgetting to find $c$ first. On this plate, problems 6 to 11 are all short problems; there is no drawing or proof panel.
+
+\begin{enumerate}
+\item $c = \sqrt{100 - 36} = 8$, so $e = \tfrac{8}{10} = 0.8$: near 1, a long ellipse.
+\item $c = ea = 0.093 \times 1.524 \approx 0.142$ unit. (A unit is the earth's mean distance from the sun.)
+\item $\tfrac{b}{a} = \sqrt{1 - e^2} = \sqrt{1 - 0.000289} \approx 0.99986$.
+\item Mars's $e$ is $0.093 \div 0.017 \approx 5.5$ times the earth's, so its sun stands well off centre and its speed changes much more; and Tycho had followed Mars with special care. (Mercury is more eccentric still, but it is hard to see, being always near the sun.)
+\item \emph{Look back to Grade 10, Decad III, plate 9: sines from chords.} $\sin 25\dg = \text{crd } 50\dg \div 120 \approx 50.71 \div 120 \approx 0.4226$.
+\item $c = \sqrt{169 - 144} = 5$; $e = \tfrac{5}{13} \approx 0.385$.
+\item $c = 0.5 \times 10 = 5$; $b = \sqrt{100 - 25} = \sqrt{75} \approx 8.66$.
+\item Less round: $0.206$ is more than $0.093$.
+\item $c = 0.967 \times 17.8 \approx 17.2$ units: the sun sits only about $0.6$ unit from the near end of an axis 17.8 units from centre to end.
+\item \emph{Why must $e$ be less than 1 for an ellipse?} $e = \tfrac{c}{a}$, and $c$ must be less than $a$: the string, $2a$, must be longer than the gap between the pegs, $2c$, or it could not go round them (plate 1, problem 4). A weaker answer says ``because $e$ is between 0 and 1'' without the reason; that is the rule restated.
+\item \emph{Your own.} With $a = 5$ squares: $e = 0.2$ puts the foci 1 square from the centre and gives $b \approx 4.90$; $e = 0.5$ gives $c = 2.5$, $b \approx 4.33$; $e = 0.9$ gives $c = 4.5$, $b \approx 2.18$. A good answer finds that $0.2$ looks round, $0.5$ looks a little oval, and $0.9$ looks long and thin, and draws the conclusion: the eye barely sees an eccentricity of $0.2$, so Mars's $0.093$ could be found only by measurement.
+\end{enumerate}
+
+%==================================================
+\plate{5}{The sun at a focus.}
+\point With the sun at a focus, a planet's distance from the sun runs from $a - c = a(1 - e)$ at perihelion to $a + c = a(1 + e)$ at aphelion; the two add to the long axis, $2a$.
+\hist Ptolemy and Copernicus both had the planets on circles, and both had to put the centre a little away from the earth or the sun to match the sky. Kepler asked a physical question: if the sun moves the planets, the sun should be at a definite point of the orbit, not beside an empty centre. The ellipse answered him with a definite point, the focus. That is the first law, in the \emph{Astronomia Nova} of 1609.
+\watch Using $a \pm b$ instead of $a \pm c$. Multiplying by $e$ instead of by $1 - e$. In problem 3, multiplying the distances in units by 93 million and forgetting to say ``million''.
+
+\begin{enumerate}
+\item $1 \times (1 - 0.017) = 0.983$ and $1 \times 1.017 = 1.017$ units.
+\item $17.8 \times 0.033 \approx 0.59$ and $17.8 \times 1.967 \approx 35.0$ units: inside Venus's orbit at one end, beyond Neptune's at the other.
+\item $0.983 \times 93 \approx 91.4$ and $1.017 \times 93 \approx 94.6$ million miles: a difference of about 3 million miles.
+\item $0.387 \times 0.794 \approx 0.307$ and $0.387 \times 1.206 \approx 0.467$ unit.
+\item \emph{Look back to Grade 10, Decad IV, plate 3: the chord of a difference.} $120 \cdot \text{crd } 24\dg = \text{crd } 60\dg \cdot \text{crd } 144\dg - \text{crd } 36\dg \cdot \text{crd } 120\dg \approx 60 \times 114.13 - 37.08 \times 103.92 \approx 6847.6 - 3853.7 = 2993.9$, so crd $24\dg \approx 24.95$. (Check: $120\sin 12\dg \approx 24.95$.)
+\item \emph{Drawing.} $a = 6$, $c = 0.5 \times 6 = 3$, $b = \sqrt{36 - 9} \approx 5.2$. With pins 6 squares apart and a string (pencil to both pins) of 12, or by points: the ends at $(\pm6, 0)$, top and bottom at $(0, \pm5.2)$. Sun at $(3, 0)$. Perihelion at $(6, 0)$, 3 from the sun; aphelion at $(-6, 0)$, 9 from it. Look for the sun at a focus, clearly off centre, and perihelion marked at the end \emph{nearer} the sun.
+\item \emph{Proof panel: prove perihelion $= a(1 - e)$.}
+\begin{itemize}
+\item The nearest point is the end of the long axis by the sun. Reason: the long axis passes through both foci.
+\item The centre to that end is $a$; the centre to the sun is $c$. Reason: the ellipse's measures.
+\item Perihelion $= a - c$. Reason: equals taken from equals.
+\item $c = ea$, so perihelion $= a(1 - e)$. Reason: the meaning of $e$.
+\end{itemize}
+To count, the student's wording must place the nearest point at the end of the long axis on the sun's side, measure from the centre to that end ($a$) and from the centre to the sun ($c$), take the one from the other, and replace $c$ by $ea$.
+\item $a = \tfrac{2 + 8}{2} = 5$; $c = 5 - 2 = 3$; $e = \tfrac35 = 0.6$.
+\item $(a - c) + (a + c) = 2a$, the long axis.
+\item \emph{Why is the farthest distance $a + c$?} The far end of the long axis is $a$ beyond the centre on the side away from the sun, and the sun is $c$ on the other side of the centre, so the two lengths lie along one line and add. A weaker answer says ``because the nearest is $a - c$'' without placing the centre between the sun and the far end.
+\item \emph{Your own.} The earth is nearest the sun in early January (about January 3 or 4) and farthest in early July. In the northern hemisphere that is winter. A good answer says so and draws the conclusion: the seasons do not come from the change in distance, which is only about 3\%, but from the tilt of the earth's axis (Decad VI). For the southern hemisphere, nearest comes in summer, and the student should notice that the distance makes southern summers only a little stronger.
+\end{enumerate}
+
+%==================================================
+\plate{6}{Equal areas, unequal seasons.}
+\point The line from the sun to the planet sweeps equal areas in equal times. Where the line is short the planet must cover more arc to sweep the same area, so it goes faster. At the two ends of the long axis, speed times distance is the same.
+\hist Hipparchus, about 130 BC, measured the seasons and found spring and summer together several days longer than autumn and winter. He explained it by putting the sun's circle off centre from the earth. Kepler found the area rule in 1602, before he had the ellipse; it was the first law that came, though it is called the second. It explains Hipparchus's puzzle by the speed: the earth is nearest the sun in early January and goes fastest then, so it crosses the winter half of its orbit sooner.
+\watch Writing the speed ratio as perihelion over aphelion distance (upside down). Thinking ``farther, so it takes longer because there is more road'': the real reason is that it goes slower. On this plate, problems 6 to 11 are all short problems; there is no drawing or proof panel.
+
+\begin{enumerate}
+\item $\tfrac{1.666}{1.382} \approx 1.21$: about 21\% faster at perihelion. (Or $\tfrac{1 + e}{1 - e} = \tfrac{1.093}{0.907} \approx 1.21$.)
+\item $\tfrac{35.0}{0.59} \approx 59$ (from plate 5's rounded distances); from $\tfrac{1 + e}{1 - e} = \tfrac{1.967}{0.033} \approx 59.6$, about 60. Either is a good answer; the point is that the comet goes some sixty times as fast near the sun as it does far out.
+\item Near aphelion, in early July. So the earth is moving at its slowest, and the northern spring-and-summer half of the orbit takes longer.
+\item At perihelion and aphelion speed times distance is the same: $30 \times 2 = 60$, so at aphelion, distance 3, the speed is $60 \div 3 = 20$ units a year.
+\item \emph{Look back to Grade 10, Decad IV, plate 4: the sine of a difference.} $\sin 15\dg = \sin 45\dg\cos 30\dg - \cos 45\dg\sin 30\dg = \tfrac{\sqrt6 - \sqrt2}{4} \approx 0.2588$.
+\item $18 \times 2 = 36$, and $36 \div 6 = 6$.
+\item A thin slice from the sun is nearly a triangle with height $r$ and base the arc $s$, so its area is about $\tfrac12 rs$. Equal areas: $\tfrac12 \times 2 \times s_1 = \tfrac12 \times 4 \times s_2$, so $s_1 = 2s_2$: nearly $2 : 1$, the nearer slice with the longer arc.
+\item $\tfrac{1 + e}{1 - e} = \tfrac{1.206}{0.794} \approx 1.52$. (From plate 5's distances: $0.467 \div 0.307 \approx 1.52$.)
+\item The half through July: the earth is then near aphelion and slowest.
+\item \emph{Why must a planet go faster near the sun?} In the same time it must sweep the same area; a thin slice has area about $\tfrac12 rs$, so when $r$ is small, $s$, the distance travelled, must be large. A weaker answer says ``the sun pulls it harder'', which is true but is Newton's reason, not the area rule's; ask the student to show it from the areas.
+\item \emph{Your own.} March 20 to September 22: $11 + 30 + 31 + 30 + 31 + 31 + 22 = 186$ days. September 22 to March 20: $8 + 31 + 30 + 31 + 31 + 28 + 20 = 179$ days (180 if the February has 29 days). A good answer counts both, finds the spring-and-summer half about a week longer, and connects it with problems 3 and 9.
+\end{enumerate}
+
+%==================================================
+\plate{7}{The hyperbola: hearing thunder.}
+\point Where the \emph{difference} of distances to two points is known, the point lies on a hyperbola with those points as foci: $|PF_1 - PF_2| = 2a$, and $\tfrac{x^2}{a^2} - \tfrac{y^2}{b^2} = 1$ with $b^2 = c^2 - a^2$.
+\hist A sound heard at two places tells the difference of its distances from them, not the distances themselves. In the First World War, armies placed microphones in a line to find enemy guns by sound ranging: each pair of microphones put the gun on a hyperbola. Later, LORAN radio navigation worked the same way. The curve is Apollonius's third cut of the cone; he proved the difference property (\emph{Conics} III.51) alongside the ellipse's sum.
+\watch Using 4{,}000 ft as $c$ (it is $2c$). Using the 2{,}250 ft as $a$ (it is $2a$). Writing $b^2 = a^2 - c^2$ out of habit and getting a negative number.
+
+\begin{enumerate}
+\item 1 second: $2a = 1{,}125$, $a = 562.5$; $c = 2{,}000$. $b = \sqrt{2{,}000^2 - 562.5^2} \approx \sqrt{3{,}683{,}594} \approx 1{,}919$.
+\item $3{,}000 + 2{,}250 = 5{,}250$ ft: the strike is 2{,}250 ft nearer the first farm, so the second is that much farther.
+\item On the line square to the farms' join through its middle (I.10, I.11): every point of it is equally far from both.
+\item In the triangle of the strike and the two farms, one side is less than the sum of the other two (I.20), so $PB$ is less than $PA + AB$, and $PB - PA$ is less than $AB = 4{,}000$.
+\item \emph{Look back to Grade 10, Decad IV, plate 7: the half angle.} $\sin^2 22.5\dg = \tfrac{1 - 0.7071}{2} = 0.14645$, so $\sin 22.5\dg \approx 0.3827$.
+\item \emph{Drawing.} Foci at $(\pm4, 0)$, difference 4, so $a = 2$, $c = 4$, $b = \sqrt{12} \approx 3.46$. Pairs of compass arcs whose radii differ by 4, about the left and right focus: $6$ and $2$ give the vertex $(2, 0)$; $7$ and $3$ give $(2.5, \pm2.60)$; $8$ and $4$ give $(3, \pm3.87)$; $10$ and $6$ give $(4, \pm6)$. Swapping the radii gives the mirror points on the left branch. Look for two separate branches, each opening away from the centre, with the vertices 4 squares apart.
+\item \emph{Proof panel: show the strike lies on a hyperbola.}
+\begin{itemize}
+\item The thunder reaches farm $A$ 2 s before farm $B$. Reason: heard.
+\item The strike $P$ is $1{,}125 \times 2$ ft nearer $A$. Reason: sound's steady speed.
+\item $PB - PA = 2{,}250$. Reason: the same for every such strike.
+\item Such points make a hyperbola with foci $A$ and $B$. Reason: the definition.
+\end{itemize}
+To count, the student's wording must turn the time difference into a distance difference by the steady speed of sound (the sound left $P$ once, and travelled the extra 2{,}250 ft to $B$ in the extra 2 seconds), state the difference as $PB - PA$, and name the set of all such points as the hyperbola, or rather the branch nearer $A$. A strong answer adds that a strike on the other branch would have been heard at $B$ first.
+\item $a = 3$, $b = 4$, $c = \sqrt{9 + 16} = 5$.
+\item $\tfrac{y^2}{16} = \tfrac{25}{9} - 1 = \tfrac{16}{9}$, so $y^2 = \tfrac{256}{9}$ and $y = \pm\tfrac{16}{3} \approx \pm5.33$. (This point is straight above a focus.)
+\item \emph{Why is $b^2 = c^2 - a^2$ here, but $a^2 - c^2$ for the ellipse?} For the ellipse the string $2a$ must be longer than the gap $2c$ (I.20, sum), so $a$ is greater; for the hyperbola the difference $2a$ must be shorter than the gap (I.20, difference), so $c$ is greater. Either way $b^2$ is the larger square less the smaller, so it is positive and $b$ is a real length. A weaker answer says only ``because it is a minus sign in the rule'' without saying which of $a$ and $c$ is larger, and why.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Flash, then 7 seconds to the thunder. $7 \times 1{,}125 = 7{,}875$ ft, about $1\tfrac12$ miles.'' Look for the light treated as instant, the seconds counted (not guessed), and the old rule checked: about 5 seconds to a mile.
+\end{enumerate}
+
+%==================================================
+\plate{8}{Curves that never arrive.}
+\point Far out, a hyperbola runs ever closer to two straight lines, its asymptotes, without meeting them: $y = \pm\tfrac{b}{a}x$ for $\tfrac{x^2}{a^2} - \tfrac{y^2}{b^2} = 1$. When the asymptotes are square to each other and taken as the axes, the curve is $xy = k$: every rectangle from the origin to the curve has the same area.
+\hist A curve that runs out forever needs something to steer by far out; Apollonius found the two lines in the second book of the \emph{Conics}, and the name means ``not falling together''. The curve $xy = k$ came into physics when air pumps raised the question whether the ``spring of the air'' followed a rule. Robert Boyle, with his assistant Robert Hooke, measured it in 1662: trapping air in a bent glass tube with mercury, he found that halving the volume doubled the pressure. Pressure times volume stayed the same, at a steady temperature.
+\watch Asymptote slope $\tfrac{a}{b}$ instead of $\tfrac{b}{a}$. In problem 3, multiplying the pressures and dividing by the volume (the answer would grow when the pressure grows). Thinking that a curve that gets closer must eventually touch.
+
+\begin{enumerate}
+\item $12 \div 24 = 0.5$; $12 \div 0.5 = 24$. Both rectangles have area 12.
+\item $b = 4$, $a = 3$: $y = \pm\tfrac43 x$.
+\item $20 \times 15 = 300$; $300 \div 25 = 12$.
+\item No. On an axis $x$ or $y$ is 0, and then $xy = 0$, not 12.
+\item \emph{Look back to Grade 10, Decad V, plate 1: the area from two sides and the angle between.} $\tfrac12 \times 6 \times 9 \times \sin 30\dg = 27 \times 0.5 = 13.5$.
+\item \emph{Drawing.} $(1, 12)$, $(2, 6)$, $(3, 4)$, $(4, 3)$, $(5, 2.4)$, $(6, 2)$, $(8, 1.5)$, $(10, 1.2)$, $(12, 1)$. The curve is its own mirror in the line $y = x$, passing through $(3.46, 3.46)$. Two equal rectangles, say $3 \times 4$ and $6 \times 2$, shaded from the origin: the student can count 12 squares in each.
+\item \emph{Proof panel: show Boyle's numbers make a hyperbola.}
+\begin{itemize}
+\item Pressure times volume stays the same, $pV = k$. Reason: Boyle's measurements.
+\item $p = \tfrac{k}{V}$. Reason: divide by $V$.
+\item Doubling $V$ halves $p$. Reason: the product unchanged.
+\item The graph is $xy = k$, approaching both axes. Reason: a product of 0 is never reached.
+\end{itemize}
+To count, the student's wording must take the product as constant from the measurements, set volume along one axis and pressure along the other so that each measurement is a point $(V, p)$ with $Vp = k$, and say why the curve approaches both axes without meeting them: a large volume makes the pressure small but not 0, a small volume makes the pressure large.
+\item $30 \div 4 = 7.5$.
+\item $a = 2$, $b = 1$: $y = \pm\tfrac12 x$.
+\item \emph{Why does $xy = k$ come ever nearer the axis but never meet it?} $y = \tfrac{k}{x}$: for any small height, say $0.001$, the curve gets below it once $x$ passes $1{,}000k$, so it comes as near the axis as you like; but $\tfrac{k}{x}$ is never 0 while $k$ is not 0, so it never reaches it. A weaker answer says ``it gets very close'' without the second half, that it is never 0, or the first, that it gets below any height named.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Sealed syringe at 20 mL. I pressed the plunger on a kitchen scale: 0 kg at 20 mL, about 3 kg to hold it at 10 mL, about 9 kg at 5 mL.'' The scale reads only the push \emph{above} the air outside. A good answer either says pressure clearly rises as volume falls, or, better, adds the outside air's push (here about 3 kg on this plunger, found from the 10 mL reading, where the inside pressure is doubled): $(3 + 0) \times 20 = 60$, $(3 + 3) \times 10 = 60$, $(3 + 9) \times 5 = 60$. Steady. Keep the capped tip pointed away from faces.
+\end{enumerate}
+
+%==================================================
+\plate{9}{Pascal's hexagon.}
+\point Take any six points on any conic and join them in order. The three points where opposite sides meet lie on one straight line. A shadow cast from a point keeps straight lines straight and points on lines on lines, so a theorem about lines that is true for the circle is true for every shadow of the circle: every conic.
+\hist Painters, stonecutters and geometers each had their own rules for how figures look from a point, and the conics had a separate rule for every case. Girard Desargues, an engineer and architect, wanted one account of them all. His treatise of 1639 treated every conic as the shadow of a circle cast from a point, and the parallel lines of a drawing as lines that meet at a point at infinity. One who did was the sixteen-year-old Blaise Pascal, who in 1640 printed a single broadsheet, the \emph{Essay on Conics}, with the hexagon theorem in it. His full treatise on conics was never printed, and is lost.
+\watch Joining the six points in one order and taking opposite sides from another. Choosing six points too close together, so that the meetings fall far off the page. On this plate, problems 6 to 11 are all short problems; there is no drawing or proof panel, though problems 6 and 7 are drawings.
+
+\begin{enumerate}
+\item 1--2 and 4--5; 2--3 and 5--6; 3--4 and 6--1.
+\item The opposite sides depend on the order. Joining the same six points in a different order makes a different hexagon (it may cross itself), with different pairs of opposite sides and a different line; there are sixty such hexagons on six points, and each has its own Pascal line.
+\item Yes. Light goes in straight lines, so the rays from a point through a straight edge make a flat fan, and a flat fan meets a flat surface in a straight line.
+\item No. The rays from a point through a circle make a cone; the surface cuts the cone in a circle only if it is parallel to the circle. Otherwise it gives an ellipse, a parabola or a hyperbola (Decad VIII, plate 3).
+\item \emph{Look back to Grade 10, Decad V, plate 3: the circle around.} $\tfrac{a}{\sin A} = \tfrac{12}{0.5} = 24$, the diameter.
+\item On a circle of radius 4 to 5 in, six points spread unevenly round it. A good drawing has the three meetings on one line within a pencil width or so over a page.
+\item The same on a pin-and-string ellipse; again one line. Make sure the six points are on the drawn curve, not near it.
+\item Nowhere on the page: parallel lines do not meet. The line through the other two meetings then runs parallel to them. (For Desargues, they meet at infinity, on Pascal's line.)
+\item Sixteen; he learned from Girard Desargues.
+\item \emph{Why is proving it for the circle enough?} Every conic is the shadow of a circle cast from a point. The shadow takes the six points to six points on the conic, the sides to the sides of the new hexagon, and the meetings of sides to the meetings of the new sides; a line stays a line, and points on it stay on it. So the three meetings, on one line for the circle, are on one line in the shadow. A weaker answer says ``because the circle is a conic'', which runs the wrong way: it would make the circle a special case of the others, not the others shadows of it.
+\item \emph{Your own.} A lid held below a bare bulb, its shadow on the floor or a slanting board: the rays from the bulb through the lid's rim make a cone, and the surface cuts it. A good answer names the conic it sees (most often an ellipse; a circle if lid and floor are both level) and explains it by the cone of light. A lampshade's light on a wall, with its curved upper edge, is a familiar hyperbola.
+\end{enumerate}
+
+%==================================================
+\plate{10}{An elliptical bed.}
+\point The decad's tools together lay out a bed: $c = \sqrt{a^2 - b^2}$ places the stakes (plate 2), the loop is $2a + 2c$ (plate 1), the area $\pi ab$ gives the compost (plate 3), Ramanujan's rule gives the edging, and the ellipse's mirror sends anything from one focus to the other.
+\hist Gardeners and groundskeepers lay out ellipses on the ground with stakes and a cord. The edging needs the length round an ellipse, which has no rule as simple as the circle's. Srinivasa Ramanujan, in 1914, gave the close approximation on the plate. The mirror property is in Apollonius (\emph{Conics} III.48): the lines to the two foci make equal angles with the curve.
+\watch Using 20 and 12 as $a$ and $b$. A rope of $2a$ instead of $2a + 2c$. Inches and feet in the compost: 3 in is $0.25$ ft. Cubic feet to cubic yards: divide by 27, not by 3 or 9.
+
+\begin{enumerate}
+\item $\pi \times 10 \times 6 = 60\pi \approx 188.5$ sq ft. Tool: plate 3.
+\item $188.5 \times 0.25 \approx 47.1$ cu ft; $47.1 \div 27 \approx 1.7$ cu yd. Tool: area times depth.
+\item $3(a + b) = 48$; $(3a + b)(a + 3b) = 36 \times 28 = 1{,}008$, $\sqrt{1{,}008} \approx 31.75$. $\pi(48 - 31.75) = \pi \times 16.25 \approx 51.1$ ft.
+\item It goes to the other focus: the edge sends a line from one focus to the other, making equal angles with the curve where it strikes. So a ball rolled from the fountain, after it bounces off the edging, rolls through the other stake. The plate's Today gives this fact, as the parabola's mirror was given in Decad VIII; students are not asked to prove it.
+\item \emph{Look back to Grade 10, Decad VII, plate 8: Kepler's third law.} $P^2 = a^3 = 64$, so $P = 8$ years.
+\item \emph{Drawing.} One square to 2 ft: 10 squares long, 6 wide; $a = 5$, $b = 3$, foci at $(\pm4, 0)$ squares. Check the top $(0, 3)$: $5 + 5 = 10$ squares $= 20$ ft. Check $(3, 2.4)$: $\sqrt{49 + 5.76} = 7.4$ and $\sqrt{1 + 5.76} = 2.6$, together 10 squares. Look for two points that are not both ends of an axis.
+\item \emph{Proof panel: find the stakes and the rope.}
+\begin{itemize}
+\item $a = 10$, $b = 6$. Reason: half of 20 and of 12.
+\item $c = \sqrt{a^2 - b^2} = 8$. Reason: plate 2.
+\item The stakes go at the foci, 8 ft from the centre. Reason: the gardener's method.
+\item The loop is $2a + 2c = 36$ ft. Reason: plate 1: the strings plus the gap.
+\end{itemize}
+To count, the student's wording must halve the length and width, use $b^2 = a^2 - c^2$ turned round to find $c$, put the stakes on the long axis $c$ each side of the centre (16 ft apart), and make the loop the two strings, $2a$, plus the gap, $2c$.
+\item 20 ft, the long axis $2a$, wherever it meets the edge.
+\item $e = \tfrac{c}{a} = \tfrac{8}{10} = 0.8$.
+\item \emph{Why is the rope $2a + 2c$?} A closed loop round both stakes and the stick has three straight parts: stick to one stake, stick to the other (together $2a$, by the string rule), and stake to stake ($2c$). A weaker answer says ``because the string is $2a$'' and forgets that a closed loop also runs between the stakes.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A bed 12 ft by 8 ft: $a = 6$, $b = 4$, $c = \sqrt{20} \approx 4.47$ ft. Stakes 4 ft 6 in each side of the centre (4.47 ft is about 4 ft $5\tfrac58$ in), rope loop $12 + 8.94 \approx 20.9$ ft. Area $\pi \times 24 \approx 75.4$ sq ft. When we finished, the bed measured 12 ft 2 in by 7 ft 10 in: the rope stretched.'' Look for $c$ found before the stakes went in, the loop as $2a + 2c$, and the finished bed measured and compared.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $c = 5$, $a = 13$: $b = \sqrt{169 - 25} = 12$.
+\item $20 - 6 = 14$.
+\item $a = 5$, $b = 4$, $c = \sqrt{25 - 16} = 3$.
+\item $\tfrac{y^2}{16} = 1 - \tfrac{9}{25} = \tfrac{16}{25}$: $y^2 = \tfrac{256}{25}$, $y = \pm\tfrac{16}{5} = \pm3.2$.
+\item $b^2 = 100 - 36 = 64$: $\tfrac{x^2}{100} + \tfrac{y^2}{64} = 1$.
+\item $\pi \times 8 \times 5 = 40\pi \approx 125.7$.
+\item $\pi \times a \times 5 = 30\pi$: $a = 6$.
+\item $\tfrac35 = 0.6$.
+\item $0.25 \times 8 = 2$.
+\item $4 \times 0.5 = 2$ and $4 \times 1.5 = 6$.
+\item $a = \tfrac{1 + 3}{2} = 2$, $c = 2 - 1 = 1$, $e = \tfrac12 = 0.5$.
+\item $12 \times 1 = 12$; $12 \div 3 = 4$.
+\item $a = 4$, $b = 3$, $c = \sqrt{16 + 9} = 5$.
+\item $y = \pm\tfrac34 x$.
+\item $\tfrac{y^2}{9} = \tfrac{25}{16} - 1 = \tfrac{9}{16}$: $y^2 = \tfrac{81}{16}$, $y = \pm\tfrac94 = \pm2.25$.
+\item $b = \sqrt{169 - 25} = 12$.
+\item $3 \times 1{,}125 = 3{,}375$ ft.
+\item $10 - 4 = 6$ or $10 + 4 = 14$: it depends on which focus is the nearer.
+\item $18 \div 4 = 4.5$.
+\item $10 \times 40 = 400$; $400 \div 16 = 25$.
+\item $\tfrac23$ of the circle's: every strip is squashed by $\tfrac23$.
+\item A circle: $c = 0$, both foci at the centre.
+\item $a = 8$, $b = 5$: $c = \sqrt{64 - 25} = \sqrt{39} \approx 6.24$ ft.
+\item $2a + 2c = 16 + 12.49 \approx 28.5$ ft.
+\item 5--6.
+\item Three.
+\item A circle.
+\item The hyperbola.
+\end{enumerate}
+
+\end{document}

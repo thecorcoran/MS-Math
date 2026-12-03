@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\openmast{10}{IX}{Opening}{Ellipse and hyperbola}
+\col{4.9in}
+\head{Who was stuck}
+In 1600 Tycho Brahe set the young Johannes Kepler to work on Mars, the hardest planet. After years of trying circles, Kepler's best still missed Tycho's observations by eight minutes of arc, about a quarter of the moon's width. Tycho's instruments were better than that. Kepler would not throw out the eight minutes; he threw out the circle.
+
+\head{What he had}
+Tycho's twenty years of careful measurement, Copernicus's order, and the curves Apollonius had cut from the cone eighteen centuries before.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A curve that is not a circle but is drawn as simply as one. Kepler found it: Mars goes on an ellipse with the sun at one focus, and it sweeps equal areas in equal times. He published both in 1609. The hyperbola, the ellipse's twin, serves wherever a difference of distances is what we know. And in 1640 the sixteen-year-old Blaise Pascal, learning from Girard Desargues to see every conic as a shadow of a circle, found one theorem that holds for all of them.
+
+\head{Where it led}
+Newton showed in 1687 why the planets keep to ellipses, and Halley used it to foretell a comet's return.
+
+\head{Pacing}
+About twenty days. Plates 2, 6, and 9 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item The gardener's ellipse.
+\item The ellipse's rule.
+\item A squashed circle.
+\item How round? Eccentricity.
+\item The sun at a focus.
+\item Equal areas, unequal seasons.
+\item The hyperbola: hearing thunder.
+\item Curves that never arrive.
+\item Pascal's hexagon.
+\item An elliptical bed.
+\end{enumerate}
+\head{The question to keep}
+Why would eight minutes of arc be worth overturning two thousand years?
+\end{minipage}
+\backplain{10}{Decad IX \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 350 BC}/Menaechmus/{Curves to double the cube.}/1,
+5.2/{c.\ 200 BC}/Apollonius/{The \emph{Conics}: ellipse and hyperbola named.}/-1,
+8.8/{c.\ AD 150}/Ptolemy/{Circles on circles for the planets.}/1,
+12.4/1543/Copernicus/{The sun at the centre.}/-1,
+16.0/{c.\ 1600}/Tycho Brahe/{Measurements fine enough to doubt the circle.}/1,
+19.6/1609/Kepler/{Mars on an ellipse; equal areas.}/-1,
+23.2/1639/Desargues/{Every conic a shadow of a circle.}/1,
+26.8/1640/Pascal/{One hexagon theorem for every conic.}/-1,
+30.4/1662/Boyle/{Pressure and volume make a hyperbola.}/1,
+34.0/1687/Newton/{Why the planets keep to ellipses.}/-1,
+37.6/1705/Halley/{A comet's return foretold.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad IX takes Apollonius's curves into the heavens with Kepler, and sees them whole with Pascal.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each person is here because of a problem: Apollonius wanted every cut of the cone; Ptolemy and Copernicus wanted the planets predicted; Tycho wanted measurements to settle between systems; Kepler would not let eight minutes stand; Desargues wanted one account of perspective and the conics; Pascal wanted what all conics share; Boyle wanted the spring of the air measured; Newton wanted the cause; Halley wanted to test it on a comet. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{IX}{1}{How does a gardener draw an ellipse?}
+\col{4.9in}
+\head{Today}
+Kepler needed a curve that was not a circle yet was as simply made. Gardeners have long laid out oval beds with two pegs and a loop of string: keep the string tight with a stick and walk it round. The stick is always the same total distance from the two pegs. The pegs are the \emph{foci}, and the curve is Apollonius's ellipse.
+
+\emph{In general:}\enspace every point $P$ of an ellipse has $PF_1 + PF_2 = 2a$, the length of the long axis.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.62cm,y=0.62cm]\draw[thick] (0,0) ellipse (5 and 3);\fill[river] (-4,0) circle (3pt);\fill[river] (4,0) circle (3pt);\node[below=3pt] at (-4,0) {$F_1$};\node[below=3pt] at (4,0) {$F_2$};\draw[river] (-4,0)--(0,3)--(4,0);\fill (0,3) circle (2.5pt);\node[above] at (0,3) {$P$};\end{tikzpicture}\end{center}
+Foci 8 apart, $2a = 10$: \ $a = 5$, $c = 4$. At the top, each string is 5: the half-width is $\sqrt{25 - 16} = 3$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Foci 6 apart, $2a = 10$. The half-width?}{3.0in}{$c = 3$: \ $\sqrt{25 - 9} = 4$.}{Where is the stick?}
+\turn{2}{A point 7 from one focus, with $2a = 10$. How far from the other?}{3.0in}{3.}{Where is the stick?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Pegs and string}
+\prob{3.} Pegs together at one point: what curve?
+\work{0.6in}{A circle.}
+\prob{4.} Can $2a$ be less than the distance between the pegs?
+\work{0.6in}{No: the string could not reach.}
+\prob{5.} \emph{Look back, Grade 10, Decad III, plate 1.}\enspace In a circle of radius 30, crd 90\textdegree?
+\work{0.5in}{About 42.43.}
+\head{To think about}
+Is the ellipse a spoiled circle, or the circle a special ellipse?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{1}{Two pegs and a string.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Mark foci 8 squares apart. Find six points whose distances to them add to 10, and draw the curve.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show the string method gives $PF_1 + PF_2$ the same everywhere.}{{a loop of fixed length goes round both pegs and the stick}/{the method},{the tight loop runs straight from peg to peg to stick}/{a taut string lies straight},{$PF_1 + PF_2 + F_1F_2 = $ the loop}/{the loop's three straight parts},{$PF_1 + PF_2 = $ loop $- F_1F_2$, the same everywhere}/{equals taken from equals}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Foci 10 apart, $2a = 26$. The half-width?}{12.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{The loop for foci 8 apart and $2a = 10$?}{18.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the half-width $\sqrt{a^2 - c^2}$?}{At the top the two strings are equal, each $a$; with half the gap, $c$, they make a right triangle (I.47).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: draw an ellipse with two pins and a loop of thread.}{Answers will vary.}}
+\end{backpic}
+\end{document}
