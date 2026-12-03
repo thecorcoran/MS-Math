@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{V}{2}{What is the square of a sum?}
+\col{4.9in}
+\head{Today}
+II.4: if a line is cut in two pieces, the square on the whole equals the squares on the pieces and twice the rectangle of the pieces. The square on $a + b$ holds a square $a$ by $a$, a square $b$ by $b$, and two rectangles $a$ by $b$.
+
+\emph{In general:}\enspace $(a + b)^2 = a^2 + 2ab + b^2$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.4cm,y=0.4cm]\draw[thick] (0,0) rectangle (8,8);\draw (5,0)--(5,8);\draw (0,5)--(8,5);\node at (2.5,2.5) {$a^2$};\node at (6.5,6.5) {$b^2$};\node at (6.5,2.5) {$ab$};\node at (2.5,6.5) {$ab$};\node[below] at (2.5,0) {$a$};\node[below] at (6.5,0) {$b$};\end{tikzpicture}\end{center}
+$13^2 = (10 + 3)^2 = 100 + 60 + 9 = 169$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$(x + 5)^2$.}{3.0in}{$x^2 + 10x + 25$.}{Did you count both rectangles?}
+\turn{2}{$21^2$ in your head.}{3.0in}{$400 + 40 + 1 = 441$.}{Did you count both rectangles?}
+\end{minipage}\sep
+\col{4.6in}
+\head{A common slip}
+\prob{3.} Is $(x + 5)^2 = x^2 + 25$?
+\work{0.6in}{No: it leaves out the two rectangles, $10x$.}
+\prob{4.} A square bed of side $x$ is widened 2 ft both ways. Its new area?
+\work{0.6in}{$x^2 + 4x + 4$.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 10.}\enspace A gravel cone 12 ft across and 5 ft high.
+\work{0.5in}{188.4 cu ft.}
+\head{To think about}
+Why do people so often forget the two rectangles?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{Euclid II.4.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw the square on $7 + 3$ squares. Show its four pieces and count each.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove II.4 from the figure.}{{the square on $a + b$}/{I.46},{lines through the cut, parallel to the sides}/{I.31},{a square $a^2$ and a square $b^2$}/{equal sides, right angles (I.34)},{two rectangles $a$ by $b$}/{opposite sides equal (I.34)},{$(a + b)^2 = a^2 + 2ab + b^2$}/{the whole equals its parts}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$(2x + 3)^2$?}{$4x^2 + 12x + 9$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$102^2$ in your head?}{10{,}404.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are there two rectangles, not one?}{The cut makes an $a$ by $b$ strip along one side and another along the other.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: square a number between 11 and 99 in your head by II.4.}{Answers will vary.}}
+\end{backpic}
+\end{document}

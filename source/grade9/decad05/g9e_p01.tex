@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{V}{1}{What does a rectangle say about numbers?}
+\col{4.9in}
+\head{Today}
+Euclid's Book II has no letters and no numbers, only lines and the rectangles they enclose. Yet it is algebra in pictures. II.1: if one line is cut into pieces, the rectangle of another line with the whole equals the rectangles with the pieces added together. In letters, that is the distributive law you have used since Grade 6.
+
+\emph{In general:}\enspace $a(b + c + d) = ab + ac + ad$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[thick] (0,0) rectangle (10,3);\draw (3,0)--(3,3);\draw (8,0)--(8,3);\node[left] at (0,1.5) {$a$};\node[below] at (1.5,0) {$b$};\node[below] at (5.5,0) {$c$};\node[below] at (9,0) {$d$};\node at (1.5,1.5) {$ab$};\node at (5.5,1.5) {$ac$};\node at (9,1.5) {$ad$};\end{tikzpicture}\end{center}
+With $a = 7$, $b = 3$, $c = 5$, $d = 2$: \ $7 \times 10 = 21 + 35 + 14 = 70$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Draw and find $4(x + 6)$.}{3.0in}{$4x + 24$.}{Where is each piece in the rectangle?}
+\turn{2}{$8 \times 106$ by II.1, in your head.}{3.0in}{$800 + 48 = 848$.}{Where is each piece in the rectangle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Beds and boards}
+\prob{3.} A bed 4 ft wide is made of sections 6, 5, and 3 ft long. Its area two ways?
+\work{0.6in}{$4 \times 14 = 56$; $24 + 20 + 12 = 56$.}
+\prob{4.} $5(2x - 3)$?
+\work{0.6in}{$10x - 15$.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 9.}\enspace A hopper cone of radius 10 ft and height 12 ft.
+\work{0.5in}{1{,}256 cu ft.}
+\head{To think about}
+Is a law about numbers really a law about space?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{1}{The rectangle and its pieces.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a rectangle 5 by $(2 + 4 + 3)$ squares. Show the three pieces and count.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove II.1 from the figure.}{{the rectangle on $a$ and $b + c + d$}/{drawn with $I.46$'s method},{upright lines at the cuts divide it}/{parallels (I.31)},{the pieces are $ab$, $ac$, $ad$}/{each has height $a$ (I.34)},{$a(b + c + d) = ab + ac + ad$}/{the whole equals its parts together}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$3x(x + 4)$?}{$3x^2 + 12x$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$-2(5 - y)$?}{$-10 + 2y$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must the pieces add to the whole?}{They fill the rectangle without overlapping, and the whole is the sum of its parts.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: a job at home where you multiply by splitting into pieces.}{Answers will vary.}}
+\end{backpic}
+\end{document}
