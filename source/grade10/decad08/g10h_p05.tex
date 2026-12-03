@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{VIII}{5}{What are the focus and the directrix?}
+\col{4.9in}
+\head{Today}
+Diocles needed a way to draw the parabola point by point on a flat surface, to shape a mirror. He used a point, the \emph{focus}, and a line, the \emph{directrix}: every point of the parabola is as far from the focus as from the line. Pappus later gave such a rule for all three curves.
+
+\emph{In general:}\enspace with focus $(0, p)$ and directrix $y = -p$, the parabola is $x^2 = 4py$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.55cm,y=0.55cm]\draw[thick,domain=-4.2:4.2,smooth] plot (\x,{\x*\x/4});\draw[soft] (-4.5,-1)--(4.5,-1);\node[soft,right] at (4.5,-1) {$y = -1$};\fill[river] (0,1) circle (3pt);\node[river,left] at (-0.1,1) {$F$};\fill (2,1) circle (2.5pt);\draw[river] (0,1)--(2,1);\draw[dashed] (2,1)--(2,-1);\node[right] at (2.15,0.6) {$(2, 1)$};\end{tikzpicture}\end{center}
+$p = 1$: \ $x^2 = 4y$. The point $(2, 1)$: 2 from $F(0, 1)$, and 2 from the line.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Check $(4, 4)$ on $x^2 = 4y$.}{3.0in}{To $F$: $\sqrt{16 + 9} = 5$; to the line: 5.}{Equally far?}
+\turn{2}{Focus $(0, 3)$, directrix $y = -3$. The rule?}{3.0in}{$x^2 = 12y$.}{Equally far?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Points}
+\prob{3.} On $x^2 = 12y$, the point with $x = 6$?
+\work{0.6in}{$(6, 3)$.}
+\prob{4.} The lowest point of $x^2 = 4py$, and its distance from $F$?
+\work{0.6in}{$(0, 0)$; $p$.}
+\prob{5.} \emph{Look back, Grade 10, Decad III, plate 3.}\enspace crd 36\textdegree\ in Ptolemy's circle?
+\work{0.5in}{About 37.08.}
+\head{To think about}
+Why should a point and a line make the same curve as a cone?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{5}{Focus and directrix.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Mark a focus 2 squares above a line. With a compass, mark six points as far from each. Join them.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Derive $x^2 = 4py$.}{{distance from $(x, y)$ to $F(0, p)$ is $\sqrt{x^2 + (y - p)^2}$}/{I.47},{distance to the line $y = -p$ is $y + p$}/{straight down to it},{$x^2 + (y - p)^2 = (y + p)^2$}/{the two are equal; square both},{$x^2 = 4py$}/{the squares of a sum and a difference (II.4, II.7)}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Focus $(0, 2)$: the rule, and the point with $x = 4$?}{$x^2 = 8y$; \ $(4, 2)$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$x^2 = 20y$: the focus and directrix?}{$(0, 5)$; \ $y = -5$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the lowest point halfway between focus and line?}{It lies straight between them and is as far from one as the other.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: with a string, a pin, and a ruler, draw a parabola from its focus and directrix.}{Answers will vary.}}
+\end{backpic}
+\end{document}

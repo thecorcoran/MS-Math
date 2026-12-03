@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{VIII}{2}{How did Menaechmus find the two means?}
+\col{4.9in}
+\head{Today}
+Menaechmus saw each condition of the two means as a curve. With $a = 1$ and $b = 2$, \ $x^2 = y$ and $y^2 = 2x$. Each is the shape of Galileo's thrown stone, one opening up and one opening sideways. Where the two curves cross, both conditions hold at once, and the crossing point gives the side of the double cube.
+
+\emph{In general:}\enspace the two means between $a$ and $b$ lie where $x^2 = ay$ and $y^2 = bx$ cross.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.3cm,y=1.3cm]\draw[soft,->] (0,0)--(2.2,0);\draw[soft,->] (0,0)--(0,2.2);\draw[river,thick,domain=0:1.45,smooth] plot (\x,{\x*\x});\draw[thick,domain=0:2,smooth] plot ({\x*\x/2},\x);\fill (1.26,1.587) circle (2pt);\node[right,fill=white,inner sep=1pt] at (1.4,1.2) {$(1.26, 1.59)$};\draw[soft] (1.27,1.57)--(1.45,1.25);\node[river,left] at (1.3,2.05) {$y = x^2$};\node[right] at (2.05,2.0) {$y^2 = 2x$};\end{tikzpicture}\end{center}
+Put $y = x^2$ into $y^2 = 2x$: \ $x^4 = 2x$, \ $x^3 = 2$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Check $(1.26, 1.587)$ on both curves.}{3.0in}{$1.26^2 \approx 1.588$; \ $1.587^2 \approx 2.52 = 2 \times 1.26$.}{Does it lie on both curves?}
+\turn{2}{The curves for means between 1 and 3?}{3.0in}{$x^2 = y$ and $y^2 = 3x$: they cross at $x \approx 1.442$.}{Does it lie on both curves?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Crossings}
+\prob{3.} Besides $(1.26, 1.59)$, where else do the curves meet?
+\work{0.6in}{At $(0, 0)$.}
+\prob{4.} Why can no compass trace these curves?
+\work{0.6in}{They are not circles or lines; they need a new instrument or a cone.}
+\prob{5.} \emph{Look back, Grade 10, Decad II, plate 3.}\enspace Sightings of 25\textdegree\ and 50\textdegree, 100 ft apart. The height?
+\work{0.5in}{About 76.6 ft.}
+\head{To think about}
+Is a point where two curves cross a true construction?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{2}{Two curves cross.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Plot $y = x^2$ and $y^2 = 2x$ from 0 to 2, four squares to 1. Mark where they cross.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the crossing gives the double cube.}{{on the first curve, $1 : x = x : y$}/{$x^2 = y$},{on the second, $x : y = y : 2$}/{$y^2 = 2x$},{at the crossing both hold}/{the point is on both curves},{$x$ is the first of two means between 1 and 2, so $x^3 = 2$}/{plate 1}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Curves for the means between 1 and 8? Their crossing?}{$x^2 = y$, $y^2 = 8x$: at $(2, 4)$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Check $(2, 4)$ on both.}{$4 = 2^2$; \ $16 = 8 \times 2$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must the crossing satisfy both proportions?}{Each curve is the set of points where one proportion holds; a point on both has both.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find a crossing of two curves you know (a line and a parabola) by drawing, then check it.}{Answers will vary.}}
+\end{backpic}
+\end{document}

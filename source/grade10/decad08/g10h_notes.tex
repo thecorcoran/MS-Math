@@ -1,0 +1,333 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad VIII: The parabola as a cut cone}
+\end{center}
+
+\subsection*{What this decad is for}
+The people of Delos, the story goes, were bidden to double a cube-shaped altar. Doubling the side makes it eight times as large, and the side that makes it twice as large, $\sqrt[3]{2}$ times the old one, cannot be found with compass and straightedge. Hippocrates of Chios turned the problem into finding two mean proportionals between the side and twice the side. Menaechmus, in the fourth century before Christ, saw each of the two proportions as a curve; where the curves cross, the side of the double cube appears. The curves were later found in the cone, and Apollonius named them: parabola, ellipse, hyperbola. Then Diocles, asked for a mirror that would burn, showed that the parabola sends every ray along its axis to one point, the focus.
+
+The decad follows that line. Plates 1 and 2 find the two means, first by arithmetic and then as a crossing of two curves. Plates 3 and 4 cut the cone and prove, after Apollonius, that the cut parallel to a side satisfies $y^2 = px$. Plate 5 gives the parabola a second definition, by a focus and a directrix, and derives $x^2 = 4py$. Plates 6 to 9 put the focus to work: in a dish, in Diocles's burning mirror, in a headlight, and in the vertex-form parabolas of Grade 9. Plate 10 builds a solar cooker with all of it, and with the noon sun of Decad VI. The question to keep in view: why should a problem about an altar lead to a mirror?
+
+\subsection*{Pacing}
+About twenty days. Plates 4, 7 and 10 may each take three. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Compass, ruler, protractor and squared paper.
+\item A calculator with a power key ($y^x$ or \verb|^|) for cube roots, sin, cos and tan and their inverses, a degree mode, and $\pi$.
+\item Something to cut into a cone: modelling clay, a carrot, or a paper cone and scissors (plate 3). A flashlight to shine on a wall or floor (plates 3 and 7).
+\item For plate 5, problem 11: a string, a pin or thumbtack, a ruler and a carpenter's square (or a stiff card with a square corner), on a board.
+\item A curved spoon (plate 7), a flashlight with its reflector visible (plate 8), and a bowl, umbrella or dish to measure (plates 4 and 6).
+\item For plate 10, if you build the cooker: a dish (an old satellite dish or a wok) lined with foil or mirror tape, a tape measure, and a dark pot.
+\end{itemize}
+\textbf{About the calculator.} For a cube root, type the number, then $y^x$, then $(1 \div 3)$. Have your student test the key on $27$ (cube root 3) and $2$ (cube root about $1.260$). Angles in this decad are in degrees: before plates 7, 8 and 10, have your student type $\sin 30$; if it does not show $0.5$, switch to degree mode.
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Doubling the side instead of the volume.} Doubling the side multiplies the volume by 8. The side of the double cube is the old side times $\sqrt[3]{2} \approx 1.260$.
+\item \textbf{The two means in the wrong order.} Between $a$ and $b$, the first mean is $x = \sqrt[3]{a^2 b}$ and the second is $y = x^2 \div a$. Check the answer as a chain: $a : x$, $x : y$, $y : b$ must all be the same ratio.
+\item \textbf{Half the width or the whole.} The rim point of a dish $w$ across and $d$ deep is $(\tfrac{w}{2}, d)$, not $(w, d)$. Using the whole width makes the focus four times too far.
+\item \textbf{$p$ or $4p$.} In $x^2 = 4py$, the number in front of $y$ is $4p$; the focus is $p$ above the vertex. In $x^2 = 12y$, $p = 3$, not 12. The chord through the focus, on the other hand, is $4p$ long.
+\item \textbf{The focus on the wrong side.} In vertex form $y = a(x - h)^2 + k$, the focus is $\tfrac{1}{4|a|}$ from the vertex, \emph{inside} the curve: above the vertex when $a$ is positive, below it when $a$ is negative.
+\item \textbf{The lean of the dish.} The dish's axis must point at the sun, so it leans from straight up by $90\dg$ minus the sun's height, not by the sun's height.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{How do you double a cube?}
+\point If $a : x = x : y = y : b$, then $x^3 = a^2 b$; with $b = 2a$, the cube on $x$ is twice the cube on $a$. Doubling the cube is finding two mean proportionals.
+\watch Doubling the side (which gives 8 times the volume). Taking the square root where the cube root is needed. Giving the means in the wrong order, or giving only one of them.
+
+\begin{enumerate}
+\item $a = 2$: $x^3 = 2 \times 2^3 = 16$, so $x = \sqrt[3]{16} \approx 2.52$ ft. (Or $2 \times 1.260 \approx 2.52$.) Twice the volume, not twice the side.
+\item $a = 4$, $b = 32$: $x^3 = a^2 b = 16 \times 32 = 512$, so $x = 8$; $y = x^2 \div a = 64 \div 4 = 16$. Check: $4 : 8 = 8 : 16 = 16 : 32$, each $\tfrac12$.
+\item 8: $2 \times 2 \times 2$.
+\item $\sqrt[3]{3} \approx 1.442$.
+\item \emph{Look back to Grade 10, Decad II, plate 1: a side from the hypotenuse and an angle.} $a = 30\sin 40\dg \approx 30 \times 0.6428 \approx 19.28$.
+\item \emph{Drawing.} A square of side 4 squares and one of side about $5.04$ squares ($4 \times 1.260$). Cubes on these sides compare as 2 to 1: $5.04^3 \approx 128.0$ against $4^3 = 64$. The drawing shows how little the side grows: about a quarter, for twice the volume. Look for the student to say ``twice'', not ``a quarter more''.
+\item \emph{Proof panel: prove $x^3 = a^2 b$.}
+\begin{itemize}
+\item $a : x = x : y$ gives $x^2 = ay$. Reason: cross products.
+\item $x : y = y : b$ gives $y^2 = xb$. Reason: cross products.
+\item $x^4 = a^2 y^2 = a^2 x b$. Reason: square the first; put in the second.
+\item $x^3 = a^2 b$. Reason: divide by $x$.
+\end{itemize}
+To count, the student's wording must turn each proportion into a product (the product of the means equals the product of the extremes), square the first so that $y^2$ appears, replace $y^2$ by $xb$ from the second, and divide by $x$ (which is not zero).
+\item $x^3 = 1 \times 8 = 8$: $x = 2$, $y = 4$. Check: $1 : 2 = 2 : 4 = 4 : 8$.
+\item $x^3 = 2^2 \times 54 = 216$: $x = 6$, $y = 36 \div 2 = 18$. Check: $2 : 6 = 6 : 18 = 18 : 54$, each $\tfrac13$.
+\item \emph{Why is the first mean the side of the double cube when $b = 2a$?} By problem 7, $x^3 = a^2 b = a^2 \times 2a = 2a^3$: the cube on $x$ is twice the cube on $a$. A weaker answer says ``because $b$ is twice $a$'' without carrying $b = 2a$ into $x^3 = a^2 b$; the doubling of a length becomes a doubling of a volume only through that rule.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A shoebox 12 in by 7 in by 5 in holds 420 cubic inches. For twice as much, every side times $\sqrt[3]{2} \approx 1.26$: about 15.1 in by 8.8 in by 6.3 in. Check: $15.12 \times 8.82 \times 6.30 \approx 840$.'' Look for every side multiplied by the same $1.26$ (not one side doubled, which also doubles the volume but changes the shape), and a check of the new volume.
+\end{enumerate}
+
+%==================================================
+\plate{2}{How did Menaechmus find the two means?}
+\point Each of the two proportions is a curve: with $a = 1$, $b = 2$, $x^2 = y$ and $y^2 = 2x$. Where they cross, both hold at once, and $x^3 = 2$.
+\watch Reading the crossing off the graph and stopping there: the point must be checked in both equations. Forgetting the crossing at the origin. Confusing which curve opens up ($x^2 = y$) and which opens sideways ($y^2 = 2x$).
+
+\begin{enumerate}
+\item First curve: $1.26^2 \approx 1.588$, close to $1.587$. Second: $1.587^2 \approx 2.519$, close to $2 \times 1.26 = 2.52$. The point satisfies both, to the rounding.
+\item $x^2 = y$ and $y^2 = 3x$. Putting the first into the second: $x^4 = 3x$, $x^3 = 3$, $x = \sqrt[3]{3} \approx 1.442$ (and $y = x^2 \approx 2.080$).
+\item At $(0, 0)$: both $0^2 = 0$ and $0^2 = 2 \times 0$ hold. It is a crossing, but it gives no mean.
+\item They are not circles or straight lines, the only curves compass and straightedge draw. They need a new instrument, or a cone to cut them from.
+\item \emph{Look back to Grade 10, Decad II, plate 3: a height from two sightings.} The angle at the top is $50\dg - 25\dg = 25\dg$, the same as the far sighting, so the near sighting point is 100 ft from the top. Height $= 100\sin 50\dg \approx 76.6$ ft. (Or by the two tangents: $100\tan 25\dg\tan 50\dg \div (\tan 50\dg - \tan 25\dg) \approx 76.6$.)
+\item \emph{Drawing.} Four squares to 1. $y = x^2$ through $(0, 0)$, $(0.5, 0.25)$, $(1, 1)$, $(1.5, 2.25)$, $(2, 4)$: in squares $(0, 0)$, $(2, 1)$, $(4, 4)$, $(6, 9)$, $(8, 16)$. $y^2 = 2x$ through $(0, 0)$, $(0.5, 1)$, $(1, 1.41)$, $(2, 2)$: in squares $(0, 0)$, $(2, 4)$, $(4, 5.7)$, $(8, 8)$. They cross at about $(1.26, 1.59)$, about 5 squares across and $6.3$ up. A reading within a tenth of a unit is good.
+\item \emph{Proof panel: prove the crossing gives the double cube.}
+\begin{itemize}
+\item On the first curve, $1 : x = x : y$. Reason: $x^2 = y$.
+\item On the second, $x : y = y : 2$. Reason: $y^2 = 2x$.
+\item At the crossing both hold. Reason: the point is on both curves.
+\item $x$ is the first of two means between 1 and 2, so $x^3 = 2$. Reason: plate 1.
+\end{itemize}
+To count, the student's wording must read each equation back as a proportion, say that the crossing point lies on both curves and so satisfies both proportions at once, making a continued proportion $1 : x = x : y = y : 2$, and then cite plate 1's rule with $a = 1$, $b = 2$.
+\item $x^2 = y$ and $y^2 = 8x$. Then $x^4 = 8x$, $x^3 = 8$, $x = 2$, $y = 4$: they cross at $(2, 4)$.
+\item First: $2^2 = 4$. Second: $4^2 = 16 = 8 \times 2$. Both hold.
+\item \emph{Why must the crossing satisfy both proportions?} Each curve is exactly the set of points where its own proportion holds; a point on both curves is in both sets, so both proportions hold there, and together they make the chain of two means. A weaker answer says ``because that is where they meet'' without saying that each curve \emph{is} its proportion, every point on it and no point off it.
+\item \emph{Your own.} Sample: ``The line $y = x + 2$ and the parabola $y = x^2$. On squared paper they seem to cross at $(2, 4)$ and $(-1, 1)$. Check: $4 = 2 + 2$ and $4 = 2^2$; $1 = -1 + 2$ and $1 = (-1)^2$.'' Look for the crossing read from a drawing and then checked in both equations.
+\end{enumerate}
+
+%==================================================
+\plate{3}{What curves can a cone give?}
+\point One double cone, cut by planes at every tilt, gives every one of the curves: level, a circle; tilted a little, an ellipse; parallel to a side, a parabola; steeper, a hyperbola in two pieces.
+\watch Calling any open curve a parabola: the parabola needs a plane exactly parallel to a side; steeper gives a hyperbola. Thinking of the cone as one nappe only: the hyperbola needs both halves. On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
+
+\begin{enumerate}
+\item A level plane, square to the cone's axis.
+\item The hyperbola: a plane steeper than a side, which cuts both halves of the double cone.
+\item No. A parabola's plane is parallel to one side of the cone, so it never meets that side, and the curve runs on without closing. An ellipse's plane cuts across every side.
+\item ``Laying alongside'': a square is laid exactly along a given line, neither falling short nor running over (plate 4 explains this).
+\item \emph{Look back to Grade 10, Decad II, plate 6: a level distance from a slope.} $150\cos 20\dg \approx 150 \times 0.9397 \approx 141.0$ ft.
+\item A single point: the tip.
+\item Two crossing straight lines, both sides of the cone along which the plane passes through the tip.
+\item An ellipse; tilted far enough, a parabola (when the beam's edge runs parallel to the floor) or a hyperbola.
+\item Being parallel to one side of the cone, the plane never meets that side, however far it is carried, so the curve never comes back round.
+\item \emph{Why are the circle and the parabola both cuts of one cone?} Each is the same cone met by a plane; only the plane's tilt differs, and as the tilt grows the circle stretches into ellipses until, at the tilt of a side, it opens into the parabola. A weaker answer says ``because they are both curves'' or ``both are round'', missing that one solid and one changing tilt make them a single family.
+\item \emph{Your own.} Sample: ``I cut a carrot near the thick end, straight across: a circle. A small slant: an oval. Then I cut parallel to the carrot's side: the cut went out the bottom and did not close, a parabola.'' Look for at least three tilts, sketched and named, and the parabola's cut parallel to the side. (A carrot is only roughly a cone; the shapes need not be exact.)
+\end{enumerate}
+
+%==================================================
+\plate{4}{Why is the cut a parabola?}
+\point Through any point of the cut a level circle of the cone meets it in a chord; the half chord squared is the product of the two pieces of the circle's diameter. One piece is fixed (the plane is parallel to a side), the other grows in step with the distance down, so $y^2 = Lx$. (The plate calls Apollonius's fixed line $L$; from plate 5 on, $p$ means the focus distance.)
+\watch Expecting $y$ itself to grow in step with $x$: it is the \emph{square} of $y$ that does, so four times as far down is only twice as wide. Forgetting both signs of $y$ when plotting.
+
+\begin{enumerate}
+\item $y^2 = 6 \times 1.5 = 9$, so $y = 3$ (and $-3$).
+\item $4^2 = L \times 2$: $16 = 2L$, so $L = 8$.
+\item The square on the half chord is laid exactly along the line $L$, as a rectangle of the same area: it neither falls short (\emph{ellipse}) nor runs over (\emph{hyperbola}).
+\item Three times: $y^2$ grows 9 times, so $y$ grows $\sqrt9 = 3$ times.
+\item \emph{Look back to Grade 10, Decad II, plate 9: Eratosthenes.} $7.2\dg$ is $\tfrac{7.2}{360} = \tfrac1{50}$ of a turn. Circumference $= 500 \times 50 = 25{,}000$ miles.
+\item \emph{Drawing.} One square to 1.5. $x = 0$, $1.5$, $6$, $13.5$ give $y = 0$, $\pm3$, $\pm6$, $\pm9$. In squares: $(0, 0)$, $(1, \pm2)$, $(4, \pm4)$, $(9, \pm6)$. The curve lies on its side, opening to the right, and widens ever more slowly. A good drawing is smooth through the origin, not pointed.
+\item \emph{Proof panel: show $y^2$ grows in step with $x$.}
+\begin{itemize}
+\item A level circle through the point; the cut meets it in a chord. Reason: a level plane cuts the cone in a circle.
+\item Half chord$^2$ $=$ product of the diameter's pieces. Reason: III.35; Grade 9, IX.6.
+\item One piece is the same at every level. Reason: the plane is parallel to a side.
+\item The other piece grows in step with $x$. Reason: similar triangles in the cone (VI.4).
+\item $y^2 = Lx$ for a fixed $L$. Reason: a fixed piece times one in step with $x$.
+\end{itemize}
+To count, the student's wording must say that the half chord is square to the diameter, so its square is the product of the diameter's two pieces (the mean proportional of Grade 9); that one piece is fixed \emph{because} the cutting plane runs parallel to a side; and that the other grows in proportion to the distance $x$ along the cut by similar triangles. Then $y^2$ is a fixed length times something proportional to $x$.
+\item $y^2 = 10 \times 10 = 100$, so $y = 10$.
+\item Yes. $y = x^2$ is $x^2 = 1 \times y$: the same curve with the letters exchanged, turned on its side, with $L = 1$.
+\item \emph{Why does one piece of the diameter stay the same?} The cutting plane runs parallel to a side of the cone, so at every level it stands the same distance from that side; the piece of the level diameter between the cut and that side is that distance, the same at every level. A weaker answer says ``because the plane is parallel'' without saying what it is parallel to, or how that keeps a length fixed.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``I measured the edge of a mixing bowl seen side-on, down from its lowest point: at 1 in along, the half width was 2 in; at 4 in along, 4 in. $2^2 \div 1 = 4$ and $4^2 \div 4 = 4$: the same $p$, so it fits $y^2 = 4x$, with $L = 4$.'' Look for at least two measured points, $y^2 \div x$ worked out for each, and a judgment whether they agree. (Many bowls are spheres, and will not quite agree; plate 8 explains why they nearly do.)
+\end{enumerate}
+
+%==================================================
+\plate{5}{What are the focus and the directrix?}
+\point Every point of a parabola is as far from a point (the focus) as from a line (the directrix). With focus $(0, p)$ and directrix $y = -p$, setting the two distances equal gives $x^2 = 4py$.
+\watch Measuring to the directrix slantwise: the distance to a line is straight down to it, $y + p$. Writing $x^2 = py$ instead of $4py$. Placing the focus at $(0, 4p)$.
+
+\begin{enumerate}
+\item $4^2 = 16 = 4 \times 4$: on the curve. To $F(0, 1)$: $\sqrt{4^2 + 3^2} = \sqrt{25} = 5$. Down to $y = -1$: $4 + 1 = 5$. Equally far.
+\item $p = 3$: $x^2 = 4 \times 3 \times y = 12y$.
+\item $36 = 12y$, so $y = 3$: $(6, 3)$.
+\item $(0, 0)$; its distance from $F$ is $p$ (and from the directrix also $p$).
+\item \emph{Look back to Grade 10, Decad III, plate 3: Ptolemy's chords.} crd $36\dg = 120\sin 18\dg \approx 120 \times 0.3090 \approx 37.08$. (It is the side of the regular decagon in a circle of radius 60.)
+\item \emph{Drawing.} The focus 2 squares above the line, so the lowest point is 1 square above it. A point as far from each, at distance $r$, lies $r$ squares above the line and on a circle of radius $r$ about the focus. $r = 2$: level with the focus, 2 squares to either side. $r = 3$: about $2.8$ squares to either side, 3 above the line. $r = 5$: 4 squares to either side, 5 above the line. Those six points and the lowest point, joined smoothly, make the curve. Look for each point checked by both distances.
+\item \emph{Proof panel: derive $x^2 = 4py$.}
+\begin{itemize}
+\item The distance from $(x, y)$ to $F(0, p)$ is $\sqrt{x^2 + (y - p)^2}$. Reason: I.47.
+\item The distance to the line $y = -p$ is $y + p$. Reason: straight down to it.
+\item $x^2 + (y - p)^2 = (y + p)^2$. Reason: the two are equal; square both.
+\item $x^2 = 4py$. Reason: the squares of a sum and a difference (II.4, II.7).
+\end{itemize}
+To count, the student's wording must find the distance to the focus by I.47 (run $x$, rise $y - p$), the distance to the line as the straight drop $y + p$, set them equal and square, and expand: $(y + p)^2 - (y - p)^2 = 4py$, since the squares of a sum and a difference differ by four times the product.
+\item $p = 2$: $x^2 = 8y$. At $x = 4$: $16 = 8y$, $y = 2$: $(4, 2)$, level with the focus.
+\item $4p = 20$, $p = 5$: focus $(0, 5)$; directrix $y = -5$.
+\item \emph{Why is the lowest point halfway between focus and line?} The lowest point lies on the line straight from the focus down to the directrix, and as a point of the parabola it must be as far from the focus as from the line; the only point of that segment equally far from both ends is its middle. A weaker answer says ``because it is the middle of the curve'' without using the equal-distance rule.
+\item \emph{Your own.} Sample: ``I laid a ruler along the bottom of a board as the directrix and stood a carpenter's square on it. I tied a string to the top of the square's upright arm, cut it to the length of that arm, and pinned the other end at the focus. Holding the string tight against the upright with the pencil, I slid the square along the ruler. The pencil was always as far from the pin as from the ruler.'' Look for the reason it works: string length $=$ arm length, so pencil to pin equals pencil down the arm to the ruler.
+\end{enumerate}
+
+%==================================================
+\plate{6}{Where is the focus of a dish?}
+\point The rim point $(\tfrac{w}{2}, d)$ lies on $x^2 = 4py$, so $p = \dfrac{(w/2)^2}{4d} = \dfrac{w^2}{16d}$ above the bottom.
+\watch Using the whole width as $x$. Measuring the focus from the rim instead of from the bottom. On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
+
+\begin{enumerate}
+\item $18^2 = 4p \times 9$: $324 = 36p$, $p = 9$ in, level with the rim (the dish is 9 in deep).
+\item $9^2 = 4p \times 2$: $81 = 8p$, $p \approx 10.1$ in. (By the rule: $18^2 \div 32 = 10.125$.)
+\item Nearer the bottom: $d$ is in the denominator, so a larger $d$ makes $p$ smaller.
+\item $20^2 = 4 \times 10 \times d$: $400 = 40d$, $d = 10$ in.
+\item \emph{Look back to Grade 10, Decad III, plate 6: the half chord.} crd $120\dg = \sqrt{120^2 - 60^2} \approx 103.92$, and $(\text{crd } 30\dg)^2 = 60 \times (120 - 103.92) \approx 964.6$, so crd $30\dg \approx 31.06$. (Check: $120\sin 15\dg \approx 31.06$.)
+\item $30^2 = 4p \times 5$: $900 = 20p$, $p = 45$ cm above the bottom.
+\item $15^2 = 4 \times 15 \times d$: $225 = 60d$, $d = 3.75$ in.
+\item Out in front: the focus is 45 cm up and the dish only 5 cm deep, so 40 cm beyond the rim.
+\item Twice as far: $p = \tfrac{w^2}{16d}$, and halving $d$ doubles $p$.
+\item \emph{Why does the rim give $p$?} The rim is a point of the parabola, so its two numbers, half the width across and the depth up, must satisfy $x^2 = 4py$; with $x$ and $y$ known, only $p$ is left to find. A weaker answer says ``you measure it'' without saying that the rim lies on the curve, and that one point of a parabola with its vertex at the bottom fixes $p$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our umbrella is 40 in across and 8 in deep at the centre. $20^2 = 4p \times 8$: $400 = 32p$, $p = 12.5$ in, so the focus would be 12.5 in from the centre of the cloth, 4.5 in beyond the rim.'' Look for half the width used, the depth measured from the rim's level, and the focus placed inside or out in front.
+\end{enumerate}
+
+%==================================================
+\plate{7}{Why does the parabola burn?}
+\point A ray coming in parallel to the axis, reflected from a parabola, passes through the focus. Since $PF = PD$, triangle $FPD$ is isosceles; the line halving its top angle touches the curve only at $P$, so it is the tangent, and the incoming ray and the line to the focus make equal angles with it.
+\watch Measuring the angle of reflection from the curve's lowest point rather than from the tangent at the point struck. Reflecting off a line drawn by eye that is not tangent: the tangent's slope at $x$ on $x^2 = 4py$ is $\tfrac{x}{2p}$.
+
+\begin{enumerate}
+\item $\tan^{-1}\tfrac23 \approx 33.7\dg$ from level. Check the equal angles: the incoming ray, straight down, makes $90\dg - 33.7\dg = 56.3\dg$ with the tangent; the line from $(12, 4)$ to $F(0, 9)$ goes $12$ left and $5$ up, at $\tan^{-1}\tfrac{5}{12} \approx 22.6\dg$ above level, while the tangent, on that side, runs $33.7\dg$ below level; so the line to the focus makes $22.6\dg + 33.7\dg = 56.3\dg$ with the tangent. Equal.
+\item A sphere bends its far rays too sharply: rays far from the axis cross the axis nearer the mirror than rays close to it, so the light gathers in a smeared line, not a point.
+\item $36 = 36y$, so $(6, 1)$. To $F(0, 9)$: $\sqrt{36 + 64} = \sqrt{100} = 10$. Yes. (Down to the directrix: $1 + 9 = 10$.)
+\item Diocles's work, and burning mirrors with it, were carried on in Arabic; al-Haytham's writings on mirrors and light were put into Latin in the twelfth century.
+\item \emph{Look back to Grade 10, Decad IV, plate 5: the sine of a sum.} $\sin 75\dg = \sin 45\dg\cos 30\dg + \cos 45\dg\sin 30\dg = \tfrac{\sqrt6 + \sqrt2}{4} \approx 0.9659$.
+\item \emph{Drawing.} $x^2 = 8y$, focus $(0, 2)$. Rays at, say, $x = 2$, $4$ and $-4$ strike $(2, 0.5)$, $(4, 2)$, $(-4, 2)$. At $(2, 0.5)$ the tangent rises at $\tan^{-1}\tfrac12 \approx 26.6\dg$; at $(\pm4, 2)$ at $45\dg$. Reflected with a protractor (equal angles on either side of the tangent), each ray should pass within a few tenths of a square of the focus. The rays at $x = \pm4$ go straight across, level.
+\item \emph{Proof panel: prove the reflected ray meets $F$.}
+\begin{itemize}
+\item $P$ on the parabola; $D$ straight below it on the directrix. Reason: the ray comes in along $DP$ carried up.
+\item $PF = PD$. Reason: focus and directrix.
+\item The line halving $\angle FPD$ is square to $FD$. Reason: I.5, I.8.
+\item Any other point $Q$ on it has $QF = QD$, longer than $Q$'s drop to the directrix. Reason: a slant is longer than the square drop (I.19).
+\item So the line touches the curve only at $P$: it is the tangent. Reason: $Q$ lies outside the curve.
+\item The ray and $PF$ make equal angles with it. Reason: vertical angles (I.15).
+\item So the ray leaves along $PF$. Reason: a mirror's equal angles.
+\end{itemize}
+To count, the student's wording must name the isosceles triangle $FPD$ from the focus-directrix rule, say that the line halving its top angle at $P$ is the tangent, because every other point of that line is farther from the focus than from the directrix and so lies outside the curve, carry the angle on the $D$ side across the tangent to the incoming ray by vertical angles, and conclude that a mirror, making equal angles, sends the ray along $PF$.
+\item $18^2 = 36y$, $y = 9$: $(18, 9)$. To $F(0, 9)$: 18, straight across. (Down to the directrix: $9 + 9 = 18$.)
+\item Straight across, level, to $F(0, 9)$: the point is at the focus's height.
+\item \emph{Why must equal distances give equal angles?} $PF = PD$ makes triangle $FPD$ isosceles, and the line that halves its top angle is square to the base $FD$ and touches the curve at $P$; so the angle from the tangent to $PF$ equals the angle from the tangent to $PD$, and by vertical angles to the incoming ray. A weaker answer says ``because the mirror reflects equally'' without the isosceles triangle, which is where the equal distances turn into equal angles.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``In a dark room I shone a flashlight straight into the bowl of a soup spoon. A bright spot formed on a card held about 2 cm in front of the bowl, a little blurred at the edges.'' Look for the light gathered in front of the curve, and, for full credit, the blur explained: a spoon is closer to a sphere than to a parabola (problem 2).
+\end{enumerate}
+
+%==================================================
+\plate{8}{What does the mirror do run backward?}
+\point Run backward, the burning mirror sends light from the focus out parallel to the axis: a beam that does not spread. Near its bottom a sphere of radius $R$ is nearly the parabola with $p = \tfrac{R}{2}$.
+\watch Putting the sphere's focus at its centre ($R$) instead of halfway ($\tfrac{R}{2}$). Subtracting in the wrong order for the sphere's rise: it is $R - \sqrt{R^2 - x^2}$. On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
+
+\begin{enumerate}
+\item About 10 in from the bottom: $\tfrac{R}{2} = \tfrac{20}{2}$.
+\item $x^2 = 4y$: $4p = 4$, $p = 1$. The bulb goes at the focus, 1 in above the bottom.
+\item They gather: from beyond the focus the rays leave tipped in toward the axis, cross it some way out, and then spread.
+\item Every ray parallel to the axis meets at one point; a sphere smears the far rays (plate 7, problem 2), and a telescope wants a sharp point.
+\item \emph{Look back to Grade 10, Decad IV, plate 9: the angle between two lines.} $\tan^{-1}3 - \tan^{-1}1 \approx 71.57\dg - 45\dg \approx 26.6\dg$. (Or $\tan\theta = \tfrac{3 - 1}{1 + 3 \times 1} = \tfrac12$.)
+\item $40 - \sqrt{1600 - 144} = 40 - \sqrt{1456} \approx 40 - 38.16 \approx 1.84$ in.
+\item $x^2 = 80y$: $144 = 80y$, $y = 1.8$ in. Against the sphere's $1.84$: still close, but the gap ($0.04$ in) is about sixteen times what it was at 6 in ($0.003$): the sphere and parabola part as we move out.
+\item $4p = 10$, $p = 2.5$ units above the bottom.
+\item At the focus: only then do the rays leave parallel.
+\item \emph{Why do rays from the focus leave parallel?} A ray of light takes the same path in either direction; a ray coming in parallel to the axis is sent to the focus (plate 7), so a ray leaving the focus along that same line is sent back out along the axis. A weaker answer says ``because the mirror is a parabola'' without the reversal: that the burning mirror's path, run the other way, is the beam.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our flashlight's reflector is about 2 in across and $\tfrac34$ in deep. If it is a parabola, $1^2 = 4p \times 0.75$, so $p = \tfrac13$ in. The bulb sits about a third of an inch up, well inside the cup.'' Look for the reflector's width and depth, $p$ worked out as on plate 6, and the bulb compared with it.
+\end{enumerate}
+
+%==================================================
+\plate{9}{Where is the focus of a parabola you know?}
+\point $y = a(x - h)^2 + k$ is $(x - h)^2 = \tfrac1a(y - k)$, the parabola $x^2 = 4py$ slid to the vertex $(h, k)$, with $4p = \tfrac1a$: the focus is $\tfrac{1}{4|a|}$ from the vertex, inside the curve.
+\watch Using $p = \tfrac1a$ or $p = 4a$. Putting the focus above the vertex when $a$ is negative. Adding $p$ to $h$ instead of to $k$.
+
+\begin{enumerate}
+\item $a = 1$: $4p = 1$, $p = \tfrac14$. Focus $(0, \tfrac14)$.
+\item Vertex $(3, 1)$. $a = 2$: $p = \tfrac18 = 0.125$. Focus $(3, 1.125)$.
+\item $a = -16$: $p = \tfrac{1}{64}$. The focus is $\tfrac1{64}$ below the top $(0, 64)$, at height $63\tfrac{63}{64}$: just below the top, since the curve opens down.
+\item $4p = 12$: the chord through the focus is 12.
+\item \emph{Look back to Grade 10, Decad V, plate 6: an angle from three sides.} $\cos C = \tfrac{36 + 49 - 64}{2 \times 6 \times 7} = \tfrac{21}{84} = 0.25$, so $C \approx 75.5\dg$.
+\item \emph{Drawing.} $y = \tfrac18x^2$ through $(0, 0)$, $(\pm2, 0.5)$, $(\pm4, 2)$, $(\pm6, 4.5)$, $(\pm8, 8)$. Focus $(0, 2)$. The chord through the focus runs level from $(-4, 2)$ to $(4, 2)$, 8 long, and ends on the curve: a good check of the drawing.
+\item \emph{Proof panel: prove $p = \tfrac{1}{4a}$.}
+\begin{itemize}
+\item $y - k = a(x - h)^2$. Reason: vertex form.
+\item $(x - h)^2 = \tfrac1a(y - k)$. Reason: divide by $a$.
+\item This is $x^2 = 4py$ moved to $(h, k)$. Reason: plate 5, slid.
+\item $4p = \tfrac1a$, so $p = \tfrac{1}{4a}$. Reason: the two rules agree.
+\end{itemize}
+To count, the student's wording must bring the equation to the form (square of the run from the vertex) $=$ (number) $\times$ (rise from the vertex), recognize it as plate 5's parabola with the vertex moved from $(0, 0)$ to $(h, k)$, and match the numbers in front: $4p = \tfrac1a$.
+\item $4p = 20$, $p = 5$: focus $(0, 5)$; chord 20.
+\item Vertex $(2, 6)$. $a = -\tfrac14$: $p = \tfrac{1}{4 \times \frac14} = 1$, and the curve opens down, so the focus is 1 below the vertex: $(2, 5)$.
+\item \emph{Why is the chord through the focus $4p$ long?} At the focus's height $y = p$, $x^2 = 4p \times p = 4p^2$, so $x = \pm 2p$; the chord runs from $-2p$ to $2p$, $4p$ long. A weaker answer says ``because the rule has $4p$ in it'' without putting $y = p$ into the rule and finding both ends.
+\item \emph{Your own.} Sample: ``From Grade 9: $y = x^2 - 6x + 5$. Completing the square, $y = (x - 3)^2 - 4$: vertex $(3, -4)$, $a = 1$, $p = \tfrac14$. The focus is $(3, -3.75)$, and the chord through it is 1 long.'' Look for the curve brought to vertex form first, $p$ from $a$, and the focus placed on the inside of the curve.
+\end{enumerate}
+
+%==================================================
+\plate{10}{A solar cooker}
+\point The decad's tools together build a cooker: the rim gives $p$ (plate 6), the focus places the pot (plate 7), $\pi r^2$ gives the sunlight caught, and the noon sun's height (Decad VI) gives the lean.
+\watch Leaning the dish by the sun's height instead of by $90\dg$ minus it. Using the diameter 36 in $\pi r^2$. In problem 2, misreading the rate: 1 watt for every 1.55 sq in.
+
+\begin{enumerate}
+\item $\pi \times 18^2 = 324\pi \approx 1018$ sq in. Tool: the area of a circle.
+\item About 657 watts: $1018 \div 1.55 \approx 657$. (Strong sunlight brings about 1{,}000 watts to a square metre, and a square metre is about 1{,}550 sq in: so 1 watt per 1.55 sq in.) Tool: a rate times an area.
+\item $90\dg - 43\dg = 47\dg$ from straight up, toward the south, so that the axis points at the noon sun.
+\item $12^2 = 36y$, $y = 4$: the ray strikes $(12, 4)$. To the pot at $(0, 9)$: $\sqrt{144 + 25} = 13$ in. (Down to the directrix: $4 + 9 = 13$.)
+\item \emph{Look back to Grade 10, Decad VI, plate 5: radians.} $60 \times \tfrac{\pi}{180} = \tfrac{\pi}{3} \approx 1.047$.
+\item \emph{Drawing.} One square to 3 in: the dish 12 squares across and 3 deep, the rim at $(\pm6, 3)$ squares, the bottom at $(0, 0)$, and in between $(\pm4, 1.33)$ and $(\pm2, 0.33)$. The focus at $(0, 3)$ squares, level with the rim. A ray straight down at 4 squares out strikes $(4, 1.33)$ and goes to the focus; a ray at 6 squares strikes the rim and goes straight across.
+\item \emph{Proof panel: place the pot.}
+\begin{itemize}
+\item The rim point $(18, 9)$ lies on $x^2 = 4py$. Reason: the dish is a parabola.
+\item $324 = 36p$, so $p = 9$. Reason: divide.
+\item Rays parallel to the axis reflect through $(0, 9)$. Reason: plate 7.
+\item The pot hangs at $(0, 9)$, level with the rim. Reason: the dish is 9 deep.
+\end{itemize}
+To count, the student's wording must use half the width ($18$, not $36$) with the depth as the rim point, find $p$ from it, cite plate 7 for the rays meeting at the focus, and place the pot at that height on the axis, comparing it with the depth to say it is level with the rim.
+\item $90\dg - 19.6\dg = 70.4\dg$ from upright.
+\item $18^2 = 4p \times 4$: $324 = 16p$, $p = 20.25 \approx 20.3$ in above the bottom, well out in front of the rim.
+\item \emph{Why must the axis point at the sun?} Only rays parallel to the axis reflect through the focus (plate 7); if the sun's rays come in slantwise, they gather to a spread-out patch beside the pot, not on it. A weaker answer says ``to get the most sun'' without the reason that only rays along the axis meet at the focus.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``An old satellite dish 30 in across and 4 in deep, lined with mirror tape. $15^2 = 16p$, $p \approx 14.1$ in: the pot on a wire arm 14 in out from the centre. Opening $\pi \times 15^2 \approx 707$ sq in, about 456 watts. In December our noon sun is $19.6\dg$ high, so it leans $70.4\dg$, nearly on its back edge.'' Look for the focus from the rim, the pot placed there, and a lean worked out for a real day.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $x^3 = 9 \times 24 = 216$: $x = 6$, $y = 36 \div 3 = 12$. Means 6 and 12.
+\item $x^3 = 27$: $x = 3$, $y = 9$.
+\item $3 \times \sqrt[3]2 \approx 3 \times 1.260 \approx 3.78$. (Or $\sqrt[3]{54}$.)
+\item $\sqrt[3]5 \approx 1.710$.
+\item $y^2 = 36$: $y = \pm6$.
+\item $36 = 2p$: $p = 18$.
+\item The parabola.
+\item The circle.
+\item $p = 4$: $x^2 = 16y$.
+\item $4p = 6$, $p = 1.5$: $(0, 1.5)$.
+\item $64 = 16y$, $y = 4$: $(8, 4)$.
+\item To $(0, 4)$: 8, straight across. Down to $y = -4$: $4 + 4 = 8$.
+\item $10^2 = 4p \times 5$: $p = 5$ in.
+\item $24^2 = 4p \times 6$: $576 = 24p$, $p = 24$ in.
+\item $12^2 = 4 \times 6 \times d$: $144 = 24d$, $d = 6$ in.
+\item $4p = 20$.
+\item $4p = 12$, $p = 3$: $(0, 3)$.
+\item $4p = 2$, $p = 0.5$: $(0, 0.5)$.
+\item Vertex $(1, 2)$; $p = \tfrac14$: focus $(1, 2.25)$.
+\item Vertex $(0, 4)$, opening down; $p = \tfrac14$: focus $(0, 3.75)$.
+\item $p = \tfrac{30}{2} = 15$: $x^2 = 60y$.
+\item $4p = 2$, $p = 0.5$ unit above the bottom.
+\item Focus $(0, 1)$: $\sqrt{36 + 64} = 10$. (Or $9 + 1 = 10$.)
+\item $(2, 1)$ is level with the focus $(0, 1)$: the ray goes straight across, through $(0, 1)$.
+\item $\pi \times 12^2 = 144\pi \approx 452$ sq in.
+\item $90\dg - 66.4\dg = 23.6\dg$.
+\item $p = \tfrac{w^2}{16d}$: doubling $w$ makes $p$ four times as far.
+\item Doubling $d$ makes $p$ half as far.
+\end{enumerate}
+
+\end{document}
