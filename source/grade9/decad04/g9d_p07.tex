@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{7}{If the squares add up, is the angle right?}
+\col{4.9in}
+\head{Today}
+Euclid I.48, the last proposition of Book I, is the converse: if the square on one side of a triangle equals the squares on the other two, the angle between those two is right. At $A$ raise $AD$ square to $AC$ with $AD = AB$. Then $DC$ and $BC$ have equal squares, so they are equal, and the two triangles have three sides equal.
+
+\emph{In general:}\enspace if $BC^2 = AB^2 + AC^2$, then $\angle BAC$ is right.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(2.4,0)--(0.25,1.78)--cycle;\draw[river] (0,0)--(0,-1.8)--(2.4,0);\draw (0,-0.25)--(0.25,-0.25)--(0.25,0);\node[left] at (0,0) {$A$};\node[right] at (2.4,0) {$C$};\node[above] at (0.25,1.8) {$B$};\node[left] at (0,-1.8) {$D$};\end{tikzpicture}\end{center}
+$DC^2 = DA^2 + AC^2$ (I.47) $= AB^2 + AC^2 = BC^2$. So $DC = BC$; with $AD = AB$ and $AC$ shared, I.8 gives $\angle BAC = \angle DAC$, a right angle.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Sides 20, 21, 29. Is there a right angle? Where?}{3.0in}{Yes: $400 + 441 = 841$; between 20 and 21.}{Which side is across from the angle?}
+\turn{2}{Why must $DC$ equal $BC$ if their squares are equal?}{3.0in}{Lines with equal squares are equal: a longer line has the larger square.}{Which side is across from the angle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Rope stretchers}
+\prob{3.} A rope with 12 equal knots makes a triangle 3, 4, 5. Why is one corner square?
+\work{0.6in}{$9 + 16 = 25$, so by I.48 the angle is right.}
+\prob{4.} Which book of Grade 8 used this converse?
+\work{0.6in}{Decad VI, plate 5: squaring a corner.}
+\prob{5.} \emph{Look back, Grade 8, Decad X, plate 8.}\enspace Braking distance at 70 mph by $d = \frac{s^2}{20}$?
+\work{0.5in}{245 ft.}
+\head{To think about}
+Why end Book I with a converse?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{7}{Euclid I.48.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Construct a triangle with sides 6, 8, and 10 cm. Check the largest angle with Euclid's square corner.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.48.}{{raise $AD$ square to $AC$, $AD = AB$}/{I.11, I.3},{$DC^2 = DA^2 + AC^2$}/{right angle at $A$ (I.47)},{$DC^2 = AB^2 + AC^2 = BC^2$}/{$DA = AB$; given},{$DC = BC$}/{equal squares, equal sides},{$\triangle DAC = \triangle BAC$}/{three sides (I.8)},{$\angle BAC = \angle DAC$, a right angle}/{equal triangles}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Sides 9, 12, 16. Right?}{No: $81 + 144 = 225$, not 256.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{In problem 8, is the largest angle more or less than right?}{More.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does I.48 need I.47 inside it?}{The new triangle $DAC$ has a right angle, and only I.47 tells what its third side's square is.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: tie a 12-knot rope and lay out a square corner.}{Answers will vary.}}
+\end{backpic}
+\end{document}

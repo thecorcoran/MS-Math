@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{9}{How do you find the area of any field?}
+\col{4.9in}
+\head{Today}
+Any straight-sided field can be cut into triangles by lines from one corner. Each triangle is half of base times height (I.41); the field is the sum. A trapezoid, with two parallel sides, is two triangles of the same height.
+
+\emph{In general:}\enspace a trapezoid's area $= \frac{1}{2}(a + b)h$; \ any polygon $=$ the sum of its triangles.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(3.6,0)--(2.6,1.6)--(0.6,1.6)--cycle;\draw[river] (0,0)--(2.6,1.6);\node[below] at (1.8,0) {$a = 9$};\node[above] at (1.6,1.6) {$b = 5$};\draw[dashed] (2.6,1.6)--(2.6,0);\node[right] at (2.6,0.75) {$h = 4$};\end{tikzpicture}\end{center}
+The diagonal makes two triangles, both of height 4: $\frac{1}{2} \times 9 \times 4 + \frac{1}{2} \times 5 \times 4 = 28 = \frac{1}{2}(9 + 5) \times 4$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Parallel sides 120 ft and 80 ft, 50 ft apart. Area?}{3.0in}{5{,}000 sq ft.}{Which triangles did you use?}
+\turn{2}{A five-sided field: from one corner, how many triangles?}{3.0in}{3.}{Which triangles did you use?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Acres}
+\prob{3.} An acre is 43{,}560 sq ft. Is 5{,}000 sq ft more or less than a tenth?
+\work{0.6in}{More: a tenth is 4{,}356.}
+\prob{4.} On a grid, $(0, 0)$, $(6, 0)$, $(4, 3)$, $(1, 3)$. Area?
+\work{0.6in}{$\frac{1}{2}(6 + 3) \times 3 = 13.5$.}
+\prob{5.} \emph{Look back, Grade 9, Decad I, plate 6.}\enspace ``Every prime is odd.'' A counterexample?
+\work{0.5in}{2.}
+\head{To think about}
+Why do surveyors cut land into triangles, not squares?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{9}{Cut it into triangles.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a five-sided field on the grid. Cut it into triangles from one corner and find its area.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the trapezoid's rule.}{{draw a diagonal}/{the first postulate},{two triangles, each of height $h$}/{between the same parallels},{areas $\frac{1}{2}ah$ and $\frac{1}{2}bh$}/{half base times height (I.41)},{area $= \frac{1}{2}ah + \frac{1}{2}bh$}/{the whole is the sum of its parts},{area $= \frac{1}{2}(a + b)h$}/{distributing}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A field: two triangles of bases 200 and 150 ft, heights 90 and 60 ft. Area?}{13{,}500 sq ft.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{In acres, to two places?}{About 0.31 acre.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why may any straight-sided field be cut into triangles?}{Lines from one corner to the others divide it, and each piece has three sides.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: estimate the area of your yard or a field by triangles.}{Answers will vary.}}
+\end{backpic}
+\end{document}

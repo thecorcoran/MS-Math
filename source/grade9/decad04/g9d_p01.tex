@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{1}{When are two different figures equal?}
+\col{4.9in}
+\head{Today}
+For Euclid, ``equal'' figures need not have the same shape: they cover the same amount. I.35: ``Parallelograms which are on the same base and in the same parallels are equal to one another.'' Each is the same four-sided piece with one triangle taken off, and the two triangles are equal.
+
+\emph{In general:}\enspace parallelograms on one base between the same parallels are equal: area $=$ base $\times$ height.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.1cm,y=1.1cm]\draw[soft] (-0.4,1.4)--(4,1.4);\draw[soft] (-0.4,0)--(4,0);\draw[thick] (0,0)--(2,0)--(2.4,1.4)--(0.4,1.4)--cycle;\draw[thick,river] (0,0)--(1.6,1.4)--(3.6,1.4)--(2,0);\node[below] at (0,0) {$B$};\node[below] at (2,0) {$C$};\node[above] at (0.4,1.4) {$A$};\node[above] at (2.4,1.4) {$D$};\node[above] at (1.6,1.4) {$E$};\node[above] at (3.6,1.4) {$F$};\end{tikzpicture}\end{center}
+$ABCD$ and $EBCF$ share base $BC$. Triangles $ABE$ and $DCF$ are equal (I.4). Take each from the whole figure $ABCF$: what is left is equal.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Two parallelograms share a 6 ft base, between parallels 4 ft apart. One leans far. Areas?}{3.0in}{Both 24 sq ft.}{Same base? Same parallels?}
+\turn{2}{Is a rectangle on the same base between the same parallels equal to them?}{3.0in}{Yes: it is a parallelogram too.}{Same base? Same parallels?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Leaning}
+\prob{3.} A gate leans into a parallelogram. Does it cover less?
+\work{0.6in}{Yes, if its height drops; the base stays.}
+\prob{4.} A rhombus with side 5 and height 4. Its area?
+\work{0.6in}{20.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 1.}\enspace A pyramid on a 4 by 5 base, 9 tall.
+\work{0.5in}{60.}
+\head{To think about}
+Is ``equal'' the same as ``the same''?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{1}{Same base, same parallels.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw two parallels 4 squares apart. On a base of 5 squares draw three parallelograms. Count each area.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.35.}{{$AD = BC = EF$}/{opposite sides (I.34)},{$AE = DF$}/{equals added to equals: add $DE$},{$AB = DC$}/{opposite sides (I.34)},{$\angle BAE = \angle CDF$}/{corresponding angles (I.29)},{$\triangle ABE = \triangle DCF$}/{I.4},{$ABCD = EBCF$}/{each is $ABCF$ less an equal triangle}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Base 7, between parallels 3 apart. Area?}{21.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Congruent figures are equal. Are equal figures congruent?}{No.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are the two leftovers equal?}{The same whole less equal triangles: equals taken from equals leave equals.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find two shapes at home that cover the same area but differ in shape.}{Answers will vary.}}
+\end{backpic}
+\end{document}

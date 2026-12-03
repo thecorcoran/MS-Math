@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{3}{How do you split a field into equal parts?}
+\col{4.9in}
+\head{Today}
+I.38: ``Triangles which are on equal bases and in the same parallels are equal to one another.'' So a line from a corner of a triangle to the middle of the opposite side splits it into two equal triangles, whatever its shape. Dividing land fairly has needed this since the Nile's floods washed out boundaries each year.
+
+\emph{In general:}\enspace if $BM = MC$, then $\triangle ABM = \triangle AMC$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.1cm,y=1.1cm]\draw[thick] (0,0)--(3,0)--(1,1.8)--cycle;\draw[river,thick] (1,1.8)--(1.5,0);\node[below] at (0,0) {$B$};\node[below] at (3,0) {$C$};\node[above] at (1,1.8) {$A$};\node[below] at (1.5,0) {$M$};\end{tikzpicture}\end{center}
+$BM = MC$, and both triangles have their apex at $A$, between the same parallels. By I.38 they are equal.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{A triangular field has a base of 300 ft and a height of 200 ft. Split it into two equal parts. Each area?}{3.0in}{Join the apex to the middle of the base: 15{,}000 sq ft each.}{Which bases are equal?}
+\turn{2}{Split it into three equal parts.}{3.0in}{Divide the base in three equal parts and join each point to the apex.}{Which bases are equal?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Inheritance}
+\prob{3.} Two heirs share a triangular lot fairly. Must the two pieces have the same shape?
+\work{0.6in}{No; only equal areas.}
+\prob{4.} Are the two pieces congruent?
+\work{0.6in}{Only if the triangle has two equal sides.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 5.}\enspace A ball with radius 6.
+\work{0.5in}{904.32.}
+\head{To think about}
+Is equal area the same as a fair share?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{3}{Equal bases, equal triangles.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle. Bisect its base (I.10) and split it in two equal parts. Then split it in four.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $\triangle ABM = \triangle AMC$.}{{$BM = MC$}/{$BC$ bisected (I.10)},{the parallel through $A$ to $BC$}/{I.31},{both triangles lie between the same parallels}/{apex $A$, bases on $BC$},{$\triangle ABM = \triangle AMC$}/{equal bases, same parallels (I.38)}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Lines from each corner to the middle of the opposite side cut a triangle into how many equal parts?}{Six.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A triangle of area 54 is split from one corner into three equal parts. Each?}{18.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the shape of the triangle not matter?}{Only the equal bases and the shared height matter (I.38).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: split a triangular piece of paper into two equal parts by folding.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{4}{How do you build a square?}
+\col{4.9in}
+\head{Today}
+I.46: ``On a given straight line to describe a square.'' Raise a perpendicular at $A$ (I.11), cut $AD$ equal to $AB$ (I.3), and draw parallels through $D$ and $B$ (I.31) to meet at $C$. Euclid proves all four sides equal and all four angles right. A square, unlike a word in a definition, must be shown to exist.
+
+\emph{In general:}\enspace $AB = BC = CD = DA$ and every angle right.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(2.2,0);\draw (0,0)--(0,2.2)--(2.2,2.2)--(2.2,0);\draw (0,0.25)--(0.25,0.25)--(0.25,0);\node[below left] at (0,0) {$A$};\node[below right] at (2.2,0) {$B$};\node[above left] at (0,2.2) {$D$};\node[above right] at (2.2,2.2) {$C$};\end{tikzpicture}\end{center}
+$ADCB$ is a parallelogram, so $DC = AB$ and $BC = AD = AB$ (I.34). The angle at $A$ is right; by I.29 and I.34 the others are too.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Construct a square on a 5 cm line.}{3.0in}{Constructed as above.}{Which proposition gives each step?}
+\turn{2}{Why must Euclid prove a square can be built, after defining it?}{3.0in}{A definition says what a word means, not that such a thing exists.}{Which proposition gives each step?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Floors}
+\prob{3.} A square floor with sides of 12 ft. Its area?
+\work{0.6in}{144 sq ft.}
+\prob{4.} A square of area 50 sq ft. Its side?
+\work{0.6in}{$\sqrt{50} \approx 7.07$ ft.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 7.}\enspace A can holds 30 L. The ball that just fits?
+\work{0.5in}{20 L.}
+\head{To think about}
+Can you define something that cannot exist?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{4}{Euclid I.46.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Construct a square on a 6 cm line, using only Euclid's steps.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $ADCB$ is a square.}{{$AD = AB$}/{cut off equal (I.3)},{$DC = AB$, $BC = AD$}/{opposite sides of a parallelogram (I.34)},{all four sides equal}/{equal to the same thing},{$\angle A$ is right; $\angle D = 180$\textdegree $- \angle A$}/{I.11; inside angles on one side (I.29)},{all four angles right}/{opposite angles equal (I.34)}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A square of side 7. Its diagonal?}{$7\sqrt{2} \approx 9.9$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A rectangle 4 by 9. The side of the square equal to it? (Book II will build it.)}{6.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the angle at $D$ right?}{$AB$ and $DC$ are parallel, so the inside angles at $A$ and $D$ make 180\textdegree, and $A$ is right.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: lay out a square on the ground with rope, stakes, and Euclid's steps.}{Answers will vary.}}
+\end{backpic}
+\end{document}

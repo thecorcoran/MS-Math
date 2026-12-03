@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{8}{How many ways can it be proved?}
+\col{4.9in}
+\head{Today}
+The theorem has been proved hundreds of ways. In 1876, James Garfield, then a congressman and later president, published one using the areas of this decad. Lay two copies of the right triangle and a third, half-square triangle in a trapezoid. Count the trapezoid's area twice.
+
+\emph{In general:}\enspace $\frac{1}{2}(a + b)(a + b) = 2 \times \frac{1}{2}ab + \frac{1}{2}c^2$, \ so \ $a^2 + b^2 = c^2$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.3cm,y=1.3cm]\draw[thick] (0,0)--(2.8,0)--(2.8,1.6)--(0,1.2)--cycle;\draw (0,1.2)--(1.6,0)--(2.8,1.6);\node[left] at (0,0.6) {$a$};\node[below] at (0.8,0) {$b$};\node[below] at (2.2,0) {$a$};\node[right] at (2.8,0.8) {$b$};\node at (0.95,0.85) {$c$};\node at (2.0,1.0) {$c$};\end{tikzpicture}\end{center}
+Trapezoid: parallel sides $a$ and $b$, height $a + b$. Inside: two triangles of area $\frac{1}{2}ab$, and one with legs $c$ meeting square, area $\frac{1}{2}c^2$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Check Garfield's count with $a = 3$, $b = 4$, $c = 5$.}{3.0in}{$\frac{1}{2} \times 7 \times 7 = 24.5$; \ $6 + 6 + 12.5 = 24.5$.}{Where is the right angle in the middle triangle?}
+\turn{2}{Why is the middle triangle's angle at the bottom right?}{3.0in}{The other two angles there are the two acute angles of the right triangle, which make 90\textdegree; so the middle one is 90\textdegree.}{Where is the right angle in the middle triangle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Many roads}
+\prob{3.} Garfield's trapezoid is half of what Grade 8 figure?
+\work{0.6in}{The big square with four triangles and $c^2$ inside.}
+\prob{4.} Which proof uses the fewest earlier results?
+\work{0.6in}{Answers will vary; Euclid's uses only Book I.}
+\prob{5.} \emph{Look back, Grade 9, Decad I, plate 4.}\enspace Each angle of an equilateral triangle?
+\work{0.5in}{60\textdegree.}
+\head{To think about}
+Why would anyone prove a known theorem again?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{8}{Garfield's trapezoid.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw Garfield's trapezoid with $a = 3$ and $b = 4$ squares. Count its area.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $a^2 + b^2 = c^2$ by Garfield's figure.}{{trapezoid area $= \frac{1}{2}(a + b)^2$}/{half the sum of the parallel sides times the height},{the three triangles $= ab + \frac{1}{2}c^2$}/{half base times height (I.41)},{$\frac{1}{2}(a + b)^2 = ab + \frac{1}{2}c^2$}/{the whole equals its parts},{$a^2 + 2ab + b^2 = 2ab + c^2$}/{doubling, and Book II's square of a sum},{$a^2 + b^2 = c^2$}/{equals taken from equals}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{With $a = 5$, $b = 12$: the trapezoid's area, two ways?}{144.5 both ways.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Bh\={a}skara drew four triangles in a square with a small square in the middle. Its side?}{$b - a$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must two different proofs reach the same result?}{Each follows only from what is true, and the truth does not change with the road taken.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find or invent another proof, and draw it.}{Answers will vary.}}
+\end{backpic}
+\end{document}

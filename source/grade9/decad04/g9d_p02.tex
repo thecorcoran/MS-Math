@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IV}{2}{Why is a triangle half its parallelogram?}
+\col{4.9in}
+\head{Today}
+I.37: ``Triangles which are on the same base and in the same parallels are equal to one another.'' Complete each triangle to a parallelogram (I.31); each is half of its parallelogram (I.34); the parallelograms are equal (I.35); and halves of equals are equal. I.41 says it plainly: a parallelogram is double the triangle on its base.
+
+\emph{In general:}\enspace a triangle's area $= \frac{1}{2} \times$ base $\times$ height.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.1cm,y=1.1cm]\draw[soft] (-0.4,1.4)--(3.4,1.4);\draw[soft] (-0.4,0)--(3.4,0);\draw[thick] (0,0)--(2,0)--(0.5,1.4)--cycle;\draw[thick,river] (0,0)--(2.8,1.4)--(2,0);\node[below] at (0,0) {$B$};\node[below] at (2,0) {$C$};\node[above] at (0.5,1.4) {$A$};\node[above] at (2.8,1.4) {$D$};\end{tikzpicture}\end{center}
+Triangles $ABC$ and $DBC$ share base $BC$, between the same parallels. They are equal, though one is thin and one is wide.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Base 10, height 6. The triangle's area?}{3.0in}{30.}{Which parallelogram is it half of?}
+\turn{2}{A triangle's apex slides along a fence parallel to its base. Does its area change?}{3.0in}{No (I.37).}{Which parallelogram is it half of?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Gables}
+\prob{3.} A gable end is 24 ft wide and rises 8 ft. Its area?
+\work{0.6in}{96 sq ft.}
+\prob{4.} Siding comes in 16 sq ft sheets. How many for both gables?
+\work{0.6in}{12.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 3.}\enspace A cone with radius 5 and height 12. Its slant?
+\work{0.5in}{13.}
+\head{To think about}
+Why is the height measured square to the base, not along a side?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{Half of the parallelogram.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace On one base between two parallels, draw three triangles of different shapes. Count their areas.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.37.}{{complete $ABC$ to parallelogram $EBCA$}/{parallels through $A$ and $C$ (I.31)},{complete $DBC$ to $BCFD$ likewise}/{I.31},{$EBCA = BCFD$}/{same base, same parallels (I.35)},{each triangle is half its parallelogram}/{a diagonal bisects it (I.34)},{$\triangle ABC = \triangle DBC$}/{halves of equals are equal}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A triangle has area 42 and base 12. Its height?}{7.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{On a grid: $(0, 0)$, $(8, 0)$, $(3, 5)$. Area?}{20.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the triangle exactly half?}{The diagonal of a parallelogram cuts it into two equal triangles (I.34).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find the area of a triangular thing at home: a gable, a sail, a corner shelf.}{Answers will vary.}}
+\end{backpic}
+\end{document}
