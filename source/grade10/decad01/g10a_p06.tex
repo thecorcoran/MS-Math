@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{I}{6}{How is a table of ratios made?}
+\col{4.9in}
+\head{Today}
+Ptolemy built a table of chords; later astronomers, tables of sines. A table lists, angle by angle, the ratios no figure gives exactly. You can make a rough one: draw a quarter circle of radius 10, mark every 10\textdegree, and measure the heights. Between two listed angles, the value lies nearly in proportion between theirs.
+
+\emph{In general:}\enspace a table gives a ratio for each angle; between entries, estimate in proportion.
+
+\head{Worked example}
+\begin{center}\begin{tabular}{l|cccccccc}$A$ & 10 & 20 & 30 & 40 & 50 & 60 & 70 & 80\\\hline $\sin A$ & .174 & .342 & .500 & .643 & .766 & .866 & .940 & .985\end{tabular}\end{center}
+$\sin 35\text{\textdegree}$: halfway, $\tfrac{0.500 + 0.643}{2} \approx 0.571$ (true 0.574).
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Estimate $\sin 25\text{\textdegree}$ from the table.}{3.0in}{About 0.421 (true 0.423).}{How close did your estimate come?}
+\turn{2}{Estimate the angle whose sine is 0.7.}{3.0in}{$40 + 10 \times \tfrac{0.057}{0.123} \approx 44.6$\textdegree\ (true 44.4\textdegree).}{How close did your estimate come?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Reading it}
+\prob{3.} $\cos 20\text{\textdegree}$, from the sine table?
+\work{0.6in}{$\sin 70\text{\textdegree} \approx 0.940$.}
+\prob{4.} Why are the halfway estimates a little low?
+\work{0.6in}{The sine grows more slowly as the angle grows, so a straight guess falls short.}
+\prob{5.} \emph{Look back, Grade 9, Decad VIII, plate 4.}\enspace A diameter of 17 and one arm of 8. The other arm?
+\work{0.5in}{15.}
+\head{To think about}
+How much would you trust a table you made with a ruler?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{6}{A table of sines.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a quarter circle of radius 10 squares. Mark every 10\textdegree\ and measure each height.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the height at angle $A$ is $10 \sin A$.}{{a point $P$ on the circle, at angle $A$ from the base}/{the figure},{drop $P$ square to the base at $Q$}/{I.12},{triangle $OQP$ is right, hypotenuse 10}/{a radius},{$PQ = 10 \sin A$}/{the definition}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{From the table, the angle whose sine is 0.5?}{30\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Estimate $\sin 75\text{\textdegree}$.}{About 0.963 (true 0.966).}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why can one quarter circle give a whole table?}{Each height, over the radius 10, is the sine of its angle.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: make your table and compare it with this one.}{Answers will vary.}}
+\end{backpic}
+\end{document}
