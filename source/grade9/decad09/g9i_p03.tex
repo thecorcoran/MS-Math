@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IX}{3}{What does a parallel do to a triangle's sides?}
+\col{4.9in}
+\head{Today}
+VI.2: a line parallel to one side of a triangle cuts the other two sides in the same ratio. It lets a builder divide a board into equal strips without measuring fractions: lay a ruler slant across it so a whole number of inches spans it, and mark at the even inches.
+
+\emph{In general:}\enspace if $DE$ is parallel to $BC$, \ $AD : DB = AE : EC$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.45cm]\draw[thick] (0,0)--(8,0)--(3,6)--cycle;\draw[river] (1.8,3.6)--(5,3.6);\node[above] at (3,6) {$A$};\node[below] at (0,0) {$B$};\node[below] at (8,0) {$C$};\node[left] at (1.8,3.6) {$D$};\node[right] at (5,3.6) {$E$};\end{tikzpicture}\end{center}
+$AD = 4$, $DB = 6$, $AE = 5$: \ $4 : 6 = 5 : EC$, \ $EC = 7.5$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$AD = 3$, $DB = 9$, $AE = 2$. $EC$?}{3.0in}{6.}{Is $DE$ parallel to $BC$?}
+\turn{2}{$AD = 5$, $AB = 15$, $AE = 4$. $AC$?}{3.0in}{12.}{Is $DE$ parallel to $BC$?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Boards}
+\prob{3.} A board $10\tfrac{3}{4}$ in wide, into 4 strips: a ruler laid slant with 12 in spanning it. Mark where?
+\work{0.6in}{At 3, 6, and 9 in.}
+\prob{4.} $AD = 4$, $DB = 6$, $AE = 6$, $EC = 9$. Is $DE$ parallel to $BC$?
+\work{0.6in}{Yes: the ratios agree.}
+\prob{5.} \emph{Look back, Grade 9, Decad V, plate 9.}\enspace Solve $x^2 = 9x$.
+\work{0.5in}{0 or 9.}
+\head{To think about}
+Why does the slant of the ruler not matter?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{3}{Euclid VI.2.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle and a line parallel to its base. Measure the four pieces of the sides.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $AD : DB = AE : EC$.}{{$\triangle DEB = \triangle DEC$}/{one base $DE$, between parallels (I.37)},{$\triangle ADE : \triangle DEB = AD : DB$}/{VI.1, one height from $E$},{$\triangle ADE : \triangle DEC = AE : EC$}/{VI.1, one height from $D$},{$AD : DB = AE : EC$}/{ratios to equals are equal}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$AD = 6$, $DB = 4$, $EC = 3$. $AE$?}{4.5.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Parallel rows cut one fence into 12 and 18 ft, the other's first piece 10. Its second?}{15 ft.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are triangles $DEB$ and $DEC$ equal?}{One base, $DE$, and between the same parallels (I.37).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: divide a board into equal strips with a slanted ruler.}{Answers will vary.}}
+\end{backpic}
+\end{document}

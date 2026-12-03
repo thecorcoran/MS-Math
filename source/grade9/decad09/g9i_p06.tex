@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IX}{6}{What does the height to the hypotenuse do?}
+\col{4.9in}
+\head{Today}
+VI.8: in a right triangle, the line from the right angle square to the hypotenuse cuts it into two triangles, each similar to the whole and to each other. So the height is the mean proportional of the two pieces, each leg is the mean of the hypotenuse and its own piece, and I.47 follows a second way.
+
+\emph{In general:}\enspace $h^2 = pq$; \ $a^2 = cp$; \ $b^2 = cq$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.2cm,y=0.2cm]\draw[thick] (0,0)--(25,0)--(9,12)--cycle;\draw[river] (9,12)--(9,0);\node[below] at (4.5,0) {$p = 9$};\node[below] at (17,0) {$q = 16$};\node[right] at (9,5) {$h$};\node[above left] at (4.5,6) {$a$};\node[above right] at (17,6) {$b$};\end{tikzpicture}\end{center}
+$h^2 = 144$, $h = 12$. \ $c = 25$: \ $a^2 = 225$, $a = 15$; \ $b^2 = 400$, $b = 20$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$p = 4$, $q = 9$. $h$?}{3.0in}{6.}{Which pieces go with which leg?}
+\turn{2}{$c = 10$, $p = 3.6$. The leg $a$?}{3.0in}{6.}{Which pieces go with which leg?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Means}
+\prob{3.} $p = 2$, $q = 8$. $h$, and the legs?
+\work{0.6in}{4; about 4.47 and 8.94.}
+\prob{4.} $h = 6$, $p = 3$. $q$?
+\work{0.6in}{12.}
+\prob{5.} \emph{Look back, Grade 9, Decad VI, plate 2.}\enspace A square and six roots equal 40. The root?
+\work{0.5in}{4.}
+\head{To think about}
+Why should one proposition give I.47 so quickly?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{6}{Euclid VI.8.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a right triangle with legs 6 and 8 squares. Drop the height; measure it and the pieces.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.47 by similar triangles.}{{the whole and both parts have equal angles}/{a right angle and a shared angle (I.32)},{$p : a = a : c$, so $a^2 = cp$}/{VI.4},{$q : b = b : c$, so $b^2 = cq$}/{VI.4},{$a^2 + b^2 = c(p + q) = c^2$}/{II.1}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$p = 1$, $q = 16$. $h$?}{4.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Legs 6 and 8: the height to the hypotenuse?}{4.8.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are the three triangles similar?}{Each has a right angle and shares an angle with the whole; the third angles follow (I.32).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find a right triangle in a roof or a brace and its height.}{Answers will vary.}}
+\end{backpic}
+\end{document}

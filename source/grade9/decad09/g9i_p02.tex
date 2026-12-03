@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{IX}{2}{Why do triangles of one height go as their bases?}
+\col{4.9in}
+\head{Today}
+VI.1: triangles under the same height are to one another as their bases, and so are parallelograms. Double the base, and the triangle doubles. It is the first step from Book I's equal areas to Book VI's proportion.
+
+\emph{In general:}\enspace triangles of the same height are to one another as their bases.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.45cm]\draw[thick] (0,0)--(10,0);\draw (3,4)--(0,0);\draw (3,4)--(4,0);\draw (3,4)--(10,0);\draw[soft,dashed] (3,4)--(3,0);\node[above] at (3,4) {$A$};\node[below] at (0,0) {$B$};\node[below] at (4,0) {$C$};\node[below] at (10,0) {$D$};\node[below] at (2,-0.5) {6};\node[below] at (7,-0.5) {9};\end{tikzpicture}\end{center}
+$\triangle ABC : \triangle ACD = 6 : 9 = 2 : 3$. \ If $ABC$ is 24 sq ft, $ACD$ is 36.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Same height, bases 5 and 15. The ratio of areas?}{3.0in}{$1 : 3$.}{Is the height the same?}
+\turn{2}{If the smaller is 40 sq ft?}{3.0in}{120 sq ft.}{Is the height the same?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Lots and fields}
+\prob{3.} A line from a lot's apex cuts its base into 120 ft and 80 ft. The larger piece's share?
+\work{0.6in}{$\tfrac{3}{5}$.}
+\prob{4.} Two fields between the same parallel fences, bases 300 and 200 ft. Their ratio?
+\work{0.6in}{$3 : 2$.}
+\prob{5.} \emph{Look back, Grade 9, Decad V, plate 8.}\enspace Factor $4x^2 - 9$.
+\work{0.5in}{$(2x + 3)(2x - 3)$.}
+\head{To think about}
+Why does the height drop out of the ratio?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{Euclid VI.1.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw two triangles with one apex and bases of 4 and 8 squares on one line. Find both areas.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $\triangle ABC : \triangle ACD = BC : CD$.}{{both have the same height $h$}/{one apex, bases on one line},{areas $\tfrac{1}{2}BC \cdot h$ and $\tfrac{1}{2}CD \cdot h$}/{a triangle is half its parallelogram (I.41)},{the ratio is $BC : CD$}/{$\tfrac{1}{2}h$ divides out}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Bases 7 and 21; the smaller is 35. The larger?}{105.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{How do you cut a triangular lot into thirds from its apex?}{Cut its base into three equal parts.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the ratio hold for any height?}{The height is the same for both and divides out.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: divide a triangular bed into shares by its base.}{Answers will vary.}}
+\end{backpic}
+\end{document}
