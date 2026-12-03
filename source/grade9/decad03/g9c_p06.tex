@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{6}{Why do a triangle's angles make two right angles?}
+\col{4.9in}
+\head{Today}
+Euclid I.32, now in its place. Extend $BC$ to $D$ and draw $CE$ parallel to $AB$ (I.31). By I.29, $\angle ACE = \angle A$ (alternate) and $\angle ECD = \angle B$ (corresponding). So the outside angle at $C$ equals $A + B$, and with $\angle ACB$ the three make a straight line.
+
+\emph{In general:}\enspace $\angle A + \angle B + \angle C = 180$\textdegree; \ the outside angle $=$ the two inside angles across.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.15cm,y=1.15cm]\draw[thick] (0.8,2)--(0,0)--(3.8,0);\draw[thick] (0.8,2)--(2.4,0);\draw[river,thick] (2.4,0)--(3.2,2);\node[above] at (0.8,2) {$A$};\node[below] at (0,0) {$B$};\node[below] at (2.4,0) {$C$};\node[below] at (3.8,0) {$D$};\node[above] at (3.2,2) {$E$};\end{tikzpicture}\end{center}
+$\angle ACE = \angle A$ and $\angle ECD = \angle B$, so $\angle ACD = A + B$. Adding $\angle ACB$: two right angles.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Grade 8 tore off the corners of a paper triangle. How is this proof different?}{3.0in}{It shows the sum must be 180\textdegree\ for every triangle, from the postulates.}{Which proposition gives each equal angle?}
+\turn{2}{The angles of a five-sided figure, by triangles from one corner?}{3.0in}{3 triangles: 540\textdegree.}{Which proposition gives each equal angle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Outside angles}
+\prob{3.} Walk around a five-sided field, turning at each corner. How far do you turn in all?
+\work{0.6in}{360\textdegree.}
+\prob{4.} Each angle of a regular six-sided figure?
+\work{0.6in}{120\textdegree.}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 4.}\enspace A cone's side: radius 4, slant 7.
+\work{0.5in}{87.92.}
+\head{To think about}
+Would this hold without the fifth postulate?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{6}{Euclid I.32.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle, extend one side, and draw the parallel through the far corner.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.32.}{{draw $CE$ parallel to $AB$}/{I.31},{$\angle ACE = \angle BAC$}/{alternate angles (I.29)},{$\angle ECD = \angle ABC$}/{corresponding angles (I.29)},{$\angle ACD = \angle A + \angle B$}/{equals added to equals},{$\angle A + \angle B + \angle ACB = 180$\textdegree}/{$\angle ACD$ and $\angle ACB$ make a straight line}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{The angles of a figure with $n$ sides?}{$(n - 2) \times 180$\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Each angle of a regular eight-sided figure?}{135\textdegree.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the outside angle equal the two inside angles across?}{The parallel through $C$ splits it into angles equal to $A$ and $B$, by I.29.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: walk the edge of a field or room and count your turning.}{Answers will vary.}}
+\end{backpic}
+\end{document}

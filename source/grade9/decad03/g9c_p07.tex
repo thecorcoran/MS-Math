@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{7}{What is true of every parallelogram?}
+\col{4.9in}
+\head{Today}
+A \emph{parallelogram} has both pairs of opposite sides parallel. Euclid I.34: its opposite sides are equal, its opposite angles are equal, and a diagonal cuts it into two equal triangles. Draw the diagonal; I.29 gives two pairs of equal alternate angles; I.26 does the rest.
+
+\emph{In general:}\enspace in parallelogram $ABCD$: $AB = CD$, $AD = BC$, $\angle A = \angle C$, $\angle B = \angle D$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,0)--(3,0)--(4,1.6)--(1,1.6)--cycle;\draw[river] (0,0)--(4,1.6);\node[below left] at (0,0) {$A$};\node[below right] at (3,0) {$B$};\node[above right] at (4,1.6) {$C$};\node[above left] at (1,1.6) {$D$};\end{tikzpicture}\end{center}
+Diagonal $AC$: $\angle BAC = \angle DCA$ ($AB \parallel DC$) and $\angle BCA = \angle DAC$ ($BC \parallel AD$), with $AC$ shared. By I.26, triangles $ABC$ and $CDA$ are equal.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{A parallelogram has sides 7 and 4 and one angle of 65\textdegree. The rest?}{3.0in}{Sides 7, 4, 7, 4; angles 65\textdegree, 115\textdegree, 65\textdegree, 115\textdegree.}{Which angles are alternate?}
+\turn{2}{The parallelogram's area is 30 sq ft. Each triangle cut by a diagonal?}{3.0in}{15 sq ft.}{Which angles are alternate?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Gates}
+\prob{3.} A gate sags into a parallelogram. Are its opposite rails still equal?
+\work{0.6in}{Yes; only its angles changed.}
+\prob{4.} Neighboring angles of a parallelogram sum to what?
+\work{0.6in}{180\textdegree\ (I.29).}
+\prob{5.} \emph{Look back, Grade 8, Decad IX, plate 8.}\enspace A cone glass filled halfway up. What part is full?
+\work{0.5in}{$\frac{1}{8}$.}
+\head{To think about}
+Is a rectangle a parallelogram? Is a parallelogram a rectangle?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{7}{Euclid I.34.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a parallelogram by two pairs of parallels. Draw both diagonals and measure them.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $AB = CD$ and $AD = BC$.}{{$\angle BAC = \angle DCA$}/{alternate angles, $AB \parallel DC$ (I.29)},{$\angle BCA = \angle DAC$}/{alternate angles, $BC \parallel AD$ (I.29)},{$AC = AC$}/{shared},{$\triangle ABC = \triangle CDA$}/{two angles and the side between (I.26)},{$AB = CD$, $BC = DA$}/{equal sides of equal triangles}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Do the diagonals bisect each other?}{Yes, by I.26 on the triangles at their crossing.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Must the diagonals be equal?}{No; only in a rectangle.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are opposite angles equal?}{Each is made of two angles equal to the two that make the opposite one, by the equal triangles.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: push a rectangle of sticks into a parallelogram. What stays the same?}{The sides; the angles change.}}
+\end{backpic}
+\end{document}

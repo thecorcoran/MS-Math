@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{4}{Why do parallels make equal angles?}
+\col{4.9in}
+\head{Today}
+Euclid I.29 is the converse of I.27, and the first proposition to use the fifth postulate. If a line crosses two parallels, the alternate angles are equal, corresponding angles are equal, and the inside angles on one side make two right angles. You used this in Grade 8; here it is proved.
+
+\emph{In general:}\enspace parallel lines: alternate angles equal, and $a + b = 180$\textdegree\ for inside angles on one side.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,1.5)--(5,1.5);\draw[thick] (0,0)--(5,0);\draw (1,-0.4)--(2.6,1.9);\node at (2.6,1.25) {$a$};\node at (1.75,1.22) {$c$};\node at (0.95,0.25) {$b$};\end{tikzpicture}\end{center}
+Suppose $a > b$. Add $c$ to each: $c + a > c + b$. But $c + a$ is two right angles, so $c + b$ is less than two right angles, and by the fifth postulate the lines meet. They are parallel, so $a$ is not greater; nor, the same way, less.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Parallels crossed; one angle is 118\textdegree. Name all eight.}{3.0in}{Four of 118\textdegree, four of 62\textdegree.}{Did you use I.29 or I.27?}
+\turn{2}{Inside angles on one side of parallels are $x$ and $2x$. Find $x$.}{3.0in}{$3x = 180$: 60\textdegree.}{Did you use I.29 or I.27?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Converses}
+\prob{3.} Which proposition says equal alternate angles make parallels? Which says parallels make equal alternate angles?
+\work{0.7in}{I.27; I.29.}
+\prob{4.} Which of the two needs the fifth postulate?
+\work{0.5in}{I.29.}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 7.}\enspace Sides 15 and 24; a parallel cuts the first 5 from the top. Where on the second?
+\work{0.5in}{8 from the top.}
+\head{To think about}
+Why should the converse need more than the original?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{4}{The fifth postulate at work.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw two parallels and a crossing line. Mark all eight angles, given one of 70\textdegree.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $a = b$.}{{suppose $a > b$}/{to be refuted},{$c + a > c + b$}/{equals added to unequals},{$c + a$ is two right angles}/{they make a straight line},{$c + b$ is less than two right angles}/{from the two lines above},{the lines meet}/{the fifth postulate},{but they are parallel; so $a = b$}/{the same argument refutes $a < b$}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Parallels; one inside angle is $3x + 10$ and its alternate is $5x - 30$. Find $x$.}{$x = 20$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Lines parallel to the same line: parallel to each other? (I.30)}{Yes.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the proof need the fifth postulate?}{Only it says that inside angles less than two right angles force the lines to meet.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find parallel lines crossed by a third at home. Measure two angles that I.29 says are equal.}{Answers will vary.}}
+\end{backpic}
+\end{document}

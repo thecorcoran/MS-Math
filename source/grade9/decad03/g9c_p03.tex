@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{3}{When must two lines be parallel?}
+\col{4.9in}
+\head{Today}
+Euclid I.27: if a line crossing two lines makes the alternate angles equal, the two lines are parallel. He argues by contradiction. If they met, they would make a triangle, and one alternate angle would be an outside angle equal to an inside angle across from it. But I.16 says the outside angle is greater. I.28 follows: equal corresponding angles, or inside angles summing to two right angles, also make parallels.
+
+\emph{In general:}\enspace equal alternate angles: the lines never meet.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm]\draw[thick] (0,1.5)--(5,1.5);\draw[thick] (0,0)--(5,0);\draw (1,-0.4)--(2.6,1.9);\node at (2.6,1.25) {$a$};\node at (0.95,0.25) {$b$};\draw[dashed,soft] (5,1.5)--(6,0.75)--(5,0);\node[soft] at (6.3,0.75) {$G$?};\end{tikzpicture}\end{center}
+If $a = b$ and the lines met at $G$, then in the triangle, $a$ would be an outside angle equal to $b$, an inside one across from it. I.16 forbids this.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Alternate angles are 63\textdegree\ and 63\textdegree. What follows?}{3.0in}{The lines are parallel (I.27).}{What would the meeting point force?}
+\turn{2}{Inside angles on one side are 110\textdegree\ and 70\textdegree. Parallel?}{3.0in}{Yes: they sum to 180\textdegree\ (I.28).}{What would the meeting point force?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Without the postulate}
+\prob{3.} Does I.27 use the fifth postulate?
+\work{0.6in}{No: only I.16.}
+\prob{4.} Two fence rails both meet a post square. Parallel?
+\work{0.6in}{Yes: corresponding right angles (I.28).}
+\prob{5.} \emph{Look back, Grade 8, Decad VIII, plate 4.}\enspace A right triangle has a 32\textdegree\ angle. The third?
+\work{0.5in}{58\textdegree.}
+\head{To think about}
+Can you prove two lines never meet without following them forever?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{3}{Equal alternate angles.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a line crossing two lines so that the alternate angles are equal. Extend both lines across the box.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove I.27 by contradiction.}{{suppose the lines meet at $G$}/{to be refuted},{a triangle is formed}/{the lines and the crossing line},{$a$ is an outside angle, $b$ inside across}/{as drawn},{$a > b$}/{I.16},{but $a = b$}/{given},{the lines never meet}/{the supposition is impossible}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Corresponding angles 47\textdegree\ and 47\textdegree. Parallel?}{Yes (I.28).}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Alternate angles 63\textdegree\ and 64\textdegree. Do the lines meet? On which side?}{Yes, on the side where the inside angles sum to less than 180\textdegree.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why would meeting lines contradict I.16?}{The meeting point makes a triangle with an outside angle equal to an inside one across from it, but it must be greater.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: check whether two shelves are parallel by measuring angles, not distances.}{Answers will vary.}}
+\end{backpic}
+\end{document}

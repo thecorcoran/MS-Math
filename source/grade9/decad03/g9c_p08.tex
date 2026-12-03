@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{8}{What slopes meet at right angles?}
+\col{4.9in}
+\head{Today}
+In Grade 8 a quarter turn sent $(x, y)$ to $(-y, x)$. Turn a line a quarter turn and it meets the old line square. A line of slope $m$ steps across 1 and up $m$; turned, it steps across $-m$ and up 1. So its slope is $-\frac{1}{m}$.
+
+\emph{In general:}\enspace lines of slopes $m_1$ and $m_2$ are perpendicular when $m_1 m_2 = -1$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.45cm]\draw[gray!35] (-4,-3) grid (4,4);\draw[thick,->] (-4,0)--(4.4,0);\draw[thick,->] (0,-3)--(0,4.4);\draw[river,thick] (-1.5,-3)--(2,4);\draw[river,thick] (-4,2)--(4,-2);\draw (0.45,0.9)--(1.35,0.45)--(0.9,-0.45);\end{tikzpicture}\end{center}
+$y = 2x$ steps (1, 2). A quarter turn makes (\,$-2$, 1): slope $-\frac{1}{2}$, the line $y = -\frac{1}{2}x$. And $2 \times (-\frac{1}{2}) = -1$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{The slope perpendicular to $\frac{3}{4}$?}{3.0in}{$-\frac{4}{3}$.}{Does the product make $-1$?}
+\turn{2}{The line through $(1, 3)$ perpendicular to $y = 2x + 1$?}{3.0in}{$y = -\frac{1}{2}x + 3.5$.}{Does the product make $-1$?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Level and upright}
+\prob{3.} Perpendicular to a level line, $y = 4$?
+\work{0.6in}{An upright line, $x = c$: it has no slope.}
+\prob{4.} Are $y = 3x$ and $y = -3x$ perpendicular?
+\work{0.6in}{No: $3 \times (-3) = -9$.}
+\prob{5.} \emph{Look back, Grade 8, Decad X, plate 2.}\enspace The day's temperature and the firewood burned?
+\work{0.5in}{A negative association.}
+\head{To think about}
+Why must one slope be negative when two lines meet square?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{8}{Turn the line a quarter.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw axes. Draw $y = \frac{1}{3}x$ and the line through $(0, 0)$ perpendicular to it.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that the slopes multiply to $-1$.}{{the line steps $(1, m)$}/{slope $m$},{turned, it steps $(-m, 1)$}/{a quarter turn sends $(x, y)$ to $(-y, x)$},{its slope is $\frac{1}{-m} = -\frac{1}{m}$}/{rise over run},{the turned line is perpendicular}/{a quarter turn is a right angle},{$m \times (-\frac{1}{m}) = -1$}/{multiplying}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Perpendicular to $y = -\frac{2}{5}x + 1$ through $(0, 0)$?}{$y = \frac{5}{2}x$.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Do $(0, 0)$, $(4, 2)$, $(3, 4)$ make a right angle at $(4, 2)$?}{Yes: slopes $\frac{1}{2}$ and $-2$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does a quarter turn send slope $m$ to $-\frac{1}{m}$?}{It swaps the run and the rise and changes the sign of one, so the new slope is $1 \div (-m)$.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find two lines on a map or plan that meet square. Check their slopes.}{Answers will vary.}}
+\end{backpic}
+\end{document}

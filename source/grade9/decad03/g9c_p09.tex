@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{9}{How do you prove a shape on a grid?}
+\col{4.9in}
+\head{Today}
+Euclid's parallels and Descartes' grid meet. Equal slopes make parallel lines, since their slope triangles make equal corresponding angles. Slopes multiplying to $-1$ make right angles. So a four-sided figure on a grid can be proved a parallelogram, or a rectangle, by its slopes.
+
+\emph{In general:}\enspace opposite sides of equal slope: a parallelogram; and adjacent slopes with product $-1$: a rectangle.
+
+\head{Worked example}
+$A(1, 1)$, $B(5, 2)$, $C(6, 5)$, $D(2, 4)$.\\
+$AB$: $\frac{1}{4}$; \ $BC$: 3; \ $CD$: $\frac{1}{4}$; \ $DA$: 3.\\
+Opposite sides have equal slopes: a parallelogram. \ $\frac{1}{4} \times 3 \neq -1$: not a rectangle.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$(0, 0)$, $(4, 2)$, $(3, 4)$, $(-1, 2)$. What figure?}{3.0in}{Slopes $\frac{1}{2}$, $-2$, $\frac{1}{2}$, $-2$: a rectangle.}{Which slopes did you compare?}
+\turn{2}{Check the rectangle's two diagonals. Equal?}{3.0in}{Both $\sqrt{25} = 5$.}{Which slopes did you compare?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Plots}
+\prob{3.} A plot has corners $(0, 0)$, $(6, 0)$, $(8, 3)$, $(2, 3)$. What shape?
+\work{0.6in}{A parallelogram (slopes 0 and $\frac{3}{2}$).}
+\prob{4.} Its area?
+\work{0.6in}{Base 6, height 3: 18.}
+\prob{5.} \emph{Look back, Grade 8, Decad X, plate 5.}\enspace Actual 20, predicted 17. The residual?
+\work{0.5in}{3.}
+\head{To think about}
+Is a proof by slopes as good as a proof by Euclid?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{9}{Slopes as proof.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw axes. Plot $(1, 1)$, $(5, 2)$, $(6, 5)$, $(2, 4)$, and join them in order.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $(0, 0)$, $(4, 2)$, $(3, 4)$, $(-1, 2)$ make a rectangle.}{{slopes: $\frac{1}{2}$, $-2$, $\frac{1}{2}$, $-2$}/{rise over run, side by side},{opposite sides parallel}/{equal slopes},{a parallelogram}/{definition},{each corner is right}/{$\frac{1}{2} \times (-2) = -1$},{a rectangle}/{a parallelogram with right angles}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$(0, 0)$, $(3, 1)$, $(4, 4)$, $(1, 3)$. What figure, and why?}{All sides $\sqrt{10}$, opposite slopes equal: a rhombus, not a square ($\frac{1}{3} \times 3 \neq -1$).}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{The fourth corner of a parallelogram with $(0, 0)$, $(5, 0)$, $(7, 4)$?}{$(2, 4)$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why do equal slopes make parallel lines?}{Their slope triangles have equal angles with the level, so the lines make equal corresponding angles, and by I.28 they are parallel.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: lay out a four-sided plot on a grid and prove its shape.}{Answers will vary.}}
+\end{backpic}
+\end{document}

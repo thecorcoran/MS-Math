@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{III}{2}{Why is the outside angle larger?}
+\col{4.9in}
+\head{Today}
+Before parallels, Euclid proves I.16, without the fifth postulate: extend one side of a triangle, and the outside angle is greater than either inside angle across from it. Halve $AC$ at $E$, extend $BE$ to $F$ with $EF = BE$, and join $FC$. The angle at $A$ reappears inside the outside angle at $C$.
+
+\emph{In general:}\enspace $\angle ACD > \angle BAC$ \ and \ $\angle ACD > \angle ABC$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=1.15cm,y=1.15cm]\draw[thick] (0.8,2)--(0,0)--(3.8,0);\draw[thick] (0.8,2)--(2.4,0);\draw (0,0)--(3.2,2);\draw (3.2,2)--(2.4,0);\node[above] at (0.8,2) {$A$};\node[below] at (0,0) {$B$};\node[below] at (2.4,0) {$C$};\node[below] at (3.8,0) {$D$};\node[left] at (1.55,1.05) {$E$};\node[above] at (3.2,2) {$F$};\end{tikzpicture}\end{center}
+$AE = EC$, $BE = EF$, and the angles at $E$ are vertical, so equal (I.15). By I.4, $\angle BAE = \angle ECF$, which is only part of $\angle ACD$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Inside angles 50\textdegree\ and 60\textdegree. Is the outside angle at the third corner larger than each?}{3.0in}{Yes: it is 110\textdegree.}{Which angle is the part, and which the whole?}
+\turn{2}{Can a triangle have two right angles? Use I.16.}{3.0in}{No: the outside angle at one right angle would be right, and not greater than the other.}{Which angle is the part, and which the whole?}
+\end{minipage}\sep
+\col{4.6in}
+\head{No parallels yet}
+\prob{3.} Why does Euclid prove this before the fifth postulate?
+\work{0.7in}{It needs only I.4 and I.15, so it holds whether or not parallels behave as postulated.}
+\prob{4.} Vertical angles: why equal?
+\work{0.5in}{Each makes two right angles with the same angle (I.15).}
+\prob{5.} \emph{Look back, Grade 8, Decad VII, plate 9.}\enspace $(0,0)$, $(4,0)$, $(0,3)$ and $(0,0)$, $(0,4)$, $(-3,0)$. Congruent?
+\work{0.5in}{Yes: a quarter turn.}
+\head{To think about}
+Grade 8 said the outside angle equals the two inside ones. Why prove less here?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{The part and the whole.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle, extend one side, and carry out Euclid's construction.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that $\angle ACD > \angle BAC$.}{{$AE = EC$}/{$AC$ bisected (I.10)},{$BE = EF$}/{cut off equal (I.3)},{$\angle AEB = \angle CEF$}/{vertical angles (I.15)},{$\triangle ABE = \triangle CFE$}/{two sides and the angle between (I.4)},{$\angle BAE = \angle ECF$}/{equal angles of equal triangles},{$\angle ACD > \angle ECF = \angle BAC$}/{the whole is greater than the part}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Inside angles 70\textdegree\ and 30\textdegree. The outside angle at the third corner?}{100\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Why must two angles of a triangle together be less than 180\textdegree? (I.17)}{Each outside angle is greater than the inside angle across, and makes 180\textdegree\ with its neighbor.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is $\angle ECF$ only part of $\angle ACD$?}{$F$ lies inside the angle $ACD$, so $CF$ divides it.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: draw three triangles and compare each outside angle with the inside ones.}{Answers will vary.}}
+\end{backpic}
+\end{document}
