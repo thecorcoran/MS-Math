@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VIII}{3}{Why is the horizon where it is?}
+\col{4.9in}
+\head{Today}
+A \emph{tangent} touches a circle at one point. III.18: the radius to that point is at right angles to the tangent. Your line of sight to the horizon is a tangent to the round earth. With the earth's radius, about 3{,}960 miles, and your height, I.47 gives the distance you can see.
+
+\emph{In general:}\enspace a tangent is at right angles to the radius at the point it touches.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.32cm,y=0.32cm]\draw[thick] (0,0) circle (4);\draw[river] (0,4)--(0,6.5);\draw (0,6.5)--(3.15,2.46);\draw[soft] (0,0)--(3.15,2.46);\draw[soft] (0,0)--(0,4);\fill (0,0) circle (2pt);\node[below] at (0,0) {$O$};\node[above] at (0,6.5) {$E$};\node[right] at (3.15,2.46) {$T$};\node[left] at (0,5.25) {$h$};\end{tikzpicture}\end{center}
+$t^2 = (r + h)^2 - r^2 = 2rh + h^2$. With $h$ in feet, $t^2 \approx 1.5h$ (miles).\\
+An eye 6 ft up: $t^2 \approx 9$, \ $t \approx 3$ miles.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{From a hill 24 ft up, how far to the horizon?}{3.0in}{$t^2 \approx 36$: about 6 miles.}{Where is the right angle?}
+\turn{2}{From a bluff 150 ft up?}{3.0in}{$t^2 \approx 225$: about 15 miles.}{Where is the right angle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Tangents}
+\prob{3.} A circle of radius 5; a point 13 from its centre. The tangent's length?
+\work{0.6in}{12.}
+\prob{4.} Are two tangents from one point equal?
+\work{0.6in}{Yes.}
+\prob{5.} \emph{Look back, Grade 9, Decad IV, plate 9.}\enspace A field with parallel sides 300 and 200 ft, 150 ft apart. Its area?
+\work{0.5in}{37{,}500 sq ft.}
+\head{To think about}
+How did sailors know the earth was round?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{3}{The tangent and the horizon.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 3 squares and a point 5 from its centre. Draw a tangent; measure it.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $t^2 = 2rh + h^2$.}{{the sight line touches the earth at $T$}/{it is a tangent},{$\angle OTE$ is right}/{III.18},{$t^2 + r^2 = (r + h)^2$}/{I.47},{$t^2 = 2rh + h^2$}/{II.4; $r^2$ taken from both}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{From 600 ft up?}{About 30 miles.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{From the top of a 54 ft mast?}{About 9 miles.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why are two tangents from one point equal?}{Each is a leg of a right triangle with the same hypotenuse and the same radius (I.47).}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: how far can you see from a high place near you?}{Answers will vary.}}
+\end{backpic}
+\end{document}

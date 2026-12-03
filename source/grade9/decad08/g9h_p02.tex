@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VIII}{2}{How far is a chord from the centre?}
+\col{4.9in}
+\head{Today}
+III.3: a line from the centre that halves a chord meets it at right angles. So the radius, the half chord, and the distance from the centre make a right triangle, and I.47 joins them. The nearer a chord is to the centre, the longer it is; the diameter is the longest of all.
+
+\emph{In general:}\enspace $(\text{half chord})^2 + (\text{distance})^2 = r^2$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.3cm,y=0.3cm]\draw[thick] (0,0) circle (5);\draw (-4,-3)--(4,-3);\draw[river] (0,0)--(0,-3);\draw (0,0)--(4,-3);\fill (0,0) circle (2pt);\node[above] at (0,0) {$O$};\node[left] at (0,-1.5) {$d$};\node[above right] at (2,-1.5) {$r$};\draw (0,-2.5)--(0.5,-2.5)--(0.5,-3);\end{tikzpicture}\end{center}
+$r = 10$, chord 16: half chord 8. \ $d^2 = 100 - 64 = 36$: \ $d = 6$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$r = 13$, chord 24. Its distance from the centre?}{3.0in}{5.}{Where is the right angle?}
+\turn{2}{$r = 5$, a chord 3 from the centre. Its length?}{3.0in}{8.}{Where is the right angle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Round tables}
+\prob{3.} A round tabletop 4 ft across has a straight leaf edge 1 ft from its centre. How long is the edge?
+\work{0.6in}{$2\sqrt{3} \approx 3.46$ ft.}
+\prob{4.} Which is longer: a chord 2 in or 4 in from the centre?
+\work{0.6in}{The one 2 in away.}
+\prob{5.} \emph{Look back, Grade 9, Decad IV, plate 7.}\enspace Sides 5, 12, 13. A right angle?
+\work{0.5in}{Yes: $25 + 144 = 169$ (I.48).}
+\head{To think about}
+Why should nearness to the centre make a chord long?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{Euclid III.3.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares and a chord 8 long. Measure its distance from the centre.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $(\text{half chord})^2 + d^2 = r^2$.}{{$OA = OB$}/{radii},{$AM = MB$, and $OM$ is common}/{$M$ halves the chord},{$\angle OMA = \angle OMB$, both right}/{I.8},{$AM^2 + OM^2 = OA^2$}/{I.47}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$r = 25$, chord 48. Its distance?}{7.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$r = 17$, distance 8. The chord?}{30.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the diameter the longest chord?}{Its distance is 0, so its half is $r$, the most a half chord can be.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure a chord of a round thing and find its distance from the centre.}{Answers will vary.}}
+\end{backpic}
+\end{document}

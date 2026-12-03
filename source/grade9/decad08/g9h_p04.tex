@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VIII}{4}{Why is the angle in a half circle right?}
+\col{4.9in}
+\head{Today}
+III.31: an angle with its corner on a circle and its arms reaching the ends of a diameter is a right angle. Tradition gives it to Thales. Turned around, it finds a diameter: set the corner of a carpenter's square on the rim of a round table, and its arms cross the rim at the ends of a diameter.
+
+\emph{In general:}\enspace the angle in a semicircle is right.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[thick] (3,0) arc (0:180:3);\draw (-3,0)--(3,0);\draw[river] (-3,0)--(0.6,2.94)--(3,0);\draw[soft] (0,0)--(0.6,2.94);\fill (0,0) circle (2pt);\node[below] at (-3,0) {$A$};\node[below] at (3,0) {$B$};\node[above] at (0.6,2.94) {$C$};\node[below] at (0,0) {$O$};\end{tikzpicture}\end{center}
+Diameter 10, $AC = 6$: \ $BC^2 = 100 - 36$, \ $BC = 8$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Diameter 13, one arm 5. The other?}{3.0in}{12.}{Is the right angle at the rim?}
+\turn{2}{Two diameters found with the square cross where?}{3.0in}{At the centre.}{Is the right angle at the rim?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Semicircles}
+\prob{3.} In a semicircle, one of the other angles is 35\textdegree. The third?
+\work{0.6in}{55\textdegree.}
+\prob{4.} $AC = 4$, $BC = 7$, $AB = 9$. Is $C$ on the circle with diameter $AB$?
+\work{0.6in}{No: $16 + 49 \neq 81$.}
+\prob{5.} \emph{Look back, Grade 9, Decad IV, plate 10.}\enspace A triangular pasture, base 240 ft, height 200 ft. Its area?
+\work{0.5in}{24{,}000 sq ft.}
+\head{To think about}
+Why would every point on the half circle give the same angle?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{4}{Euclid III.31.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a semicircle on a diameter of 10 squares. Pick three points on it; draw and measure their angles.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $\angle ACB$ is right.}{{$OA = OB = OC$}/{radii},{$\angle OAC = \angle OCA$; \ $\angle OBC = \angle OCB$}/{I.5},{$\angle ACB = \angle A + \angle B$}/{equals added to equals},{$\angle A + \angle B + \angle ACB = 180$\textdegree}/{I.32},{$2\angle ACB = 180$\textdegree: \ $\angle ACB = 90$\textdegree}/{halves of equals}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Diameter 25, one arm 7. The other?}{24.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Legs 6 and 8: the radius of the circle through the corners?}{5.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does it hold for every point of the semicircle?}{The proof used only $OA = OB = OC$, true for any $C$.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find a diameter of a round thing with a square corner.}{Answers will vary.}}
+\end{backpic}
+\end{document}

@@ -1,0 +1,40 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VIII}{7}{When two chords cross, what is equal?}
+\col{4.9in}
+\head{Today}
+III.35: if two chords cut each other, the rectangle of the two pieces of one equals the rectangle of the two pieces of the other. It finds the radius of an arch or a bowl from what can be measured: the span and the rise.
+
+\emph{In general:}\enspace if chords $AB$ and $CD$ cross at $E$, \ $AE \times EB = CE \times ED$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.45cm,y=0.45cm]\draw[thick] (-6,8) arc (126.87:53.13:10);\draw (-6,8)--(6,8);\draw[river] (0,8)--(0,10);\node[below] at (0,8) {12 ft};\node[right] at (0,9) {2};\end{tikzpicture}\end{center}
+An arch spans 12 ft and rises 2 ft. The span is a chord halved by a diameter:\\
+$6 \times 6 = 2 \times (2r - 2)$: \ $2r - 2 = 18$, \ $r = 10$ ft.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$AE = 4$, $EB = 6$, $CE = 3$. $ED$?}{3.0in}{8.}{Are the two rectangles equal?}
+\turn{2}{A bowl 10 in across is 1 in deep. Its radius?}{3.0in}{$25 = 1(2r - 1)$: \ 13 in.}{Are the two rectangles equal?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Arches}
+\prob{3.} $AE = 5$, $EB = 8$, $CE = 4$. $ED$?
+\work{0.6in}{10.}
+\prob{4.} An arch spans 20 ft and rises 5 ft. Its radius?
+\work{0.6in}{$100 = 5(2r - 5)$: \ 12.5 ft.}
+\prob{5.} \emph{Look back, Grade 9, Decad V, plate 3.}\enspace $(x + 2)(x + 5)$?
+\work{0.5in}{$x^2 + 7x + 10$.}
+\head{To think about}
+How would a mason use this before cutting stone?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{7}{Euclid III.35.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares and a chord 8 long, square to a diameter. Multiply the pieces of each.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove III.35 when a diameter $AB$ cuts chord $CD$ square at $E$.}{{$OE = d$; \ $AE = r + d$, \ $EB = r - d$}/{the pieces},{$AE \times EB = r^2 - d^2$}/{difference of squares (II.5)},{$r^2 - d^2 = CE^2$}/{I.47 in triangle $OEC$},{$CE = ED$, so $CE^2 = CE \times ED$}/{III.3}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$AE = 2$, $EB = 18$, $CE = ED$. Each?}{6.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{An arch spans 16 ft and rises 4 ft. Its radius?}{10 ft.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the rectangle the same for every chord through $E$?}{Each equals $r^2 - OE^2$, which depends only on where $E$ is.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure the span and rise of a bowl or arch, and find its radius.}{Answers will vary.}}
+\end{backpic}
+\end{document}
