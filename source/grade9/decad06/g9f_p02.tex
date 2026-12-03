@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VI}{2}{How did al-Khwārizmī solve it?}
+\col{4.9in}
+\head{Today}
+About 820, in Baghdad, Muhammad ibn Musa al-Khwārizmī wrote a book on calculating by completion and balancing. His word for completion, \emph{al-jabr}, gives us \emph{algebra}; his name gives us \emph{algorithm}. His first example, in words with no letters: a square and ten roots equal thirty-nine. He drew the square, set a strip $2\tfrac{1}{2}$ wide on each of its four sides, and filled the four corners.
+
+\emph{In general:}\enspace to solve $x^2 + bx = c$, add $(\tfrac{b}{2})^2$ to both sides; then $x + \tfrac{b}{2}$ is the side of the square.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.36cm,y=0.36cm]\draw[thick] (0,0) rectangle (9,9);\draw (2,0)--(2,9);\draw (7,0)--(7,9);\draw (0,2)--(9,2);\draw (0,7)--(9,7);\foreach \p in {(0,0),(7,0),(0,7),(7,7)}{\fill[groupfill] \p rectangle ++(2,2);}\node at (4.5,4.5) {$x^2$};\node[below] at (4.5,0) {$x$};\node[below] at (1,0) {$2\tfrac12$};\end{tikzpicture}\end{center}
+Four strips $2\tfrac{1}{2}$ by $x$ make $10x$. Corners: $4 \times 6\tfrac{1}{4} = 25$. \ $39 + 25 = 64$, a square of side 8. \ $x = 8 - 5 = 3$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{A square and six roots equal 40. The root?}{3.0in}{$(x + 3)^2 = 49$: \ 4.}{Does your answer make his words true?}
+\turn{2}{A square and four roots equal 60.}{3.0in}{$(x + 2)^2 = 64$: \ 6.}{Does your answer make his words true?}
+\end{minipage}\sep
+\col{4.6in}
+\head{His way}
+\prob{3.} By the four-strip figure, how large are the corners for $x^2 + 8x$?
+\work{0.6in}{$4 \times 2 \times 2 = 16$.}
+\prob{4.} Check his answer, 3, in his words.
+\work{0.6in}{$9 + 30 = 39$.}
+\prob{5.} \emph{Look back, Grade 9, Decad II, plate 4.}\enspace Triangles with sides 6, 8, 10 and 10, 6, 8. Equal angles?
+\work{0.5in}{Yes: three sides settle it (I.8).}
+\head{To think about}
+Why put a strip on every side, and not just two?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{2}{Completion and balancing.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw his figure for $x^2 + 8x = 33$, with $x$ as 3 squares and strips 2 wide. Count the whole.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove that his answer, 3, is right.}{{$x^2 + 10x = 39$}/{the problem},{$x^2 + 10x + 25 = 64$}/{four corners added to both: equals to equals},{the whole is a square of side $x + 5$}/{II.4},{$x + 5 = 8$, so $x = 3$}/{the side of 64 is 8; equals from equals}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A square and twelve roots equal 64?}{$(x + 6)^2 = 100$: \ 4.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A square and three roots equal 28?}{$(x + 1\tfrac{1}{2})^2 = 30\tfrac{1}{4}$: \ 4.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why add 25 to both sides, and not one?}{Equals added to equals stay equal; added to one side, the balance is broken.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: write a problem in his words, with no letters, and solve it.}{Answers will vary.}}
+\end{backpic}
+\end{document}

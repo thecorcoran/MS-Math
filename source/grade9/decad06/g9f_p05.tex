@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VI}{5}{How do you make a square equal to a rectangle?}
+\col{4.9in}
+\head{Today}
+Book II ends with II.14: to make a square equal to any straight-sided figure. Book I has shown that any such figure can be made into a rectangle of the same area. Then lay the rectangle's two sides end to end, draw a semicircle on the whole, and raise a line square at the join. That line is the side of the square. It is a square root, found with compass and straightedge.
+
+\emph{In general:}\enspace the upright $h$ at the join gives $h^2 = ab$, \ so $h = \sqrt{ab}$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.3cm,y=0.3cm]\draw[thick] (0,0)--(13,0);\draw (13,0) arc (0:180:6.5);\draw[river,thick] (9,0)--(9,6);\draw[soft] (6.5,0)--(9,6);\fill (6.5,0) circle (2pt);\node[below] at (4.5,0) {$a = 9$};\node[below] at (11,0) {$b = 4$};\node[right] at (9,3) {$h$};\node[below] at (6.5,-0.9) {};\end{tikzpicture}\end{center}
+Radius $6\tfrac{1}{2}$; centre to join $2\tfrac{1}{2}$. \ $h^2 = 42\tfrac{1}{4} - 6\tfrac{1}{4} = 36$: \ $h = 6$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{For a rectangle 8 by 2, how long is the upright?}{3.0in}{4.}{Does $h^2$ equal the rectangle?}
+\turn{2}{For a rectangle 12 by 3?}{3.0in}{6.}{Does $h^2$ equal the rectangle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Roots by compass}
+\prob{3.} What does the construction find for a 5 by 1 rectangle?
+\work{0.6in}{$\sqrt{5}$, about 2.24.}
+\prob{4.} A field 160 ft by 40 ft is traded for a square one of equal area. Its side?
+\work{0.6in}{80 ft.}
+\prob{5.} \emph{Look back, Grade 9, Decad II, plate 8.}\enspace From a gate off a straight road, which path to the road is shortest?
+\work{0.5in}{The one square to the road (I.12).}
+\head{To think about}
+Why might the Greeks rather draw a root than reckon it?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{5}{Euclid II.14.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Construct the square equal to a 9 by 4 rectangle: a line 13 squares, its semicircle, the upright at 9.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $h^2 = ab$.}{{centre $O$ halves $a + b$; radius $r = \tfrac{a + b}{2}$}/{I.10},{$O$ to the join is $d = \tfrac{a - b}{2}$}/{$a - r$},{$h^2 + d^2 = r^2$}/{I.47, with the radius to the top of $h$},{$r^2 - d^2 = ab$}/{II.5},{$h^2 = ab$}/{equals taken from equals}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A rectangle 18 by 2?}{6.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A rectangle 10 by 4.9?}{7.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the upright, and not the radius, the square's side?}{$h^2 = r^2 - d^2$, which II.5 shows is $ab$; $r^2$ is larger by $d^2$.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: square a rectangle at home by this construction.}{Answers will vary.}}
+\end{backpic}
+\end{document}

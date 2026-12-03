@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{9}{VI}{6}{How do you cut a line in the golden way?}
+\col{4.9in}
+\head{Today}
+II.11: cut a line so that the rectangle of the whole and one piece equals the square on the other piece. Euclid needs this cut for the regular pentagon; it has come to be called the golden section. With the line $a$ and the larger piece $x$: $x^2 = a(a - x)$, a quadratic solved by a figure.
+
+\emph{In general:}\enspace the larger piece is $\tfrac{\sqrt{5} - 1}{2}\,a$, about 0.618 of the whole.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.62cm,y=0.62cm]\draw[thick] (0,0) rectangle (4,-4);\draw (0,0) rectangle (2.47,2.47);\draw[soft] (0,-2)--(4,0);\draw[river,dashed] (4,0) arc ({atan(0.5)}:90:4.47);\node[left] at (0,0) {$A$};\node[right] at (4,0) {$B$};\node[left] at (0,-4) {$C$};\node[left] at (0,-2) {$E$};\node[left] at (0,2.47) {$F$};\node[above right] at (2.47,0) {$H$};\end{tikzpicture}\end{center}
+Square on $AB$; $E$ halves $AC$; carry $EB$ to $F$; the square on $AF$ marks $H$. With $AB = 10$: $EB \approx 11.18$, so $AH \approx 6.18$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{With $AB = 20$, the larger piece?}{3.0in}{About 12.36.}{Does $x^2$ equal $a(a - x)$?}
+\turn{2}{Show $x^2 = a(a - x)$ is the same as $x^2 + ax = a^2$.}{3.0in}{By II.1, $a(a - x) = a^2 - ax$; add $ax$ to both.}{Does $x^2$ equal $a(a - x)$?}
+\end{minipage}\sep
+\col{4.6in}
+\head{The cut}
+\prob{3.} A gate 6 ft wide is cut in the golden way. The larger piece?
+\work{0.6in}{About 3.71 ft.}
+\prob{4.} Solve $x^2 + 10x = 100$ by completing.
+\work{0.6in}{$(x + 5)^2 = 125$: \ about 6.18.}
+\prob{5.} \emph{Look back, Grade 9, Decad III, plate 2.}\enspace A triangle has angles 40\textdegree\ and 75\textdegree. Its outside angle at the third corner?
+\work{0.5in}{115\textdegree.}
+\head{To think about}
+Why might one cut please the eye more than another?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{9}{6}{Euclid II.11.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace On a line of 10 squares, build the square, halve its side at $E$, and carry $EB$ up to $F$.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $AH$ is the golden cut.}{{want $x^2 + ax = a^2$}/{II.1},{$x^2 + ax + (\tfrac{a}{2})^2 = a^2 + (\tfrac{a}{2})^2$}/{equals added to equals},{$EB^2 = a^2 + (\tfrac{a}{2})^2$}/{I.47 in triangle $EAB$},{$x + \tfrac{a}{2} = EB = EF$}/{completed square; $F$ carried from $B$},{$x = EF - EA = AF = AH$}/{equals taken from equals}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{A line of 1: the larger piece, three places?}{0.618.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{For $a = 10$, the whole divided by the larger piece?}{About 1.618.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must $EF$ equal $EB$?}{$F$ was drawn on a circle about $E$ through $B$; radii of one circle are equal.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find a golden cut in a window, door, or frame at home.}{Answers will vary.}}
+\end{backpic}
+\end{document}
