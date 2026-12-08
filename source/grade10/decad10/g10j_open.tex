@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\openmast{10}{X}{Opening}{A sundial for your latitude}
+\col{4.9in}
+\head{Who was stuck}
+A sundial made for one city tells the wrong time in another. Vitruvius, writing for Augustus about 25 BC, warned that the equinox shadow differs from place to place, so every dial must start from its own. And the old dials kept \emph{seasonal} hours, a twelfth of the daylight, long in summer and short in winter. When prayer times and, later, mechanical clocks asked for equal hours all year, the upright pin could give them only with a tangle of curves.
+
+\head{What they had}
+The shadow-angle tables of the Islamic astronomers, the sphere of Ptolemy, and the earth turning a steady 15\textdegree\ an hour.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A dial whose shadow keeps equal hours every day. The answer is to tilt the pin until it lies parallel to the earth's axis, pointing at the pole, at the angle of your latitude. Ibn al-Shatir set such a style on the Umayyad Mosque at Damascus in 1371; it is the oldest of its kind to survive. Then the hour lines on a level face are found by one rule of the triangle, and a second, smaller correction turns sun time into clock time.
+
+\head{Where it led}
+Sundials set the clocks of towns until railways, in 1883, needed one time for a whole zone.
+
+\head{Pacing}
+About twenty days. Plates 5, 7, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item The equinox shadow.
+\item Noon through the year.
+\item Long hours and short.
+\item The equator's dial.
+\item The slanting style.
+\item Hour lines on a level face.
+\item Why the rule holds.
+\item Sun time and clock time.
+\item A dial on a south wall.
+\item A dial for your latitude.
+\end{enumerate}
+\head{The question to keep}
+Why must a sundial know where on the earth it stands?
+\end{minipage}
+\backplain{10}{Decad X \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1500 BC}/Egypt/{Shadow clocks for the hours of the day.}/1,
+5.2/{c.\ 550 BC}/Anaximander/{By tradition, the gnomon to the Greeks.}/-1,
+8.8/{c.\ 290 BC}/Berosus/{The hollow hemisphere dial.}/1,
+12.4/{c.\ 25 BC}/Vitruvius/{Each place its own equinox shadow.}/-1,
+16.0/{c.\ AD 150}/Ptolemy/{The \emph{Analemma}: shadows by geometry.}/1,
+19.6/{c.\ 900}/al-Batt\={a}n\={\i}/{Tables of shadows for every angle.}/-1,
+23.2/1371/Ibn al-Sh\={a}\d{t}ir/{A style along the earth's axis.}/1,
+26.8/1609/Kepler/{The ellipse that makes sun-days unequal.}/-1,
+30.4/1656/Huygens/{A pendulum clock steadier than the sun.}/1,
+34.0/{c.\ 1673}/Flamsteed/{The equation of time explained.}/-1,
+37.6/1883/Railways/{Standard time zones.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad X closes Grade 10: the triangle, the turning wheel, and Kepler's ellipse put to work on one stone.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem: the Egyptians and Greeks wanted the hours of the day; Vitruvius wanted a dial that worked where it was built; Ptolemy and al-Batt\={a}n\={\i} wanted shadows computed, not guessed; Ibn al-Sh\={a}\d{t}ir wanted prayer times exact all year; Kepler wanted Mars, and found why the sun keeps uneven time; Huygens wanted a better clock, and Flamsteed why it parted from the sun; the railways wanted trains that did not collide. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,351 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad X: A sundial for your latitude}
+\end{center}
+
+\subsection*{What this decad is for}
+The old dials had an upright pin and kept \emph{seasonal} hours, a twelfth of the daylight: at Olympia's latitude a summer hour runs 80 minutes and a winter hour 42. That did not serve a mosque that had to call prayers exactly all year, nor a town once a clock in the tower struck equal hours. The answer, which Ibn al-Sh\={a}\d{t}ir set in marble at Damascus in 1371, was to tilt the pin until it lay parallel to the earth's axis. Then the sun turns about it a steady $15\dg$ an hour in every season, and only the spacing of the lines on the face is left to work out. That spacing is one line of trigonometry, $\tan\theta = \sin\phi\tan t$, and the latitude $\phi$ sits inside it. That is why a dial must know where it stands.
+
+Plates 1 and 2 read the latitude from a shadow (Vitruvius's equinox shadow) and follow the noon shadow through the year. Plate 3 is the two kinds of hour. Plates 4 and 5 build the dial that keeps equal hours: first the disk square to the earth's axis, whose lines are evenly spaced, then the style on a level face. Plates 6 and 7 find the hour lines on the level face and prove the rule by folding the disk down onto it. Plate 8 turns the dial's sun time into clock time, with the longitude and Kepler's uneven sun. Plate 9 hangs the dial on a south wall. Plate 10 sets one out by the garden. The question to keep: why must a sundial know where on the earth it stands?
+
+\subsection*{The opening sheet}
+Read the front together before plate 1. ``Who was stuck'' names two troubles worth keeping apart: a dial built for Alexandria is wrong at Rome (the latitude, plates 1, 2, 5, 6), and an upright pin keeps the wrong \emph{kind} of hour (plates 3 to 5). ``What had to be built'' gives the whole answer in one sentence; your student will not understand it yet. Come back to it after plates 5 and 7. The back is the timeline from the Egyptian shadow clocks to the railway zones of 1883; Kepler is on it because his ellipse makes the sun keep uneven time (plate 8).
+
+\subsection*{Pacing}
+About twenty days. Plates 5, 7 and 8 may each take three. Plate 5 asks the student to picture a plane turning about a line; plate 7 is a proof in three dimensions, and its folded card takes a sitting by itself; plate 8 is easy arithmetic with two signs easy to reverse. Plates 3 and 9 are lighter. Plate 10's computing takes a day; the building, as long as the family likes. The 28 practice problems can be spread across the decad or saved for review. Plate 2's box 11 runs weekly for two months: start it early.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Protractor, ruler, compass and squared paper.
+\item A calculator with tan, sin, cos and their inverses, in degree mode.
+\item A gnomon: a straight dowel or pencil set upright in a lump of clay on a level board, or a pole set plumb with a string and washer; a tape measure; chalk.
+\item Card stock, scissors, tape and a long pencil (plates 4, 7); a carpenter's level; a magnetic compass, and the magnetic declination for your place (about $15\dg$ east near Olympia); a map or phone for your latitude and longitude; a table of the equation of time (an almanac, or the NOAA solar calculator).
+\item For plate 10: a smooth board, a right triangle of thin plywood or hardboard for the style, glue or screws, and a post.
+\end{itemize}
+\textbf{About the calculator.} Every plate uses tan or its inverse. Before plate 1, have your student type $\tan 45$; if it does not show 1, switch to degree mode. Then have them type $\tan^{-1}(1)$ and see 45.
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{The angle at the tip and the angle at the ground.} On plate 1 the latitude is the angle at the \emph{tip} of the gnomon, so $\tan\phi = \tfrac{\text{shadow}}{\text{gnomon}}$. On plate 2 the sun's height is the angle at the \emph{ground}, so shadow $= \tfrac{\text{gnomon}}{\tan(\text{height})}$. The two angles add to $90\dg$.
+\item \textbf{Hours into degrees.} $t$ is the earth's turn since noon: $15\dg$ for each hour. 3 pm is $t = 45\dg$; 10 am is $30\dg$ on the morning side. Typing $\tan 3$ for 3 pm is the commonest wrong answer of plate 6.
+\item \textbf{Sine on the level, cosine on the wall.} Level dial: $\tan\theta = \sin\phi\tan t$. South wall: $\tan\theta = \cos\phi\tan t$. The wall at $\phi$ is the level ground at $90 - \phi$, and $\sin(90 - \phi) = \cos\phi$.
+\item \textbf{The two corrections' signs.} Clock time $=$ sun time $- E + 4$ min for each degree \emph{west} of the zone line. A negative $E$ (February) makes the clock \emph{later}; a place east of its line has a negative longitude correction. Add an hour for daylight time.
+\item \textbf{Sun noon is not 12:00.} At Olympia it falls between about 11:56 and 12:26 standard time. A noon measurement means the shortest shadow.
+\end{enumerate}
+
+\subsection*{This decad closes Grade 10}
+Every thread of the year is on this one stone. The tangent of Decad I is the equinox shadow and the height of the style; Eratosthenes's shadow from Decad II is plate 1, run backward. Ptolemy's chords and sums (Decads III and IV) are what dialists used before tables of tangents, and Ptolemy wrote a book, the \emph{Analemma}, on the sun's direction for dials. The unit circle of Decad VI is the disk of plate 4, a wheel turning $15\dg$ an hour, and Decad VI's daylight and noon-sun plates come back in plates 2 and 3. Kepler's ellipse (Decads VII and IX) is half of plate 8's equation of time. A student who can set out a dial for their own latitude, and say why each number is so, has used the whole year.
+
+%==================================================
+\plate{1}{What does the equinox shadow tell?}
+\point At noon on an equinox the angle at the tip of the gnomon, between the gnomon and the ray, is the latitude: $\tan\phi = \tfrac{\text{shadow}}{\text{gnomon}}$.
+\hist Builders carried sundials about the Roman world and found they read wrong away from home. Vitruvius, writing on architecture for Augustus about 25 BC (Book IX, chapter 7), told them to start every dial from the equinox shadow of its own place, and gave the ratios: Rome 8 to 9, Athens 3 to 4, Rhodes 5 to 7, Tarentum 9 to 11, Alexandria 3 to 5. They are rounded, and give latitudes within a degree or so.
+\watch Taking the ratio upside down ($\tan^{-1}\tfrac98 = 48.4\dg$ for Rome). Measuring the angle at the ground instead of at the tip. In problem 4, ``a very short shadow'': it is none at all.
+
+\begin{enumerate}
+\item $\tan\phi = \tfrac34 = 0.75$, $\phi = \tan^{-1} 0.75 \approx 36.9\dg$.
+\item The shadow is across from the angle at the tip: $3\tan 47\dg \approx 3 \times 1.0724 \approx 3.22$ ft.
+\item $\tan^{-1} 0.6 \approx 31.0\dg$.
+\item None. $\phi = 0$, $\tan 0 = 0$: at the equinox the noon sun stands straight over the equator, and so straight over the gnomon.
+\item \emph{Look back to Grade 10, Decad V, plate 2: the law of sines.} $\tfrac{b}{\sin 50\dg} = \tfrac{12}{\sin 70\dg}$, so $b = \tfrac{12 \times 0.7660}{0.9397} \approx 9.78$.
+\item \emph{Drawing.} A gnomon 9 squares up from a point near the left edge, a shadow 8 squares along the ground, and the ray from the tip of the gnomon to the tip of the shadow. The angle at the tip measures about $41.6\dg$ (between 41 and 42 is good). The gnomon uses nearly the whole height of the grid; start it on the bottom row.
+\item \emph{Proof panel: show the angle at the tip is the latitude.}
+\begin{itemize}
+\item At the equinox the noon sun is over the equator. Reason: the sun crosses the equator.
+\item Its rays are parallel everywhere. Reason: the sun is very far off.
+\item The gnomon points along the earth's radius. Reason: it is plumb.
+\item The ray and the gnomon make the angle between the radius here and the radius at the equator. Reason: alternate angles, I.29.
+\item That angle is the latitude. Reason: the meaning of latitude.
+\end{itemize}
+To count, the student's wording must say that the ray reaching the gnomon is parallel to the ray reaching the point of the equator below the sun, and that the second ray runs straight down that radius to the earth's centre; then the gnomon's line, extended down to the centre, is a line falling on two parallels, so the angle at the tip equals the angle at the centre between the two radii (I.29). Last, that angle at the centre is what latitude means. A drawing of the earth with the two radii and the two parallel rays should be encouraged.
+\item $\tan^{-1}\tfrac57 = \tan^{-1} 0.7143 \approx 35.5\dg$.
+\item $6\tan 47\dg \approx 6 \times 1.0724 \approx 6.43$ ft.
+\item \emph{Why is the shadow longer the farther north?} The shadow is the gnomon times $\tan\phi$; going north the latitude grows, and the tangent grows with the angle (Decad I), so the shadow grows.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``March 19. A 36 in dowel, plumb on a level board. We marked the shadow tip every five minutes from 1:00 to 1:40 pm daylight time; the shortest was 38.5 in, at 1:19. $\tan^{-1}\tfrac{38.5}{36} \approx 46.9\dg$. The map says $47.0\dg$.'' Look for the gnomon checked plumb, the shortest shadow taken (not the shadow at 12:00), and a comparison with a map. Far from an equinox, use plate 2 turned round: height $= \tan^{-1}\tfrac{\text{gnomon}}{\text{shadow}}$ and $\phi = 90 - \text{height} + \delta$, with $\delta$ from an almanac. Near the equinox $\delta$ moves about $0.4\dg$ a day, so three days off is about a degree out.
+\end{enumerate}
+
+%==================================================
+\plate{2}{How does the noon shadow change through the year?}
+\point The noon sun stands $90 - \phi$ above the south horizon at the equinox, and higher or lower by its declination: noon height $= 90 - \phi + \delta$, with $\delta$ running from $+23.4\dg$ in June to $-23.4\dg$ in December. The shadow is the gnomon divided by the tangent of the height.
+\hist A dial maker needed the shadow for every day of the year, not just the equinox, and could not wait a year to mark it. Vitruvius gave a construction, the \emph{analemma}, that draws the whole year from the equinox shadow and the tilt of the sun's path; Ptolemy wrote a treatise of the same name nearly two centuries later, finding the sun's direction for any day and hour by geometry.
+\watch Adding the declination in December (it is negative then). Dividing by $\tan 23.6\dg$ (the angle at the tip) instead of $\tan 66.4\dg$. In problem 5, giving only one angle.
+
+\begin{enumerate}
+\item Height $90 - 47 + 23.4 = 66.4\dg$; shadow $\tfrac{1}{\tan 66.4\dg} \approx \tfrac{1}{2.289} \approx 0.44$ ft.
+\item Height $90 - 47 - 23.4 = 19.6\dg$; shadow $\tfrac{1}{\tan 19.6\dg} \approx \tfrac{1}{0.3561} \approx 2.81$ ft.
+\item $90 - 33.5 + 23.4 = 79.9\dg$.
+\item Where the height is $90\dg$: $90 - \phi + 23.4 = 90$, so $\phi = 23.4\dg$ north, the Tropic of Cancer.
+\item \emph{Look back to Grade 10, Decad V, plate 4: two triangles from one set of parts.} $\sin B = \tfrac{12\sin 30\dg}{8} = 0.75$, so $B \approx 48.6\dg$ or $180 - 48.6 = 131.4\dg$.
+\item \emph{Drawing.} A gnomon of 4 squares at the left edge; rays at heights $66.4\dg$, $43\dg$, $19.6\dg$ (the angle at the ground); shadow tips about $1.75$, $4.29$ and $11.23$ squares from the foot, the last near the right edge. Look for the equinox tip well short of halfway.
+\item \emph{Proof panel: show the noon height is $90 - \phi + \delta$.}
+\begin{itemize}
+\item At noon the sun is in the meridian, due south. Reason: that is what noon means.
+\item The equator's plane meets the meridian $90 - \phi$ above the south horizon. Reason: plate 1: the equinox noon sun, over the equator, makes $\phi$ with the gnomon, so it stands $90 - \phi$ high.
+\item The sun is $\delta$ north of the equator's plane. Reason: the meaning of declination.
+\item So its height is $90 - \phi + \delta$. Reason: the angles add along the meridian.
+\end{itemize}
+To count, the student's wording must place everything on the one half-circle of the meridian, from the north horizon over the top to the south horizon ($180\dg$); put the pole $\phi$ up from the north (plate 4 proves it, plate 1 gives it at the equinox) and the equator $90\dg$ beyond the pole, so $180 - \phi - 90 = 90 - \phi$ up from the south; and add $\delta$, which is negative in winter.
+\item Height $90 - 41.9 + 23.4 = 71.5\dg$; shadow $\tfrac{9}{\tan 71.5\dg} \approx \tfrac{9}{2.989} \approx 3.01$.
+\item $90 - \phi - 23.4 = 0$: $\phi = 66.6\dg$, the Arctic Circle.
+\item \emph{Why is the June shadow shorter than December's?} In June the sun's declination is added and in December taken away, so the June noon sun stands $46.8\dg$ higher. The shadow is the gnomon over the tangent of the height, and the tangent grows with the angle, so a higher sun gives a shorter shadow.
+\item \emph{Your own.} The tips march along the noon line: in the weeks before December 21 they move out (longer), and after it they come back. Sample, with made-up figures to show the shape of an answer, at $47\dg$ with a 12 in gnomon: ``Dec 3, 31.4 in; Dec 10, 32.8; Dec 17, 33.6; Dec 24, 33.8; Dec 31, 33.1; Jan 7, 31.9.'' Look for the tips marked at the shortest shadow each day and the turn near the solstice. Tips marked at 12:00 by the clock also drift sideways: that is plate 8's equation of time, found early. Keep the marks.
+\end{enumerate}
+
+%==================================================
+\plate{3}{Why were the old hours unequal?}
+\point A seasonal hour is a twelfth of the daylight, whatever its length; an equal hour is a twenty-fourth of the earth's turn, $15\dg$, every day the same.
+\hist Daily life ran on seasonal hours, though astronomers from Hipparchus on counted equal ones, because the sky turns evenly. The weight-driven clocks that went up in city towers in the fourteenth century could keep only equal hours; one at Milan in the 1330s is among the first reported to strike them. Once people lived by the tower, a dial that showed seasonal hours disagreed with it, which is the need plates 4 and 5 meet.
+\watch Dividing by 24 instead of 12 for the seasonal hour. Leaving an answer in decimal hours (1.33 h is 80 min, not 1 h 33 min). In problem 3, counting the third hour as ending at sunrise plus three hours of 60 minutes.
+
+\begin{enumerate}
+\item $8.4 \div 12 = 0.7$ h $= 0.7 \times 60 = 42$ minutes.
+\item $7 \times 80 = 560$ minutes $= 9$ h 20 min.
+\item Three seasonal hours of 80 minutes: 240 minutes, 4 hours. $4{:}00 + 4{:}00 = 8{:}00$.
+\item At the equinoxes, when the daylight is about 12 hours and a seasonal hour is about 60 minutes.
+\item \emph{Look back to Grade 10, Decad V, plate 8: Heron's rule.} $s = 8$; area $= \sqrt{8 \times 3 \times 3 \times 2} = \sqrt{144} = 12$.
+\item $15.1 \div 12 \approx 1.258$ h $\approx 75.5$ minutes, about 76.
+\item $40$ min is $\tfrac{40}{60}$ of an hour: $\tfrac23 \times 15 = 10\dg$.
+\item $37.5 \div 15 = 2.5$ h $= 2$ h 30 min.
+\item $12 \div 12 = 1$ h: nearly 60 minutes every day.
+\item \emph{Why is an equal hour $15\dg$?} The earth turns once, $360\dg$, in a day of 24 equal hours, and it turns evenly, so each hour gets the same share: $360 \div 24 = 15$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``December 3: sunrise 7:41, sunset 4:20. Daylight 8 h 39 min $= 519$ min. A seasonal hour is $519 \div 12 \approx 43$ minutes.''
+\end{enumerate}
+
+%==================================================
+\plate{4}{How do you make a dial with equal hours?}
+\point A rod set along the earth's axis, with a disk square to it, is a dial on which the sun's shadow turns evenly, $15\dg$ an hour, every day. The rod rises at the latitude $\phi$; the disk's face makes $90 - \phi$ with the level.
+\hist A dial for equal hours had to follow the one motion that is even: the turning of the whole sky about the pole. Astronomers had long set rings in the plane of the equator; Ptolemy mentions bronze equatorial rings at Alexandria used to catch the moment of the equinox, when the ring's shadow falls exactly on itself. A disk in that plane, with a rod through its centre, is the simplest dial there is. Its weakness is the ``To think about'': the sun is on the upper face from March to September, on the lower face from September to March, and along the edge at the equinoxes.
+\watch Tilting the disk at $\phi$ instead of $90 - \phi$. In problem 4, the upper face in winter. Forgetting that 6 am and 6 pm make one straight line, a diameter.
+
+\begin{enumerate}
+\item The rod rises at the latitude, $41.9\dg$; the disk, square to the rod, makes $90 - 41.9 = 48.1\dg$ with the level.
+\item $\phi = 90\dg$: the rod stands straight up, along the axis; the disk lies level, in the plane of the equator.
+\item 10 am is 2 hours before noon: $2 \times 15 = 30\dg$, on the morning side of the noon line.
+\item The lower, south-facing face. In winter the sun is south of the equator's plane ($\delta$ negative), and the disk lies in a plane parallel to the equator's, so the sun is below it.
+\item \emph{Look back to Grade 10, Decad VI, plate 1: the circle of radius 1.} $(\cos 120\dg, \sin 120\dg) = (-0.5, 0.866)$.
+\item \emph{Drawing.} A circle (radius 4 or 5 squares) and its centre. A noon line from the centre to the rim; then lines every $15\dg$ on each side: 1, 2, 3, 4, 5, 6 pm on one side, 11, 10, 9, 8, 7, 6 am on the other, thirteen lines in all. The 6 am and 6 pm lines make one straight diameter, square to the noon line. Afternoon lines go on the east side (afternoon shadows point east).
+\item \emph{Proof panel: show the pole star stands $\phi$ above the horizon.}
+\begin{itemize}
+\item The pole star lies along the earth's axis. Reason: it is nearly at the pole of the sky.
+\item It is so far off that its direction is the same from everywhere. Reason: like the sun's rays, plate 1.
+\item At the equator it is on the horizon. Reason: the horizon there is parallel to the axis.
+\item Going north through $\phi$ tips the horizon by $\phi$. Reason: the horizon is square to the radius, which turns by $\phi$.
+\item So the star stands $\phi$ above the horizon. Reason: the star stays; the horizon tips.
+\end{itemize}
+To count, the student's wording must say that the line to the star from anywhere is parallel to the axis; that at the equator the radius is square to the axis, so the horizon (square to the radius) is parallel to the axis and the star sits on it; and that at latitude $\phi$ the radius has turned $\phi$ from the equator's, so the horizon, always square to the radius, has turned by the same $\phi$ away from the star's line. It is plate 1's proof with the pole in place of the sun.
+\item 3:45 pm is 3.75 hours after noon: $3.75 \times 15 = 56.25\dg$.
+\item $33.5\dg$, the latitude.
+\item \emph{Why are the lines on the disk evenly spaced?} The sun turns about the axis $15\dg$ each hour, and the rod is the axis; the disk is square to the rod, so it shows that turning at its true size, the way a wheel square to its axle shows the axle's turning. A weaker answer leaves out that the disk must be square to the rod.
+\item \emph{Your own.} A paper disk marked on both faces, a pencil pushed through its centre square to it, and the pencil tilted to the latitude and pointed at true north. A good answer reads the shadow, compares it with the clock, and finds a difference of some minutes, which plate 8 will explain. Between September and March the shadow is on the lower face, which is the ``To think about'' found by hand.
+\end{enumerate}
+
+%==================================================
+\plate{5}{Why tilt the style?}
+\point A style parallel to the earth's axis keeps equal hours on any face, level, upright or slanting, because the plane through the style and the sun turns $15\dg$ an hour about it in every season. Only the spacing of the lines depends on the face. On a level face the style rises at $\phi$, and a triangle with base $b$ on the noon line has height $b\tan\phi$.
+\hist The timekeeper (\emph{muwaqqit}) of a great mosque had to fix the prayer times by the sun in every season. Ibn al-Sh\={a}\d{t}ir, timekeeper of the Umayyad Mosque at Damascus, set a large marble dial with a style parallel to the earth's axis in 1371. He may not have been the first to do so, but his is the oldest such dial to survive. (The slab on the mosque today is a nineteenth-century copy; pieces of the original are kept in the National Museum at Damascus.)
+\watch Using $\sin$ or $\cos$ for the style's height (it is the side across from $\phi$, the base beside it: $\tan$). Putting the style's foot at the north end. In problem 3, answering ``because the earth moves'' without saying what differs between June and December.
+
+\begin{enumerate}
+\item $10\tan 47\dg \approx 10 \times 1.0724 \approx 10.72$ in.
+\item $10\tan 41.9\dg \approx 10 \times 0.8972 \approx 8.97$ in.
+\item The shadow of an upright pin lies in the upright plane through the pin and the sun, so it points away from the sun's compass direction. At 3 pm sun time that direction differs by season: at $47\dg$ the sun is about $73\dg$ west of south in June but only $41\dg$ west of south in December. So the 3 pm shadows differ by about $32\dg$; a tilted style removes the difference.
+\item No. Its style rises at $33.5\dg$; at Rome it must rise at $41.9\dg$, or it would not lie along the earth's axis, and the hour lines too are for Damascus.
+\item \emph{Look back to Grade 10, Decad VI, plate 3: sine squared and cosine squared.} $\sin^2\theta = 1 - 0.28^2 = 1 - 0.0784 = 0.9216$, so $\sin\theta = \pm0.96$; in the fourth quarter the sine is negative: $-0.96$.
+\item \emph{Drawing.} A base of 8 squares along the bottom of the grid, an angle of $47\dg$ at its left end drawn with a protractor, and an upright at the right end. The two meet about $8\tan 47\dg \approx 8.58$ squares up. Measured between $8\tfrac12$ and $8\tfrac34$ is good.
+\item \emph{Proof panel: show the style's shadow keeps equal hours.}
+\begin{itemize}
+\item The style is parallel to the earth's axis. Reason: it is set so.
+\item The sun turns about that axis $15\dg$ an hour. Reason: the earth turns.
+\item The shadow lies in the plane through the style and the sun. Reason: light goes in straight lines.
+\item That plane turns $15\dg$ an hour about the style, in every season. Reason: the season moves the sun only within the plane.
+\item So each hour has one shadow line on the face. Reason: one plane meets the face in one line.
+\end{itemize}
+To count, the student's wording must make three things clear. First, the shadow of a line is cut out by the plane that holds the line and the sun (every ray grazing the style lies in it). Second, as the seasons change the sun moves north or south \emph{along} that plane, not across it, so the plane's position depends only on the hour. Third, a plane meets a flat face in one straight line, so each hour gets one line, the same every day. A strong answer adds that nothing in the argument named the face, so it holds for a wall too (plate 9). (Picture the hour planes as the pages of a book opened round the style as spine.)
+\item $12\tan 38\dg \approx 12 \times 0.7813 \approx 9.38$ in.
+\item At the Umayyad Mosque in Damascus, in 1371.
+\item \emph{Why must the style point at the pole?} The sun turns evenly only about the earth's axis; a style along the axis is the line about which its shadow plane turns, $15\dg$ an hour. About any other line the shadow plane turns unevenly and changes with the season, as the upright pin's does in problem 3.
+\item \emph{Your own.} On a clear night, sight the pole star along a straw taped to a protractor, with a weighted string hanging from the protractor's centre; the string reads the angle from the upright, and $90$ less that reading is the star's height. Expect agreement within a degree or so.
+\end{enumerate}
+
+%==================================================
+\plate{6}{Where do the hour lines go?}
+\point On a level dial with its style at $\phi$, the hour line for the turn $t$ makes the angle $\theta$ with the noon line, where $\tan\theta = \sin\phi\tan t$. The lines crowd near noon and spread toward 6, which is always $90\dg$.
+\hist A dial maker had to cut each hour's line in stone, right the first time. The astronomers of the Islamic world could compute it: al-Batt\={a}n\={\i}, about 900, had tables of the shadow for every angle of the sun, and the timekeepers who followed used such tables to lay out lines for every hour and prayer. In Europe the same work filled whole books, among them Christopher Clavius's of 1581.
+\watch $\tan 3$ for 3 pm (it is $\tan 45\dg$). $\tan^{-1}$ forgotten: $0.7314$ given as the angle. Using $\cos\phi$.
+
+\begin{enumerate}
+\item $t = 45\dg$, $\tan 45\dg = 1$: $\tan\theta = 0.7314$, $\theta \approx 36.2\dg$.
+\item $\sin 41.9\dg \approx 0.6678$; $\tan\theta = 0.6678 \times 0.5774 \approx 0.3856$; $\theta \approx 21.1\dg$.
+\item $t = 90\dg$, and $\tan t$ grows without bound near $90\dg$ (Decad VI, plate 4), so $\theta = 90\dg$: the east--west line through the style's foot.
+\item $\sin 90\dg = 1$: $\tan\theta = \tan t$, $\theta = t$. The lines are $15\dg$ apart; the level face at the pole is the disk of plate 4.
+\item \emph{Look back to Grade 10, Decad VI, plate 5: radians.} A quarter turn: $\tfrac14 \times 2\pi = \tfrac{\pi}{2}$.
+\item $t = 60\dg$: $0.7314 \times 1.7321 \approx 1.2668$; $\theta \approx 51.7\dg$.
+\item $t = 75\dg$: $0.7314 \times 3.7321 \approx 2.7295$; $\theta \approx 69.9\dg$.
+\item $t = 15\dg$ on the morning side: the same as 1 pm, $\theta \approx 11.1\dg$, on the west side of the noon line.
+\item $\sin 33.5\dg \approx 0.5519$; $t = 45\dg$: $\theta = \tan^{-1} 0.5519 \approx 28.9\dg$.
+\item \emph{Why are the morning lines mirrors of the afternoon's?} The sun's path on any day is symmetric about the meridian: it rises as far east of it as it sets west, and at 11 am stands as far from the meridian as at 1 pm, at the same height. The style lies in the meridian plane, so the shadow plane at 11 am is the mirror of the one at 1 pm, and so are the lines. In the rule, $t$ the same either side gives the same $\theta$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer, at $45\dg$: $\sin 45\dg \approx 0.7071$, so 1 pm $10.7\dg$, 2 pm $22.2\dg$, 3 pm $35.3\dg$, 4 pm $50.8\dg$, 5 pm $69.3\dg$, 6 pm $90\dg$, and the same morning angles on the west side. Look for a table ($t$, $\tan t$, product, $\theta$) and the morning half copied by symmetry.
+\end{enumerate}
+
+%==================================================
+\plate{7}{Why does the hour-line rule hold?}
+\point The rule comes from three right triangles: $OEN$ upright in the meridian, $ENM$ in the disk of plate 4, and $ONM$ on the level face. The disk gives the even turning $t$ at $E$; folding it down gives the uneven angle $\theta$ at $O$.
+\hist The dialists who laid out lines before tables of tangents were common did exactly this, with compass and ruler: they drew the equator disk folded flat onto the face, divided it in $15\dg$ steps, and carried each division across to the east--west line. The construction is in box 6; it is the method of Ptolemy's \emph{Analemma}, which lays the sky's circles flat on a drawing.
+\watch Putting the right angle of $OEN$ at $N$ (it is at $E$; $ON$ is the hypotenuse). Using $\cos\phi$ for $EN$. Thinking $M$ is on the style. In the drawing, the triangles do not look right-angled; that is the drawing's fault, which is why the card is folded.
+
+\begin{enumerate}
+\item In triangle $OEN$ the right angle is at $E$, the angle $\phi$ at $O$, and $ON$ is the hypotenuse; $EN$ is across from $\phi$: $EN = 10\sin 47\dg \approx 7.31$.
+\item In triangle $ENM$ the right angle is at $N$ and the angle at $E$ is $t = 45\dg$: $NM = 7.31\tan 45\dg = 7.31$. In the level triangle $ONM$: $\tan\theta = \tfrac{7.31}{10} = 0.731$, $\theta \approx 36.2\dg$, as on plate 6.
+\item $NM$ runs east--west, square to the meridian plane, and that plane holds the style; so $NM$ is square to the style. The disk is the plane through $N$ square to the style, and every line through $N$ square to the style lies in it (XI.5).
+\item At $N$: the noon line $ON$ runs north--south and $NM$ east--west.
+\item \emph{Look back to Grade 10, Decad VII, plate 4: greatest angle from the sun.} The sight line from the earth just grazes the orbit, so it is square to Mercury's radius: Mercury's distance $= \sin 23\dg \approx 0.39$ unit.
+\item \emph{The folded card.} With $ON = 10$ cm and $\phi = 47\dg$:
+\begin{itemize}
+\item \emph{The face.} On a card laid flat, draw the noon line $ON$, 10 cm, with $O$ at the south end. Through $N$ draw a line square to $ON$: the east--west line.
+\item \emph{The upright triangle.} On a second card draw $ON$ again, 10 cm. At $O$ lay off $47\dg$; from $N$ drop a line square to that ray, meeting it at $E$ (the right angle is at $E$). ($OE \approx 6.82$, $EN \approx 7.31$ cm.) Cut out triangle $OEN$, leaving a tab along $ON$; fold the tab and tape it along the face's noon line so the triangle stands straight up. $OE$ is the style.
+\item \emph{The disk triangle.} For 3 pm ($t = 45\dg$), cut a right triangle with the right angle at $N$, one leg $EN = 7.31$ cm and the other leg $NM = 7.31\tan 45\dg = 7.31$ cm. Tape its leg $EN$ to the upright triangle's edge $EN$, and swing it until its leg $NM$ lies on the face's east--west line; mark $M$ there. It sits square to the style.
+\item \emph{The hour line.} Draw $OM$ on the face. Measure the angle $MON$: about $36\dg$.
+\end{itemize}
+For a second hour, cut a second disk triangle: for 4 pm, $NM = 7.31\tan 60\dg \approx 12.67$ cm, and $\theta$ measures about $52\dg$. Look for all four points labelled and the upright triangle really upright.
+
+\emph{The same, drawn flat (the dialists' way).} On paper, draw $ON$ and the east--west line through $N$. On the noon line, mark $E'$ between $O$ and $N$ with $NE' = EN = 7.31$; this is $E$ with the disk folded down flat about $NM$. From $E'$ draw rays at $15\dg$, $30\dg$, $45\dg$, \ldots{} from $E'N$; where they cross the east--west line are the points $M$ for 1, 2, 3 pm. Join each to $O$. No tangent table is needed.
+\item \emph{Proof panel: prove $\tan\theta = \sin\phi\tan t$.}
+\begin{itemize}
+\item The disk through $N$, square to the style, meets it at $E$. Reason: the construction.
+\item $EN = ON\sin\phi$. Reason: right angle at $E$, angle $\phi$ at $O$.
+\item The east--west line through $N$ lies in the disk. Reason: it is square to the meridian, which holds the style.
+\item $NM = EN\tan t$. Reason: on the disk the hour angle at $E$ is $t$; right angle at $N$.
+\item $OM$ is the hour line on the level face. Reason: the shadow plane holds the style (so $O$ and $E$) and the disk's hour line $EM$, so it holds $M$; it meets the face in the line $OM$.
+\item $NM = ON\sin\phi\tan t$. Reason: the two together.
+\item $\tan\theta = \tfrac{NM}{ON} = \sin\phi\tan t$. Reason: level triangle $ONM$, right angle at $N$.
+\end{itemize}
+To count, the student's wording must name the right angle in each of the three triangles and say why it is there: at $E$ because the disk is square to the style; at $N$ in the disk and on the face because $NM$ is east--west and $EN$ and $ON$ both lie in the meridian plane. The one step that needs the most care is the fourth: $EN$ is the disk's noon line (it lies in the meridian), and the shadow plane at the turn $t$ cuts the disk in a line through $E$ making the angle $t$ with $EN$ (plate 4), and cuts the face in the hour line through $O$. Both of these lines lie in the one shadow plane, and $NM$ lies in both the disk and the face, so both reach $NM$ at the one point where the shadow plane crosses it: the same $M$. An answer with only the three ratios, and no reason why the two hour lines meet at the same $M$, has the algebra but not the proof.
+\item $NM = 7.314 \times \tan 60\dg \approx 7.314 \times 1.732 \approx 12.67$; $\tan\theta = 1.267$, $\theta \approx 51.7\dg$.
+\item At $N$: with $\phi = 90\dg$ the style stands upright and the disk is the level face itself, so $E$ falls on $N$, $EN = ON$, and $\theta = t$ (plate 6, problem 4).
+\item \emph{Why does $\sin\phi$ appear?} The same turn $t$ is measured at two centres. On the disk it is measured from $E$, at the distance $EN$ from the east--west line; on the face it is seen from $O$, at the greater distance $ON$. The disk's radius $EN$ is the face's $ON$ shortened by $\sin\phi$ (the triangle $OEN$), so the same $NM$ subtends a smaller angle at $O$.
+\item \emph{Your own.} The student picks an hour from their plate 6 table (or this plate's 4 pm), cuts the disk triangle for it, and measures $\theta$ on the face. Within a degree or two of the computed angle is good card work.
+\end{enumerate}
+
+%==================================================
+\plate{8}{Why does the sundial disagree with the clock?}
+\point Clock time $=$ sun time $- E + 4$ minutes for each degree west of the zone line, plus an hour in daylight time. The longitude correction is fixed for a place; the equation of time $E$ changes through the year, from about $-14$ minutes in mid-February to about $+16$ in early November.
+\hist Christiaan Huygens's pendulum clock of 1656 kept time to a minute or so a day, and it was soon plain that the clock was steadier than the sun: sun-days are not all the same length. John Flamsteed, later the first Astronomer Royal, explained in the 1670s that two causes add: the earth's elliptical orbit, which it runs fastest near perihelion in January (Kepler's equal areas, Decad IX), and the tilt of its axis. The longitude correction came with the railways, which in 1883 replaced dozens of local times with zones, each keeping one meridian's time.
+\watch Adding $E$ instead of subtracting it. Taking a place east of its zone line as late. Forgetting daylight time in summer.
+
+\begin{enumerate}
+\item $12{:}00 - 16 + 11.6 = 12{:}00 - 4.4 \approx 11{:}56$ PST.
+\item $75 - 71.1 = 3.9\dg$ east of the line: $3.9 \times 4 = 15.6$ min earlier. $12{:}00 - 15.6 \approx 11{:}44$.
+\item $12{:}00 - 0 + 11.6 = 12{:}11.6$ standard time; daylight time is an hour later: about 1:12 PDT.
+\item The earth turns $15\dg$ in 60 minutes, so $1\dg$ in $60 \div 15 = 4$ minutes.
+\item \emph{Look back to Grade 10, Decad VII, plate 5: synodic and sidereal.} $S = 399 \div 365.25 \approx 1.092$ years. For a planet outside the earth, $\tfrac1P = 1 - \tfrac1S = 1 - 0.9154 = 0.0846$, so $P \approx 11.8$ years.
+\item On its zone line, $E = 0$: 12:00.
+\item $120 - 117.4 = 2.6\dg$ east: $2.6 \times 4 = 10.4$ min earlier. $12{:}00 - 10.4 \approx 11{:}50$.
+\item $12{:}00 + 14 - 10.4 = 12{:}03.6$, about 12:04.
+\item Longer. Noon to noon is one turn \emph{plus} the extra turn needed because the earth has moved along its orbit; in January it moves farthest each day, so the extra is largest. (Near the December solstice the tilt lengthens the days too; so $E$ falls from about $+11$ in early December to $-14$ by mid-February.)
+\item \emph{Why does a place west of its zone line see noon late?} The earth turns from west to east, so the sun seems to travel westward across the sky; it crosses the zone line's meridian first and reaches the meridians farther west later, 4 minutes for each degree. The clock is set by the zone line, so the place west sees its own sun noon after 12:00.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our longitude is $118.2\dg$ west; Pacific time, zone line $120\dg$. We are $1.8\dg$ east: $-7.2$ min. On December 3, $E \approx +10$. Sun noon $= 12{:}00 - 10 - 7.2 \approx 11{:}43$ PST.''
+\end{enumerate}
+
+%==================================================
+\plate{9}{How do you put a dial on a south wall?}
+\point On a wall facing due south the style still points at the pole, so it makes $90 - \phi$ with the wall, and the hour lines obey $\tan\theta = \cos\phi\tan t$, measured from the downward noon line. The wall at $\phi$ is the level ground of a place $90 - \phi$ south of the equator, and $\sin(90 - \phi) = \cos\phi$.
+\hist A dial on a wall can be read by a whole street. Medieval parish churches carry scratch dials on their south walls, with a pin square to the wall, for the hours of the services; with the style turned to the pole, wall dials kept equal hours and set the town's clocks.
+\watch Using $\sin\phi$ out of habit (plate 6). Giving $47\dg$ for problem 3 (that is the style's angle to the level). In problem 4, ``yes, 7 am is after sunrise''.
+
+\begin{enumerate}
+\item $\cos 47\dg \approx 0.6820$; $\tan\theta = 0.6820 \times 1 = 0.682$; $\theta \approx 34.3\dg$.
+\item $\cos 41.9\dg \approx 0.7443$; $\theta = \tan^{-1} 0.7443 \approx 36.7\dg$.
+\item $90 - 47 = 43\dg$: the style rises $47\dg$ from the level, and the wall is square to the level.
+\item No. In June the sun rises north of east (at $47\dg$, about $36\dg$ north of it) and does not reach due east until about 7:35 am sun time; at 7 am it is still north of the east--west line, behind a wall facing south.
+\item \emph{Look back to Grade 10, Decad VII, plate 9: using Kepler's rule.} $a^3 = P^2 = 84^2 = 7{,}056$, so $a = \sqrt[3]{7{,}056} \approx 19.2$ units.
+\item $0.6820 \times \tan 60\dg \approx 1.1813$; $\theta \approx 49.8\dg$.
+\item $0.6820 \times \tan 75\dg \approx 2.5453$; $\theta \approx 68.6\dg$.
+\item $\cos 33.5\dg \approx 0.8339$; $\theta = \tan^{-1} 0.8339 \approx 39.8\dg$.
+\item The style rises $\phi$ from the level; the wall stands at $90\dg$ to the level, and the style lies in the meridian plane, square to the wall's top edge. So the angle between the style and the wall is $90 - \phi$.
+\item \emph{Why does the wall at $\phi$ act like level ground at $90 - \phi$?} The wall is square to our level ground. Going $90\dg$ south along the meridian turns the radius, and so the ground (which is square to it), through $90\dg$; there the ground lies parallel to our wall. That place is $90 - \phi$ south of the equator. Parallel planes see the far-off sky alike, so our wall is a level dial for latitude $90 - \phi$.
+\item \emph{Your own.} A good answer finds true north (a noon shadow, or the compass corrected by about $15\dg$ near Olympia) and says how far the best wall is from due south. A wall within a few degrees of south will take this plate's dial; a wall farther off needs the lines worked out again (a ``declining'' dial), which this decad does not do.
+\end{enumerate}
+
+%==================================================
+\plate{10}{A sundial for your latitude}
+\point The decad's tools, in order, lay out a level dial: the latitude (plate 1 or a map), the style at $\phi$ on true north (plates 2, 4, 5), the hour lines by $\tan\theta = \sin\phi\tan t$ (plates 6, 7), and a card that turns the dial's reading into clock time (plate 8).
+\hist A dial on a post by the garden is the last link in a long chain: Vitruvius's shadow ratio, Ibn al-Sh\={a}\d{t}ir's style, the dialists' lines, Flamsteed's correction. The family's figures are Olympia's, marked as example numbers so each family can put in its own.
+\watch The style's foot at the wrong end (it rises from the south end of the noon line toward the north). Laying the noon line by compass. Reading the dial against the clock and calling it wrong before the card is applied.
+
+\begin{enumerate}
+\item The rule of plate 6: $\sin 47\dg \approx 0.7314$; 1 pm, $\tan\theta = 0.7314 \times 0.2679 \approx 0.1960$, $11.1\dg$; 2 pm, $0.7314 \times 0.5774 \approx 0.4223$, $22.9\dg$; 3 pm, $0.7314$, $36.2\dg$. East of noon.
+\item The mirror images (plate 6, box 10): 9 am $36.2\dg$, 10 am $22.9\dg$, 11 am $11.1\dg$, west of noon.
+\item On the noon line, the sun reads 12:00. $12{:}00 + 14 + 11.6 = 12{:}25.6$, about 12:26 PST.
+\item Sun time 3:00 pm; $3{:}00 - 0 + 11.6$ min $= 3{:}11.6$ PST, plus an hour of daylight time: about 4:12 PDT.
+\item \emph{Look back to Grade 10, Decad VIII, plate 8: lamps and telescopes.} $x^2 = 4py$, $4p = 10$: the bulb goes at the focus, $p = 2.5$ units above the bottom.
+\item \emph{Drawing.} One square to 1 in. The angles do not depend on size, so put $O$ (the style's foot) at the middle of the bottom edge and run the noon line up as far as the grid allows (it is too short for 12 in; that does not matter). The 6 am and 6 pm lines run along the bottom edge, left and right from $O$. Check points on the row 8 squares above $O$: the 1, 2 and 3 pm lines cross it about $1.57$, $3.38$ and $5.85$ squares east of the noon line. The 4 and 5 pm lines leave through the side edge (6 squares from the noon line) about $4.74$ and $2.20$ squares above $O$. The morning lines are their mirrors. East is to the right when the noon line points up the page to the north.
+\item \emph{Proof panel: set out the dial.}
+\begin{itemize}
+\item The latitude is $47\dg$. Reason: the map.
+\item The style rises $47\dg$, pointing true north. Reason: plate 5.
+\item The noon line lies on true north. Reason: plate 2: the noon shadow points there.
+\item The hour lines obey $\tan\theta = \sin 47\dg\tan t$. Reason: plates 6 and 7.
+\item Clock time $=$ sun time $- E + 11.6$ min. Reason: plate 8.
+\end{itemize}
+To count, the student's wording must give each step its tool and its reason: the style along the earth's axis (so it rises at the latitude and points due north); the noon line from the shortest noon shadow or the pole star, not the compass; the hour lines from the rule, $t$ at $15\dg$ an hour; the card's 11.6 minutes from $122.9 - 120 = 2.9\dg$ west. A strong answer notes that the dial keeps sun time and is not wrong; the card's 11.6 min is fixed and its $E$ changes with the date.
+\item $\sin 47\dg \times \tan 60\dg \approx 1.2668$: $51.7\dg$. $\sin 47\dg \times \tan 75\dg \approx 2.7295$: $69.9\dg$.
+\item No. The rule assumed a level face and a style at exactly $\phi$ on the meridian; a lean tilts both, and every line is off.
+\item \emph{Why true north and not the compass's north?} The style must lie along the earth's axis, which points at the geographic pole; the compass points at the magnetic pole, which is elsewhere. Near Olympia the compass needle points about $15\dg$ east of true north, so a dial set by compass would be turned $15\dg$; near noon that is more than an hour's error, and every reading would be wrong. A good answer names a way to find true north.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Latitude $44\dg$, longitude $121.3\dg$ west. A board 12 in square; the style is a plywood right triangle with a base of 10 in and a height of $10\tan 44\dg \approx 9.66$ in, so its slanting edge rises at $44\dg$. Hour lines: 1 pm $10.5\dg$, 2 pm $21.9\dg$, 3 pm $34.8\dg$, 4 pm $50.3\dg$, 5 pm $68.9\dg$, 6 pm $90\dg$, and the mirrors. Noon line laid on the shortest noon shadow. Card: $1.3 \times 4 = 5.2$ min, so clock $=$ sun $- E + 5$ min.'' Look for the student's own figures, the board levelled, the style on true north, and the dial checked against the clock with the card. A thick style has two edges: read the west edge's shadow in the morning and the east edge's in the afternoon, or make the style thin.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $\tan\phi = \tfrac{9}{11} \approx 0.8182$: $\phi \approx 39.3\dg$.
+\item $5\tan 40\dg \approx 5 \times 0.8391 \approx 4.20$ ft.
+\item $90 - 40 + 23.4 = 73.4\dg$.
+\item $90 - 40 - 23.4 = 26.6\dg$.
+\item $\tfrac{1}{\tan 26.6\dg} \approx \tfrac{1}{0.5008} \approx 2.00$ ft.
+\item $14.4 \div 12 = 1.2$ h $= 72$ minutes.
+\item 2 h 20 min $= 2\tfrac13$ h; $2\tfrac13 \times 15 = 35\dg$.
+\item $4 \times 15 = 60\dg$.
+\item $40\dg$, the latitude.
+\item $10\tan 40\dg \approx 8.39$ in.
+\item $40\dg$, the latitude (plate 4, box 7).
+\item $\sin 40\dg \approx 0.6428$; $0.6428 \times \tan 15\dg \approx 0.1722$; $\theta \approx 9.8\dg$.
+\item $0.6428 \times \tan 45\dg = 0.6428$; $\theta \approx 32.7\dg$.
+\item $t = 30\dg$: $0.6428 \times 0.5774 \approx 0.3711$; $\theta \approx 20.4\dg$, west of noon.
+\item $\sin 30\dg = 0.5$; $0.5 \times 1 = 0.5$; $\theta \approx 26.6\dg$.
+\item $90\dg$: $t = 90\dg$, the east--west line.
+\item $EN = 10\sin 40\dg \approx 6.43$.
+\item $NM = 6.43\tan 30\dg \approx 6.428 \times 0.5774 \approx 3.71$.
+\item $\cos 40\dg \approx 0.7660$; $\theta = \tan^{-1} 0.7660 \approx 37.5\dg$.
+\item $90 - 40 = 50\dg$.
+\item $3 \times 4 = 12$ min late: 12:12.
+\item $5 \times 4 = 20$ min early, and $E = +6$ takes 6 more: $12{:}00 - 6 - 20 = 11{:}34$.
+\item $2{:}00 + 10 + 8 = 2{:}18$.
+\item An hour later: 3:18.
+\item Vitruvius.
+\item At the Umayyad Mosque, Damascus, set by Ibn al-Sh\={a}\d{t}ir in 1371.
+\item Seasonal hours, a twelfth of the daylight.
+\item The pole of the sky, close to the pole star: the style lies parallel to the earth's axis.
+\end{enumerate}
+
+\end{document}

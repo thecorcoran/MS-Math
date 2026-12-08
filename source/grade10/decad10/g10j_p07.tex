@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{X}{7}{Why does the hour-line rule hold?}
+\col{4.9in}
+\head{Today}
+The rule comes from carrying the even disk of plate 4 down onto the level face. Take $O$ where the style meets the face, and $N$ on the noon line. The disk through $N$, square to the style, meets it at $E$. The level east--west line through $N$ lies in that disk, so the hour line from $E$ and the hour line from $O$ meet it at the same point $M$.
+
+\emph{In general:}\enspace $EN = ON\sin\phi$, \ $NM = EN\tan t$, \ so $\tan\theta = \tfrac{NM}{ON} = \sin\phi\tan t$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[thick] (0,0)--(8,0) node[right] {$N$};\node[left] at (0,0) {$O$};\draw[river,thick] (0,0)--(5.2,5.58);\draw (8,0)--(3.721,3.990);\draw (3.721,3.990) ++(-0.317,-0.340) -- ++(0.340,-0.317) -- ++(0.317,0.340);\node[above left] at (3.721,3.990) {$E$};\node[right] at (5.2,5.58) {style};\node at (1.6,0.45) {$\phi$};\end{tikzpicture}\end{center}
+Triangle $OEN$: right angle at $E$, angle $\phi$ at $O$, so $EN = ON\sin\phi$.
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{$ON = 10$, $\phi = 47$\textdegree. $EN$?}{3.0in}{About 7.31.}{Which triangle are you in?}
+\turn{2}{Then at 3 pm, $NM$ and $\theta$?}{3.0in}{$NM = 7.31\tan 45\text{\textdegree} = 7.31$; \ $\theta \approx 36.2$\textdegree.}{Which triangle are you in?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Three triangles}
+\prob{3.} Why does $NM$ lie in the disk?
+\work{0.6in}{It runs east--west, square to the meridian plane, which holds the style.}
+\prob{4.} Where is the right angle in triangle $ONM$?
+\work{0.6in}{At $N$.}
+\prob{5.} \emph{Look back, Grade 10, Decad VII, plate 4.}\enspace Mercury, at most about 23\textdegree\ from the sun. Its distance?
+\work{0.5in}{About 0.39 unit.}
+\head{To think about}
+How does a turning in the sky become a line on stone?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{7}{Why the rule holds.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Fold a card: a level face, a style at 47\textdegree, and a disk square to it at $N$. Mark $O$, $E$, $N$, $M$.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $\tan\theta = \sin\phi\tan t$.}{{the disk through $N$, square to the style, meets it at $E$}/{the construction},{$EN = ON\sin\phi$}/{right angle at $E$, angle $\phi$ at $O$},{the east--west line through $N$ lies in the disk}/{it is square to the meridian, which holds the style},{$NM = EN\tan t$}/{on the disk the hour angle at $E$ is $t$; right angle at $N$},{$OM$ is the hour line on the level face}/{the shadow plane holds the style and $EM$, so $M$},{$NM = ON\sin\phi\tan t$}/{the two together},{$\tan\theta = \tfrac{NM}{ON} = \sin\phi\tan t$}/{level triangle $ONM$, right angle at $N$}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{$ON = 10$, $\phi = 47$\textdegree, 4 pm: $NM$?}{About 12.67; \ $\theta \approx 51.7$\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Where would $E$ be if $\phi = 90$\textdegree?}{At $N$: then $EN = ON$ and $\theta = t$.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does $\sin\phi$ appear?}{The disk's radius $EN$ is only $\sin\phi$ times $ON$, so the same turn reaches less far on the level.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: check one of your hour lines with the folded card.}{Answers will vary.}}
+\end{backpic}
+\end{document}

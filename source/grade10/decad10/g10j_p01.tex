@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}\usepackage{river}\begin{document}
+\masthead{10}{X}{1}{What does the equinox shadow tell?}
+\col{4.9in}
+\head{Today}
+Vitruvius told his builders that ``wherever a sundial is to be constructed, we must take the equinoctial shadow of the place.'' At Rome, he says, the noon shadow at the equinox is eight ninths of the upright pin, the \emph{gnomon}; at Athens three fourths; at Alexandria three fifths. On that day the noon sun stands over the equator, so the angle at the tip of the gnomon, between it and the ray, is the place's latitude.
+
+\emph{In general:}\enspace at noon on an equinox, \ shadow $\div$ gnomon $= \tan(\text{latitude})$.
+
+\head{Worked example}
+\begin{center}\begin{tikzpicture}[x=0.55cm,y=0.55cm]\draw[thick] (0,0)--(9,0);\draw[thick,river] (0,0)--(0,4.5);\draw (0,4.5)--(4,0);\node[left] at (0,2.25) {9};\node[below] at (2,0) {8};\draw (0,3.7) arc (-90:-48.4:0.8);\node at (0.35,3.25) {$\phi$};\end{tikzpicture}\end{center}
+Rome: $\tan\phi = \tfrac{8}{9}$, \ $\phi \approx 41.6$\textdegree. (Rome is near 41.9\textdegree.)
+\end{minipage}\sep
+\col{5.6in}
+\head{Your turn}
+\turn{1}{Athens, three fourths. Its latitude?}{3.0in}{About 36.9\textdegree.}{Which side is across from the angle?}
+\turn{2}{At 47\textdegree, a gnomon of 3 ft. The equinox noon shadow?}{3.0in}{$3\tan 47\text{\textdegree} \approx 3.22$ ft.}{Which side is across from the angle?}
+\end{minipage}\sep
+\col{4.6in}
+\head{Shadows by place}
+\prob{3.} Alexandria, three fifths?
+\work{0.6in}{About 31.0\textdegree.}
+\prob{4.} On the equator, the equinox noon shadow?
+\work{0.6in}{None: the sun stands straight overhead.}
+\prob{5.} \emph{Look back, Grade 10, Decad V, plate 2.}\enspace $A = 70$\textdegree, $B = 50$\textdegree, $a = 12$. $b$?
+\work{0.5in}{About 9.78.}
+\head{To think about}
+Why did a dial carried from Alexandria to Rome go wrong?
+\par\vspace{6pt}{\color{soft}Problems 6 to 11 are on the back.}
+\end{minipage}
+\backhead{10}{1}{The equinox shadow.}
+\begin{backpic}
+\gbox{0}{0}{\textbf{6.}\enspace Draw Vitruvius's figure for Rome: a gnomon of 9 squares, its shadow of 8, and the ray. Measure the angle at the tip.}
+\proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show the angle at the tip is the latitude.}{{at the equinox the noon sun is over the equator}/{the sun crosses the equator},{its rays are parallel everywhere}/{the sun is very far off},{the gnomon points along the earth's radius}/{it is plumb},{the ray and the gnomon make the angle between the radius here and the radius at the equator}/{alternate angles, I.29},{that angle is the latitude}/{the meaning of latitude}}
+\panel{0}{12.35}{9.7}{11.9}{\bx{8}{Rhodes, five sevenths?}{About 35.5\textdegree.}}
+\panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A 6 ft pole at 47\textdegree: the equinox shadow?}{About 6.43 ft.}}
+\panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the equinox shadow longer the farther north?}{The latitude, and so $\tan\phi$, grows.}}
+\panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: near March 20 or September 22, measure a noon shadow and find your latitude.}{Answers will vary.}}
+\end{backpic}
+\end{document}
