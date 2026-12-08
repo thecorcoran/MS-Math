@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{IX}{Opening}{Area, surface, and volume}
+\col{4.9in}
+\head{Who was stuck}
+Farmers in Egypt paid a yearly rent on their land. When the Nile flooded, it could wash part of a field away. The Greek writer Herodotus, about 440 BC, says the king then sent men to measure what was lost, so the rent could be made smaller. He thought this was how geometry, ``earth measuring,'' began. But few fields were rectangles. A field with a slanting side, or only three sides, still had to be measured fairly. And grain had to be stored: how much does a granary hold?
+
+\head{What they had}
+The rectangle: length times width. Counting squares. Fractions and decimals. Letters for numbers. The grid.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A way to find the area of any straight-sided shape by turning it into a rectangle. Cut a piece off and move it, or fit two copies together. Nothing is added and nothing is lost. The Rhind papyrus, copied by Ahmes about 1550 BC, already finds the area of a three-sided field and how much a granary holds. Euclid, about 300 BC, proved why the rules must be true. In China, Liu Hui in 263 explained the rules by cutting shapes into pieces and moving them. Then the same tools go outside a solid, as surface, and inside it, as volume.
+
+\head{Where it led}
+In Grade 7 the cut-and-move idea finds the area of a circle, after Archimedes, and the volume of every prism: base times height. Next, Decad X turns from shapes to data.
+
+\head{Pacing}
+About twenty days. Plates 4, 6, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item The parallelogram.
+\item The triangle.
+\item The trapezoid.
+\item Odd shapes.
+\item Shapes on a grid.
+\item A box laid flat.
+\item The surface of a box.
+\item The surface of a pyramid.
+\item Volume with fractions.
+\item One woodshed.
+\end{enumerate}
+\head{The question to keep}
+How can a shape change and its area stay the same?
+\end{minipage}
+\backplain{6}{Decad IX \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Loaves shared; fields and granaries measured.}/1,
+5.2/{c.\ 440 BC}/Herodotus/{Geometry, he said, began with Nile fields.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{Proofs: common factors, ratios, equal areas.}/1,
+12.4/{by AD 100}/\emph{Nine Chapters}/{Fractions divided and fields measured, in China.}/-1,
+16.0/263/Liu Hui/{Areas explained by cutting and moving pieces.}/1,
+19.6/628/Brahmagupta/{Flip and multiply; fortunes and debts.}/-1,
+23.2/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore both sides.}/1,
+26.8/1525/D\"urer/{Solids unfolded flat: printed nets.}/-1,
+30.4/1557/Recorde/{The equals sign.}/1,
+34.0/1585/Stevin/{Tenths for measurers and merchants.}/-1,
+37.6/1637/Descartes/{Number and shape joined on a grid.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad IX: shapes cut, moved, and unfolded, to find area, surface, and volume.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes and the scribes had bread to share, and fields and granaries to measure. Herodotus wanted to know where the Greeks' geometry came from. Euclid wanted to know why a rule must be true. The officials of the \emph{Nine Chapters} had land and grain to reckon, and Liu Hui wanted their rules explained. Brahmagupta worked with the fractions of astronomy, and with debts. Al-Khw\={a}rizm\={\i} wanted problems of trade and inheritance solved by a method. D\"urer wanted painters and craftsmen to draw solids truly. Recorde was tired of writing ``is equal to.'' Stevin wanted measurers' sums made easy. Descartes wanted problems about shapes solved with numbers. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

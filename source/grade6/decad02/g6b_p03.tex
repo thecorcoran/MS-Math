@@ -8,7 +8,7 @@
 \masthead{6}{II}{3}{How do you find all the primes up to 100?}
 \col{4.9in}
 \head{Today}
-Testing every number one at a time is slow. There is an older and better way. Write the numbers in order. Keep 2, and cross out every other multiple of 2. Keep 3, and cross out the multiples of 3. Do the same for 5 and for 7. The numbers left are the primes.
+Testing every number one at a time is slow. There is a better way, more than two thousand years old. Write the numbers in order. Keep 2, and cross out the rest of its multiples: 4, 6, 8, and so on. Keep 3, and cross out the rest of its multiples. Do the same for 5 and for 7. The numbers left are the primes.
 
 The method is called a \emph{sieve}, because the composite numbers fall through and the primes stay.
 
@@ -59,7 +59,7 @@ The primes thin out as the numbers grow. Do they ever run out?
 \panel{27.1}{0}{13.1}{4.45}{\textbf{7.}\enspace Look down the columns of your grid. Which columns have no primes at all, apart from 2 or 5 at the top? Why?}
 \panel{27.1}{4.65}{13.1}{4.45}{\textbf{8.}\enspace Which numbers did 7 cross out that 2, 3, and 5 had missed?}
 \panel{27.1}{9.3}{13.1}{4.45}{\bx{9}{Is there any even prime besides 2? Why not?}{No. Every other even number is a multiple of 2.}}
-\panel{27.1}{13.95}{13.1}{4.45}{\bx{10}{Why is sieving with 2, 3, 5, and 7 enough to reach 100?}{A composite number up to 100 has a factor of 10 or less: if both factors were over 10, the product would pass 100. The primes up to 10 are 2, 3, 5, 7.}}
+\panel{27.1}{13.95}{13.1}{4.45}{\bx{10}{Why is sieving with 2, 3, 5, and 7 enough to reach 100?}{A composite number up to 100 has a factor of 10 or less: if both factors were over 10, the product would pass 100. That factor, or a prime inside it, is 2, 3, 5, or 7.}}
 \panel{27.1}{18.6}{13.1}{4.45}{\textbf{11.}\enspace Your own: carry the sieve on from 101 to 120. Which primes do you find?}
 \ifkey
 \node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-2.2) {The columns ending in 2, 4, 6, 8, 0 (all even) and 5 (all multiples of 5).};

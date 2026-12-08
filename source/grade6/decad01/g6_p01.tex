@@ -108,18 +108,18 @@ Dividing 3 by $\frac{3}{4}$ gave an answer bigger than 3. Is that strange? When 
   \end{scope}}
 \newcommand{\ptext}[3]{\node[anchor=north west,text width=11.7cm] at ({#1*(\fw+\gap)+0.95},{-#2*(\fh+\gap)-0.2}) {#3};}
 \frm{0}{0}{6.} \ptext{0}{0}{How many $\frac{1}{3}$s fit in 5?}
-\frm{1}{0}{7.} \ptext{1}{0}{How many $\frac{1}{8}$s fit in $\frac{3}{4}$? Draw one whole cut into eighths.}
+\frm{1}{0}{7.} \ptext{1}{0}{How many $\frac{1}{8}$s fit in $\frac{1}{2}$? Draw one whole cut into eighths.}
 \frm{2}{0}{8.} \ptext{2}{0}{How many $\frac{1}{2}$s fit in $2\frac{1}{2}$?}
 \frm{0}{1}{9.} \ptext{0}{1}{How many $\frac{2}{5}$s fit in 3? This one does not come out even. What does the leftover piece mean?}
-\frm{1}{1}{10.} \ptext{1}{1}{Why must dividing by a number less than 1 give an answer bigger than the number you started with?}
+\frm{1}{1}{10.} \ptext{1}{1}{Why must dividing by a fraction between 0 and 1 give an answer bigger than the number you started with?}
 \frm{2}{1}{11.} \ptext{2}{1}{Your own: make up a question about something in your house that asks how many times a fraction fits. Draw it and answer it.}
 \ifkey
 \begin{scope}[river]
 \begin{scope}[shift={(0.6,-7)}]\fbar{5}{3}{1}{2.3}{15}\node[anchor=west,font=\itshape] at (0,2){$5 \div \frac{1}{3} = 15$.};\end{scope}
-\begin{scope}[shift={({1*(\fw+\gap)+0.6},-7)}]\fbar{1}{8}{1}{11.6}{6}\node[anchor=west,font=\itshape,text width=11cm] at (0,2.2){$\frac{3}{4} = \frac{6}{8}$, so $\frac{3}{4} \div \frac{1}{8} = 6$.};\end{scope}
+\begin{scope}[shift={({1*(\fw+\gap)+0.6},-7)}]\fbar{1}{8}{1}{11.6}{4}\node[anchor=west,font=\itshape,text width=11cm] at (0,2.2){$\frac{1}{2} = \frac{4}{8}$, so $\frac{1}{2} \div \frac{1}{8} = 4$.};\end{scope}
 \begin{scope}[shift={({2*(\fw+\gap)+0.6},-7)}]\begin{scope}\clip (-0.1,-1.2) rectangle (9.52,1);\fbar{3}{2}{1}{3.8}{5}\end{scope}\draw[thick] (9.5,0)--(9.5,0.8);\node[anchor=west,font=\itshape] at (0,2){$2\frac{1}{2} \div \frac{1}{2} = 5$.};\end{scope}
 \begin{scope}[shift={(0.6,{-(\fh+\gap)-7.5})}]\fbar{3}{5}{2}{3.9}{8}\node[anchor=west,font=\itshape,text width=11.6cm] at (0,2.6){$3 \div \frac{2}{5} = 7\frac{1}{2}$: 7 full groups of $\frac{2}{5}$, and the last $\frac{1}{5}$ is half a group.};\end{scope}
-\node[anchor=north west,text width=11.6cm,font=\itshape] at ({1*(\fw+\gap)+0.6},{-(\fh+\gap)-3.4}) {The piece is smaller than one whole, so more than one piece fits in each whole.};
+\node[anchor=north west,text width=11.6cm,font=\itshape] at ({1*(\fw+\gap)+0.6},{-(\fh+\gap)-3.4}) {The piece is smaller than one whole, so more than one piece fits in each whole, and in any amount the piece fits more times than the amount is long.};
 \node[anchor=north west,text width=11.6cm,font=\itshape] at ({2*(\fw+\gap)+0.6},{-(\fh+\gap)-3.4}) {For example: a 2-gallon watering can filled with a $\frac{1}{2}$-gallon jug takes 4 jugs.};
 \end{scope}
 \fi

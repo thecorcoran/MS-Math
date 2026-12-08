@@ -7,7 +7,7 @@ Percent means ``out of a hundred.'' 25\% is 25 out of 100, which is the same amo
 \emph{In general:}\enspace $p\% = \frac{p}{100}$.
 
 \head{The word and the sign}
-Italian merchants figured interest ``per cento,'' for each hundred, and wrote it many ways: per 100, p 100, p cento. In an Italian arithmetic book from about 1425 it appears as a p and a c with a small o after it. Over the next two centuries the c and the o became a little circle over a bar over another circle, and the ``per'' dropped away. That is our \%.
+Italian merchants figured interest ``per cento,'' for each hundred, and wrote it many ways: per 100, p 100, p cento. In an Italian arithmetic book from the early 1400s it appears as a p and a c with a small o after it. Over the next two centuries the c and the o became a little circle over a bar over another circle, and the ``per'' dropped away. That is our \%.
 
 \head{Worked example}
 \begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
@@ -36,9 +36,10 @@ Is 0.5\% the same as 50\%? How much is each?
 \end{minipage}
 \backhead{6}{3}{Shade the first three on the hundred-squares.}
 \begin{backpic}
-\foreach \c/\t/\a/\p/\q in {0/{\textbf{6.}\enspace Shade 30\%. Write it as a fraction and a decimal.}/{$\frac{3}{10}$, 0.3}/3/10,1/{\textbf{7.}\enspace Shade 65\%. Write it as a fraction and a decimal.}/{$\frac{13}{20}$, 0.65}/10/6.5,2/{\textbf{8.}\enspace Shade 8\%. Write it as a fraction and a decimal.}/{$\frac{2}{25}$, 0.08}/1/8}{
+\foreach \c/\t/\a/\p/\q in {0/{\textbf{6.}\enspace Shade 30\%. Write it as a fraction and a decimal.}/{$\frac{3}{10}$, 0.3}/3/10,1/{\textbf{7.}\enspace Shade 65\%. Write it as a fraction and a decimal.}/{$\frac{13}{20}$, 0.65}/6/10,2/{\textbf{8.}\enspace Shade 8\%. Write it as a fraction and a decimal.}/{$\frac{2}{25}$, 0.08}/1/8}{
  \panel{\c*13.55}{0}{13.1}{11.9}{\t\ifkey\enspace{\color{river}\itshape \a}\fi}
  \hgrid{\c*13.55+2.55}{2.4}{8}{\p}{\q}}
+\ifkey\fill[groupfill] (20.9,-2.4) rectangle (21.7,-6.4); \foreach \k in {1,...,4}{\draw[soft!50] (20.9,{-2.4-0.8*\k})--(21.7,{-2.4-0.8*\k});} \draw[soft!50] (20.9,-2.4)--(20.9,-6.4); \draw[soft!50] (21.7,-2.4)--(21.7,-6.4);\fi
 \panel{0}{12.35}{13.1}{11.9}{\bx{9}{Write $\frac{3}{5}$ as a decimal and a percent.}{0.6; 60\%.}}
 \panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why are $\frac{1}{4}$, 0.25, and 25\% the same amount?}{$\frac{1}{4} = \frac{25}{100}$. 0.25 is 25 hundredths. 25\% is 25 out of 100.}}
 \panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a percent printed on something at home. Write it as a fraction and a decimal.}{Answers will vary.}}

@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{VII}{Opening}{Equations: keeping the balance}
+\col{4.9in}
+\head{Who was stuck}
+Often one number in a problem is hidden. The bill is known, but not how many posts. The board's pieces are known, but not the board. An Egyptian scribe wrote such a problem about 1550 BC: a heap and a seventh of it make 19; what is the heap? He guessed, checked, and fixed his guess. It worked, but each new problem needed new guessing. People wanted a way to find the hidden number every time.
+
+\head{What they had}
+Fractions and decimals, and how to multiply and divide them. Letters for numbers, and $3(x + 4) = 3x + 12$. And an old rule from Euclid: if equals are added to equals, the wholes are equal.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A way to undo. Whatever was done to the hidden number, undo it, and do the same to both sides so they stay equal. About AD 820, al-Khw\={a}rizm\={\i} in Baghdad wrote a book of such moves. He called one of them \emph{al-jabr}, ``restoring.'' People also needed a sign for ``is the same amount as.'' Robert Recorde drew one in 1557: two lines of the same length. This decad builds the moves one at a time, then puts them together.
+
+\head{Where it led}
+Al-Khw\={a}rizm\={\i}'s book was put into Latin, and Fibonacci taught its methods to Europe's merchants in 1202. The signs came slowly: $=$ in 1557, $<$ and $>$ in 1631, $x$ for the unknown in 1637. Next, Decad VIII brings numbers below zero.
+
+\head{Pacing}
+About twenty days. Plates 4, 6, and 9 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item What ``='' means.
+\item Undoing adding.
+\item Undoing multiplying.
+\item A fraction in front.
+\item A decimal in front.
+\item Two steps.
+\item Parentheses.
+\item Turning a formula around.
+\item A limit, not an exact amount.
+\item One problem, every tool.
+\end{enumerate}
+\head{The question to keep}
+What can you do to an equation without changing its answer?
+\end{minipage}
+\backplain{6}{Decad VII \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Guess a number, check it, fix the guess.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Equals added to equals are equal.}/-1,
+8.8/{by AD 100}/\emph{Nine Chapters}/{Problems with hidden numbers, worked in rows.}/1,
+12.4/628/Brahmagupta/{A written rule for one unknown.}/-1,
+16.0/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restoring and balancing.}/1,
+19.6/1202/Fibonacci/{Merchants' problems with an unknown.}/-1,
+23.2/1557/Recorde/{The equals sign, two lines of one length.}/1,
+26.8/1585/Stevin/{Decimals for every measure.}/-1,
+30.4/1591/Vi\`ete/{Letters for the known numbers too.}/1,
+34.0/1631/Harriot/{The signs $<$ and $>$, in print.}/-1,
+37.6/1637/Descartes/{$x$ for the unknown.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad VII: the equation. Undo what was done to the hidden number, and keep both sides equal.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had shares and heaps to work out. Euclid wanted every step to rest on things all people agree to. The officials of the \emph{Nine Chapters} had grain and prices with several numbers hidden at once. Brahmagupta's astronomy was full of unknowns. Al-Khw\={a}rizm\={\i} wrote for people dividing land, trade, and wills. Fibonacci's merchants had prices and shares to find. Recorde was tired of writing ``is equal to.'' Stevin wanted measurers' sums made easy. Vi\`ete wanted one rule for every case. Harriot and Descartes wrote long equations and needed short signs. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{V}{Opening}{Units, speed, and percent}
+\col{4.9in}
+\head{Who was stuck}
+Rome taxed goods sold at auction at one part in every hundred. Italian merchants and bankers of the 1400s reckoned profit and interest ``per cento,'' for each hundred. Both had the same trouble. A part is easy to name, but hard to compare: is 3 out of 50 more or less than 5 out of 80? Travelers had a second trouble. A mile, a foot, or a gallon was not the same everywhere, and amounts had to be changed from one unit to another without being changed in size.
+
+\head{What they had}
+Fractions, and dividing by them (Decad I). Decimals (Decad III). Ratios, rates, and the double number line (Decad IV). And one plain fact: multiplying by 1 changes nothing.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Two tools. The first is a fraction that equals 1, such as $\frac{12 \text{ in}}{1 \text{ ft}}$. Multiplying by it changes the unit and keeps the amount. Speed is a rate of the same kind: miles for each hour. The second tool is a whole of 100. Turn every whole into 100 and any two parts can be compared. That is a percent. In the 1400s Italian scribes shortened ``per cento'' to a p and a c with a little loop. By about 1650 it had become a bar between two small circles. This decad finds a percent of a whole, the whole from a part, and a change from where it started.
+
+\head{Where it led}
+In 1593 an English law fixed the mile at 5{,}280 feet. In 1869 Friedrich Nobbe opened the first seed-testing station, and seed began to be sold with a germination rate. Today percents are on every price tag, tax, and label. Next, Decad VI asks why a letter can stand for a number, as in $d = s \times t$, and builds expressions from words.
+
+\head{Pacing}
+About twenty days. Plates 1, 8, and 9 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Changing units.
+\item Distance, speed, and time.
+\item What percent means.
+\item The easy percents.
+\item A percent of something.
+\item What percent it is.
+\item The whole from a part.
+\item Percent change and the base.
+\item Discounts and taxes.
+\item One trip, every tool.
+\end{enumerate}
+\head{The question to keep}
+Every percent is out of a hundred. A hundred of what?
+\end{minipage}
+\backplain{6}{Decad V \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1800 BC}/Babylon/{Counting in sixties: the root of our 60 minutes.}/1,
+5.2/{c.\ 1550 BC}/Ahmes/{Loaves shared out in one-part fractions.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{Primes, factors, and ratio.}/1,
+12.4/{by AD 15}/Rome/{A tax of one part in every hundred.}/-1,
+16.0/628/Brahmagupta/{Turn the divisor over and multiply.}/1,
+19.6/1202/Fibonacci/{Fractions and numerals for Europe's merchants.}/-1,
+23.2/{1400s}/Italy/{``Per cento,'' shortened to a sign.}/1,
+26.8/1585/Stevin/{Tenths and hundredths for measurers.}/-1,
+30.4/1593/England/{The mile fixed at 5{,}280 feet.}/1,
+34.0/1869/Nobbe/{The first seed-testing station.}/-1,
+37.6/1896/Fannie Farmer/{Level cups and spoons.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad V: the fraction that equals 1, the rate, and the whole made into 100.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. The scribes of Babylon kept accounts and watched the sky, and counted in sixties. Ahmes had loaves to share. Euclid wanted the facts about numbers and ratios proved, not only used. Rome had a tax to collect on every sale. Brahmagupta worked with the fractions of astronomy. Fibonacci and the Italian merchants had profit and interest to reckon. Stevin wanted the sums of surveyors and merchants made easy. England's law wanted one mile, not many. Nobbe wanted farmers to know whether their seed would grow. Fannie Farmer wanted a recipe to come out the same every time. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

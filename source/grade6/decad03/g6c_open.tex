@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{III}{Opening}{Decimals and long division}
+\col{4.9in}
+\head{Who was stuck}
+Merchants, surveyors, and the men who measured cloth and casks worked with parts all day. But every measure was cut its own way. A shilling was 12 pence, a foot 12 inches, a pound of weight 16 ounces. To add a third to a fourth, you first had to make the parts the same size, as in Decad I. Astronomers had it no easier: they worked in sixtieths, as the Babylonians had. A long bill or a long table of stars meant pages of fractions, and every page was a chance to slip.
+
+\head{What they had}
+The Indian numerals, with zero and place value, carried west by al-Khw\={a}rizm\={\i} and Fibonacci. Long sums and division of whole numbers, done on paper. Fractions, and how to make their parts the same size. The primes of Decad II.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A way to keep counting by tens past the ones: tenths, hundredths, thousandths. Then every part is written in places, and adding, multiplying and dividing parts work just like whole numbers. Al-Uql\={\i}dis\={\i} in Damascus wrote tenths this way in 952, and al-K\={a}sh\={\i} in Samarkand used them in 1427. But it was Simon Stevin, an engineer in the Low Countries, who in 1585 showed shopkeepers and surveyors that they could do all their sums this way. This decad builds his tenths, and long division done one place at a time, which the decimals need.
+
+\head{Where it led}
+John Napier's widely read books of 1617 used a point after the ones, and it stuck. In 1792 the United States split its dollar into dimes and cents. In 1795 France began the metric system, every measure in tens. Next, Decad IV compares two amounts in a ratio.
+
+\head{Pacing}
+About twenty days. Plates 3, 8, and 9 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item What the decimal point stands for.
+\item Lining up the points.
+\item Long division, one place at a time.
+\item What to do with what is left.
+\item Multiplying decimals.
+\item Sharing a decimal.
+\item Dividing by a decimal.
+\item Decimals that end, and that repeat.
+\item Dividing by a two-digit number.
+\item One job, start to finish.
+\end{enumerate}
+\head{The question to keep}
+Why can tenths and hundredths be worked just like whole numbers?
+\end{minipage}
+\backplain{6}{Decad III \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1800 BC}/Babylon/{Parts written in places, by sixties.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Primes, and a remainder that must shrink.}/-1,
+8.8/628/Brahmagupta/{Rules for sums with zero.}/1,
+12.4/{c.\ 825}/al-Khw\={a}rizm\={\i}/{The Indian numerals carried west.}/-1,
+16.0/952/al-Uql\={\i}dis\={\i}/{Tenths written in Indian numerals.}/1,
+19.6/1202/Fibonacci/{Numerals and reckoning for Europe's merchants.}/-1,
+23.2/1427/al-K\={a}sh\={\i}/{Decimals for the astronomers.}/1,
+26.8/1491/Calandri/{Long division printed as we write it.}/-1,
+30.4/1585/Stevin/{Tenths and hundredths for everyone.}/1,
+34.0/1617/Napier/{The point after the ones.}/-1,
+37.6/1792/United States/{A dollar of dimes and cents.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad III: the place value you know, carried past the ones, and long division, one place at a time.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. The Babylonian scribes needed parts they could reckon with, so they wrote them in places. Euclid wanted to know how numbers are measured. Brahmagupta, an astronomer, needed rules for sums that met zero. Al-Khw\={a}rizm\={\i} wanted reckoning done in writing, and al-Uql\={\i}dis\={\i} wanted it done with pen and paper instead of on a dust board. Fibonacci wrote for merchants. Al-K\={a}sh\={\i} had long tables of the stars to compute. Calandri wrote a printed book to teach reckoning in Florence. Stevin wanted every shopkeeper's sum to be easy. Napier was making tables to speed up multiplying. The young United States wanted money anyone could count. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

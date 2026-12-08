@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{VI}{Opening}{Letters for numbers}
+\col{4.9in}
+\head{Who was stuck}
+For a long time, every problem was written out in words, with its own numbers. A rule found for one case had to be shown again for the next. Al-Khw\={a}rizm\={\i}, in Baghdad about 825, wrote his whole book of algebra in words, even the numbers. Diophantus, in Alexandria some centuries before, gave the unknown number a short sign. But the known numbers were still particular numbers. So a rule could only be shown by examples, never written once for every case.
+
+\head{What they had}
+The four operations. Area as length times width, and a rectangle cut into pieces, from Euclid. Fractions, decimals, ratios and percents, from Decads I to V. And the habit of checking a rule by trying numbers.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A way to write a number that is not known yet, or that can change. In 1591 Fran\c{c}ois Vi\`ete, a French lawyer, used letters for the unknown numbers and for the known ones too. Then one line could stand for every case at once. Two more things were needed: an order of operations everyone agrees on, so a line means only one thing; and rules for changing a line without changing what it says. This decad builds them, and the rectangle shows why the main rule, $a(b + c) = ab + ac$, is true.
+
+\head{Where it led}
+In 1637 Ren\'e Descartes used the last letters of the alphabet, $x$, $y$, $z$, for unknowns and the first, $a$, $b$, $c$, for knowns. We still do. Next, Decad VII sets an expression equal to a number, and finds the letter.
+
+\head{Pacing}
+About twenty days. Plates 2, 5, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item A letter for a number.
+\item Words into an expression.
+\item The order of operations.
+\item A perimeter with a letter.
+\item Why $3(x + 4)$ is $3x + 12$.
+\item Undoing distributing.
+\item Like terms.
+\item Same or not?
+\item What depends on what.
+\item One project, every tool.
+\end{enumerate}
+\head{The question to keep}
+Is a letter a number? If not, what kind of thing is it?
+\end{minipage}
+\backplain{6}{Decad VI \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Loaves shared out in one-part fractions.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Primes, ratio, and a rectangle cut in pieces.}/-1,
+8.8/{c.\ 240 BC}/Eratosthenes/{By Nicomachus's account, a sieve for primes.}/1,
+12.4/{by AD 100}/\emph{Nine Chapters}/{Dividing fractions, in China.}/-1,
+16.0/{c.\ AD 250}/Diophantus/{A sign for the unknown.}/1,
+19.6/628/Brahmagupta/{Turn the divisor over and multiply.}/-1,
+23.2/{c.\ 825}/al-Khw\={a}rizm\={\i}/{Algebra, written all in words.}/1,
+26.8/1202/Fibonacci/{Numerals and fractions for Europe's merchants.}/-1,
+30.4/{c.\ 1425}/Italy/{Merchants' ``per cento'' became \%.}/1,
+34.0/1585/Stevin/{Tenths and hundredths for everyone.}/-1,
+37.6/1591/Vi\`ete/{Letters for the known numbers too.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad VI is the middle of Grade 6: the first letters. One line now says what arithmetic said case by case.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had loaves to share. Euclid wanted numbers and shapes reasoned out from the start, and Eratosthenes wanted the primes without testing each one. The officials of the \emph{Nine Chapters} had fields and grain to share. Diophantus had long number problems to write out, and needed a short way to say ``the number.'' Brahmagupta worked with the fractions of astronomy. Al-Khw\={a}rizm\={\i} wanted trade and inheritances worked out by rule. Fibonacci and the Italian merchants had money to count, and Stevin had cloth and casks to measure. Vi\`ete wanted one rule that worked for every case. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

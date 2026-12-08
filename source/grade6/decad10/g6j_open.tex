@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{X}{Opening}{Many readings that vary}
+\col{4.9in}
+\head{Who was stuck}
+One reading is easy. The trouble comes when the readings will not agree. In London, clerks counted the burials in each parish every week and printed the counts as the \emph{Bills of Mortality}. No two weeks were alike. In 1662 John Graunt, a shopkeeper, read years of these bills together to learn what they said about the whole city. Astronomers had the same trouble with the sky. Look at a star five times and you get five slightly different readings. Which one is true?
+
+\head{What they had}
+Adding, and dividing a total into fair shares. Decimals. The number line, with numbers below zero (Decad VIII). And the habit of writing a reading down every day.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Ways to take in many readings at once. A picture: the dot plot, the histogram, the box plot. A middle: the mean and the median. A spread: the range, the quartiles, and the mean absolute deviation. In 1755 the English mathematician Thomas Simpson argued that astronomers do better to take the mean of several readings than to trust any one. The box plot is new: the American John Tukey, who wanted a quick picture of a pile of numbers that could be drawn with a pencil, set it out in the 1970s. This decad builds each tool, and asks which one tells the truth for a given question.
+
+\head{Where it led}
+Records like Gilbert White's, kept at Selborne for years, are how we know what a place's weather is really like. Graunt's reading of the bills grew into the counts of births, deaths and harvests that every country now keeps. Grade 7 begins with the ups and downs of plates 4 and 10, and ends with samples and chance.
+
+\head{Pacing}
+About twenty days. Plates 6, 8, and 10 may each take three. The twenty-day record begun on plate 1 runs beside the whole decad.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Questions whose answers vary.
+\item The dot plot.
+\item The mean, a fair share.
+\item The mean as a balance point.
+\item The median.
+\item Range and mean absolute deviation.
+\item The histogram.
+\item Five numbers and the box plot.
+\item Which number tells the truth.
+\item Your own season.
+\end{enumerate}
+\head{The question to keep}
+How can one number speak for many numbers that differ?
+\end{minipage}
+\backplain{6}{Decad X \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Loaves shared out in one-part fractions.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Primes, ratios, and areas, proved.}/-1,
+8.8/628/Brahmagupta/{Turn the divisor over; fortunes and debts.}/1,
+12.4/{c.\ 825}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore what was taken away.}/-1,
+16.0/1585/Stevin/{Tenths, hundredths, thousandths.}/1,
+19.6/1591/Vi\`ete/{Letters for known numbers too.}/-1,
+23.2/1637/Descartes/{Numbers and geometry joined.}/1,
+26.8/1662/Graunt/{London's burials read as a whole.}/-1,
+30.4/1755/Simpson/{The mean of many readings beats one.}/1,
+34.0/1789/Gilbert White/{Years of daily records at Selborne.}/-1,
+37.6/1977/Tukey/{The box plot, drawn by hand.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad X closes Grade 6: many readings that vary, seen in a picture and summed up by a middle and a spread.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had loaves to share. Euclid wanted every fact about numbers and shapes proved from a few first ones. Brahmagupta worked with the fractions of astronomy, and with debts. Al-Khw\={a}rizm\={\i} wanted a sure method for problems of inheritance and trade. Stevin wanted the sums of merchants and surveyors made easy. Vi\`ete wanted one rule that fit every case. Descartes wanted to solve problems of geometry with numbers. Graunt wanted to know what London's burials said about London. Simpson wanted astronomers to trust their readings. White wanted to know his own village through the year. Tukey wanted a quick picture of a pile of numbers, made with a pencil. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,8 @@
+source/**/student/
+source/**/key/
+source/**/*.aux
+source/**/*.log
+source/**/*.pdf
+source/**/__pycache__/
+source/**/REVIEW.md
+source/**/FLAGS.md

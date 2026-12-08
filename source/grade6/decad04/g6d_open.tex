@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{IV}{Opening}{Ratios and rates}
+\col{4.9in}
+\head{Who was stuck}
+Traders, cooks and bakers had to keep two amounts in step. In old Mesopotamia a price said how much barley one shekel of silver would buy. In Egypt a baker had to know how many loaves a sack of grain would make. In China, officials traded millet for rice at fixed rates. The hard part was always the fourth number. If this much goes with that much, how much goes with what I have? And of two mixes, which is stronger?
+
+\head{What they had}
+Multiplying and dividing. Fractions, and dividing by them (Decad I). Factors, to make numbers smaller (Decad II). Decimals (Decad III).
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A way to keep two amounts in step, and to find the missing one. Euclid, about 300 BC, named the thing itself: a \emph{ratio}, a relation in size between two things of the same kind. The \emph{Nine Chapters} in China gave a rule for trading one grain for another. In India it was called the \emph{rule of three}: three numbers are known, and the fourth is found. \={A}ryabha\d{t}a wrote it down in 499. This decad builds tables, double number lines, unit rates and graphs, then the rule itself, and shows why they all agree.
+
+\head{Where it led}
+Al-Khw\={a}rizm\={\i} put the rule in his book of algebra, about 825, for buying and selling. Fibonacci's book for merchants, in 1202, is full of it. Some old English schoolbooks called it ``the golden rule.'' Next, Decad V changes units and turns ratios into percents.
+
+\head{Pacing}
+About twenty days. Plates 5, 6, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item What a ratio is.
+\item A bigger batch, the same mix.
+\item Two measures in step.
+\item The price of one.
+\item A ratio on a graph.
+\item The missing number.
+\item Three parts.
+\item Which mix is stronger.
+\item A rate, both ways round.
+\item One recipe, every tool.
+\end{enumerate}
+\head{The question to keep}
+Why does multiplying both parts keep a mix the same, when adding the same amount to both changes it?
+\end{minipage}
+\backplain{6}{Decad IV \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1800 BC}/Mesopotamia/{Division by tables. Prices as what one shekel buys.}/1,
+5.2/{c.\ 1550 BC}/Ahmes/{Loaves shared out, and the strength of bread.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{Ratio, primes, and the greatest common measure.}/1,
+12.4/{by AD 100}/\emph{Nine Chapters}/{Grain traded and shared in proportion.}/-1,
+16.0/499/\={A}ryabha\d{t}a/{The rule of three.}/1,
+19.6/628/Brahmagupta/{Turn the divisor over and multiply.}/-1,
+23.2/{c.\ 825}/al-Khw\={a}rizm\={\i}/{The rule of three for buying and selling.}/1,
+26.8/1202/Fibonacci/{Prices, barter, and shared profits.}/-1,
+30.4/1585/Stevin/{Counting in tenths.}/1,
+34.0/1896/Fannie Farmer/{Level cups and spoons.}/-1,
+37.6/1959/Six nations/{One yard, exactly 0.9144 m.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad IV: two amounts kept in step, from the potting shed to the bakery.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. The scribes of Mesopotamia had barley and silver to trade. Ahmes had grain to turn into bread and beer. Euclid wanted to say exactly what it means for two sizes to compare. The officials of the \emph{Nine Chapters} had grain to exchange and taxes to share out. \={A}ryabha\d{t}a and Brahmagupta were astronomers: a planet that moves so far in so many days moves how far in more? Al-Khw\={a}rizm\={\i} and Fibonacci wrote for people who bought and sold. Stevin wrote for surveyors and merchants. Fannie Farmer wanted a recipe to come out the same every time. The six nations wanted one yard for exact measuring, and with it an inch of exactly 2.54 cm. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

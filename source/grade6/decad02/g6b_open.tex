@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{6}{II}{Opening}{What numbers are made of}
+\col{4.9in}
+\head{Who was stuck}
+A fraction like $\frac{84}{126}$ is hard to work with. Officials in old China had such fractions in every field they measured. They needed the biggest number that divides both top and bottom. Calendar keepers had a different trouble. The Shang kings of China counted days by two cycles at once, one of 10 and one of 12. When would the two start together again? Both troubles ask the same thing: how do two numbers fit together?
+
+\head{What they had}
+Multiplying and dividing whole numbers. Canceling a shared factor (Decad I, plate 6). Tiles, rows, and counting.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+A way to take any whole number apart into its smallest pieces, the primes. Then two tools made from those pieces: the greatest common factor, and the least common multiple. Euclid, a teacher in Alexandria about 300 BC, set this out in Book VII of his \emph{Elements}. He also gave a quick way to find the greatest common factor with no factoring at all: take the smaller number from the larger, again and again. The \emph{Nine Chapters} in China used the same way to make fractions smaller.
+
+\head{Where it led}
+In 1801 Gauss proved that every number breaks into primes in only one way. Today, very large numbers that are hard to break into primes help keep messages on the internet secret. Next, Decad III uses the primes of a fraction's bottom to tell which fractions end as decimals.
+
+\head{Pacing}
+About twenty days. Plates 1, 6, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Numbers with only one rectangle.
+\item Breaking a number into primes.
+\item The sieve.
+\item The biggest square tile.
+\item When cycles line up.
+\item Euclid's way.
+\item Sharing nothing but 1.
+\item Why GCF $\times$ LCM $= a \times b$.
+\item Simplest form.
+\item One pair, every tool.
+\end{enumerate}
+\head{The question to keep}
+Every number breaks into primes in only one way. Why is that worth knowing?
+\end{minipage}
+\backplain{6}{Decad II \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1800 BC}/Babylon/{To divide, multiply by a number from a table.}/1,
+5.2/{c.\ 1550 BC}/Ahmes/{Loaves shared in one-part fractions.}/-1,
+8.8/{by 1100 BC}/Shang China/{Days counted by cycles of 10 and 12, meeting every 60.}/1,
+12.4/{c.\ 300 BC}/Euclid/{Primes, and the greatest common measure.}/-1,
+16.0/{c.\ 240 BC}/Eratosthenes/{Credited with the sieve.}/1,
+19.6/{by AD 100}/\emph{Nine Chapters}/{Fractions made smaller by subtracting.}/-1,
+23.2/{c.\ AD 100}/Nicomachus/{The sieve written down.}/1,
+26.8/628/Brahmagupta/{Turn the divisor over and multiply.}/-1,
+30.4/1150/Bh\={a}skara II/{Cancel a shared factor first.}/1,
+34.0/1202/Fibonacci/{Fractions and numerals for Europe's merchants.}/-1,
+37.6/1801/Gauss/{Proof: each number has only one set of primes.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad II: whole numbers taken apart into primes, then put to work on tiles, schedules, and fractions.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. The scribes of Babylon and Egypt had rations to give out. The Shang diviners dated each question by its day in two cycles. Euclid wanted arithmetic set out so every step could be checked. Finding primes one by one was slow; by Nicomachus's account, Eratosthenes found a faster way. The officials of the \emph{Nine Chapters} had fractions too big to work with. Nicomachus wrote a book to teach arithmetic from. Brahmagupta worked with the fractions of astronomy. Bh\={a}skara wrote for learners, and Fibonacci for merchants. Gauss wanted the oldest fact about primes proved, not just used. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}
