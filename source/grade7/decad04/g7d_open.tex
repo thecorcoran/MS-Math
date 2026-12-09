@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{7}{IV}{Opening}{Every percent a multiplier}
+\col{4.9in}
+\head{Who was stuck}
+In Grade 6 a percent took two steps: find the part, then add it on or take it away. That is fine for one change. But a price is marked up, then put on sale, then taxed. A loan runs for years. Doing each change in two steps is slow, and it is easy to take a percent of the wrong amount. Bankers of the 1500s had interest to work out for every sum, rate and time. And lenders had an older question: is it fair to charge for a loan at all?
+
+\head{What they had}
+Percents, and the percent change from where it started (Grade 6, Decad V). Signed changes, new minus old (Decad I). Multiplying and dividing decimals and signed numbers (Decad II). Proportion and its $k$ (Decad III). The distributive law (Grade 6, Decad VI). Undoing a multiplication on the balance (Grade 6, Decad VII).
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+One idea, used ten ways: every percent is a multiplier. Taking 15\% is multiplying by 0.15. Going up 25\% is multiplying by 1.25; going down 20\% is multiplying by 0.80. To go backward, divide by the multiplier. Changes in a row multiply. Interest is a percent too. In 1582 the Flemish engineer Simon Stevin printed tables of interest, so that a banker could read the answer instead of working it out each time. About 1271 Thomas Aquinas asked when it is just to charge for a loan; plate 7 asks it again.
+
+\head{Where it led}
+When interest is added to the loan and then earns interest itself, the multipliers multiply year after year. In 1683 Jacob Bernoulli asked what happens if interest is added more and more often, and found that the growth has a limit. Next, Decad V solves equations by \emph{al-jabr}: plate 6's backward step is the first of them.
+
+\head{Pacing}
+About twenty days. Plates 6, 9, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item A percent is a multiplier.
+\item Adding a percent in one step.
+\item Taking a percent off.
+\item Taxes and tips.
+\item What percent was the change?
+\item The price before the change.
+\item The cost of borrowing.
+\item How far off a measurement is.
+\item Changes one after another.
+\item A season at the flower stand.
+\end{enumerate}
+\head{The question to keep}
+A percent of what? And what does it multiply by?
+\end{minipage}
+\backplain{7}{Decad IV \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 600 BC}/Thales/{By tradition, a pyramid measured by its shadow.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Ratio and proportion, proved.}/-1,
+8.8/{AD 15}/Rome/{A tax of one part in a hundred, kept for the soldiers.}/1,
+12.4/628/Brahmagupta/{Rules for fortunes and debts.}/-1,
+16.0/1202/Fibonacci/{Profit and interest worked in writing.}/1,
+19.6/{c.\ 1271}/Aquinas/{When is a charge for a loan just?}/-1,
+23.2/{1400s}/Italy/{``Per cento,'' shortened to a sign.}/1,
+26.8/1582/Stevin/{Tables of interest.}/-1,
+30.4/1637/Descartes/{Numbers and geometry joined.}/1,
+34.0/1683/Jacob Bernoulli/{Interest added more and more often.}/-1,
+37.6/1755/Simpson/{The mean of many readings beats one.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad IV: every percent made a multiplier, going up, going down, going backward, and one after another.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Thales wanted the height of something he could not climb. Euclid wanted the facts about ratios proved, not only used. Rome had old soldiers to pay, and taxed every sale to do it. Brahmagupta had debts as well as fortunes to reckon. Fibonacci wrote for merchants with profits and loans to figure. Aquinas asked when a lender may fairly charge. The Italian bankers wrote ``per cento'' so often that they shortened it. Stevin wanted bankers to read interest from a table. Descartes wanted problems of geometry solved with numbers, and drew lines like $y = kx$. Bernoulli asked what happens when interest is added again and again. Simpson wanted astronomers to trust readings that were never quite right. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

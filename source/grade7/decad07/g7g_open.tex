@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{7}{VII}{Opening}{Angles and triangles}
+\col{4.9in}
+\head{Who was stuck}
+A builder needs square corners, and a frame that will not lean. A gate that sags drags on the ground. A shed staked out a little crooked is crooked for good. Old builders had no protractor. They had cords, stakes, and boards. How do you know a corner is square, or that a shape will hold, without a tool to measure it? And how can you know something true of \emph{every} triangle, when you can only draw a few?
+
+\head{What they had}
+Straight lines and turns. Equations (Decad V), to name an unknown angle and find it. Scale drawings (Decad III). A ruler, a compass, and a cord.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Sure facts about angles and triangles, known by reasoning, not by measuring. Where two lines cross, the angles across are equal. The three angles of a triangle fill a straight angle. Three sides fix a triangle, so a triangle cannot lean. Greek geometers found these. By tradition, Thales knew the first; the Pythagoreans proved the second. Euclid, about 300 BC, set them all in order in Book I of his \emph{Elements}, each proved from the ones before. Vitruvius told builders how three rods of 3, 4, and 5 feet make a square corner.
+
+\head{Where it led}
+Every roof truss and braced gate uses the triangle that will not lean. Decad VIII turns to the circle. In Grade 8 you will prove why 3, 4, 5 gives a square corner.
+
+\head{Pacing}
+About twenty days. Plates 4, 9, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Where two lines cross.
+\item Angles that fit together.
+\item Three lengths, or no triangle.
+\item What fixes a triangle.
+\item The angle sum.
+\item The angle outside.
+\item Many-sided shapes.
+\item What a slice shows.
+\item Squaring a corner.
+\item A braced gate.
+\end{enumerate}
+\head{The question to keep}
+How can you know something about every triangle without measuring them all?
+\end{minipage}
+\backplain{7}{Decad VII \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Loaves shared out; guess, then correct.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a pyramid measured by its shadow.}/-1,
+8.8/{c.\ 500 BC}/Pythagoreans/{By tradition, the angle sum proved.}/1,
+12.4/{c.\ 300 BC}/Euclid/{Lines, angles, triangles, proved in order.}/-1,
+16.0/{c.\ 25 BC}/Vitruvius/{Rods of 3, 4, 5 for a square corner.}/1,
+19.6/{c.\ AD 320}/Pappus/{Why the bees build in six sides.}/-1,
+23.2/628/Brahmagupta/{Rules for fortunes and debts.}/1,
+26.8/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore what was taken away.}/-1,
+30.4/1585/Stevin/{Tenths, hundredths, thousandths.}/1,
+34.0/1631/Harriot/{The signs $<$ and $>$, in print.}/-1,
+37.6/1637/Descartes/{Numbers and geometry joined.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad VII: angles and triangles, known by reasoning and put to work on a shed and a gate.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had loaves to share and unknowns to find. Thales wanted the height of a pyramid he could not climb. The Pythagoreans and Euclid wanted to know facts about every triangle, not just the ones they drew. Vitruvius wanted builders to make a true square corner without a carpenter's square. Pappus wondered why the honeycomb has six-sided cells. Brahmagupta needed numbers for debts. Al-Khw\={a}rizm\={\i} wanted a sure method for trade and inheritance. Stevin wanted the sums of merchants made easy. Harriot needed short signs for ``more'' and ``less.'' Descartes wanted to solve problems of geometry with numbers. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

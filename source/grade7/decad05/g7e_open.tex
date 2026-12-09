@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{7}{V}{Opening}{Equations: restoring and facing}
+\col{4.9in}
+\head{Who was stuck}
+In Grade 6 the hidden number stood on one side. Undo what was done to it, and it is found. But real problems are not always so kind. Three sacks and 10 lb balance one sack and 26 lb: now the unknown is on both sides. A trailer costs \$30 and \$8 an hour, or \$14 an hour: when are they the same? Merchants and heirs in Baghdad met such problems in trade and in sharing out what the dead had left. They needed a sure way, not a new guess each time.
+
+\head{What they had}
+Euclid's old rules: equals added to equals are equal, and equals taken from equals are equal. Numbers below zero and their sign rules (Decads I and II). The least common multiple. Percents as multipliers (Decad IV). And Grade 6's moves for undoing.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Two moves that bring the unknown to one side. About AD 820, al-Khw\={a}rizm\={\i}, in Baghdad, named them. \emph{Al-jabr}, restoring: what is taken away on one side is added back to both. \emph{Al-muq\={a}bala}, facing: what both sides have is taken from both. Diophantus, in Alexandria, had given the same two moves centuries before. Brahmagupta, in 628, gave a rule for the unknown on both sides, and rules for debts. To these we add tidying each side, clearing fractions, and turning words into an equation.
+
+\head{Where it led}
+In 1145 Robert of Chester put al-Khw\={a}rizm\={\i}'s book into Latin, and its title gave Europe the word \emph{algebra}. Decad VI uses the same moves on inequalities, where one move turns the sign around.
+
+\head{Pacing}
+About twenty days. Plates 6, 7, and 9 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item \emph{Al-jabr}: restoring.
+\item \emph{Al-muq\={a}bala}: facing.
+\item When numbers are negative.
+\item Tidy each side first.
+\item A minus before parentheses.
+\item The unknown on both sides.
+\item Clearing the fractions.
+\item Every number, or none.
+\item Words into an equation.
+\item Fencing a pasture.
+\end{enumerate}
+\head{The question to keep}
+Wherever the unknown starts, how do you bring it to stand alone, and why is the answer still the same?
+\end{minipage}
+\backplain{7}{Decad V \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{A heap and its seventh: guess, then fix the guess.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a pyramid measured by its shadow.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{Equals added to equals are equal.}/1,
+12.4/{AD 15}/Rome/{A tax of one part in every hundred.}/-1,
+16.0/{by AD 100}/\emph{Nine Chapters}/{Rules for gains and losses, in China.}/1,
+19.6/{c.\ AD 250}/Diophantus/{Add what is lacking to both sides; take like from like.}/-1,
+23.2/628/Brahmagupta/{Fortunes and debts; the unknown on both sides.}/1,
+26.8/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr} and \emph{al-muq\={a}bala}.}/-1,
+30.4/1202/Fibonacci/{Merchants' problems with an unknown, for Europe.}/1,
+34.0/1557/Recorde/{The equals sign: two lines of one length.}/-1,
+37.6/1637/Descartes/{$x$ for the unknown.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad V: Grade 6's undoing, now with signs, fractions, and the unknown on both sides.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had a hidden heap to find. Thales wanted a height he could not climb. Euclid wanted every step proved from a few first rules. Rome wanted a tax that was fair to every sale. The \emph{Nine Chapters} had gains and losses to reckon in one sum. Diophantus wanted numbers that fit hard conditions. Brahmagupta worked with debts as well as fortunes. Al-Khw\={a}rizm\={\i} wanted a sure method for trade and inheritance. Fibonacci wanted Europe's merchants to reckon as well as Baghdad's. Recorde was tired of writing ``is equal to.'' Descartes wanted to solve problems of geometry with letters and numbers. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

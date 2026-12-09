@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{7}{VI}{Opening}{Inequalities: living within limits}
+\col{4.9in}
+\head{Who was stuck}
+Many real questions have no single answer. A truck may carry \emph{at most} so much. Seeds sprout only \emph{between} two temperatures. Savings must reach \emph{at least} the price of the saw. An equation names one number; a limit names a whole stretch of them. For centuries such limits were written out in words. Euclid wrote ``the whole is greater than the part'' in words. Writers of algebra wanted something shorter.
+
+\head{What they had}
+The moves of Decad V: restore and balance. Numbers below zero, and what a negative does when it multiplies (Decads I and II). The number line, running both ways from zero. Distance on the line, $|a - b|$. And from Grade 6, the signs $\le$ and $\ge$ for ``at most'' and ``at least.''
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Short signs, and one new rule. Thomas Harriot of England died in 1621. Ten years later his algebra was put together and printed, and in it are the signs $>$ and $<$. The rule is this: when both sides are multiplied or divided by a negative number, the sign must turn around. Around that rule this decad builds the habits of working with limits: draw the answer as a stretch of the line, test a number inside it and one outside, keep two limits at once, round the right way, and read limits out of plain words.
+
+\head{Where it led}
+In Decad VII, three sticks make a triangle only if any two together are longer than the third (Euclid, Book I, 20). In Decad VIII, Archimedes traps $\pi$ between a floor and a ceiling. Every budget, load, and ``give or take'' is an inequality.
+
+\head{Pacing}
+About twenty days. Plates 3, 6, and 9 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item The answer is a stretch.
+\item Why the sign turns.
+\item A negative multiplier.
+\item Two steps.
+\item The unknown on both sides.
+\item A floor and a ceiling.
+\item Whole numbers only.
+\item Limits from words.
+\item Close enough.
+\item Loading the truck.
+\end{enumerate}
+\head{The question to keep}
+Why does an inequality have many answers, and how do you know you have found them all?
+\end{minipage}
+\backplain{7}{Decad VI \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Guess, check, and scale the guess.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a pyramid measured by its shadow.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{The whole is greater than the part.}/1,
+12.4/{AD 15}/Rome/{A tax of one in a hundred.}/-1,
+16.0/{c.\ AD 250}/Diophantus/{A sign for the unknown.}/1,
+19.6/628/Brahmagupta/{Rules for fortunes and debts.}/-1,
+23.2/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr} and \emph{al-muq\=abala}.}/1,
+26.8/1557/Recorde/{The equals sign.}/-1,
+30.4/1631/Harriot/{The signs $<$ and $>$, in print.}/1,
+34.0/1637/Descartes/{$x$ for the unknown.}/-1,
+37.6/1685/Wallis/{A number line running both ways from zero.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad VI: limits. Solve as for an equation, turn the sign for a negative, and the answer is a stretch of the line.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had heaps and shares to work out. Thales wanted the height of a pyramid he could not climb. Euclid wanted every step to rest on things all people agree to. Rome needed money to pay its old soldiers. Diophantus wrote problems with an unknown and needed a short way to write it. Brahmagupta's astronomy and trade needed rules for debts as well as fortunes. Al-Khw\={a}rizm\={\i} wanted a sure way to find an unknown, for land, trade, and wills. Recorde was tired of writing ``is equal to.'' Harriot and Descartes wrote long algebra and needed short signs. Wallis wanted a picture of numbers below zero. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

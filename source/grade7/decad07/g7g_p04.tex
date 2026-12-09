@@ -5,14 +5,14 @@
 \masthead{7}{VII}{4}{When do three measurements fix a triangle?}
 \col{4.9in}
 \head{Today}
-A triangle has six parts: three sides and three angles. Give someone three of them and ask them to draw it. Sometimes everyone draws the same triangle. Sometimes the drawings come out different. Sometimes no one can draw it at all.
-
-Today you find out which three are enough. You will not calculate much. You will draw, with a ruler, a compass, and a protractor, and look at what you made.
+A triangle has six parts: three sides and three angles. Give someone three of them and ask them to draw it. Sometimes everyone draws the same triangle. Sometimes the drawings come out different. Sometimes no one can draw it at all. Today you draw, with ruler, compass, and protractor, and find out which three are enough.
 
 \head{From Euclid}
 \emph{Out of three straight lines, which are equal to three given straight lines, to construct a triangle: thus it is necessary that two of the straight lines taken together in any manner should be greater than the remaining one.}
 
 {\normalsize\color{soft}Euclid, \emph{Elements}, Book I, Proposition 22 (Heath translation, 1908)}
+
+In plain words: three sticks make a triangle only when any two together are longer than the third, and then the triangle can be built.
 
 \emph{In general:}\enspace three sides fix a triangle; so do two sides with the angle between them, or one side with the angles at its ends.
 
@@ -21,7 +21,7 @@ Today you find out which three are enough. You will not calculate much. You will
 Draw a triangle with sides 9 cm, 7 cm, and 5 cm.
 \begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\topsep}{2pt}
 \item Draw the longest side, 9 cm. Call its ends $A$ and $B$.
-\item Open the compass to 7 cm. Point on $A$, draw an arc above the line.
+\item Open the compass to 7 cm. From $A$, draw an arc above.
 \item Open it to 5 cm. Point on $B$, draw an arc that crosses the first.
 \item Where the arcs cross is $C$. Join it to $A$ and $B$.
 \end{enumerate}
@@ -65,7 +65,7 @@ Pin four strips of cardboard into a square at the corners. Push on one corner: i
 \prob{3.} Use what you found in problem 1 to explain why the triangle cannot lean but the square can.
 \work{1.3in}{Three sides fix one triangle, so its corners cannot change. Four sides do not fix a four-sided shape.}
 
-\prob{4.} A gate made of a square frame sags at the latch. Where would you put one board to stop it, and why?
+\prob{4.} A gate made of a four-sided frame sags at the latch. Where would you put one board to stop it, and why?
 \work{1.3in}{Corner to corner, making two triangles. Each triangle is fixed by its three sides.}
 
 \prob{5.} \emph{Look back, Grade 7, Decad IV, plate 9.}\enspace 20\% off, then 25\% off. What is the whole discount?
@@ -105,7 +105,7 @@ Euclid's rule for three sticks: did you discover it by drawing, or could you hav
 \begin{scope}[shift={(2,{-(\fh+\gap)-10.2})}]\draw (0,0)--(8,0); \draw[thin] (0,0)--(35:10.2);
  \draw (8,0)--(7.851,5.498); \draw[dashed] (8,0)--(2.884,2.020); \draw[thin] (8,0) ++(160:5.5) arc (160:90:5.5);
  \node[below left,font=\normalsize]at(0,0){$A$}; \node[below right,font=\normalsize]at(8,0){$B$};
- \node[left,font=\normalsize]at(2.884,2.020){$C$}; \node[left,font=\normalsize]at(7.75,5.9){$D$}; \node[below,font=\normalsize]at(4,0){8};
+ \node[left,font=\normalsize]at(2.884,2.020){$C$}; \node[left,font=\normalsize]at(7.75,5.9){$C$}; \node[below,font=\normalsize]at(4,0){8};
  \node[anchor=north west,font=\normalsize\itshape,text width=4.6cm] at (-1.6,7.6){Two. The arc crosses the ray twice. With $BC = 4$ cm it would miss: none.};\end{scope}
 
 \begin{scope}[shift={({2*(\fw+\gap)+0.6},{-(\fh+\gap)-3.0})}]\node[anchor=north west,text width=11.6cm,font=\normalsize\itshape,text=river] at (0,0) {Two sides and an angle that is not between them, where the side across from the angle is shorter than the other side but long enough to reach the ray. Problem 9 is one example.};\end{scope}

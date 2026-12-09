@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{7}{VIII}{Opening}{The circle}
+\col{4.9in}
+\head{Who was stuck}
+Anyone who made a wheel, a barrel hoop, a well, or a round field needed two numbers: the way around, and the space inside. The old rules were rough. Babylonian scribes took the way around as 3 times the way across. In Egypt, Ahmes's papyrus found the area of a round field 9 units across by squaring 8. These rules worked well enough. But no one could say how far off they were, and no one could prove them.
+
+\head{What they had}
+Euclid's geometry of straight lines. The areas of rectangles and triangles. Scale drawings (Decad III). Undoing a multiplier (Decad V). Limits with $<$ and $>$ (Decad VI). And decimals, for writing the answer.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+One number that fits every circle, and a way to trap it. Archimedes, at Syracuse about 250 BC, set shapes of 96 sides inside and outside a circle. Their ways around fenced the circle's in. So he could prove that the way around is between $3\frac{10}{71}$ and $3\frac{1}{7}$ times the way across. That number we now call $\pi$. He also proved that a circle has the area of a right triangle whose short sides are the radius and the way around. This decad builds the way around and the area, then puts them to work: growing circles, slices, shapes made of pieces, the better buy, and a fire ring.
+
+\head{Where it led}
+In China, Liu Hui (AD 263) and Zu Chongzhi (5th century) used many-sided shapes too, and Zu found $\pi$ to seven places. The name $\pi$ was first used for it in 1706. Next decad, the circle becomes the floor of a cylinder: a stock tank, a rain barrel.
+
+\head{Pacing}
+About twenty days. Plates 2, 8, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item The way around.
+\item Archimedes traps $\pi$.
+\item Using the way around.
+\item The space inside.
+\item Using the area.
+\item When a circle grows.
+\item One slice.
+\item Shapes made of pieces.
+\item The better buy.
+\item Building a fire ring.
+\end{enumerate}
+\head{The question to keep}
+How can a straight ruler measure a curved line?
+\end{minipage}
+\backplain{7}{Decad VIII \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{Loaves shared; a round field measured.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a pyramid measured by its shadow.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{Angles, triangles, and equals, proved.}/1,
+12.4/{c.\ 250 BC}/Archimedes/{$\pi$ trapped between two fractions.}/-1,
+16.0/{AD 15}/Rome/{The hundredth: a tax of one per cent.}/1,
+19.6/628/Brahmagupta/{Rules for fortunes and debts.}/-1,
+23.2/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore and balance.}/1,
+26.8/1585/Stevin/{Tenths, hundredths, thousandths.}/-1,
+30.4/1631/Harriot/{The signs $<$ and $>$, in print.}/1,
+34.0/1637/Descartes/{Numbers and geometry joined.}/-1,
+37.6/1977/Tukey/{The box plot, drawn by hand.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad VIII: Archimedes's circle, measured, and put to work in the yard.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had loaves to share and fields to measure. Thales wanted the height of a thing he could not climb. Euclid wanted every fact about shapes proved from a few first ones. Archimedes wanted to know exactly how a circle compares with straight-sided shapes. Rome needed money to pay its old soldiers. Brahmagupta had debts to reckon as well as fortunes. Al-Khw\={a}rizm\={\i} wanted a sure method for problems of inheritance and trade. Stevin wanted the sums of merchants made easy. Harriot wanted short signs for ``less than'' and ``greater than.'' Descartes wanted to solve problems of geometry with numbers. Tukey wanted a quick picture of a pile of numbers. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}
