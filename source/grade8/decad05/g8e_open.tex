@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{8}{V}{Opening}{Roots, and numbers no fraction can name}
+\col{4.9in}
+\head{Who was stuck}
+People who knew an area and needed a side were stuck. Squaring a side is easy. Going back is not. About 3{,}700 years ago a Babylonian student needed the diagonal of a square, and wrote $\sqrt{2}$ on a clay tablet correct to six digits. Then the Greeks found something worse. The diagonal of a square and its side have no common measure. No fraction names $\sqrt{2}$ exactly. Was it a number at all?
+
+\head{What they had}
+Powers: squares and cubes (Decad IV). Area and volume. Products of negatives (Grade 7). Dividing to get decimals. And $\pi$ (Grade 7), known only between two bounds.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Three things. First, the way back from a square or a cube to its side: the \emph{square root} and the \emph{cube root}. Second, ways to come close to a root you cannot write exactly. You can squeeze it between squares. Or you can average a guess with what it leaves, as Heron of Alexandria showed about AD~60. Third, a place for such numbers. The proof that $\sqrt{2}$ is no fraction is old; Aristotle uses it to show how a proof by contradiction works. A fraction's decimal ends or repeats. The decimal of $\sqrt{2}$ does neither. Rational and irrational numbers together are the \emph{real numbers}, every point on the line. In 1761 Johann Lambert showed that $\pi$ is irrational too.
+
+\head{Where it led}
+Decad VI is the Pythagorean theorem: the slanted side of a right triangle, the distance between two points, how far you can see. Each answer is a square root. Builders still check a square corner by its diagonal.
+
+\head{Pacing}
+About twenty days. Plates 4, 5, and 7 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item What a square root is.
+\item What a cube root is.
+\item Squeezing a root.
+\item A Babylonian tablet.
+\item Can $\sqrt{2}$ be a fraction?
+\item Kinds of numbers.
+\item Repeating decimals as fractions.
+\item Solving $x^2 = a$ and $x^3 = a$.
+\item $\sqrt{2}$ on the number line.
+\item Laying out a square garden.
+\end{enumerate}
+\head{The question to keep}
+Can a length be exact when no fraction can name it?
+\end{minipage}
+\backplain{8}{Decad V \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1700 BC}/{A Babylonian\\ student}/{$\sqrt{2}$ to six digits, on clay.}/1,
+5.2/{c.\ 1550 BC}/Ahmes/{A guess, checked and scaled to fit.}/-1,
+8.8/{400s BC}/{The Pythagoreans}/{A diagonal with no common measure.}/1,
+12.4/{c.\ 385 BC}/Plato/{The square on the diagonal is the double.}/-1,
+16.0/{c.\ 350 BC}/Aristotle/{If $\sqrt{2}$ were a fraction, odd would equal even.}/1,
+19.6/{c.\ 300 BC}/Euclid/{Lengths with no common measure, sorted.}/-1,
+23.2/{c.\ 250 BC}/Archimedes/{$\pi$ and $\sqrt{3}$ caught between bounds.}/1,
+26.8/{c.\ AD 60}/Heron/{Average the guess with what it leaves.}/-1,
+30.4/628/Brahmagupta/{A debt times a debt is a fortune.}/1,
+34.0/{c.\ 820}/al-Khw\={a}rizm\={\i}/{Squares, roots, and numbers: \emph{al-jabr}.}/-1,
+37.6/1761/Lambert/{$\pi$ is irrational.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad V: from a square back to its side, and numbers no fraction can name.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. The Babylonian student needed the diagonal of a square. Ahmes had a quantity to find from its parts. The Pythagoreans, by tradition, looked for a measure that fits both the side and the diagonal of a square, and found there is none. Plato wanted to show that learning is seeing what is true, and chose doubling a square. Aristotle wanted to show how a proof by contradiction works. Euclid had to sort out lengths with no common measure. Archimedes wanted the way around a circle, and needed $\sqrt{3}$ on the way. Heron measured land and needed roots of numbers that are not squares. Brahmagupta needed rules for debts. Al-Khw\={a}rizm\={\i} wanted a sure way to solve problems of trade and inheritance, with squares and their roots. Lambert wanted to know if $\pi$, like $\sqrt{2}$, is no fraction. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

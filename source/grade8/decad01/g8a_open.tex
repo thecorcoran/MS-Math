@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{8}{I}{Opening}{One amount settles another}
+\col{4.9in}
+\head{Who was stuck}
+Many amounts change together. The hours of a day settle its heat. The time a stone has fallen settles how far it has gone. In the 1300s, scholars at Oxford and Paris wanted to say exactly how a heat or a speed changes, but they had only words. In the early 1600s Galileo wanted the rule that ties a falling stone's distance to its time. How can you say, exactly, that one amount settles another, and show how?
+\end{minipage}\sep
+\col{5.6in}
+\head{What they had}
+Points on a grid (Grade 6, Decad VIII). The straight-line graph of a proportion (Grade 7, Decad III). The average change for each step (Grade 7, Decad II). Rules with a letter, and equations to solve (Grade 7, Decad V).
+
+\head{What had to be built}
+The \emph{function}: a rule that gives each input exactly one output, and three ways to show it. About 1350, Nicole Oresme in Paris drew a changing heat or speed as a shape: time along the bottom, strength going up. In 1637 Descartes joined number and shape on a grid. In 1638 Galileo showed that a falling stone's speed grows steadily, but its distance does not: in each equal time it falls farther, 1, 3, 5, 7 times the first. Leibniz used the word \emph{function} in the 1690s. In 1734 Euler wrote $f(x)$. In 1786 William Playfair drew a nation's trade, year by year, as a line.
+
+\head{Where it led}
+Decad II gives the rate a name, \emph{slope}, and writes every line as $y = mx + b$. Newton and Leibniz built the calculus for rates that change from moment to moment.
+
+\head{Pacing}
+About twenty days. Plates 2, 7, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item One amount settles another.
+\item Rule, table, graph.
+\item Reading a graph.
+\item How fast it changes.
+\item A straight line or not.
+\item The story in a graph.
+\item Start and rate.
+\item Which grows faster.
+\item Shapes as functions.
+\item The woodpile through winter.
+\end{enumerate}
+\head{The question to keep}
+When one amount settles another, how can we write it, draw it, and tell how fast it changes?
+\end{minipage}
+\backplain{8}{Decad I \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{A guess, checked and scaled to fit.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Which three lengths make a triangle, proved.}/-1,
+8.8/{c.\ 250 BC}/Archimedes/{$\pi$ caught between two bounds.}/1,
+12.4/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore and balance.}/-1,
+16.0/{c.\ 1350}/Oresme/{A changing heat or speed drawn as a shape.}/1,
+19.6/1637/Descartes/{Number and shape joined on a grid.}/-1,
+23.2/1638/Galileo/{A falling stone: 1, 3, 5, 7 in equal times.}/1,
+26.8/1654/{Pascal and Fermat}/{A stake shared by the chance of winning.}/-1,
+30.4/{1690s}/Leibniz/{The word \emph{function}.}/1,
+34.0/1734/Euler/{$f(x)$: the output when the input is $x$.}/-1,
+37.6/1786/Playfair/{Trade over the years, drawn as a line.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad I opens Grade 8: one amount settling another, written, drawn, and read.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had a quantity to find from its parts. Euclid wanted to know which lengths can close a triangle, for certain. Archimedes wanted the way around a circle, and pinned it between two shapes. Al-Khw\={a}rizm\={\i} wanted a sure way to solve problems of trade and inheritance. Oresme wanted to compare how a heat or a speed changes, and words were not enough. Descartes wanted to solve problems about shapes with the tools of algebra. Galileo wanted the rule of a falling stone. Pascal and Fermat had a game stopped before its end. Leibniz needed a word for lengths that change as you move along a curve. Euler wanted a short way to write that one amount depends on another. Playfair wanted readers to see the rise and fall of trade at a glance, without a table. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

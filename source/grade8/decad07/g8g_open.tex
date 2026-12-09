@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{8}{VII}{Opening}{Moving a shape without changing it}
+\col{4.9in}
+\head{Who was stuck}
+Two kinds of people were stuck. Makers wanted one shape copied exactly, again and again, facing different ways: tiles on a wall, blocks in a quilt, rafters on a roof. Geometers wanted to know when two triangles are the same without measuring every part. About 300 BC Euclid needed a sure way to say it.
+
+\head{What they had}
+Lengths from the squares on a right triangle, and the distance between two points (Decad VI). Points named by numbers on a grid (Decad I). Negative numbers. Angles, which three lengths make a triangle, and which three measurements fix one, found by drawing (Grade 7, Decad VII).
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Three motions that keep every length and angle: a slide, a flip over a line, and a turn about a point. On a grid each is a rule for the numbers of a point. Then \emph{congruent}: one shape carried onto another by such motions. Euclid laid one triangle on another to prove it. By tradition, Thales used matching triangles to find how far a ship was from shore. The short lists of facts that settle a triangle: three sides, or two sides and the angle between, or two angles and the side between. Last, \emph{symmetry}: a motion that carries a shape onto itself. In the 1300s the tile makers of the Alhambra, in Spain, covered its walls with patterns made by slides, turns, and flips. In 1611 Kepler asked why every snowflake has six arms. In 1816 David Brewster set two mirrors at an angle and made the kaleidoscope.
+
+\head{Where it led}
+In 1872 Felix Klein said that a geometry is the study of what some set of motions leaves unchanged. Next decad adds a motion that changes size but not shape, and measures a tree, the moon, and a cove.
+
+\head{Pacing}
+About twenty days. Plates 4, 6, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Moves that keep a shape.
+\item Slides on a grid.
+\item Flips over a line.
+\item Turns about a point.
+\item When two triangles are the same.
+\item Which facts are enough.
+\item Symmetry.
+\item Two flips.
+\item Congruent or not?
+\item Designing a quilt block.
+\end{enumerate}
+\head{The question to keep}
+What stays the same when a shape is moved, and how can we know two shapes are the same without moving them?
+\end{minipage}
+\backplain{8}{Decad VII \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{A guess, checked and scaled to fit.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a ship's distance found by matching triangles.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{Two triangles proved equal by laying one on the other.}/1,
+12.4/{c.\ 250 BC}/Archimedes/{$\pi$ caught between two bounds.}/-1,
+16.0/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore and balance.}/1,
+19.6/{1300s}/{The Alhambra's tile makers}/{Walls covered by slides, turns, and flips.}/-1,
+23.2/1611/Kepler/{Why does every snowflake have six arms?}/1,
+26.8/1637/Descartes/{Points named by numbers.}/-1,
+30.4/1816/Brewster/{Two mirrors at an angle: the kaleidoscope.}/1,
+34.0/1872/Klein/{A geometry is what its motions leave unchanged.}/-1,
+37.6/1899/Hilbert/{Congruence built on stated rules, without moving.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad VII of Grade 8: slides, flips, and turns, and shapes that are the same.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes had a quantity to find from its parts. Thales, by tradition, wanted the distance of a ship he could not reach. Euclid wanted to know for certain when two triangles are equal. Archimedes wanted the way around a circle. Al-Khw\={a}rizm\={\i} wanted a sure way to solve problems of trade and inheritance. The Alhambra's tile makers had whole walls to cover with one pattern. Kepler wanted to know why snow falls in six-cornered stars. Descartes wanted problems of shapes solved with numbers. Brewster was studying light in mirrors and saw a pattern of turns and flips. Klein wanted to know what makes one geometry differ from another. Hilbert wanted every proof to rest on stated rules, not on moving drawings. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

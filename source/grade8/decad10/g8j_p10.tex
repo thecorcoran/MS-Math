@@ -5,7 +5,7 @@
 A family keeps 20 hens and writes down the daylight and the eggs each month (example figures). Every tool of the decad has a job: the scatter plot, the line of fit, its slope, residuals, and the two-way table.
 \begin{center}\begin{tabular}{l|ccccccc}
 daylight (hr) & 8.5 & 9 & 10.5 & 12 & 13.5 & 15 & 16\\\hline
-eggs a day & 4 & 5 & 8 & 11 & 14 & 16 & 18
+eggs a day & 4 & 5 & 8 & 12 & 14 & 17 & 18
 \end{tabular}\end{center}
 
 \head{Worked example}
@@ -14,8 +14,8 @@ Each extra hour of daylight goes with about 2 more eggs a day.
 \end{minipage}\sep
 \col{5.6in}
 \head{Your turn}
-\turn{1}{Predict the eggs at 11 hours of daylight.}{3.0in}{9.}{Is it inside the data?}
-\turn{2}{The residual at 16 hours?}{3.0in}{$18 - 19 = -1$.}{Is it inside the data?}
+\turn{1}{Predict the eggs at 11 hours of daylight.}{3.0in}{9.}{What does the line give here?}
+\turn{2}{The residual at 16 hours?}{3.0in}{$18 - 19 = -1$.}{What does the line give here?}
 \end{minipage}\sep
 \col{4.6in}
 \head{A lamp in the coop}
@@ -33,7 +33,7 @@ What else should the family write in the ledger?
 \begin{backpic}
 \panel{0}{0}{26.65}{11.9}{\textbf{6.}\enspace Plot the ledger and draw your line of fit.}
 \ggrid{2.0}{2.1}{1.45}{0.8}{16}{10}{1}{2}
-\ifkey\begin{scope}[shift={(2.0,-10.1)},x=1.45cm,y=0.4cm]\foreach \a/\b in {8.5/4,9/5,10.5/8,12/11,13.5/14,15/16,16/18}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (7.5,2)--(16.4,19.8);\end{scope}\fi
+\ifkey\begin{scope}[shift={(2.0,-10.1)},x=1.45cm,y=0.4cm]\foreach \a/\b in {8.5/4,9/5,10.5/8,12/12,13.5/14,15/17,16/18}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (7.5,2)--(16.4,19.8);\end{scope}\fi
 \panel{27.1}{0}{13.1}{5.7}{\bx{7}{At 16 hours, what percent of the 20 hens lay each day?}{90\%.}}
 \panel{27.1}{6.2}{13.1}{5.7}{\bx{8}{One June day: 11 of 12 Leghorns laid, and 7 of 8 others. Is breed linked to laying?}{About 92\% and 88\%: hardly.}}
 \panel{0}{12.35}{13.1}{11.9}{\bx{9}{A June week at 18 a day, sold at \$6 a dozen?}{126 eggs, 10.5 dozen: \$63.}}

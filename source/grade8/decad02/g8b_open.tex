@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{8}{II}{Opening}{Slope: how steep, and which line}
+\col{4.9in}
+\head{Who was stuck}
+Builders were stuck. A pyramid's face had to lean in by the same amount all the way up, or the faces would not meet at the top. A roof, a ramp, a road: each had to keep one steepness. How do you say how steep a thing is, so that someone else can build it the same? Later, people who drew lines on a grid wanted one more thing: to name a whole line with a few numbers.
+
+\head{What they had}
+Ratios and scale copies (Grade 7, Decad III). Signed numbers. The line $y = kx$ through $(0, 0)$. And from last decad, a linear function, settled by a start and a rate.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+One number for steepness: the \emph{slope}, rise over run. The Rhind papyrus, copied by the scribe Ahmes about 1550 BC, gives the \emph{seked} of a pyramid: how far a face runs in for each cubit it rises. By tradition, Thales found a pyramid's height from its shadow; his triangles show why a line is equally steep everywhere. About 1350 Nicole Oresme drew a steady change as a straight line. About 1636 Pierre de Fermat showed that an equation like $y = mx + b$ always draws a straight line, and in 1637 Ren\'e Descartes printed his way of naming points by numbers. Two numbers, the slope and the intercept, now hold a whole line.
+
+\head{Where it led}
+Every builder's level, roof pitch, and road sign uses slope. Next decad asks where two lines cross. Much later, Newton and Leibniz found the slope of a \emph{curved} line at one point, and calculus began.
+
+\head{Pacing}
+About twenty days. Plates 3, 6, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item How steep is it?
+\item Slope between two points.
+\item Equally steep everywhere.
+\item Slope of a proportion.
+\item Drawing $y = mx + b$.
+\item The rule of a line.
+\item Lines that never meet.
+\item How steep is too steep?
+\item Slope in a story.
+\item A roof for the woodshed.
+\end{enumerate}
+\head{The question to keep}
+How can two numbers, a start and a steepness, hold a whole straight line?
+\end{minipage}
+\backplain{8}{Decad II \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1550 BC}/Ahmes/{The seked: how far a face runs in for each cubit of rise.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a pyramid measured by its shadow.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{When two lines must meet, and when they never do.}/1,
+12.4/628/Brahmagupta/{Rules for fortunes and debts.}/-1,
+16.0/{c.\ 820}/al-Khw\={a}rizm\={\i}/{\emph{Al-jabr}: restore and balance.}/1,
+19.6/{c.\ 1350}/Oresme/{A steady change drawn as a straight line.}/-1,
+23.2/{c.\ 1636}/Fermat/{An equation like $y = mx + b$ draws a line.}/1,
+26.8/1637/Descartes/{Points named by numbers.}/-1,
+30.4/{1690s}/Leibniz/{The word \emph{function}.}/1,
+34.0/1724/Fahrenheit/{Thermometers that agree, with fixed marks.}/-1,
+37.6/1734/Euler/{$f(x)$: the output when the input is $x$.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad II of Grade 8: one number for how steep, and two numbers for a whole line.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem. Ahmes's pyramid faces had to slope the same all the way up. Thales wanted a height he could not climb. Euclid wanted to know for certain when two lines meet. Brahmagupta needed rules for debts; a falling line has a negative slope. Al-Khw\={a}rizm\={\i} wanted a sure way to solve problems of trade and inheritance. Oresme wanted to picture how a speed or a heat changes. Fermat and Descartes wanted problems of shapes solved with numbers. Leibniz needed a word for an amount that depends on another. Fahrenheit's thermometers disagreed until he fixed marks on them. Euler wanted a short way to write that one amount depends on another. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}
