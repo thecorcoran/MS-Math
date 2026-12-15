@@ -1,0 +1,325 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 9, Decad I: Where a proof begins}
+\end{center}
+
+\subsection*{What this decad is for}
+For three years your student has used geometry: the right-triangle rule, the facts that settle a triangle, the compass and the protractor. Grade 9 proves what was used, and a proof has to begin somewhere. Each proof leans on an earlier one, and if that chain ran back forever nothing would be known by it. The Greeks of the 400s BC had many results and many proofs, but no agreed place where the chain stopped, and their words (\emph{line}, \emph{equal}, \emph{circle}) meant whatever the speaker meant. Euclid, at Alexandria about 300 BC, answered with a beginning anyone could check: what the words mean, five things to be granted, and five notions plain to everyone. Then, using only those, he builds.
+
+Plates 1 to 3 are the beginnings: the definitions, the postulates (with the three tools of straightedge and compass), and the common notions. Plate 4 is Euclid's first proposition, the triangle with three equal sides, constructed and then proved. Plate 5 steps back to name the parts of a proof, after Proclus, and the four kinds of reason. Plate 6 is the logic every later proof needs: a converse must be proved on its own, and one counterexample is enough to sink an ``every.'' Plates 7 and 8 are I.2 and I.3, carrying a length and cutting one off. Plate 9 steps the radius six times round the circle. Plate 10 takes rope and stakes into the garden. The question to keep: where does a proof begin, and why may it never rest on how a figure looks?
+
+\subsection*{The opening sheet}
+Read the front together before plate 1. ``Who was stuck'' is the need: proofs that leaned on proofs with no floor, and loose words. ``What had to be built'' gives the whole decad in a sentence: say what the words mean, ask what must be granted, list what is plain, and then build only from those. Your student will not feel the force of it until plate 5 or 7; come back to it then. The back is the timeline. Thales is there, by tradition, as the first Greek to prove something about a figure (Proclus credits him with noticing that the base angles of a triangle with two equal sides are equal, the proposition of plate 6). Aquinas is there because plate 3 asks why the common notions need no proof, and his answer (things known of themselves, once the words are understood) is the classical one. Heath is there because every quotation on the plates is his 1908 English.
+
+\subsection*{Pacing}
+About twenty days. Plates 4, 5 and 7 may each take three. Plate 4 is the first construction followed by a written proof, and the habit of a reason on every line takes time to form. Plate 5 is abstract: the parts of a proposition and the four kinds of reason; let it go slowly and return to it on every later plate. Plate 7, Euclid I.2, is the hardest proof of the decad: a figure with six letters, two circles and two extended lines, and a subtraction of equals. Plates 1, 3 and 8 are lighter. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item A good compass that holds its width (and, for plate 7, a ``collapsing'' one if you like: any compass you close after every circle), a straightedge without marks or a ruler turned over, sharp pencils, plain and squared paper.
+\item A ruler for checking only. Make the rule plain from the first day: a ruler may check a figure, never prove one.
+\item For plates 1, 2, 4 and 10: string or light rope (30 ft or more), three or four stakes, a mallet, and chalk or flour for marking ground.
+\item Heath's translation of the \emph{Elements} (the Dover reprint, or an online edition) so your student can see the definitions, postulates and propositions in full.
+\end{itemize}
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{``It looks equal.''} The commonest reason offered, and never a reason. Every step needs one of four kinds: a definition, a postulate, a common notion, or a proposition already proved.
+\item \textbf{Postulate and notion confused.} A postulate belongs to geometry and grants that something can be done (draw, extend, describe a circle) or that right angles are equal. A common notion is true of any quantities, lengths, weights or numbers alike. ``Draw a circle'' is never a notion; ``equals taken from equals'' is never a postulate.
+\item \textbf{Radii of which circle?} In I.1 to I.3 almost every step is ``radii of the circle about \ldots.'' Your student must name the centre. Two segments are equal as radii only if they start at the same centre and end on the same circle.
+\item \textbf{The converse taken for granted.} ``If $p$ then $q$'' is turned round without a second thought. Ask every time: has the converse been proved?
+\item \textbf{Measuring instead of making.} On plates 4, 7, 8 and 9 the student may reach for the ruler or protractor. A measurement can check a figure; it cannot be a step.
+\end{enumerate}
+
+\subsection*{This decad opens Grade 9}
+Grade 8 ended with the line that fits scattered points. Grade 9 turns back to the oldest kind of certainty in mathematics. The look-back problems on each plate come from Grade 8: cube roots and irrational numbers (Decad V), the right-triangle rule, distance on a grid and the view to the horizon (Decad VI), slides and the facts that settle a triangle (Decad VII), similar shapes and shadows (Decad VIII). Several of them, the right-triangle rule and SSS above all, are things Grade 9 will now prove from Euclid's beginnings.
+
+%==================================================
+\plate{1}{What is a point, a line, a circle?}
+\point A proof is only as sure as its words. Euclid begins by saying what each word means; a proof can then point back to the meaning at every step. A circle is the figure whose every point lies the same distance from its centre, so $P$ is on the circle exactly when $OP = r$.
+\hist The Greek geometers before Euclid argued well, but each wrote his own way and used his words his own way. Proclus, writing in the 400s AD with older histories before him, says Hippocrates of Chios was the first on record to compose \emph{Elements}, and that Euclid, in the time of the first Ptolemy (about 300 BC), put many results in order and gave rigorous proofs of things his predecessors had shown less rigorously. Book I opens with twenty-three definitions; the plate quotes three in Heath's 1908 English.
+\watch ``A point is very small.'' It is not small; it has no part at all. In problem 2, saying $Q$ is ``not on the circle'' without saying \emph{inside}. In problem 9, answering ``one'' or ``four'' (the student pictures the points straight up, down, left and right).
+
+\begin{enumerate}
+\item No. The definition says a point has no part; a dot has width, and so parts. The dot is a picture that stands for the point. A good answer names the definition.
+\item $P$ is on the circle: $OP = 5 = r$. $Q$ is inside: $OQ = 4$, less than the radius.
+\item A circle of radius 10 ft about the stake. Every point of the edge is 10 ft from the stake, which is the definition. (Inside it is the grazing; the edge is the circle.)
+\item Draw the circle of radius 7 ft about each stake. A point 7 ft from the first is on the first circle; 7 ft from the second, on the second. The circles cross in two places, one on each side of the line joining the stakes; they cross because $7 + 7 = 14$ is more than 12.
+\item \emph{Look back to Grade 8, Decad V, plate 2: cube roots.} $5 \times 5 \times 5 = 125$, so the edge is 5 ft.
+\item \emph{Define a square.} Four equal sides and four right angles. Euclid's own (Definition 22): a square is that which is both equilateral and right-angled. ``Four equal sides'' alone is not enough (a rhombus); ``four right angles'' alone is not enough (a rectangle).
+\item No. A taut string is a good picture of a straight line, but it has breadth and thickness, and a line is breadthless length. Accept any answer that sees the string as a picture of the line, not the line itself.
+\item A straight line drawn through the centre and ending both ways on the circle (Euclid's Definition 17, which adds that it cuts the circle in half).
+\item Without end. Every point of the circle of radius 3 cm about $A$ is 3 cm from $A$, and a circle has no end of points. (In space, every point of a sphere; accept either.)
+\item \emph{Why begin from definitions?} A good answer has two parts: each word must mean one thing, or two readers will prove different things; and each step of a proof must be checkable against what the words mean. A strong answer adds that without definitions a proof could not say \emph{why} two lengths are equal (``they are radii of one circle'' is the definition at work).
+\item \emph{Your own.} Look for a definition that includes everything it should and nothing it should not, and test it with a case at the edge. Sample, with made-up figures to show the shape of an answer: ``A \emph{door} is a panel hung on one edge in an opening of a wall, which swings or slides to close the opening. Test: a gate is not in a wall, so it is not a door by this; a window opens too, but it is not for walking through, so I must add `for passing through'.'' The point is the testing, not the first try.
+\end{enumerate}
+
+%==================================================
+\plate{2}{What must be granted?}
+\point Not everything can be proved: something must be granted to start. Euclid asks for five things. The first three are his tools: a straight line from any point to any point; a line extended; a circle about any centre through any point. That is an unmarked straightedge and a compass, and nothing else.
+\hist Aristotle had argued, a generation before Euclid, that every demonstrating science must begin from principles that are not themselves demonstrated, or the chain of proofs would run back forever. Euclid's postulates are such a beginning for geometry. The fifth, on parallels (Decad III), was the one later readers doubted; Proclus himself tried to prove it from the others, and the question was not settled until the 1800s.
+\watch Mixing the first two postulates: the first \emph{draws} a line between two points; the second \emph{continues} a line already there. In problem 7, measuring $AB$ with a ruler and marking it again. In problem 8, ``yes, the third'' (a circle with a centre and a distance is not a length in inches).
+
+\begin{enumerate}
+\item The third: a circle with any centre, $B$, and distance, $BA$. It needs the compass.
+\item The second: to produce a finite straight line continuously in a straight line. It needs the straightedge.
+\item The first: a straight line from any point to any point.
+\item The third: the stake is the centre, the rope's length the distance.
+\item \emph{Look back to Grade 8, Decad V, plate 6: kinds of numbers.} $\sqrt{25} = 5$, rational. $\sqrt{26}$ is irrational: 26 is not a perfect square ($5^2 = 25$, $6^2 = 36$), and the square root of a whole number that is not a perfect square is irrational.
+\item \emph{Drawing.} Two points, $A$ and $B$, a straight line through both, and two circles, about $A$ through $B$ and about $B$ through $A$, of equal size and crossing in two points. (Your student will meet that figure again in plate 4.)
+\item \emph{Drawing.} $AB$, extended past $B$ by the straightedge; the circle about $B$ through $A$ crosses the extension at $E$, and $AE$ is twice $AB$. No ruler marks.
+\item No. No postulate mentions a unit; Euclid's geometry compares lengths with each other, never with a standard inch.
+\item Extend $AB$ past $B$ (postulate 2); draw the circle about $B$ through $A$ (postulate 3), which cuts the extension at $E$. $BE = BA$ as radii of that circle, so $AE = AB + BE$ is twice $AB$ (notion 2, equals added to equals, if a reason is asked for).
+\item \emph{Why must something be granted?} A good answer says that every proof rests on earlier steps; if those had to be proved too, and those, the chain would never begin. So the first links must be granted. A strong answer adds that the things granted should be so simple that no one doubts them.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A straight row of beans: a string pulled tight between two stakes (postulate 1). A round bed: a stake in the middle and a string swung round (postulate 3).'' Look for the postulate named for each.
+\end{enumerate}
+
+%==================================================
+\plate{3}{What is plain to everyone?}
+\point The common notions are true of any quantities at all: lengths, weights, money, numbers. They need no proof because they are seen as soon as the words are understood. The first, ``things equal to the same thing are equal to one another,'' does more work in this decad than any other.
+\hist Aristotle drew the line plate 3 draws: some principles belong to one science (Euclid's postulates, which are about geometry), and some are common to all, for which his own example is ``if equals be taken from equals, the remainders are equal,'' Euclid's third. Aquinas, in the \emph{Summa Theologiae} (I, q.~2, a.~1), calls such propositions \emph{known of themselves} (\emph{per se nota}): their predicate is contained in the meaning of their subject, and he names ``whole and part'' among the terms of first principles that everyone knows.
+\watch Confusing the first and fourth notions: the first is about two things each equal to a third; the fourth is about two things laid one on the other. In problem 2, naming the second (``subtracting'' is the third).
+
+\begin{enumerate}
+\item The first: $a$ and $b$ are each equal to the same thing, 9.
+\item The third: 4 taken from both sides, equals from equals, leaves equals: $x = 10 - 4 = 6$.
+\item The second: equals (2 lb) added to equals (the level pans) give equal wholes.
+\item The fifth: the whole (the log) is greater than the part (the piece).
+\item \emph{Look back to Grade 8, Decad V, plate 9: $\sqrt{2}$ on the number line.} The diagonal is the long side of a right triangle with legs 2 and 2: $\sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2} \approx 2.83$.
+\item $AB = AD$, by the first: both equal the same thing, $AC$.
+\item The fifth.
+\item The fourth: things which coincide are equal.
+\item The third: equals (a cup) taken from equals (the full jars) leave equals.
+\item \emph{Why does no one ask for these to be proved?} A good answer says that they are seen to be true as soon as the words are understood: to know what ``whole'' and ``part'' mean is to know the whole is greater. A strong answer adds that anything used to prove them would be less plain than they are, and so could not make them surer.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``1: the recipe wants as much milk as water, and the water is a cup, so the milk is a cup. 2: two equal batches of dough each get a cup of flour, and stay equal. 3: two equal pots of soup each lose a ladleful. 4: two lids that fit exactly one on the other. 5: the slice is less than the loaf.'' Look for all five, each correctly matched.
+\end{enumerate}
+
+%==================================================
+\plate{4}{How do you build a triangle with three equal sides?}
+\point Euclid I.1: on a given line $AB$, the circles about $A$ through $B$ and about $B$ through $A$ meet at $C$, and $ABC$ is equilateral. The proof is two uses of the definition of a circle and one of the first common notion. A definition says what an equilateral triangle \emph{is}; the construction shows one can be made on any line.
+\hist Euclid's first proposition is built from nothing but the postulates, the definition of a circle, and one notion. Readers in the late 1800s, Moritz Pasch and David Hilbert among them, noticed what the ``To think about'' asks: no postulate says the two circles must meet. Hilbert's \emph{Foundations of Geometry} (1899) added axioms to close such gaps. It is fair to tell your student the gap is real and that the figure was never in doubt; Euclid's eye supplied what his postulates did not say.
+\watch Writing ``$AC = BC$ because the triangle is equilateral'' (that is what is to be shown). In problem 3, ``triangles are strong'' with no reason. In box 7, naming the circle without its centre.
+
+\begin{enumerate}
+\item Each side 4 cm, measured to check. The construction does not use the ruler except to draw the given line.
+\item $ABD$ is equilateral too: $AD = AB$ (radii of the circle about $A$), $BD = BA$ (radii of the circle about $B$), so $AD = BD$ by the first notion.
+\item Three sides settle a triangle (Grade 8's SSS; Euclid's I.8, proved in Decad II): with three sticks of fixed length the triangle has only one shape, so it cannot change shape without a stick changing length. A four-sided frame can.
+\item $60\dg$. The angles of a triangle add to $180\dg$ (Grade 8; proved in Decad III); the three are equal (Decad II), so each is $180 \div 3 = 60$.
+\item \emph{Look back to Grade 8, Decad VI, plate 3: the slanted side.} $\sqrt{9^2 + 12^2} = \sqrt{81 + 144} = \sqrt{225} = 15$.
+\item \emph{Drawing.} A 6 cm line, two circles of radius 6 cm about its ends, crossing above (and below); the triangle drawn to one crossing. Each side measures 6 cm to check.
+\item \emph{Proof panel: Euclid I.1.}
+\begin{itemize}
+\item $AC = AB$. Reason: radii of the circle about $A$.
+\item $BC = BA$. Reason: radii of the circle about $B$.
+\item $AC = BC$. Reason: things equal to the same thing, $AB$, are equal (notion 1).
+\item $AB = BC = CA$. Reason: so the triangle is equilateral (definition).
+\end{itemize}
+To count, each line must name the circle by its centre, and the third must name the thing both equal (``$AB$''). A strong answer ends with the definition of an equilateral triangle as the last reason.
+\item Yes, for the same reasons, with $D$ in place of $C$.
+\item A rhombus: $AC = CB = BD = DA$, each equal to $AB$. (It is not a square: its angles are $60\dg$ and $120\dg$.)
+\item Each equals $AB$, $AC$ as radii of the circle about $A$ and $BC$ as radii of the circle about $B$; and things equal to the same thing are equal. A good answer names both circles and the first notion.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Two sticks pushed in 3 ft apart. A loop of string on the first, 3 ft long, swung round and marked on the ground; then the same on the second; the third stick where the marks cross.'' Look for the string set to the distance between the sticks, not measured with a tape.
+\end{enumerate}
+
+%==================================================
+\plate{5}{What is a proof?}
+\point A proposition has parts, and every step of its proof has a reason of one of four kinds: a definition, a postulate, a common notion, or a proposition already proved. A construction ends ``being what it was required to do''; a theorem, ``being what it was required to prove.''
+\hist Proclus (AD 412--485) headed the Platonic school at Athens and taught Euclid there; his \emph{Commentary on the First Book of Euclid's Elements} is the fullest ancient book on Euclid we have, and the source of much of what is known of Greek geometry before him. Students reading Euclid needed to see the shape of a proof, not only its steps, and Proclus names the six parts: statement, setting out, specification, construction, proof, conclusion. He notes that not every proposition shows all six, but the statement, proof and conclusion are never missing.
+\watch Confusing the statement with the setting out: the statement is general (``on a given line''), the setting out names it (``let $AB$ be the line''). In problem 3, calling a measurement a reason. In box 9, the student may argue either way; see below.
+
+\begin{enumerate}
+\item A finite straight line, $AB$. (Nothing else: not the circles, which are constructed.)
+\item ``Being what it was required to do'': I.1 makes something, so it is a construction (Euclid calls these \emph{problems}).
+\item No. A reason must be a definition, a postulate, a common notion or a proposition already proved. ``It looks that way'' is none of these, and figures can mislead.
+\item The definition of a circle (Definition 15), postulates 1 and 3, and the first common notion; and, for the last step, the definition of an equilateral triangle (Definition 20).
+\item \emph{Look back to Grade 8, Decad VI, plate 6: distance on a grid.} Across $4 - (-2) = 6$, up $9 - 1 = 8$; $\sqrt{36 + 64} = \sqrt{100} = 10$.
+\item \emph{Drawing.} A circle about $A$ through $C$, a circle about $C$ through $A$, of the same size; $D$ at a crossing; the triangle $ACD$ drawn. It is plate 4's figure, lettered differently.
+\item \emph{Proof panel: $ACD$ is equilateral.}
+\begin{itemize}
+\item $AD = AC$. Reason: radii of the circle about $A$.
+\item $CD = CA$. Reason: radii of the circle about $C$.
+\item $AD = CD$. Reason: equal to the same thing, $CA$ (notion 1).
+\item $AC = CD = DA$. Reason: so $ACD$ is equilateral (definition).
+\end{itemize}
+To count, the same as plate 4, box 7. Look for the student seeing that it is the same proof with new letters.
+\item Given: two circles, each through the other's centre, meeting at $D$. To be shown: that $ACD$ is equilateral.
+\item As set here, a theorem: the figure is given, and something is to be proved about it, so it ends ``being what it was required to prove.'' I.1 is the same matter set as a construction. A student who says ``a construction, since it is I.1'' has seen something true; ask what problem 7 asked them to \emph{do}.
+\item \emph{Why the four kinds?} A good answer says that each of the four is already granted or already proved, so a step resting on one rests on solid ground; anything else (looks, a measurement, a guess) could be wrong, and then everything after it could be wrong.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Statement: whoever cooks does not wash up. Given: Tom cooked tonight. To show: Tom does not wash up. Proof: the rule (our `postulate'); Tom cooked (given). Conclusion: Tom does not wash up, which was to be shown.'' Look for the given and the to-show kept apart, and a reason for each step.
+\end{enumerate}
+
+%==================================================
+\plate{6}{If this, then that: and the other way?}
+\point The converse of ``if $p$ then $q$'' is ``if $q$ then $p$,'' and it may be false; it needs its own proof. A single counterexample disproves an ``every'' statement; no number of examples proves one.
+\hist The need: once proofs were chained, a reader could not be allowed to use a statement backwards without warrant. Euclid proves I.5 (base angles equal when two sides are equal) and its converse I.6 separately, and does the same with the right-triangle rule, I.47, and its converse, I.48, the last proposition of Book I. Proclus credits Thales, by tradition, with first noticing that the base angles of such a triangle are equal.
+\watch Swapping only part of the statement. A counterexample that fits neither part (it must make the ``if'' true and the ``then'' false). In box 8, giving a negative number (it is not a counterexample: $(-2)^2 = 4$ is larger than $-2$).
+
+\begin{enumerate}
+\item ``If a number is even, it is divisible by 4.'' False: 6 (or 2, 10, \ldots) is even but not divisible by 4.
+\item 2: it is prime, and it is even.
+\item No. A wet path does not prove rain: a hose, a sprinkler or dew can wet it.
+\item Yes. Grade 8 (Decad VI, plate 2) proved the rule. Its converse, that a triangle whose sides fit $a^2 + b^2 = c^2$ is right-angled, was stated and used there (plate 5) but not proved; Euclid proves it as I.48, right after the rule (I.47). This is the point of the plate: the converse needed its own proof.
+\item \emph{Look back to Grade 8, Decad VI, plate 9: how far can you see?} $1.22\sqrt{100} = 1.22 \times 10 \approx 12.2$ miles.
+\item $x = -3$: $(-3)^2 = 9$, but $x$ is not 3.
+\item ``If two triangles have their angles equal, they are congruent.'' False: a triangle and a larger copy of it (Grade 8, similar shapes) have equal angles but different sides.
+\item $\tfrac12$: $\tfrac12 \times \tfrac12 = \tfrac14$, smaller. Or 1 ($1 \times 1 = 1$, not larger), or 0. Any number from 0 to 1 works.
+\item ``If a number is divisible by 5, it ends in 5.'' False: 10 is divisible by 5 and ends in 0.
+\item A good answer says that ``every'' claims all cases, so one case that fails denies it; but examples, however many, check only the cases tried, and the next untried case might fail. A strong answer gives an example: ``$n^2 + n + 41$ is prime'' holds for $n = 0$ to 39 and fails at $n = 40$, since $40^2 + 40 + 41 = 1681 = 41^2$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``If it is a maple, it is a tree. True. Converse: if it is a tree, it is a maple. False: a cedar.'' Look for a converse correctly formed and a counterexample to it.
+\end{enumerate}
+
+%==================================================
+\plate{7}{How do you carry a length to a new place?}
+\point Euclid I.2: to place at a given point $A$ a line equal to a given line $BC$. Build equilateral $DAB$ on $AB$ (I.1); extend $DA$ and $DB$; the circle about $B$ through $C$ cuts $DB$ extended at $G$; the circle about $D$ through $G$ cuts $DA$ extended at $L$. Then $AL = DL - DA = DG - DB = BG = BC$.
+\hist The third postulate grants a circle with a given centre through a given point; read strictly, it does not grant opening the compass to one length and setting it down somewhere else. Readers since Proclus have asked why Euclid troubles to prove something so plain; the usual answer is that I.2 shows the postulate is enough, so that ``carrying a width'' need never be granted. Modern writers call the compass of postulate 3 a ``collapsing'' compass, one that closes when lifted.
+\watch Losing track of which circle has which centre: the small one is about $B$, the large one about $D$. Subtracting the wrong pair: $DA$ is taken from $DL$, and $DB$ from $DG$. In box 6, opening the compass to $BC$ and swinging it about $A$ (that is the shortcut the proposition avoids).
+
+\begin{enumerate}
+\item The postulate grants a circle about a centre through a point already given; it does not grant carrying a width from $BC$ to $A$. I.2 proves the width can be carried, using only what was granted.
+\item The third: $DA$ and $DB$ are equal (sides of the equilateral triangle), $DL$ and $DG$ are equal (radii of the circle about $D$); equals taken from equals leave equals, so $AL = BG$.
+\item No. Our compass's holding its width is lawful because I.2 proves that the same thing can be done from the postulates. I.2 is the warrant for the shortcut.
+\item I.1, to build the equilateral triangle $DAB$.
+\item \emph{Look back to Grade 8, Decad VII, plate 2: slides on a grid.} $(2 - 5, -1 + 2) = (-3, 1)$.
+\item \emph{Drawing.} $A$ and $BC$ anywhere; $AB$ joined; equilateral $DAB$ on it; $DA$ and $DB$ extended past $A$ and $B$; the circle about $B$ through $C$ meeting $DB$ extended at $G$; the circle about $D$ through $G$ meeting $DA$ extended at $L$. $AL$ should measure the same as $BC$; check with the ruler only at the end.
+\item \emph{Proof panel: $AL = BC$.}
+\begin{itemize}
+\item $DA = DB$. Reason: sides of the equilateral triangle (I.1).
+\item $DL = DG$. Reason: radii of the circle about $D$.
+\item $AL = BG$. Reason: equals taken from equals (notion 3).
+\item $BG = BC$. Reason: radii of the circle about $B$.
+\item $AL = BC$. Reason: equal to the same thing, $BG$ (notion 1).
+\end{itemize}
+To count, the third line must say which equals are taken from which: $DA$ from $DL$ and $DB$ from $DG$. A strong answer notes that $AL$ is what is left of $DL$ when $DA$ is taken away, because $A$ lies on $DL$.
+\item Given: a point $A$ and a straight line $BC$. To be shown: a line at $A$ equal to $BC$.
+\item A construction: it makes a line, and ends ``being what it was required to do.''
+\item $DL = DG$ (radii of the circle about $D$) and $DA = DB$ (sides of the equilateral triangle). $AL$ is $DL$ less $DA$, and $BG$ is $DG$ less $DB$; equals taken from equals leave equals. A good answer names both pairs and notion 3.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Hold one end of the string at one end of the board, pinch it at the other end, and walk it across the room still pinched.'' That is a carried width, which I.2 permits. A stricter answer uses I.2's own steps: stakes for $D$, $A$, $B$, and two swings of the string. Either is acceptable if the student says which.
+\end{enumerate}
+
+%==================================================
+\plate{8}{How do you cut a shorter length from a longer?}
+\point Euclid I.3: to cut off from the greater of two lines a part equal to the less. Place $AD$ equal to $C$ at $A$ (I.2); the circle about $A$ through $D$ cuts $AB$ at $E$; then $AE = AD = C$.
+\hist Plate 8 has no separate history: I.3 is the last of Euclid's three opening constructions, and with it the tools can compare any two lengths. Every later ``cut off a part equal to'' in the \emph{Elements} uses it.
+\watch In problem 1, giving 4 cm (the part cut off, not the remainder). In box 9, leaving postulate 2 out of the chain (I.2 extends two lines).
+
+\begin{enumerate}
+\item $EB = AB - AE = 7 - 4 = 3$ cm.
+\item $E$ is on $AB$, between $A$ and $B$, so $AE$ is a part of $AB$, and the whole is greater than the part (notion 5).
+\item I.3: the stick carries the short board's length (I.2), and it is marked off on the long board.
+\item I.2, and through it I.1.
+\item \emph{Look back to Grade 8, Decad VII, plate 6: which facts are enough.} Yes, by SSS: all three sides of one equal the three sides of the other. (Both are equilateral with side 8.)
+\item \emph{Drawing.} A 10 cm line; the 3 cm line placed at one end (by I.2, or with the compass for speed) and cut off; then cut off again from the remainder. Two marks, 3 cm and 6 cm from the end.
+\item \emph{Proof panel: $AE = C$.}
+\begin{itemize}
+\item $AD = C$. Reason: so placed, by I.2.
+\item $AE = AD$. Reason: radii of the circle about $A$.
+\item $AE = C$. Reason: equal to the same thing, $AD$ (notion 1).
+\end{itemize}
+To count, the first reason must cite I.2, not ``given.''
+\item $10 - 3 - 3 = 4$ cm.
+\item I.3 rests on I.2; I.2 on I.1, postulates 1, 2 and 3, the definition of a circle, and notions 1 and 3; I.1 on postulates 1 and 3, the definition of a circle, and notion 1. A diagram of arrows, I.3 $\to$ I.2 $\to$ I.1 $\to$ the beginnings, is the best answer.
+\item A good answer: $AE = AD$, which equals the shorter line $C$, and $C$ is shorter than $AB$; so the circle about $A$ of radius $AE$ reaches the line $AB$ before $B$. A strong answer notes that Euclid does not prove this either; it is plain from the figure, like the meeting of the circles in I.1.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Cutting a 30 in shelf from an 8 ft board: hold the old shelf on the board, mark at its end, cut.'' Look for the shorter length carried, not measured with a tape.
+\end{enumerate}
+
+%==================================================
+\plate{9}{Why does the radius go around six times?}
+\point Step the radius around a circle and it closes after exactly six steps. Each step, with the centre, makes an equilateral triangle; each angle at the centre is $60\dg$; six make $360\dg$, the whole turn.
+\hist Builders and artisans needed figures made, not measured, and the hexagon falls out of the compass at once. Euclid treats it in Book IV, proposition 15, and adds as a corollary that the side of the hexagon equals the radius. He measures angles against the right angle, not in degrees; the $360\dg$ circle comes from Babylonian astronomy, by way of Greek astronomers such as Hipparchus and Ptolemy.
+\watch Measuring with a protractor in problem 6 or box 6. In box 10, ``because it fits'' (that is what is to be explained). In problem 3, a student who tries to halve the angle now: let them try, then point to Decad II.
+
+\begin{enumerate}
+\item Build an equilateral triangle on any line (I.1); each of its angles is $60\dg$. Or: two radii and one chord equal to the radius.
+\item Build equilateral triangles on both sides of $AB$ (plate 4, $ABC$ and $ABD$); $ACBD$ is a rhombus.
+\item Halve a $60\dg$ angle (Decad II, plate 5). The plate's answer looks ahead; a student who says ``cut the $60\dg$ angle in half'' has it, even without the construction.
+\item A protractor's marks were made by measuring, not by the postulates; a proof may use only definitions, postulates, notions and earlier propositions. The protractor can check a figure, not prove it.
+\item \emph{Look back to Grade 8, Decad VIII, plate 2: similar shapes.} $\tfrac46 = \tfrac23$ and $\tfrac69 = \tfrac23$: the sides are in the same ratio, and rectangles' angles are all right angles, so yes.
+\item \emph{Drawing.} A circle of radius 4 cm (8 cm across, which fits the grid's 9 squares of height); the compass, still at 4 cm, stepped six times around from any point; the six points joined. The sixth step should land on the start; if it misses by more than a millimetre or two, the compass slipped.
+\item \emph{Drawing.} The ``six-petal flower'': a circle of radius 2 cm, its radius stepped six times around it, and six circles of radius 2 cm centred at those points, each passing through the first circle's centre (8 cm across, so it fits the grid; at problem 6's 4 cm it would not). Each circle also passes through its two neighbours' centres.
+\item Join every other corner: corners 1, 3, 5 (or 2, 4, 6). Each side spans two steps, and the three are equal.
+\item 6.
+\item A good answer: each step makes a triangle with the centre whose three sides are equal (two radii and a chord equal to the radius), so it is equilateral and its angle at the centre is $60\dg$; six such angles make $6 \times 60 = 360\dg$, exactly the full turn, with nothing left over. A strong answer adds that the angle is exact because it was made, not measured.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The cells of a honeycomb in a frame from the neighbour's hive: they look regular, but they vary a little, and the ones at the edge are squashed.'' Others: a nut, a pencil's cross-section, floor tiles, a snowflake (six-fold, but not a hexagon itself). Look for a judgement of regularity with a reason (sides equal? angles equal?).
+\end{enumerate}
+
+%==================================================
+\plate{10}{Laying out the garden beds}
+\point Rope and stakes are Euclid's straightedge and compass at garden size. A triangular bed with 6 ft sides is I.1; a hexagonal bed 4 ft from centre to corner is plate 9. Measure once (the rope's length); after that, everything is construction.
+\hist The Greek historian Herodotus traced geometry, ``earth-measuring,'' to Egypt, where a field had to be measured again when the Nile carried part of it away, so that the tax could be set fairly. The surveyors worked with stakes and stretched ropes. What the Greeks added was not the rope but the proof that the rope's figure must come out as it does.
+\watch In problem 4, using 4 ft as the triangle's height. In box 8, forgetting to turn 6 in into 0.5 ft. In box 9, using the herb bed's height ($\sqrt{12}$) for the 6 ft triangle.
+
+\begin{enumerate}
+\item 6 steps of 4 ft (plate 9: the side equals the radius); $6 \times 4 = 24$ ft of edging.
+\item A rhombus with 6 ft sides (plate 4, box 9), made of two equilateral triangles.
+\item $3 \times 6 = 18$ ft.
+\item Each triangle has side 4 and height $\sqrt{4^2 - 2^2} = \sqrt{12} \approx 3.46$ ft (half the base is 2). Area of one: $\tfrac12 \times 4 \times 3.464 \approx 6.93$ sq ft. Six: $6 \times 6.928 \approx 41.6$ sq ft.
+\item \emph{Look back to Grade 8, Decad VIII, plate 6: how tall is the tree?} Same sun, same ratio: $\tfrac{h}{22} = \tfrac{6}{4}$, so $h = 22 \times 1.5 = 33$ ft.
+\item \emph{Drawing.} On a grid 12 squares by 9, one square to a foot. Both fit only if placed with care: the triangle with its base along the bottom, left corner at the grid's corner (base 6 squares, apex 5.2 squares up); the hexagon with two corners left and right (8 squares wide, 6.9 tall), set against the triangle's right side so that the hexagon's lower-left edge runs along it: centre 7 squares from the left and about 5.2 up, so the hexagon's left corner sits on the triangle's top corner (it then reaches 11 squares across and about 8.7 up). Side by side without nesting they need 14 squares. Accept two separate drawings if the student finds the fit and says so.
+\item \emph{Proof panel: bed $ABC$ is equilateral.}
+\begin{itemize}
+\item $AC = AB$. Reason: radii of the rope's circle about $A$.
+\item $BC = BA$. Reason: radii of the rope's circle about $B$.
+\item $AB = BC = CA$. Reason: equal to the same thing, $AB$ (notion 1).
+\end{itemize}
+To count, the student must say the rope is the radius: the stakes are 6 ft apart and the rope is 6 ft long, so each swing passes through the other stake.
+\item A 4 ft rope, the radius, which is also each side. Soil: area about 41.57 sq ft times 0.5 ft deep $\approx 20.8$ cu ft.
+\item Height $\sqrt{6^2 - 3^2} = \sqrt{27} \approx 5.20$ ft; area $\tfrac12 \times 6 \times 5.196 \approx 15.6$ sq ft.
+\item Each side equals the rope: $AC$ and $AB$ are radii of the rope's circle about $A$, $BC$ and $BA$ of the circle about $B$. The rope carries the length; the first notion makes all three equal. Only the rope's own length was ever measured.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A round bed 5 ft across for the rhubarb: a stake in the middle, a 2 ft 6 in string, and flour poured along the swing. Then a straight path to it from the gate: string pulled tight between two stakes.'' Look for the tool named for each step and only one measurement.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item The post is on the circle ($8 = r$); the bench is inside ($6 < 8$).
+\item Twice the lead: $2 \times 15 = 30$ ft, the diameter.
+\item The first postulate: a straight line from point to point.
+\item The second: a line produced straight on.
+\item The third: equals (4 in) taken from equals (30 in) leave equals (26 in).
+\item The fifth: the whole is greater than the part.
+\item The fourth: things which coincide are equal.
+\item $BC = CA$, by the first: both equal the same thing, $AB$.
+\item ``If a shape is a rectangle, it is a square.'' False: a 2 by 3 rectangle.
+\item February (28 or 29 days).
+\item 9 $= 3 \times 3$. Also 15, 21, 25, \ldots; 1 also, since 1 is not prime.
+\item ``If an animal has two legs, it is a hen.'' False: a duck, a robin, a person.
+\item $96 - 30 = 66$ in.
+\item $12 - 5 - 5 = 2$ ft.
+\item $3 \times 9 = 27$ in.
+\item $\sqrt{9^2 - 4.5^2} = \sqrt{81 - 20.25} = \sqrt{60.75} \approx 7.79$ in.
+\item $\tfrac12 \times 9 \times 7.794 \approx 35.1$ sq in.
+\item 5 cm: the side of the hexagon equals the radius.
+\item $6 \times 5 = 30$ cm.
+\item Each triangle: height $\sqrt{25 - 6.25} = \sqrt{18.75} \approx 4.330$; area $\tfrac12 \times 5 \times 4.330 \approx 10.83$. Six: $\approx 65.0$ sq cm.
+\item $6 \times 3 = 18$ ft.
+\item Two: the circles of 10 ft about each stake cross on both sides of the line between them (plate 4).
+\item None: a point 4 ft from each would make a path from one stake to the other of $4 + 4 = 8$ ft, shorter than the straight 10 ft; the circles do not meet.
+\item $360 \div 6 = 60\dg$.
+\item $DG = DB + BG = 7 + 4 = 11$ ($BG = BC$, radii); $DL = DG = 11$; $AL = DL - DA = 11 - 7 = 4$, equal to $BC$.
+\item Proclus, who taught at Athens in the 400s AD.
+\item An equilateral triangle on a given finite straight line (I.1).
+\item At Alexandria, about 300 BC, in the time of the first Ptolemy.
+\end{enumerate}
+
+\end{document}

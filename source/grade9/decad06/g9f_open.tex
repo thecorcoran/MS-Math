@@ -1,0 +1,59 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{9}{VI}{Opening}{What piece completes the square?}
+\col{4.9in}
+\head{Who was stuck}
+A field's side and its area, added together, make a known number; how long is the side? Scribes in Babylon worked such problems by about 1800 BC, by a recipe. Factoring (Decad V) settles only the ones that break into whole pieces. A way was wanted that works on every one, with its reason drawn.
+
+\head{What they had}
+Euclid's Book II from Decad V: the square of a sum (II.4) and the rectangle of unequal parts (II.5); the squares of I.47; factoring; halving a line and raising a perpendicular.
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Completing the square: add the missing corner to both sides. Al-Khw\={a}rizm\={\i}, about 820, solved ``a square and ten roots equal thirty-nine'' this way, with a figure. Euclid's II.14 draws a square root with a semicircle, and II.11 cuts a line in the golden way. Done once with letters, completing gives the quadratic formula; the number under its root tells two answers, one, or none; and II.5 shows that the square holds the most.
+
+\head{Where it led}
+Next decad: the curve $y = x^2$, the path of a thrown stone, and its highest point.
+
+\head{Pacing}
+About twenty days. Plates 4, 6, and 7 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Completing the square.
+\item Al-Khw\={a}rizm\={\i}'s figure.
+\item The other answer.
+\item Answers that are roots.
+\item A square equal to a rectangle.
+\item The golden cut.
+\item One rule for all.
+\item Two, one, or none.
+\item The rectangle that holds most.
+\item The garden against the barn.
+\end{enumerate}
+\head{The question to keep}
+What piece is missing, and why does adding it solve the problem?
+\end{minipage}
+\backplain{9}{Decad VI \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1800 BC}/{Babylonian scribes}/{A square and its side, solved by recipe.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Book II: a square equal to a rectangle; the golden cut.}/-1,
+8.8/628/Brahmagupta/{A rule in words for the root.}/1,
+12.4/{c.\ 820}/al-Khw\={a}rizm\={\i}/{A square and ten roots, completed by its corners.}/-1,
+16.0/{c.\ 870}/{Th\={a}bit ibn Qurra}/{The same rule proved from Euclid's Book II.}/1,
+19.6/1202/Fibonacci/{\emph{Al-jabr} taught to the merchants of Europe.}/-1,
+23.2/1509/Pacioli/{The golden cut called the divine proportion.}/1,
+26.8/1545/Cardano/{Ten in two parts whose product is 40: the root of a negative.}/-1,
+30.4/1591/Vi\`ete/{Letters for the given numbers too.}/1,
+34.0/1637/Descartes/{$x$ for the unknown, $a$, $b$, $c$ for the given.}/-1,
+37.6/1851/Sylvester/{The name \emph{discriminant}.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Grade 9, Decad VI: completing the square, by figure and by formula, and the rectangle that holds the most.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each entry is here because of a problem: the Babylonian scribes wanted a square's side from its side and area added together; Euclid wanted a square equal to any figure, and a cut for building the pentagon; Brahmagupta, an astronomer, wanted one rule for every such problem, and let debts stand for numbers less than nothing; al-Khw\={a}rizm\={\i} wanted inheritances, trade and land worked out by a method anyone could follow; Th\={a}bit ibn Qurra wanted that method proved as Euclid proves; Fibonacci wanted the merchants of Pisa to reckon as the Arabs did; Pacioli wanted Euclid's proportions brought to artists and builders; Cardano met a problem whose answer was the root of a negative, and wrote it down; Vi\`ete wanted a problem solved once for every set of numbers; Descartes wanted geometry and algebra to solve each other's problems; Sylvester wanted a name for the number that tells the cases apart. A selection; not to scale.};
+\end{tikzpicture}
+\end{document}

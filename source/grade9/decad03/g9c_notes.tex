@@ -1,0 +1,366 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 9, Decad III: Lines that never meet}
+\end{center}
+
+\subsection*{What this decad is for}
+In Grade 8 your student used the facts about parallels: alternate angles are equal, a triangle's angles make $180\dg$, a parallelogram's opposite sides match. This decad proves them, and in proving them meets the one place where Euclid had to ask for something he could not prove. Parallel lines are defined by what never happens however far they run, and no drawing reaches that far. Euclid's answer was the fifth postulate: if a line crossing two lines makes the inside angles on one side less than two right angles, the lines meet on that side. He used it as late as he could. I.16 (the outside angle) and I.27 and I.28 (equal alternate angles make parallels) need nothing but Decads I and II; I.29, the converse, is the first proposition that needs the postulate, and everything after it in the decad leans on I.29.
+
+Plate 1 states the definition and the postulate. Plates 2 and 3 do what can be done without it: the outside angle, then parallels from equal angles, by contradiction. Plate 4 is I.29, the postulate at work. Plate 5 builds a parallel through a point (I.31), plate 6 proves the angle sum (I.32), and plate 7 proves the parallelogram's sides and angles (I.34). Plates 8 and 9 carry the same ideas onto Descartes' grid: perpendicular slopes multiply to $-1$, and a figure can be proved a parallelogram or a rectangle by its slopes. Plate 10 squares a raised garden bed by its diagonals and asks why that works. The question to keep: how can you know two lines never meet, without following them forever?
+
+\subsection*{The opening sheet}
+Read the front together before plate 1. ``Who was stuck'' is Euclid himself: he needed I.29 for I.32 and I.34, and could not prove it. Make sure your student hears the difference between the two directions: equal alternate angles \emph{make} parallels (I.27, provable), and parallels \emph{have} equal alternate angles (I.29, needs the postulate). Plate 4 depends on hearing it. ``What had to be built'' is a way to reason honestly with a granted thing; come back to it after plates 4 and 6. The back runs from Thales to Bolyai. Most of the names on it are people who tried to prove the postulate and failed; the line is there to show that failing, done carefully for two thousand years, ended in a discovery. Note that John Playfair (1795) is not the William Playfair of Grade 8's timeline, who drew the first line graphs of trade; they were brothers, John the elder.
+
+\subsection*{Pacing}
+About twenty days. Plates 4, 6 and 9 may each take three. Plate 4 is the first proof that uses the postulate, by contradiction, with ``equals added to unequals''; plate 6 is the angle sum and its uses for many-sided figures, which want practice; plate 9 asks for a proof by slopes, with a good deal of arithmetic to get right first. Plates 1 and 5 are lighter. Plate 10's arithmetic takes a day; squaring a real frame, an afternoon. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Straightedge, compass, protractor, a sharp pencil and squared paper.
+\item Two long straight sticks or yardsticks and a third to lay across them (plates 1, 3, 4), and four sticks or slats pinned loosely at the corners, to push from a rectangle into a parallelogram (plate 7).
+\item A tape measure, a carpenter's square and some string (plates 5, 10).
+\item A calculator for square roots (plates 9, 10).
+\end{itemize}
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Which angles are which.} Inside angles lie between the two lines; alternate angles lie between them on opposite sides of the crossing line; corresponding angles sit in the same position at each crossing. Have your student mark the two inside angles with one colour before every plate 1 to 4 problem.
+\item \textbf{The converse mixed up.} I.27: equal alternate angles, so the lines are parallel. I.29: parallel lines, so the alternate angles are equal. A proof that cites I.29 to conclude that lines are parallel is circular.
+\item \textbf{The side where lines meet.} The fifth postulate says the lines meet on the side where the inside angles sum to \emph{less} than $180\dg$. Students often pick the side with the bigger angles.
+\item \textbf{Outside angle, inside angle.} I.16 says the outside angle is \emph{greater} than each inside angle across; I.32 says it \emph{equals} their sum. The first needs no postulate; the second does.
+\item \textbf{Slopes: negative and flipped.} Perpendicular to $\tfrac34$ is $-\tfrac43$, not $\tfrac43$ or $-\tfrac34$. Level and upright lines are the exception: a level line has slope 0, and an upright line has no slope at all.
+\item \textbf{Slope as rise over run, in one order.} On plate 9, take the rise and the run between the same two points in the same order; $\tfrac{2 - 4}{-1 - 3}$, not $\tfrac{2 - 4}{3 - (-1)}$.
+\end{enumerate}
+
+\subsection*{Where this decad sits}
+Decad I gave the postulates and the first constructions; Decad II, the triangle tests (I.4, I.8, I.26) and constructions of the midpoint and the perpendicular. This decad uses those tests in nearly every proof panel. Decad IV needs I.34 and I.29 at once: parallelograms on the same base and between the same parallels are equal (I.35), a triangle is half its parallelogram, and from there the square on the hypotenuse (I.47). Plates 8 and 9 look back to Grade 8's quarter turn and slope, and ahead to the coordinate proofs of later grades.
+
+%==================================================
+\plate{1}{What are lines that never meet?}
+\point Parallel lines are lines in one plane that, extended without end both ways, never meet. The fifth postulate says when two lines \emph{do} meet: if the inside angles on one side of a crossing line sum to less than $180\dg$, the lines meet on that side.
+\hist Euclid needed to know how lines behave far off, beyond any drawing, in order to prove the angle sum of a triangle and the properties of the parallelogram. He could not prove what he needed, so he asked it as a postulate, the fifth and longest. It never sat easily. Proclus, writing his commentary on Euclid in Athens in the 400s, argued it was a theorem and ought to be proved, and reported that Ptolemy had already tried; Proclus showed Ptolemy's proof assumed what it set out to prove, and then offered his own, which leaned on something just like it.
+\watch Picking the side with the larger angles. Thinking that inside angles summing to $180\dg$ ``meet very far away'' (plate 3 proves they never meet). In problem 6, extending the lines only a little and giving up; they meet in a few inches.
+
+\begin{enumerate}
+\item The angles on the left are $180 - 95 = 85\dg$ and $180 - 90 = 90\dg$, each making a straight line with its partner on the right. $85 + 90 = 175\dg$, less than $180\dg$: they meet on the left.
+\item $90 + 90 = 180\dg$ on each side; neither side is less, so the postulate does not say they meet. Plate 3 (I.28) will prove they never do.
+\item Every drawing is finite; the postulate speaks of lines extended without end. A drawing can show lines meeting, but never that they do not.
+\item Rows in a garden, rails of a fence or gate, the two rails of a track, boards of a floor, rafters. Any two that are meant to keep the same distance apart.
+\item \emph{Look back to Grade 8, Decad VII, plate 4: turns about a point.} A half turn sends $(x, y)$ to $(-x, -y)$: $(-2, -5)$.
+\item \emph{Drawing.} A crossing line near the left of the box; two lines leaving it at $80\dg$ and $75\dg$ on the right, measured inside, from the crossing line. They close in toward each other and meet to the right, making a triangle with the crossing line. If the two crossing points are 3 cm apart, the lines meet about 7 cm to the right. Look for the angles measured on the inside, between the two lines.
+\item \emph{Drawing.} Both lines square to the crossing line, running across the box; they stay the same distance apart as far as the box goes. Ask: does the box prove they never meet? (No; that is the point of box 10.)
+\item The three angles of the triangle make $180\dg$ (Grade 8, proved on plate 6): $180 - (80 + 75) = 25\dg$.
+\item Yes: $89 + 90 = 179\dg$, less than $180\dg$, so they meet on that side. A drawing can barely show it; the lines close by about one degree, and if they start 2 in apart they meet roughly 10 ft away.
+\item \emph{Why grant it rather than prove it?} A good answer has two parts: the postulate is about what happens without end, which no drawing or measurement can check; and it could not be proved from the other postulates (every attempted proof assumed something equal to it, as Proclus found with Ptolemy's). A strong answer adds that Euclid used it only where he had to.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The two edges of the kitchen table. I measured across at both ends: 35 in and $35\tfrac14$ in. Then I laid a carpenter's square at each corner: both looked square.'' Look for a way of checking that uses the decad's tools: equal distances apart at two places, or equal angles made with a crossing line. Measuring angles anticipates plate 3; ask which check proves more.
+\end{enumerate}
+
+%==================================================
+\plate{2}{Why is the outside angle larger?}
+\point Extend one side of a triangle: the outside angle is greater than either inside angle across from it (I.16). The proof uses only I.4 and vertical angles, not the fifth postulate.
+\hist Euclid wanted to go as far as he could without his doubtful postulate, and I.16 is the tool that carries him to I.27. The vertical-angle fact it uses (I.15) is old: Proclus reports that Eudemus credited Thales with discovering it, and says it was proved properly only in the \emph{Elements}. The plate's ``To think about'' has a sharp answer: Grade 8's equality (I.32) needs the postulate; I.16's inequality does not, so it holds in any geometry where lines run on without end.
+\watch Treating $E$ as any point on $AC$; it must be the middle. Extending $BE$ by any amount rather than by exactly $BE$. In problem 2, ``yes, it can'' because a drawing seemed to show it.
+
+\begin{enumerate}
+\item The outside angle makes a straight line with the third inside angle, which is $180 - 110 = 70\dg$; the outside angle is $180 - 70 = 110\dg$, greater than $50\dg$ and $60\dg$. (Equal to their sum, as plate 6 will prove.)
+\item No. Suppose angles $B$ and $C$ are both right. Extend $BC$ past $C$: the outside angle at $C$ makes two right angles with the right angle $C$, so it is right. But I.16 says it is greater than the inside angle at $B$, also right. A right angle cannot be greater than a right angle.
+\item It uses only I.3, I.4, I.10 and I.15, none of which needs parallels. Placing it first lets I.27 be proved without the postulate, which shows exactly how far geometry goes without it.
+\item Each vertical angle makes two right angles with the same angle between them (I.13). Things equal to the same thing are equal, so they are equal to each other (I.15).
+\item \emph{Look back to Grade 8, Decad VII, plate 9: congruence by motion.} A quarter turn anticlockwise sends $(x, y)$ to $(-y, x)$: $(4, 0) \to (0, 4)$ and $(0, 3) \to (-3, 0)$. The first triangle lands on the second: congruent.
+\item \emph{Drawing.} A triangle $ABC$, side $BC$ extended to $D$; the middle $E$ of $AC$ found by I.10 (or measured, for the drawing); $BE$ extended to $F$ with $EF = BE$; $FC$ joined. $F$ should fall inside the angle $ACD$. Have your student measure $\angle BAC$ and $\angle ECF$: they should agree.
+\item \emph{Proof panel: prove $\angle ACD > \angle BAC$.}
+\begin{itemize}
+\item $AE = EC$. Reason: $AC$ is bisected (I.10).
+\item $BE = EF$. Reason: cut off equal (I.3).
+\item $\angle AEB = \angle CEF$. Reason: vertical angles (I.15).
+\item $\triangle ABE = \triangle CFE$. Reason: two sides and the angle between (I.4).
+\item $\angle BAE = \angle ECF$. Reason: equal angles of equal triangles.
+\item $\angle ACD > \angle ECF = \angle BAC$. Reason: the whole is greater than the part.
+\end{itemize}
+To count, the student's wording must match the parts correctly ($A$ with $C$, $B$ with $F$, $E$ with itself), say why the angles at $E$ are equal, and say why $\angle ECF$ is a \emph{part} of $\angle ACD$: $CF$ falls inside that angle. A strong answer adds that the same construction on side $BC$, bisecting it, proves the outside angle is also greater than $\angle ABC$ (Euclid uses the vertical angle at $C$ there).
+\item $180 - 70 - 30 = 80\dg$ inside, so the outside angle is $180 - 80 = 100\dg$.
+\item \emph{Why less than $180\dg$?} At the third corner, the outside angle and the inside angle there make two right angles (a straight line). The outside angle is greater than the inside angle across (I.16). So that inside angle, plus the angle at the third corner, is less than two right angles. A good answer names both steps; Euclid's I.17 is exactly this.
+\item $F$ lies inside angle $ACD$, so the line $CF$ divides that angle in two, and $\angle ECF$ is one of the pieces. (A careful student may ask how we know $F$ is inside; Euclid takes it from the figure. It is a fair question, and a later century did ask it.)
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Triangle 1: $40\dg$, $65\dg$, $75\dg$; outside angle at the $75\dg$ corner: $105\dg$, bigger than 40 and 65. Triangle 2: \ldots'' Look for every outside angle greater than both inside angles across, and, if the student notices, equal to their sum.
+\end{enumerate}
+
+%==================================================
+\plate{3}{When must two lines be parallel?}
+\point If a crossing line makes equal alternate angles, the two lines never meet (I.27). Equal corresponding angles, or inside angles summing to $180\dg$, do the same (I.28). No fifth postulate is needed.
+\hist No new person here: this is Euclid's order. He needed a way to know lines are parallel without following them forever, and found it in a contradiction: lines that met would make a triangle that broke I.16. Your student met argument by contradiction in Decad II (I.6) and in Grade 8 with $\sqrt2$.
+\watch Using I.29 (parallels have equal angles) to prove lines parallel. In problem 9, answering ``no'' because $1\dg$ is small.
+
+\begin{enumerate}
+\item The lines are parallel, by I.27.
+\item $110 + 70 = 180\dg$: parallel, by I.28.
+\item No. It uses I.16, which uses only I.4 and earlier.
+\item Each rail meets the post at a right angle; these are corresponding angles at the two crossings, and they are equal, so the rails are parallel (I.28). (The post must be one straight line, and the rails in one plane with it.)
+\item \emph{Look back to Grade 8, Decad VIII, plate 4.} $180 - 90 - 32 = 58\dg$.
+\item \emph{Drawing.} Two lines crossed by a third, made with equal alternate angles (by protractor, or by copying an angle with the compass). Extended across the box they stay apart, the same distance at both ends.
+\item \emph{Proof panel: prove I.27 by contradiction.}
+\begin{itemize}
+\item Suppose the lines meet at $G$. Reason: to be refuted.
+\item A triangle is formed. Reason: the two lines and the crossing line.
+\item $a$ is an outside angle, $b$ an inside angle across. Reason: as drawn.
+\item $a > b$. Reason: I.16.
+\item But $a = b$. Reason: given.
+\item The lines never meet. Reason: the supposition is impossible.
+\end{itemize}
+To count, the student's wording must state the supposition plainly, show which angle is outside the triangle and which is inside across from it, cite I.16, and say that the supposition must be false. A strong answer adds that if they met on the other side, the same argument works with the roles swapped, so they meet on neither side.
+\item Yes, by I.28.
+\item Yes, they meet. The inside angles on one side are $63\dg$ and $180 - 64 = 116\dg$, summing to $179\dg$; on the other side, $117\dg$ and $64\dg$, summing to $181\dg$. They meet on the side of the $179\dg$, the side with the $63\dg$ angle as an inside angle, by the fifth postulate.
+\item \emph{Why would meeting contradict I.16?} The meeting point makes a triangle with the crossing line; one of the equal alternate angles is then an outside angle of that triangle and the other an inside angle across from it. I.16 makes the outside angle greater, but they are equal. A good answer names the triangle and the outside angle.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``I held a straight stick slanting across two shelves and measured the angle it made with each. Top shelf $71\dg$ above the stick on the right, bottom shelf $71\dg$ below on the left: alternate angles equal, so parallel by I.27.'' Look for alternate or corresponding angles named and a proposition cited.
+\end{enumerate}
+
+%==================================================
+\plate{4}{Why do parallels make equal angles?}
+\point If a line crosses two parallels, the alternate angles are equal, corresponding angles are equal, and the inside angles on one side make $180\dg$ (I.29). It is the converse of I.27, and the first proposition to need the fifth postulate.
+\hist Euclid could prove that equal angles make parallels, but to go on he needed the converse: parallels make equal angles. That needs the fifth postulate. Omar Khayyam, the Persian mathematician and poet, wrote a commentary in 1077 on the difficulties in Euclid's postulates. He did not try to prove the fifth from the other four; he wanted to put plainer principles, which he took from Aristotle, in its place, and he proved eight propositions of his own to reach I.29 by another road. His figure, a four-sided figure with two equal sides square to a base, came back in Saccheri's work in 1733.
+\watch Citing I.27 for this. ``Equals added to unequals'': the student must see that adding $c$ to both keeps $a > b$ as $c + a > c + b$. In problem 2, setting $x = 2x$ (they are inside angles on one side, not alternate).
+
+\begin{enumerate}
+\item The angle beside $118\dg$ on a straight line is $62\dg$. Vertical, alternate and corresponding angles give four of each: $118\dg$, $62\dg$, $118\dg$, $62\dg$ at one crossing, the same at the other.
+\item Inside angles on one side make $180\dg$ (I.29): $x + 2x = 180$, $3x = 180$, $x = 60\dg$ (and $120\dg$).
+\item I.27 says equal alternate angles make parallels. I.29 says parallels make equal alternate angles.
+\item I.29.
+\item \emph{Look back to Grade 8, Decad VIII, plate 7: a parallel cuts sides in proportion.} $\tfrac{5}{15} = \tfrac13$; $\tfrac13 \times 24 = 8$ from the top.
+\item \emph{Drawing.} Two parallels (drawn along the edges of a ruler, or by plate 5's construction) and a crossing line at $70\dg$. Eight angles marked: four of $70\dg$ and four of $110\dg$, the $70\dg$ angles alternate, corresponding and vertical to one another.
+\item \emph{Proof panel: prove $a = b$.}
+\begin{itemize}
+\item Suppose $a > b$. Reason: to be refuted.
+\item $c + a > c + b$. Reason: equals added to unequals.
+\item $c + a$ is two right angles. Reason: they make a straight line.
+\item $c + b$ is less than two right angles. Reason: from the two lines above.
+\item The lines meet. Reason: the fifth postulate.
+\item But they are parallel; so $a = b$. Reason: the same argument refutes $a < b$.
+\end{itemize}
+To count, the student's wording must identify $c$ and $b$ as the inside angles on one side, say why $c + a$ is two right angles (a straight line), apply the fifth postulate to $c + b$, and reach the contradiction with the lines being parallel. Both cases, $a > b$ and $a < b$, must be refused: in the second, $a$ and the angle beside $b$ are inside angles on the \emph{other} side summing to less than two right angles. A strong answer then gets corresponding angles from vertical angles (I.15) and the inside angles' sum from the straight line.
+\item Alternate angles are equal (I.29): $3x + 10 = 5x - 30$, $40 = 2x$, $x = 20$. Each angle is $70\dg$.
+\item Yes, I.30. (Euclid proves it by a line crossing all three and I.29 twice, then I.27.)
+\item \emph{Why the postulate?} Only it says that inside angles less than two right angles make lines meet; without it, the supposition $a > b$ leads to nothing impossible. A good answer names the step where it is used.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The stair rail crosses the balusters. The top of one baluster meets the rail at $54\dg$ on the downhill side, and the next baluster at $54\dg$ on the same side: corresponding angles, equal, as I.29 says.'' Look for the student naming which angles I.29 makes equal, and measured values within a degree or two.
+\end{enumerate}
+
+%==================================================
+\plate{5}{How do you draw a parallel through a point?}
+\point Through a point $A$ off a line $BC$, join $A$ to any point $D$ of $BC$ and copy the angle $ADB$ at $A$ on the other side of $AD$. The new line makes equal alternate angles, so it is parallel (I.31, from I.23 and I.27). The fifth postulate makes it the only one.
+\hist Euclid needed a parallel through a point for the angle sum (plate 6) and could build one by copying an angle. That there is only one was left implicit in the fifth postulate. John Playfair, a professor at Edinburgh, published a schoolbook \emph{Elements of Geometry} in 1795 that put the postulate in this form: through a point off a line, exactly one parallel can be drawn. It is the form most textbooks have used since. John Playfair was the elder brother of William, whose graphs of trade your student met in Grade 8.
+\watch Copying the angle on the same side of $AD$ (that gives a line that meets $BC$). Thinking $D$ must be the foot of a perpendicular.
+
+\begin{enumerate}
+\item \emph{Drawing.} A line, a point 3 cm above it, a line from the point to the line, and the angle copied as an alternate angle; the new line stays 3 cm above the old. Parallel by I.27.
+\item No. If two different lines through $A$ were both parallel to $BC$, then by I.29 each would make with $AD$ an angle equal to $\angle ADB$ on the same side, so they would make the same angle with $AD$ and be the same line. That uses I.29, so the fifth postulate.
+\item Stretch a rope from the stake to any point on the fence. Measure (or copy with a second rope and stakes) the angle it makes with the fence, and make the same angle at the stake on the other side of the rope. The row along that angle is parallel. A simpler answer, measuring the same distance from the fence at two places, also works, but it rests on I.34 (plate 7).
+\item I.30.
+\item \emph{Look back to Grade 8, Decad VIII, plate 10: measuring across the cove.} Similar triangles: $\tfrac{\text{width}}{AB} = \tfrac{CD}{BC}$, so width $= 400 \times \tfrac{30}{40} = 300$ ft.
+\item \emph{Drawing.} As problem 1, with the compass construction of a copied angle (Decad II) at $A$. Look for the arcs left visible.
+\item \emph{Proof panel: prove the line through $A$ is parallel to $BC$.}
+\begin{itemize}
+\item Join $AD$. Reason: the first postulate.
+\item Make the angle at $A$ equal to $\angle ADB$. Reason: copying an angle (I.23).
+\item These are alternate angles. Reason: on opposite sides of $AD$.
+\item The line is parallel to $BC$. Reason: equal alternate angles (I.27).
+\end{itemize}
+To count, the student's wording must say on which side of $AD$ the angle is copied and cite I.27, not I.29. A strong answer notes that this proof does not use the fifth postulate; only the claim that the parallel is unique does.
+\item Parallel lines have equal slopes, so slope 3: $y = 3x + b$, $7 = 3 + b$, $b = 4$. $y = 3x + 4$.
+\item Any crossing line from $A$ to the line makes an angle there; copying it at $A$ gives equal alternate angles, and I.27 applies whatever the angle. (By the uniqueness in problem 2, every choice of $D$ gives the same line.)
+\item \emph{Why parallel?} It makes equal alternate angles with the crossing line $AD$, and by I.27 lines making equal alternate angles never meet. A good answer names the angles and the proposition.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A row of beans parallel to the south fence through a stake 6 ft out. Rope from the stake to a fence post made $52\dg$ with the fence; I set a second stake so the row made $52\dg$ with the rope on the other side. Checked: 6 ft from the fence at both ends.'' Look for the angle copied, not only distances measured.
+\end{enumerate}
+
+%==================================================
+\plate{6}{Why do a triangle's angles make two right angles?}
+\point Draw through one corner the parallel to the opposite side. I.29 splits the outside angle into two angles equal to the two inside angles across, and the three angles at that corner make a straight line: $A + B + C = 180\dg$ (I.32).
+\hist Builders and surveyors had long used the fact; someone had to say why it held for every triangle. Proclus reports that Eudemus credited the proof to the Pythagoreans. Their proof, as Proclus gives it, also draws a parallel, but through the top corner to the base. Whether the sum could fail without the fifth postulate was the question Saccheri took up in 1733: he supposed angle sums less than two right angles, hoping for a contradiction, and drew out long chains of strange but consistent results. Lobachevsky and Bolyai later built a whole geometry on that supposition. So the answer to ``To think about'' is no: without the postulate, the sum need not be $180\dg$.
+\watch Calling $\angle ECD = \angle B$ alternate (it is corresponding). In problem 2, counting five triangles from a corner (it is $n - 2$). In problem 3, adding the inside angles.
+
+\begin{enumerate}
+\item Tearing the corners showed one triangle on one day, with measurement error. The proof shows from the postulates that every triangle, however large, has angle sum exactly $180\dg$.
+\item From one corner of a five-sided figure, diagonals to the two corners not beside it cut it into 3 triangles: $3 \times 180 = 540\dg$.
+\item $360\dg$: you face the way you started, having turned once around. (Each turn is an outside angle; five outside angles, each $180$ less the inside angle, sum to $5 \times 180 - 540 = 360$.)
+\item $(6 - 2) \times 180 = 720\dg$; $720 \div 6 = 120\dg$.
+\item \emph{Look back to Grade 8, Decad IX, plate 4: the cone's side.} $\pi r s = 3.14 \times 4 \times 7 = 87.92$.
+\item \emph{Drawing.} A triangle $ABC$, side $BC$ extended to $D$, and through $C$ the line $CE$ parallel to $AB$ (plate 5). Have your student measure $\angle ACE$ and $\angle A$, $\angle ECD$ and $\angle B$.
+\item \emph{Proof panel: prove I.32.}
+\begin{itemize}
+\item Draw $CE$ parallel to $AB$. Reason: I.31.
+\item $\angle ACE = \angle BAC$. Reason: alternate angles (I.29), crossing line $AC$.
+\item $\angle ECD = \angle ABC$. Reason: corresponding angles (I.29), crossing line $BD$.
+\item $\angle ACD = \angle A + \angle B$. Reason: equals added to equals.
+\item $\angle A + \angle B + \angle ACB = 180\dg$. Reason: $\angle ACD$ and $\angle ACB$ make a straight line.
+\end{itemize}
+To count, the student's wording must name the crossing line for each use of I.29, since there are two, and must end with the straight line at $C$. A strong answer notes that the proof uses the fifth postulate (through I.29), unlike I.16.
+\item $(n - 2) \times 180\dg$: from one corner, diagonals cut the figure into $n - 2$ triangles, whose angles together make the figure's angles.
+\item $(8 - 2) \times 180 = 1080\dg$; $1080 \div 8 = 135\dg$.
+\item \emph{Why does the outside angle equal the two inside angles across?} The parallel $CE$ splits the outside angle at $C$ into $\angle ACE$ and $\angle ECD$; by I.29 these equal $\angle A$ (alternate) and $\angle B$ (corresponding). A good answer names both pairs.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our living room has six corners counting the bay. Walking around it I turned about $90\dg$, $90\dg$, $45\dg$, $45\dg$, $90\dg$ and $0\dg$ at the last corner, which is straight: $360\dg$ in all.'' Look for a total near $360\dg$ and a reason: one full turn brings you back to facing the way you began.
+\end{enumerate}
+
+%==================================================
+\plate{7}{What is true of every parallelogram?}
+\point In a parallelogram the opposite sides are equal, the opposite angles are equal, and a diagonal cuts it into two equal triangles (I.34). The proof is I.29 twice and I.26.
+\hist Measurers of land needed to know that a field with parallel sides has its opposite sides equal and is halved by its diagonal; Euclid needed it for the areas of Decad IV, where I.34 is used in almost every proposition. There is no separate story; the need is the next decad's.
+\watch Using I.8 (three sides) before the sides are known to be equal. Matching the triangles $ABC$ and $CDA$ in the wrong order. In problem 9, ``yes'' because a sketch looked like a rectangle.
+
+\begin{enumerate}
+\item Opposite sides equal: 7, 4, 7, 4. Opposite angles equal and neighbors make $180\dg$ (I.29): $65\dg$, $115\dg$, $65\dg$, $115\dg$.
+\item The diagonal cuts it into two equal triangles: $30 \div 2 = 15$ sq ft each.
+\item Yes. Sagging changed its angles, not the lengths of its rails; opposite rails were equal and stay so. (If the rails stay parallel, I.34 says so; if the gate's joints are pinned, the lengths never changed at all.)
+\item $180\dg$: they are inside angles on one side of a line crossing two parallels (I.29).
+\item \emph{Look back to Grade 8, Decad IX, plate 8: similar solids.} The filled part is a cone similar to the glass with half the height; volume scales as the cube: $(\tfrac12)^3 = \tfrac18$.
+\item \emph{Drawing.} Two pairs of parallels crossing to make a slanted parallelogram, with both diagonals. Unless it is a rectangle, the diagonals have different lengths; the student should record both.
+\item \emph{Proof panel: prove $AB = CD$ and $AD = BC$.}
+\begin{itemize}
+\item $\angle BAC = \angle DCA$. Reason: alternate angles, $AB \parallel DC$ (I.29).
+\item $\angle BCA = \angle DAC$. Reason: alternate angles, $BC \parallel AD$ (I.29).
+\item $AC = AC$. Reason: shared.
+\item $\triangle ABC = \triangle CDA$. Reason: two angles and the side between (I.26).
+\item $AB = CD$, $BC = DA$. Reason: equal sides of equal triangles.
+\end{itemize}
+To count, the student's wording must name which pair of parallels gives each pair of alternate angles, and must match $A$ with $C$, $B$ with $D$. A strong answer adds that the angles at $B$ and $D$ are equal by the same triangles.
+\item Yes. Let the diagonals cross at $O$. In triangles $AOB$ and $COD$: $\angle OAB = \angle OCD$ and $\angle OBA = \angle ODC$ (alternate, I.29), and $AB = CD$ (I.34). By I.26 they are equal, so $AO = OC$ and $BO = OD$.
+\item No. In a slanted parallelogram one diagonal is longer. They are equal only when the angles are right (plate 10 proves this).
+\item \emph{Why are opposite angles equal?} $\angle B = \angle D$ directly from the equal triangles. $\angle A = \angle BAC + \angle CAD$ and $\angle C = \angle DCA + \angle ACB$; the pieces are equal in pairs (the alternate angles of box 7), so the wholes are equal (equals added to equals). A good answer names the two pieces of each angle.
+\item \emph{Your own.} The four sides keep their lengths; the angles change, and so do the diagonals (one grows, the other shrinks) and the area. Sample, with made-up figures to show the shape of an answer: ``Square: diagonals 17 and 17 in. Pushed: $20\tfrac34$ and 12 in. Sides all still 12 in.''
+\end{enumerate}
+
+%==================================================
+\plate{8}{What slopes meet at right angles?}
+\point A quarter turn sends the step $(1, m)$ to $(-m, 1)$, so the turned line has slope $-\tfrac1m$. Lines with slopes $m_1$ and $m_2$ (neither level nor upright) meet at right angles exactly when $m_1 m_2 = -1$.
+\hist Descartes, in \emph{La G\'eom\'etrie} of 1637, wanted to solve geometry problems by algebra, naming lengths by letters and lines by equations; that is the grid your student used in Grade 8. The slope rule in this tidy form belongs to the later textbooks of coordinate geometry rather than to any one person, so the plate gives it to the student to prove.
+\watch Flipping without changing the sign, or changing the sign without flipping. In problem 2, using the slope of the given line for the new one. Forgetting level and upright lines, where the product rule does not apply.
+
+\begin{enumerate}
+\item $-\tfrac43$. Check: $\tfrac34 \times (-\tfrac43) = -1$.
+\item The slope of $y = 2x + 1$ is 2; perpendicular, $-\tfrac12$. $y = -\tfrac12 x + b$ through $(1, 3)$: $3 = -\tfrac12 + b$, $b = 3.5$. $y = -\tfrac12 x + 3.5$.
+\item An upright line, $x = c$ for some number $c$. Its run is 0, so it has no slope, and the product rule does not apply.
+\item No: $3 \times (-3) = -9$, not $-1$. They are mirror images in the $y$-axis and meet at about $37\dg$ (and $143\dg$), not $90\dg$.
+\item \emph{Look back to Grade 8, Decad X, plate 2: association.} Warmer days, less firewood: a negative association.
+\item \emph{Drawing.} Axes; $y = \tfrac13 x$ through $(0, 0)$ and $(3, 1)$; the perpendicular $y = -3x$ through $(0, 0)$ and $(1, -3)$ or $(-1, 3)$. Check the corner with a carpenter's square or the corner of a card.
+\item \emph{Proof panel: prove the slopes multiply to $-1$.}
+\begin{itemize}
+\item The line steps $(1, m)$. Reason: slope $m$.
+\item Turned, it steps $(-m, 1)$. Reason: a quarter turn sends $(x, y)$ to $(-y, x)$.
+\item Its slope is $\tfrac{1}{-m} = -\tfrac1m$. Reason: rise over run.
+\item The turned line is perpendicular. Reason: a quarter turn is a right angle.
+\item $m \times (-\tfrac1m) = -1$. Reason: multiplying.
+\end{itemize}
+To count, the student's wording must apply the quarter turn to the step, not to a point on the line, and divide rise by run in that order. A strong answer notes that $m$ must not be 0 (the level line, whose turned line is upright) and that every line perpendicular to the first is parallel to the turned one, so has the same slope.
+\item Slope $-\tfrac25$; perpendicular $\tfrac52$; through the origin: $y = \tfrac52 x$.
+\item From $(4, 2)$ to $(0, 0)$: $\tfrac{0 - 2}{0 - 4} = \tfrac12$. From $(4, 2)$ to $(3, 4)$: $\tfrac{4 - 2}{3 - 4} = -2$. $\tfrac12 \times (-2) = -1$: a right angle at $(4, 2)$.
+\item \emph{Why $-\tfrac1m$?} A quarter turn makes the old rise the new run, with its sign changed, and the old run the new rise. Slope is rise over run, so the new slope is $1 \div (-m)$. A good answer says what happens to the run and the rise separately.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``On our town map with a grid, Main St goes from $(1, 2)$ to $(9, 6)$: slope $\tfrac12$. Fourth Ave goes from $(4, 8)$ to $(7, 2)$: slope $-2$. Product $-1$: they meet square.'' Look for the two slopes worked from read-off points and the product checked; a near miss (say $-0.9$) is a good occasion to talk about reading a map.
+\end{enumerate}
+
+%==================================================
+\plate{9}{How do you prove a shape on a grid?}
+\point On a grid, equal slopes mean parallel lines (their slope triangles make equal corresponding angles with the level, I.28), and slopes multiplying to $-1$ mean a right angle. So opposite sides of equal slope prove a parallelogram, and in addition a right corner proves a rectangle.
+\hist Descartes wanted geometry and algebra joined so that a problem could be handed from one to the other. Here a figure Euclid would prove by I.27 and I.34 is proved by arithmetic on its corners; the two kinds of proof rest on the same propositions.
+\watch Slopes taken in mixed order. Calling a rhombus a square because its sides are equal. In problem 9, adding the step from $A$ to $B$ to $C$ (giving $(12, 4)$) instead of adding the step from $B$ to $C$ to $A$; $D = A + C - B$.
+
+\begin{enumerate}
+\item $(0,0) \to (4,2)$: $\tfrac24 = \tfrac12$. $(4,2) \to (3,4)$: $\tfrac{2}{-1} = -2$. $(3,4) \to (-1,2)$: $\tfrac{-2}{-4} = \tfrac12$. $(-1,2) \to (0,0)$: $\tfrac{-2}{1} = -2$. Opposite sides parallel; $\tfrac12 \times (-2) = -1$: a rectangle.
+\item $(0,0)$ to $(3,4)$: $\sqrt{9 + 16} = 5$. $(4,2)$ to $(-1,2)$: $\sqrt{25 + 0} = 5$. Equal, as in every rectangle.
+\item Sides: $(0,0) \to (6,0)$ slope 0; $(6,0) \to (8,3)$ slope $\tfrac32$; $(8,3) \to (2,3)$ slope 0; $(2,3) \to (0,0)$ slope $\tfrac32$. A parallelogram; $0$ and $\tfrac32$ are not perpendicular (one is level, the other not upright), so not a rectangle.
+\item Base 6, height 3 (the distance between the level sides): $6 \times 3 = 18$. (Decad IV will prove the parallelogram equals the rectangle on the same base and height.)
+\item \emph{Look back to Grade 8, Decad X, plate 5: residuals.} Actual less predicted: $20 - 17 = 3$.
+\item \emph{Drawing.} The four points of the worked example, joined in order: a slanted parallelogram leaning right. Look for $D(2, 4)$ correctly placed and sides that look parallel.
+\item \emph{Proof panel: prove the figure is a rectangle.}
+\begin{itemize}
+\item Slopes: $\tfrac12$, $-2$, $\tfrac12$, $-2$. Reason: rise over run, side by side.
+\item Opposite sides parallel. Reason: equal slopes.
+\item A parallelogram. Reason: definition.
+\item Each corner is right. Reason: $\tfrac12 \times (-2) = -1$.
+\item A rectangle. Reason: a parallelogram with right angles.
+\end{itemize}
+To count, the student's wording must show the four slope computations, not just list the slopes, and say why one right corner is enough or check all four (in a parallelogram, one right angle makes all four right, by I.29 and I.34). A strong answer explains ``equal slopes, so parallel'' by box 10.
+\item Sides: $\sqrt{9 + 1}$, $\sqrt{1 + 9}$, $\sqrt{9 + 1}$, $\sqrt{1 + 9}$, all $\sqrt{10}$. Slopes $\tfrac13$, $3$, $\tfrac13$, $3$: opposite sides parallel. $\tfrac13 \times 3 = 1$, not $-1$: no right angles. A rhombus, not a square.
+\item From $B$ to $C$ is 2 across, 4 up; $D$ is the same step from $A$: $(0 + 2, 0 + 4) = (2, 4)$. Check: $DC$ runs from $(2,4)$ to $(7,4)$, level, like $AB$.
+\item \emph{Why do equal slopes make parallel lines?} Equal slopes give each line a slope triangle with the same run and rise; by I.4 these triangles are equal, so the lines make equal angles with the level. Those are corresponding angles on the level crossing line, so by I.28 the lines are parallel. A good answer names the level line as the crossing line.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A chicken run: $(0,0)$, $(12,0)$, $(12,8)$, $(0,8)$. Slopes 0, none, 0, none: level and upright, so square corners; opposite sides 12 and 12, 8 and 8: a rectangle.'' Look for a stated shape, the slopes, and the reason for each conclusion.
+\end{enumerate}
+
+%==================================================
+\plate{10}{Squaring the raised beds}
+\point Opposite boards equal make a parallelogram (I.8 and I.27); a parallelogram with equal diagonals is a rectangle (I.34, I.8 and I.29). So a frame cut in equal pairs is square once its diagonals match.
+\hist No person to name: matching the diagonals is an old practice of carpenters and builders, and the plate's work is to see that Euclid's propositions prove it. The bed sizes are example numbers.
+\watch Thinking equal opposite boards make a rectangle (they make only a parallelogram). In problem 1, pushing the short-diagonal corners in. Mixing feet and inches in problem 2 and the soil volume.
+
+\begin{enumerate}
+\item No: the diagonals differ by $3\tfrac12$ in, so the frame leans. Push the two corners at the ends of the longer diagonal toward each other (the frame shears) until both diagonals measure the same, about 8 ft 11 in.
+\item $\sqrt{4^2 + 8^2} = \sqrt{80} \approx 8.944$ ft. $0.944 \times 12 \approx 11.3$ in: about 8 ft 11 in (8 ft $11\tfrac14$ in to the nearest quarter).
+\item Yes, by I.30: lines parallel to the same line are parallel to one another.
+\item $(0,0)$ to $(8,0)$ and $(8,4)$ to $(0,4)$: slope 0, level. $(8,0)$ to $(8,4)$ and $(0,4)$ to $(0,0)$: run 0, upright, no slope. A level line and an upright line meet square, so every corner is right, and opposite sides are parallel: a rectangle.
+\item \emph{Look back to Grade 8, Decad X, plate 9: Hooke's law.} 1 in for each pound: $2.5 \div 1 = 2.5$ lb.
+\item \emph{Drawing.} One square to a foot: a leaning frame with sides 8 and 4 squares, then the square frame, $8 \times 4$, with its equal diagonals. Look for the leaning frame's sides still 8 and 4 long, not stretched.
+\item \emph{Proof panel: prove a parallelogram with equal diagonals has right angles.}
+\begin{itemize}
+\item $AB = BA$, $BC = AD$, $AC = BD$. Reason: shared; opposite sides (I.34); measured equal.
+\item $\triangle ABC = \triangle BAD$. Reason: three sides (I.8).
+\item $\angle ABC = \angle BAD$. Reason: equal angles of equal triangles.
+\item $\angle ABC + \angle BAD = 180\dg$. Reason: inside angles on one side of parallels (I.29).
+\item Each is a right angle. Reason: two equal angles making $180\dg$.
+\end{itemize}
+To count, the student's wording must match the triangles correctly ($A$ with $B$, $C$ with $D$) and say why $\angle ABC$ and $\angle BAD$ are inside angles on one side ($AB$ crosses the parallels $AD$ and $BC$). A strong answer adds that the other two corners are then right as well (opposite angles, I.34).
+\item $8 + 8 + 4 + 4 = 24$ ft.
+\item 10 in $= \tfrac{10}{12}$ ft: $4 \times 8 \times \tfrac{10}{12} \approx 26.7$ cu ft (about 1 cubic yard, which is 27 cu ft).
+\item \emph{Why do equal opposite boards guarantee parallel sides?} The diagonal makes two triangles with three sides equal (two pairs of boards and the shared diagonal), so they are equal by I.8; their equal angles at the diagonal are alternate angles, so the opposite sides are parallel by I.27. A good answer names both propositions and says which angles are alternate.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A cold-frame box, 3 ft by 5 ft. Diagonals first 72 in and 68 in; I pushed the corners at the ends of the longer diagonal toward each other until both were 70 in, and screwed a brace across. $\sqrt{9 + 25} = \sqrt{34} \approx 5.83$ ft $= 69.97$ in, so close.'' Look for both diagonals measured, a correction made, and a check against the square root.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $88 + 89 = 177\dg$, less than $180\dg$: on the right.
+\item On the right the inside angles are $180 - 91 = 89\dg$ and $180 - 92 = 88\dg$, summing to $177\dg$: they meet on the right.
+\item The outside angle equals the two inside angles across (I.32): $48 + 67 = 115\dg$.
+\item The wall stands square to the ground: $180 - 90 - 68 = 22\dg$.
+\item Three more of $57\dg$ (vertical, corresponding, alternate) and four of $180 - 57 = 123\dg$.
+\item Inside angles on one side of parallels make $180\dg$: $180 - 40 = 140\dg$.
+\item $2x + 15 = 4x - 25$, $40 = 2x$, $x = 20$; each angle $55\dg$.
+\item $(x + 20) + (2x + 10) = 180$, $3x + 30 = 180$, $x = 50$ (angles $70\dg$ and $110\dg$).
+\item $x + 2x + 3x = 180$, $6x = 180$, $x = 30$: $30\dg$, $60\dg$, $90\dg$.
+\item $(6 - 2) \times 180 = 720\dg$.
+\item $(10 - 2) \times 180 = 1440\dg$; $1440 \div 10 = 144\dg$.
+\item The outside angles make one full turn: $360 \div 9 = 40\dg$.
+\item Perimeter $2 \times (9 + 5) = 28$ ft. Opposite angles equal, neighbors $180\dg$: $108\dg$, $72\dg$, $108\dg$.
+\item $3x + x + 40 = 180$, $4x = 140$, $x = 35$: $105\dg$ and $75\dg$.
+\item Flip and change the sign: $\tfrac23$. Check $-\tfrac32 \times \tfrac23 = -1$.
+\item $-\tfrac15$.
+\item Slope $-1$: $1 = -2 + b$, $b = 3$; $y = -x + 3$.
+\item Slope $-\tfrac12$: $0 = -2 + b$, $b = 2$; $y = -\tfrac12 x + 2$.
+\item $\tfrac23 \times (-\tfrac32) = -1$: yes.
+\item Slopes 0, $\tfrac31 = 3$, 0, 3: a parallelogram. $0$ and $3$ are not perpendicular: not a rectangle.
+\item $(0,0) \to (4,-2)$: $-\tfrac12$; $(4,-2) \to (5,0)$: $2$; $(5,0) \to (1,2)$: $\tfrac{2}{-4} = -\tfrac12$; $(1,2) \to (0,0)$: $\tfrac{-2}{-1} = 2$. $-\tfrac12 \times 2 = -1$: a rectangle.
+\item $D = A + C - B = (1 + 8 - 6, \ 1 + 4 - 1) = (3, 4)$.
+\item $\sqrt{9 + 36} = \sqrt{45} \approx 6.71$ ft; $0.708 \times 12 \approx 8.5$ in: 6 ft $8\tfrac12$ in.
+\item $\sqrt{25 + 144} = \sqrt{169} = 13$ ft.
+\item I.29.
+\item Saccheri, in \emph{Euclid Freed of Every Flaw}.
+\item John Playfair, in his \emph{Elements of Geometry}.
+\item Lobachevsky (1829) and J\'anos Bolyai (1832), each on his own.
+\end{enumerate}
+
+\end{document}

@@ -2,12 +2,12 @@
 \masthead{9}{V}{5}{What is a difference of squares?}
 \col{4.9in}
 \head{Today}
-II.5: cut a line into equal halves and also into unequal parts. The rectangle of the unequal parts, with the square on the piece between the cuts, equals the square on the half. Take a small square from a large one: the L-shaped piece left, which the Greeks called a \emph{gnomon}, after the upright of a sundial, can be cut and moved into a rectangle.
+II.5: cut a line into equal halves and also into unequal parts. The rectangle of the unequal parts, with the square on the piece between the cuts, equals the square on the half. Call the half $a$ and the piece between the cuts $b$: the unequal parts are $a + b$ and $a - b$, so $(a + b)(a - b) + b^2 = a^2$. Take a small square from a large one: the L-shaped piece left, which the Greeks called a \emph{gnomon}, after the upright of a sundial, can be cut and moved into a rectangle.
 
 \emph{In general:}\enspace $a^2 - b^2 = (a + b)(a - b)$.
 
 \head{Worked example}
-\begin{center}\begin{tikzpicture}[x=0.4cm,y=0.4cm]\draw[thick] (0,0)--(8,0)--(8,8)--(0,8)--cycle;\fill[groupfill] (5,5) rectangle (8,8);\draw (5,5) rectangle (8,8);\draw[river] (5,0)--(5,5)--(0,5);\node[below] at (4,0) {$a$};\node at (6.5,6.5) {$b^2$};\node at (2.5,2.5) {};\end{tikzpicture}\end{center}
+\begin{center}\begin{tikzpicture}[x=0.4cm,y=0.4cm]\draw[thick] (0,0)--(8,0)--(8,8)--(0,8)--cycle;\fill[groupfill] (5,5) rectangle (8,8);\draw (5,5) rectangle (8,8);\draw[river] (0,5)--(5,5);\node[below] at (4,0) {$a$};\node at (6.5,6.5) {$b^2$};\node[left] at (0,2.5) {$a - b$};\node[left] at (0,6.5) {$b$};\end{tikzpicture}\end{center}
 The L is $a^2 - b^2$. Slide the strip on top to the side: a rectangle $a + b$ by $a - b$.\\
 $47 \times 53 = 50^2 - 3^2 = 2{,}491$.
 \end{minipage}\sep
