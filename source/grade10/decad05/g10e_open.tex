@@ -1,0 +1,61 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{10}{V}{Opening}{Every triangle}
+\col{4.9in}
+\head{Who was stuck}
+A land measurer can tape the sides of a field, but its corners are seldom square. Heron of Alexandria, in the first century after Christ, wrote his \emph{Metrica} for such work: the areas of fields and figures from measured lengths. Astronomers met the same trouble in the sky and on the ground. Two stations and a far peak make a triangle with no right angle, and the rules of the right triangle do not reach it.
+
+\head{What they had}
+I.47 for the right angle, and Euclid's II.12 and II.13 for the others. Tables of chords, and then of sines. And one move that always works: drop a height, and make two right triangles.
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[thick] (0,0)--(7,0)--(2.4,3.6)--cycle;\draw[soft,dashed] (2.4,3.6)--(2.4,0);\draw[soft] (2.4,0.35)--(2.75,0.35)--(2.75,0);\node[left] at (1.1,1.9) {$b$};\node[right] at (4.8,1.9) {$a$};\node[below] at (3.5,0) {$c$};\node[right] at (2.4,1.4) {$h$};\node[below left] at (0,0) {$A$};\node[below right] at (7,0) {$B$};\node[above] at (2.4,3.6) {$C$};\end{tikzpicture}\end{center}
+{\color{soft}The height from $C$ cuts the triangle into two right triangles.}
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Rules that take a triangle whole, without cutting it up each time. Heron gave the area from the three sides alone. Na\d{s}\={\i}r al-D\={\i}n al-\d{T}\={u}s\={\i}, around 1250, set out the law of sines for every plane triangle. Al-K\={a}sh\={\i}, in his \emph{Key of Arithmetic} (1427), turned Euclid's II.12 and II.13 into one rule for solving triangles: the law of cosines. In 1464 Regiomontanus gave the solving of triangles a book of its own, apart from astronomy.
+
+\head{Where it led}
+To maps made of triangles: in 1617 Snell measured a chain of them across Holland from one baseline. And to a question this decad leaves open. Plates 1, 4, and 7 borrow the sine and cosine of an angle past 90\textdegree; Decad VI takes the ratios all the way round the circle and shows why.
+
+\head{Pacing}
+About twenty days. Plates 4, 5, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Area from two sides and an angle.
+\item The law of sines.
+\item Side over sine: the diameter.
+\item Two triangles, one, or none.
+\item The law of cosines.
+\item Angles from three sides.
+\item The obtuse angle: II.12.
+\item Heron's rule.
+\item Across, by any triangle.
+\item The odd-shaped pasture.
+\end{enumerate}
+\head{The question to keep}
+Why should one rule serve every triangle, when only some have a right angle?
+\end{minipage}
+\backplain{10}{Decad V \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 600 BC}/Thales/{By tradition, a height from its shadow.}/1,
+5.2/{c.\ 300 BC}/Euclid/{II.12 and II.13: I.47 without the right angle.}/-1,
+8.8/{c.\ 150 BC}/Hipparchus/{The first table of chords.}/1,
+12.4/{c.\ AD 60}/Heron/{The \emph{Metrica}: area from three sides.}/-1,
+16.0/{c.\ AD 150}/Ptolemy/{The \emph{Almagest}: triangles solved in their circles.}/1,
+19.6/{AD 499}/\={A}ryabha\d{t}a/{The half chord: the sine.}/-1,
+23.2/{c.\ 1250}/al-\d{T}\={u}s\={\i}/{The law of sines for every plane triangle.}/1,
+26.8/1427/al-K\={a}sh\={\i}/{The law of cosines, for solving triangles.}/-1,
+30.4/1464/Regiomontanus/{Every triangle solved from the tables.}/1,
+34.0/1617/Snell/{The earth measured by a chain of triangles.}/-1,
+37.6/1620/Gunter/{The name \emph{cosine}.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad V solves every triangle, not only the right ones, as \mbox{al-\d{T}\={u}s\={\i}} and Regiomontanus did.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each person is here because of a problem they had: Thales wanted a height he could not climb; Euclid needed to know what follows from what, and what becomes of I.47 when the angle is not right; Hipparchus and Ptolemy wanted to predict the sky and needed a chord for every arc; Heron had fields to measure from their sides; Indian astronomers found the half chord easier to use; al-\d{T}\={u}s\={\i} and al-K\={a}sh\={\i} met triangles in the sky and on the ground with no right angle in them; Regiomontanus wanted triangles solved apart from astronomy; Snell wanted the earth's size more exactly than one long walk could give; Gunter needed names for what everyone was using. Not to scale.};
+\end{tikzpicture}
+\end{document}

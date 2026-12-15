@@ -1,0 +1,357 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\newcommand{\tusi}{al-\d{T}\={u}s\={\i}}
+\newcommand{\kashi}{al-K\={a}sh\={\i}}
+\newcommand{\biruni}{al-B\={\i}r\={u}n\={\i}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad V: Every triangle}
+\end{center}
+
+\subsection*{What this decad is for}
+Until now the right angle has carried the work: sine, cosine and tangent were defined in a right triangle, and every problem was steered into one. But a field's corners are seldom square, and two stations sighting a far peak make a triangle with no right angle in it. Land measurers from Heron of Alexandria on, and astronomers from Ptolemy to \tusi, needed rules that take such a triangle whole.
+
+This decad builds them, one plate at a time, always by the same move: drop a height and make two right triangles. Plate 1 gives the area from two sides and the angle between. Plates 2 and 3 give the law of sines and show that its common ratio is the diameter of the circle around the triangle. Plate 4 shows why two sides and an angle not between them can fit two triangles. Plates 5 to 7 give the law of cosines, which is Euclid's II.12 and II.13 written with the cosine, and turn it round to find angles from sides. Plate 8 is Heron's rule for the area from three sides alone. Plates 9 and 10 put it all to work: a distance across a river from any baseline, and the area of a four-sided pasture from its sides and a diagonal. The question to keep: why should one rule serve every triangle, when only some have a right angle?
+
+One borrowing runs through the decad. Plates 1, 4 and 7 use $\sin C = \sin(180\dg - C)$ and $\cos C = -\cos(180\dg - C)$ for an obtuse angle. The plates say plainly that Decad VI will show why. Let your student take them on trust for now; they are not tricks but facts about the circle, and Decad VI earns them.
+
+\subsection*{The opening sheet}
+Read the front together before plate 1. ``Who was stuck'' names two kinds of trouble: a field taped by its sides (plates 1, 8, 10) and a far point seen from two stations (plates 2, 9). ``What they had'' ends with the one move that every plate uses; point to the picture and keep it in view all decad. ``What had to be built'' names the three rules in the order of the plates' ideas: Heron's area (plate 8), \tusi's law of sines (plates 2 to 4), \kashi's law of cosines (plates 5 to 7). ``Where it led'' looks ahead twice: to Snell's chain of triangles (plate 9 is its single link), and to Decad VI, which explains the borrowed sines and cosines of obtuse angles. The back is the timeline from Thales to Gunter; \tusi\ and \kashi\ are the new names, and Heron returns, now for his \emph{Metrica}; each is placed by the problem they had.
+
+\subsection*{Pacing}
+About twenty days. Plates 4, 5 and 8 may each take three: plate 4 because ``two, one, or none'' needs drawing to be believed; plate 5 because its proof uses squaring a difference and the rule $\sin^2 + \cos^2 = 1$; plate 8 because the proof sketch of Heron's rule is the longest piece of algebra in the decad. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Protractor, compass, ruler and squared paper for the back drawings.
+\item A calculator with sin, cos, tan and their inverses, in degree mode. A quick test: $\sin 30$ should show $0.5$.
+\item A tape measure, a stick, and a length of string (plates 4, 6, 8, 10).
+\end{itemize}
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Pairing a side with the wrong angle.} In the law of sines each side goes over the sine of the angle \emph{across from it}. Have your student label the triangle every time: small letter for the side, the same capital for the corner facing it.
+\item \textbf{Using an angle that is not between the two sides.} The area rule $\tfrac12 ab\sin C$ and the law of cosines both need the angle \emph{between} $a$ and $b$.
+\item \textbf{Forgetting the second angle.} When the law of sines gives $\sin B$, the calculator returns only the acute angle. Its supplement $180\dg - B$ has the same sine and may also serve (plate 4).
+\item \textbf{Sign slips in the law of cosines.} The rule subtracts $2ab\cos C$. When $C$ is obtuse, $\cos C$ is negative, and the subtraction becomes an addition (plate 7). Write the cosine with its sign in brackets before multiplying.
+\item \textbf{Rounding too soon.} Keep three or four figures until the last step. In Heron's rule, keep $s$ and its three differences exact.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{How large is any triangle?}
+\point Two sides and the angle between them give the area, $\tfrac12 ab\sin C$: the height on one side is the other side times the sine of the angle.
+\hist Land measurers had long found areas as half the base times the height (Euclid I.41 puts it in a figure). What changes here is only where the height comes from: a table of sines, in place of a line dropped and measured on the ground. The rule in this form belongs to no one inventor; it is the old rule with the height worked out.
+\watch Using an angle that is not between the two given sides. Forgetting the $\tfrac12$. For an obtuse angle, using $180\dg - C$ is right, and the plate says so; do not let it worry your student.
+
+\begin{enumerate}
+\item $\tfrac12 \times 6 \times 9 \times \sin 30\dg = 27 \times 0.5 = 13.5$.
+\item $\tfrac12 \times 10 \times 12 \times \sin 70\dg = 60 \times 0.940 \approx 56.4$.
+\item All angles are $60\dg$: $\tfrac12 \times 7 \times 7 \times \sin 60\dg = 24.5 \times 0.866 \approx 21.2$.
+\item $90\dg$. The sine is largest (it is 1) when the angle is right; then one side stands straight up from the other and is itself the height. Any other angle tips it over and lowers the height.
+\item \emph{Look back to Grade 9, Decad IX, plate 3: a line parallel to one side cuts the other two in the same ratio.} $\tfrac{AD}{DB} = \tfrac{AE}{EC}$: $\tfrac69 = \tfrac{4}{EC}$, so $EC = \tfrac{36}{6} = 6$.
+\item \emph{Drawing.} Side of 8 squares along the bottom, side of 11 squares at $40\dg$ from it. The height from the tip of the 11 side down to the 8 side should measure about 7.1 squares ($11\sin 40\dg \approx 7.07$). Area $\approx \tfrac12 \times 8 \times 7.1 \approx 28.4$, against the rule's 28.3. Readings within about 1 are fine. (If your student drops the height onto the 11 side instead, it is about 5.1 squares, and $\tfrac12 \times 11 \times 5.1 \approx 28.1$.)
+\item \emph{Proof panel: area $= \tfrac12 ab\sin C$.}
+\begin{itemize}
+\item Drop the height $h$ from $B$ to side $b$. Reason: I.12, a perpendicular from a point to a line.
+\item $h = a\sin C$. Reason: in the right triangle with hypotenuse $a$ and angle $C$, the sine is opposite over hypotenuse, $\tfrac{h}{a}$.
+\item Area $= \tfrac12 bh$. Reason: I.41, a triangle is half the parallelogram on the same base and height.
+\item Area $= \tfrac12 ab\sin C$. Reason: put $a\sin C$ in for $h$.
+\end{itemize}
+To count, the student's wording must name the right triangle in which $h$ is opposite $C$ with hypotenuse $a$, and must say where the $\tfrac12$ comes from.
+\item $\tfrac12 \times 12 \times 15 \times \sin 50\dg = 90 \times 0.766 \approx 68.9$ sq ft.
+\item $\tfrac12 \times 9 \times 9 \times \sin 60\dg = 40.5 \times 0.866 \approx 35.1$.
+\item \emph{Why must it be true?} Every triangle has a height from $B$, and that height is always $a$ times the sine of $C$: directly when $C$ is acute; when $C$ is obtuse the height falls outside, and it is $a\sin(180\dg - C)$, which is $a\sin C$ (Decad VI shows why). A weaker answer says ``it works for the examples''; the point is that the height can always be found from $a$ and $C$.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``Our back lot is a triangle. Two fences meet at the corner post: 40 ft and 55 ft, and the angle between them reads about $70\dg$ on a protractor laid on a drawing. Area $= \tfrac12 \times 40 \times 55 \times \sin 70\dg \approx 1100 \times 0.940 \approx 1034$ sq ft.'' Look for two measured sides, the angle \emph{between} them, and the rule worked with units.
+\end{enumerate}
+
+%==================================================
+\plate{2}{What do sides and their opposite angles share?}
+\point Each side divided by the sine of the angle across from it gives the same number for all three sides: $\tfrac{a}{\sin A} = \tfrac{b}{\sin B} = \tfrac{c}{\sin C}$.
+\hist Astronomers met triangles without right angles on the sphere of the sky first. Around the year 1000 several of them, in the circle of Ab\=u al-Waf\=a' and \biruni, found the law of sines for triangles on a sphere, and more than one claimed it. \tusi, working in the mid-thirteenth century, set out the law of sines for plane triangles as well, with proofs, in a treatise that treated the triangle as a subject in its own right. Regiomontanus gave it in Latin in \emph{De triangulis} (1464).
+\watch Putting a side over the sine of an angle at its end instead of the angle across from it. Forgetting to find the third angle by I.32 before using it.
+
+\begin{enumerate}
+\item $b = \dfrac{a\sin B}{\sin A} = \dfrac{12\sin 50\dg}{\sin 70\dg} = \dfrac{12 \times 0.766}{0.940} \approx 9.78$.
+\item $C = 180 - 35 - 60 = 85\dg$ (I.32). $c = \dfrac{20\sin 85\dg}{\sin 35\dg} = \dfrac{20 \times 0.996}{0.574} \approx 34.74$.
+\item Yes. Euclid I.18 and I.19: the greater side faces the greater angle and the greater angle faces the greater side. The law of sines agrees, since among angles of a triangle the larger one has the larger sine as long as the angles add to $180\dg$.
+\item They are equal. Euclid I.6: if two angles of a triangle are equal, the sides facing them are equal. By the law of sines, $\sin A = \sin B$ gives $a = b$.
+\item \emph{Look back to Grade 9, Decad IX, plate 5: lengths, areas and volumes of similar solids.} Lengths times 3, volume times $3^3 = 27$.
+\item \emph{Drawing.} A side of 10 squares with angles $40\dg$ and $65\dg$ at its ends; the third angle is $75\dg$, across from the 10 side. The side across from $40\dg$ should measure about 6.7 squares ($\tfrac{10\sin 40\dg}{\sin 75\dg} \approx 6.65$), and the side across from $65\dg$ about 9.4 squares ($\tfrac{10\sin 65\dg}{\sin 75\dg} \approx 9.38$). Note that this drawing puts the 10 \emph{between} the given angles, unlike the worked example, where 10 faces $40\dg$. Either way, each side over the sine of its angle should come to about 10.35.
+\item \emph{Proof panel: $\tfrac{a}{\sin A} = \tfrac{b}{\sin B}$.}
+\begin{itemize}
+\item Drop the height $h$ from $C$ to side $c$. Reason: I.12.
+\item $h = b\sin A$. Reason: in the right triangle with angle $A$, the hypotenuse is $b$ and $h$ is opposite $A$.
+\item $h = a\sin B$. Reason: in the right triangle with angle $B$, the hypotenuse is $a$ and $h$ is opposite $B$.
+\item $b\sin A = a\sin B$, so $\tfrac{a}{\sin A} = \tfrac{b}{\sin B}$. Reason: both equal $h$; divide both sides by $\sin A \sin B$.
+\item Likewise for $c$. Reason: drop the height from another corner and repeat.
+\end{itemize}
+To count, the student's wording must find the \emph{same} height two ways, from the two right triangles, and set them equal. (If $A$ is obtuse the height falls outside; the same steps work with $\sin(180\dg - A) = \sin A$.)
+\item $b = \dfrac{8\sin 45\dg}{\sin 30\dg} = \dfrac{8 \times 0.707}{0.5} \approx 11.31$.
+\item $C = 180 - 50 - 60 = 70\dg$. $a = \dfrac{c\sin A}{\sin C} = \dfrac{15 \times 0.766}{0.940} \approx 12.23$.
+\item \emph{Why must it be true?} The proof joins $a$ and $b$ through the height from $C$; the height from $A$ joins $b$ and $c$ in the same way. Two equal pairs that share $b$ make all three equal. A weaker answer says ``by symmetry'' without naming the second height.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``I measured the triangle made by the kitchen counter's corner cut: sides 7.7, 8.7 and 9.4 in, angles about $50\dg$, $60\dg$, $70\dg$. $7.7 \div 0.766 \approx 10.1$; $8.7 \div 0.866 \approx 10.0$; $9.4 \div 0.940 = 10.0$.'' Look for each side paired with its opposite angle and three ratios that agree to within measuring error.
+\end{enumerate}
+
+%==================================================
+\plate{3}{What is the common ratio?}
+\point The common ratio of the law of sines is the diameter of the circle through the three corners: $\tfrac{a}{\sin A} = 2R$.
+\hist This is how Ptolemy solved triangles in the \emph{Almagest} (about AD 150). He had a table of chords, not sines, so he drew the circle around the triangle and read each side as a chord standing on an arc twice the angle across from it (III.20). The law of sines is his chord rule with the half chord in place of the chord.
+\watch Giving the diameter when the radius is asked, or the other way round. Using an angle not across from the given side.
+
+\begin{enumerate}
+\item $2R = \dfrac{8}{\sin 45\dg} = \dfrac{8}{0.707} \approx 11.31$.
+\item $2R = \dfrac{15}{\sin 80\dg} = \dfrac{15}{0.985} \approx 15.23$, so $R \approx 7.62$.
+\item $2R = \dfrac{6}{\sin 60\dg} = \dfrac{6}{0.866} \approx 6.93$, so $R \approx 3.46$.
+\item $2R = \dfrac{13}{\sin 90\dg} = 13$, so $R = 6.5$. The hypotenuse is a diameter (III.31 read backwards).
+\item \emph{Look back to Grade 9, Decad IX, plate 7: the arithmetic and geometric means.} Arithmetic: $\tfrac{4 + 25}{2} = 14.5$. Geometric: $\sqrt{4 \times 25} = \sqrt{100} = 10$.
+\item \emph{Drawing.} Any triangle; the circle through its corners is found by bisecting two sides at right angles (the bisectors meet at the centre). Sample check: if a side measures 8 squares and the angle across from it $50\dg$, the diameter should be about $8 \div 0.766 \approx 10.4$ squares. Agreement within half a square is good.
+\item \emph{Proof panel: $\tfrac{a}{\sin A} = 2R$.}
+\begin{itemize}
+\item Draw the diameter $BD$ through $B$. Reason: postulates 1 and 2, a line through the centre, extended to the circle.
+\item $\angle BDC = \angle A$. Reason: both stand on the arc $BC$ (III.21); take $A$ acute.
+\item $\angle BCD$ is right. Reason: an angle in a semicircle (III.31).
+\item $a = BC = BD\sin D = 2R\sin A$. Reason: in the right triangle $BCD$, $BC$ is opposite $D$ and $BD$ is the hypotenuse.
+\end{itemize}
+To count, the student's wording must make the right triangle from the diameter and say why its angle at $D$ equals $A$. (The plate's proof is for an acute $A$, where $D$ and $A$ lie on the same side of $BC$. For an obtuse $A$, $\angle BDC = 180\dg - A$, which has the same sine; this is the borrowed fact of Decad VI.)
+\item $2R = \dfrac{12}{\sin 30\dg} = \dfrac{12}{0.5} = 24$.
+\item $a = 2R\sin A = 10 \times 0.5 = 5$.
+\item \emph{Why must it be true?} Decad III, plate 2 found that a chord is the diameter times the sine of half the arc it cuts off. A rim angle standing on that chord is half the arc (III.20). So the chord is the diameter times the sine of the rim angle, and in the triangle the rim angle across from side $a$ is $A$. A weaker answer says ``they are both about circles'' without naming the rim angle.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The pump house, the big maple and the gate post: from the maple to the gate post is 60 ft, and at the pump house the angle between them is about $40\dg$. $2R = 60 \div 0.643 \approx 93.3$ ft, so the circle through all three has a radius of about 47 ft.'' Look for a side, the angle \emph{across} from it (at the third point), and the radius as half of side over sine.
+\end{enumerate}
+
+%==================================================
+\plate{4}{When do two triangles fit the same parts?}
+\point Two sides and an angle not between them may fit two triangles, one, or none; the law of sines finds $\sin B$, and both $B$ and $180\dg - B$ must be tested.
+\hist No person here, but a reason: Euclid's tests for when triangles are equal (I.4, I.8, I.26) cover two sides with the angle between, three sides, and two angles with a side. He gives none for two sides with an angle not between them, because no such test is true. Later writers on triangles, Regiomontanus among them, had to treat the case with care.
+\watch Taking the calculator's acute angle and stopping. Keeping an angle that, with $A$, already makes $180\dg$ or more. Reading $\sin B > 1$ as an error in the arithmetic rather than as ``no triangle''.
+
+\begin{enumerate}
+\item $\sin B = \dfrac{b\sin A}{a} = \dfrac{12 \times 0.5}{8} = 0.75$. $B \approx 48.6\dg$, or $180 - 48.6 = 131.4\dg$. Both leave room: $30 + 131.4 = 161.4 < 180$. Two triangles.
+\item $\sin B = \dfrac{6 \times 0.5}{3} = 1$, so $B = 90\dg$. The side $a$ is exactly the height $b\sin A = 3$; it just touches the far line. One triangle.
+\item $\sin B = \dfrac{6 \times 0.5}{2} = 1.5$. No angle has a sine above 1: $a$ is shorter than the height (3) and cannot reach. No triangle.
+\item $\sin B = \dfrac{8 \times 0.5}{12} \approx 0.333$; $B \approx 19.5\dg$. The other choice, $160.5\dg$, with $A = 30\dg$ makes $190.5\dg$, more than two right angles. One triangle. (Here $a$ is longer than $b$, so it can meet the far line only once on the side of $A$.)
+\item \emph{Look back to Grade 9, Decad IX, plate 9: across a creek by similar triangles.} The triangles are similar, so across $= AB \times \tfrac{CD}{CB} = 90 \times \tfrac{12}{15} = 72$ ft.
+\item $\sin B = \dfrac{12\sin 40\dg}{9} = \dfrac{12 \times 0.643}{9} \approx 0.857$. $B \approx 59.0\dg$ or $121.0\dg$; $40 + 121.0 = 161 < 180$, so both.
+\item $C = 180 - 40 - 59.0 = 81.0\dg$, or $180 - 40 - 121.0 = 19.0\dg$.
+\item $\sin B = \dfrac{10 \times 0.5}{5} = 1$: $B = 90\dg$, one triangle.
+\item $\sin B = \dfrac{10 \times 0.5}{4} = 1.25$, more than 1: no triangle.
+\item \emph{Why must it be true?} Fix $b$ and the angle $A$; the far line runs from $A$. Side $a$ swings about $C$. If $a$ is shorter than the height $b\sin A$, it misses the line; if equal, it touches once; if longer than the height but shorter than $b$, it crosses the line twice on the far side of $A$, and the two crossings give the two triangles; if longer than $b$, it crosses once on that side. A good answer names the height $b\sin A$ as the dividing length. A weaker answer says only ``the sine has two angles'', which is true but does not say when both serve.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``I laid a yardstick on the floor and taped a 10 in string from one end at $30\dg$ to it. With a 7 in string tied at the far end of the 10 in string, I could reach the yardstick in two places, about 9.8 in apart. By the law of sines $\sin B = 10 \times 0.5 \div 7 \approx 0.714$, so $B \approx 45.6\dg$ or $134.4\dg$.'' Look for two triangles physically made from the same three parts, and the two angles named.
+\end{enumerate}
+(For the sample: the two meeting points are $10\cos 30\dg \pm \sqrt{49 - 25} \approx 8.66 \pm 4.90$ in from the corner, about 3.8 and 13.6 in; they are about 9.8 in apart. A student's figures should be checked against their own measurements, not these.)
+
+%==================================================
+\plate{5}{What becomes of I.47 without a right angle?}
+\point For any angle $C$, $c^2 = a^2 + b^2 - 2ab\cos C$: I.47 with a correction, the correction being Euclid's ``twice a rectangle'' from II.13.
+\hist Euclid's II.12 and II.13 (about 300 BC) say, with squares and rectangles, how far the square across an obtuse or acute angle exceeds or falls short. Astronomers and surveyors solving triangles from two sides and the angle between them wanted a rule they could work with tables. \kashi, in his \emph{Key of Arithmetic} (1427), set out the method in a single rule; in France the law of cosines is still called ``al-K\={a}sh\={\i}'s theorem''. Vi\`ete, in the sixteenth century, made the rule known in the West; the letters we now write it in came later.
+\watch Forgetting to take the square root at the end. Multiplying $2ab$ by $C$ instead of $\cos C$. Using an angle that is not between $a$ and $b$.
+
+\begin{enumerate}
+\item $c^2 = 100 + 144 - 240\cos 40\dg = 244 - 240 \times 0.766 \approx 244 - 183.85 = 60.15$. $c \approx 7.76$.
+\item $c^2 = 49 + 81 - 126\cos 75\dg = 130 - 126 \times 0.259 \approx 130 - 32.61 = 97.39$. $c \approx 9.87$.
+\item $\cos 90\dg = 0$, so the last term vanishes: $c^2 = a^2 + b^2$, which is I.47.
+\item $c^2 = 9 + 25 - 30\cos 35\dg = 34 - 30 \times 0.819 \approx 34 - 24.57 = 9.43$. $c \approx 3.07$ miles.
+\item \emph{Look back to Grade 9, Decad X, plate 2: the square in a circle.} Its diagonal is the diameter, 10. Side $= 10 \div \sqrt2 \approx 7.07$.
+\item \emph{Drawing.} Sides of 5 and 8 squares at $60\dg$. The third side should measure 7 squares, the worked example's answer. Within a quarter square is good.
+\item \emph{Proof panel: the law of cosines for an acute $C$.}
+\begin{itemize}
+\item Drop the height from $B$ to side $b$, meeting it at $D$. Reason: I.12.
+\item $BD = a\sin C$, $CD = a\cos C$, $DA = b - a\cos C$. Reason: sine and cosine in the right triangle $BCD$ with hypotenuse $a$; $DA$ is what is left of $b$.
+\item $c^2 = a^2\sin^2 C + (b - a\cos C)^2$. Reason: I.47 in the right triangle $BDA$.
+\item $c^2 = a^2(\sin^2 C + \cos^2 C) + b^2 - 2ab\cos C$. Reason: the square of a difference, $(b - x)^2 = b^2 - 2bx + x^2$, and gathering the $a^2$ terms.
+\item $c^2 = a^2 + b^2 - 2ab\cos C$. Reason: $\sin^2 C + \cos^2 C = 1$, which is I.47 in the triangle with hypotenuse 1.
+\end{itemize}
+To count, the student's wording must use I.47 twice (once in the triangle $BDA$, and once for the rule $\sin^2 C + \cos^2 C = 1$) and must expand the square of the difference correctly. (If $A$ is obtuse, $D$ falls beyond $A$ and $DA = a\cos C - b$; its square is the same, so the rule stands.)
+\item $c^2 = 36 + 36 - 72 \times 0.5 = 36$; $c = 6$. The triangle is equilateral.
+\item $c^2 = 16 + 81 - 72\cos 25\dg = 97 - 72 \times 0.906 \approx 97 - 65.25 = 31.75$. $c \approx 5.63$.
+\item \emph{Why must it be true?} The height's foot $D$ cuts $b$ at distance $a\cos C$ from $C$. II.13 says the square on $c$ falls short of the squares on $a$ and $b$ by twice the rectangle on $b$ and $CD$; that rectangle is $b \times a\cos C$. A good answer names $CD = a\cos C$ and the rectangle. A weaker answer just repeats the formula.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``From the back step, the path to the shed is 30 ft and the path to the garden gate is 45 ft, about $55\dg$ apart. $c^2 = 900 + 2025 - 2700\cos 55\dg \approx 2925 - 1549 = 1376$; $c \approx 37.1$ ft. I taped it: 37 ft.'' Look for two lengths, the angle between them at the shared point, and ideally a check with the tape.
+\end{enumerate}
+
+%==================================================
+\plate{6}{How do three sides give the angles?}
+\point Turned around, the law of cosines gives any angle from the three sides: $\cos C = \dfrac{a^2 + b^2 - c^2}{2ab}$, where $c$ is the side across from $C$.
+\hist No new name. Euclid's I.8 already said that three sides settle a triangle; this plate is the rule that does the settling with numbers. It suits the field, where a tape is easier to trust than a sighted angle.
+\watch Putting the wrong side last: the side subtracted is the one \emph{across from} the angle wanted. Dividing by $ab$ instead of $2ab$.
+
+\begin{enumerate}
+\item Across from 5, so 5 goes last: $\cos = \dfrac{49 + 64 - 25}{2 \times 7 \times 8} = \dfrac{88}{112} \approx 0.786$. Angle $\approx 38.2\dg$.
+\item $180 - 60 - 38.2 = 81.8\dg$ (I.32). Check by the rule, across from 8: $\cos = \dfrac{25 + 49 - 64}{70} = \dfrac{10}{70} \approx 0.143$, angle $\approx 81.8\dg$. The two ways agree.
+\item The largest angle faces the longest side, 6 (I.19). $\cos = \dfrac{16 + 25 - 36}{40} = \dfrac{5}{40} = 0.125$. Angle $\approx 82.8\dg$.
+\item No. Each side must be less than the other two together (I.20). For example, 2, 3, 6 cannot close: $2 + 3 < 6$.
+\item \emph{Look back to Grade 9, Decad X, plate 4: area of a regular polygon.} Half the border times the apothem: $\tfrac12 \times 36 \times 5.20 = 93.6$.
+\item $\cos = \dfrac{36 + 49 - 64}{84} = \dfrac{21}{84} = 0.25$. Angle $\approx 75.5\dg$.
+\item $\cos = \dfrac{9 + 16 - 25}{24} = 0$. Angle $= 90\dg$. The rule finds the right angle of I.48.
+\item The peak faces the 12 ft side: $\cos = \dfrac{100 + 100 - 144}{200} = \dfrac{56}{200} = 0.28$. Peak $\approx 73.7\dg$.
+\item The smallest angle faces the shortest side, 7: $\cos = \dfrac{64 + 81 - 49}{144} = \dfrac{96}{144} \approx 0.667$. Angle $\approx 48.2\dg$.
+\item \emph{Why must it be true?} By I.8 three sides allow only one triangle, so its angles are fixed. The law of cosines holds for every triangle, and with all three sides known its only unknown is $\cos C$, which it then gives. A good answer has both parts: the triangle is fixed, and the rule can be solved for the cosine.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The herb bed by the porch is a triangle 9, 12 and 14 ft. Across from 9: $\cos = \tfrac{144 + 196 - 81}{336} \approx 0.771$, about $39.6\dg$. Across from 12: $\cos = \tfrac{81 + 196 - 144}{252} \approx 0.528$, about $58.1\dg$. Across from 14: $\cos = \tfrac{81 + 144 - 196}{216} \approx 0.134$, about $82.3\dg$. They add to $180\dg$.'' Look for three angles that add to $180\dg$, each with the right side last.
+\end{enumerate}
+
+%==================================================
+\plate{7}{What if the angle is obtuse?}
+\point When $C$ is obtuse, the square across from it exceeds $a^2 + b^2$ (II.12); in the law of cosines $\cos C$ is negative, so the same rule adds. Comparing $c^2$ with $a^2 + b^2$ tells acute, right or obtuse.
+\hist Euclid's II.12 and II.13 stand side by side in the \emph{Elements}, one for the obtuse angle and one for the acute. With a negative cosine for angles past $90\dg$, the two become one rule. That is the work of later centuries; Decad VI shows why the cosine turns negative.
+\watch Subtracting $2ab\cos C$ with a positive cosine for an obtuse angle (the result is too short). Testing with a side that is not the longest.
+
+\begin{enumerate}
+\item $\cos 130\dg = -\cos 50\dg \approx -0.643$. $c^2 = 36 + 64 - 96 \times (-0.643) = 100 + 61.73 = 161.73$. $c \approx 12.72$.
+\item $\cos = \dfrac{9 + 25 - 49}{30} = \dfrac{-15}{30} = -0.5$. The acute angle with cosine 0.5 is $60\dg$, so the angle is $180 - 60 = 120\dg$.
+\item $7^2 = 49$; $4^2 + 5^2 = 41$. $49 > 41$: obtuse.
+\item $\cos = \dfrac{100 + 100 - 256}{200} = -0.28$. The acute angle with cosine 0.28 is about $73.7\dg$; the peak is $180 - 73.7 = 106.3\dg$.
+\item \emph{Look back to Grade 9, Decad X, plate 8: counting a solid's parts.} A cube has 8 corners, 12 edges, 6 faces. (Check: $8 - 12 + 6 = 2$.)
+\item \emph{Drawing.} Sides of 5 and 3 squares at $120\dg$. The third side should measure 7 squares, as in the worked example.
+\item \emph{Proof panel: II.12 for an obtuse $C$.}
+\begin{itemize}
+\item The height from $B$ falls outside the triangle, beyond $C$, at $D$. Reason: $C$ is obtuse, so the line from $B$ square to $AC$ meets $AC$ extended past $C$.
+\item $c^2 = BD^2 + (b + CD)^2$. Reason: I.47 in the right triangle $ABD$, whose base is $AC + CD$.
+\item $BD^2 + CD^2 = a^2$. Reason: I.47 in the right triangle $BCD$.
+\item $c^2 = a^2 + b^2 + 2b \cdot CD$. Reason: the square of a sum (II.4), then the line above.
+\item The square on $c$ exceeds the squares on $a$ and $b$ by twice the rectangle on $b$ and $CD$. Reason: the line above; this is II.12.
+\end{itemize}
+To count, the student's wording must place the foot $D$ outside, beyond $C$, and use I.47 twice. A strong answer adds that $CD = a\cos(180\dg - C)$, so the excess is $-2ab\cos C$ and the law of cosines is unchanged.
+\item $10^2 = 100 = 36 + 64$: right.
+\item $7^2 = 49 < 25 + 36 = 61$: acute.
+\item \emph{Why must it be true?} When $C$ is obtuse the foot of the height lands outside, past $C$, so the base of the right triangle on $c$ is $b$ \emph{plus} $CD$, not minus. A longer base makes a larger square. A weaker answer says ``obtuse angles are bigger''; it must say where the foot falls.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The cutting board: 12 by 16 in, diagonal 20 in; $400 = 144 + 256$, right. A shelf bracket 4, 5, 6 in: $36 < 41$, acute. The ironing board's legs and floor make 2, 3, 4 ft: $16 > 13$, obtuse.'' Look for the longest side squared against the sum of the other two squares, and the right word for each.
+\end{enumerate}
+
+%==================================================
+\plate{8}{How large is a triangle from its sides alone?}
+\point Heron's rule gives the area from three sides alone: with $s$ half the perimeter, area $= \sqrt{s(s - a)(s - b)(s - c)}$.
+\hist A land measurer can tape sides far more easily than he can drop heights across a field. Heron of Alexandria, writing in the first century AD, gives the rule and a geometric proof in his \emph{Metrica}, a book of practical measuring. \biruni, around 1000, credited the rule to Archimedes; whether he was right cannot now be checked, since no such work of Archimedes survives.
+\watch Forgetting to halve the perimeter. Subtracting the sides from the whole perimeter instead of from $s$. Rounding $s$ before multiplying.
+
+\begin{enumerate}
+\item $s = \tfrac{16}{2} = 8$. Area $= \sqrt{8 \times 3 \times 3 \times 2} = \sqrt{144} = 12$.
+\item $s = 12$. Area $= \sqrt{12 \times 5 \times 4 \times 3} = \sqrt{720} \approx 26.83$.
+\item Heron: $s = 6$, $\sqrt{6 \times 3 \times 2 \times 1} = \sqrt{36} = 6$. Half base times height: the legs 3 and 4 are base and height, $\tfrac12 \times 3 \times 4 = 6$. The same.
+\item $s = 15$. Area $= \sqrt{15 \times 5 \times 5 \times 5} = \sqrt{1875} \approx 43.30$. (Check: $\tfrac{\sqrt3}{4} \times 100 \approx 43.30$.)
+\item \emph{Look back to Grade 10, Decad I, plate 5: the tangent of $30\dg$.} In the half-square triangle with sides 1, $\sqrt3$, 2, $\tan 30\dg = \tfrac{1}{\sqrt3} \approx 0.577$.
+\item \emph{Drawing.} Sides 13, 14, 15 squares. The height onto the 14 side should measure 12 squares. Area $= \tfrac12 \times 14 \times 12 = 84$, as in the worked example. (The foot of that height divides the 14 side into 5 and 9.)
+\item \emph{Proof panel: a sketch of why Heron's rule holds.}
+\begin{itemize}
+\item $\text{area}^2 = \tfrac14 a^2b^2\sin^2 C$. Reason: square plate 1's rule.
+\item $\sin^2 C = 1 - \cos^2 C$, with $\cos C = \dfrac{a^2 + b^2 - c^2}{2ab}$. Reason: I.47 on the circle of radius 1; plate 6.
+\item $16 \cdot \text{area}^2 = (2ab)^2 - (a^2 + b^2 - c^2)^2$. Reason: put the two lines above together and multiply by 16.
+\item It factors as $\bigl(2ab - a^2 - b^2 + c^2\bigr)\bigl(2ab + a^2 + b^2 - c^2\bigr) = \bigl(c^2 - (a - b)^2\bigr)\bigl((a + b)^2 - c^2\bigr)$. Reason: difference of squares.
+\item That is $(c - a + b)(c + a - b)(a + b - c)(a + b + c)$. Reason: difference of squares again, in each bracket.
+\item Each factor is twice one of $s - a$, $s - b$, $s - c$, $s$, so $16 \cdot \text{area}^2 = 16\,s(s - a)(s - b)(s - c)$. Reason: $a + b + c = 2s$, $b + c - a = 2(s - a)$, and so on; divide by 16.
+\end{itemize}
+To count, the student's wording must show where the difference of squares is used (twice) and how each factor becomes $2s$ or $2(s - \text{side})$. This is a sketch; a student who follows the steps with the teacher has done the plate's work.
+\item $s = 35$. Area $= \sqrt{35 \times 15 \times 14 \times 6} = \sqrt{44100} = 210$. (It is right-angled: $20^2 + 21^2 = 29^2$, and $\tfrac12 \times 20 \times 21 = 210$.)
+\item $s = 300$. Area $= \sqrt{300 \times 150 \times 100 \times 50} = \sqrt{225{,}000{,}000} = 15{,}000$ sq ft. (It is 3, 4, 5 times 50: $\tfrac12 \times 150 \times 200 = 15{,}000$.)
+\item \emph{Why must it be true?} By I.20 each side is less than the other two together. Add that side to both: twice the side is less than the perimeter, so the side is less than $s$. A good answer names I.20 and shows the step. (If any $s - a$ were zero or negative, the rule would give no area or the root of a negative: no triangle.)
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The triangle of lawn between the drive, the walk and the hedge: 9, 12 and 14 yd. $s = 17.5$; $s - a$, $s - b$, $s - c$: 8.5, 5.5, 3.5. Area $= \sqrt{17.5 \times 8.5 \times 5.5 \times 3.5} \approx \sqrt{2863.4} \approx 53.5$ sq yd.'' Look for $s$ found first, the three differences, and units of area.
+\end{enumerate}
+
+%==================================================
+\plate{9}{How do you measure across without a right angle?}
+\point A baseline and the angles at its two ends fix a far point; the law of sines gives the far sides, and the distance across is a height, $AT\sin A$.
+\hist Gemma Frisius, in 1533, described mapping a country by sighting angles from the ends of measured lines. Snell, in his book of 1617, measured a chain of triangles across Holland from one baseline and from it the size of the earth. Each link of his chain is this plate's problem.
+\watch Pairing $AB$ with the wrong angle: $AB$ faces $T$. Reporting $AT$ as the distance across, when the river's width is the height from $T$.
+
+\begin{enumerate}
+\item $T = 180 - 50 - 55 = 75\dg$. $AT$ faces $B$: $AT = \dfrac{AB\sin B}{\sin T} = \dfrac{300 \times 0.819}{0.966} \approx 254.4$ ft.
+\item Across $= AT\sin A = 254.4 \times \sin 50\dg \approx 254.4 \times 0.766 \approx 194.9$ ft.
+\item Two angles and the side between them settle a triangle (I.26), whatever direction the baseline runs. The right angle was only ever a convenience.
+\item Then $T$ is tiny. Its sine is close to 0, and dividing by it magnifies every error: a slip of a fraction of a degree at $A$ or $B$ changes $T$ by a large share of itself, and the distances swing widely.
+\item \emph{Look back to Grade 10, Decad I, plate 9: a height from an angle of elevation.} $100\tan 30\dg \approx 100 \times 0.577 = 57.7$ ft above the eye; add the 5 ft eye height: about 62.7 ft.
+\item \emph{Drawing.} $AB$ as 10 squares (one square to 20 ft); angle $70\dg$ at $A$ and $60\dg$ at $B$. The lines meet at $T$. The height from $T$ to $AB$ should measure about 10.6 squares, or $10.6 \times 20 \approx 212$ ft, against the worked example's 212.5 ft.
+\item \emph{Proof panel: across $= \dfrac{AB\sin B\sin A}{\sin T}$.}
+\begin{itemize}
+\item $T = 180\dg - A - B$. Reason: I.32.
+\item $AT = \dfrac{AB\sin B}{\sin T}$. Reason: the law of sines; $AT$ faces $B$ and $AB$ faces $T$.
+\item The distance across is the height from $T$ to $AB$. Reason: the shortest line from $T$ to the bank is square to it (I.12).
+\item That height $= AT\sin A$. Reason: in the right triangle with hypotenuse $AT$, the height faces $A$.
+\end{itemize}
+To count, the student's wording must pair $AT$ with $\sin B$ and $AB$ with $\sin T$, and must say why the distance across is the height. Putting the two together gives the formula in the title.
+\item $T = 180 - 80 - 80 = 20\dg$. $AT = \dfrac{100\sin 80\dg}{\sin 20\dg} = \dfrac{100 \times 0.985}{0.342} \approx 287.9$ ft.
+\item Across $= 287.9 \times \sin 80\dg \approx 283.6$ ft.
+\item \emph{Why must it be true?} Drop the height from $T$ to $AB$; the right triangle it makes has hypotenuse $AT$ and the angle $A$ at the bank, and the height is the side across from $A$. Opposite over hypotenuse is $\sin A$. A weaker answer just says ``SOH''; it should name the right triangle.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``Along the near side of the creek I paced a 50 ft baseline. With a protractor on a board, the alder across made $80\dg$ at one end and $75\dg$ at the other. $T = 25\dg$; $AT = 50 \times 0.966 \div 0.423 \approx 114.3$ ft; across $\approx 114.3 \times 0.985 \approx 112.5$ ft.'' Look for the baseline, both angles, $T$ by I.32, and the height at the end. (A student should also notice that $25\dg$ at $T$ is small enough to make the answer touchy, as in problem 4.)
+\end{enumerate}
+
+%==================================================
+\plate{10}{The odd-shaped pasture}
+\point A four-sided field is not fixed by its four sides; a diagonal cuts it into two triangles, each fixed by its sides, and Heron's rule gives each area.
+\hist Brahmagupta, in 628, gave a rule for the area of a four-sided figure from its four sides alone. It is exact only when the four corners lie on one circle; for any other field it gives the wrong area. That is this plate's lesson in another form: four sides do not fix a field, and the surveyor must tape a diagonal.
+\watch Using the diagonal twice in the perimeter. Forgetting that the diagonal belongs to both triangles. Rounding each triangle's area too far before adding.
+
+\begin{enumerate}
+\item $s = \tfrac{350 + 260 + 200}{2} = 405$. Less each side: 55, 145, 205.\\
+Area $= \sqrt{405 \times 55 \times 145 \times 205}$. The product is $662{,}124{,}375$, and its root is about $25{,}730$ sq ft.
+\item $35{,}450 + 25{,}730 \approx 61{,}180$ sq ft. $61{,}180 \div 43{,}560 \approx 1.40$ acres.
+\item $\cos B = \dfrac{300^2 + 240^2 - 350^2}{2 \times 300 \times 240} = \dfrac{90{,}000 + 57{,}600 - 122{,}500}{144{,}000} = \dfrac{25{,}100}{144{,}000} \approx 0.174$. $B \approx 80.0\dg$.
+\item The four sides: $300 + 240 + 260 + 200 = 1000$ ft (not the diagonal). At \$3 a foot: \$3000.
+\item \emph{Look back to Grade 10, Decad II, plate 5: a bearing split into north and east.} North $= 400\cos 30\dg \approx 346.4$ ft. East $= 400\sin 30\dg = 200$ ft.
+\item \emph{Drawing.} One square to 25 ft: $AB = 12$, $BC = 9.6$, $CD = 10.4$, $DA = 8$, $AC = 14$ squares. Draw $AC$; swing arcs of 12 from $A$ and 9.6 from $C$ to find $B$ on one side, arcs of 8 from $A$ and 10.4 from $C$ to find $D$ on the other. Check: the angle at $B$ should measure about $80\dg$. The corner at $A$ comes out about $89.8\dg$ ($42.5\dg + 47.3\dg$), which a protractor reads as square; it was not laid out so, and the plate does not assume it.
+\item \emph{Proof panel: the area of $ABC$ with reasons.}
+\begin{itemize}
+\item Three sides settle the triangle. Reason: I.8.
+\item $s = 445$; $s - 300 = 145$, $s - 240 = 205$, $s - 350 = 95$. Reason: half the perimeter, less each side.
+\item Area $= \sqrt{445 \times 145 \times 205 \times 95}$. Reason: Heron's rule (plate 8).
+\item Area $= \sqrt{1{,}256{,}624{,}375} \approx 35{,}450$ sq ft. Reason: its root.
+\end{itemize}
+To count, the student's wording must find $s$ before the differences and name Heron's rule.
+\item $\tfrac12 \times 300 \times 240 \times \sin B$. With $B \approx 80.0\dg$, $\sin B \approx 0.985$: $36{,}000 \times 0.985 \approx 35{,}450$ sq ft. The two methods agree. (Using the rounded $80.0\dg$ gives 35{,}453; the unrounded angle gives 35{,}449.)
+\item 350 ft: the fence runs along the diagonal $AC$.
+\item \emph{Why must it be true?} Four hinged sticks can lean: the shape changes while the sides stay the same, and so does the area. A diagonal makes two triangles, and a triangle cannot lean, because three sides fix it (I.8). A good answer mentions the lean and I.8.
+\item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The raised bed by the shed: sides 12, 10, 14, 9 ft going round, diagonal 15 ft splitting it into 12, 10, 15 and 14, 9, 15. Heron: $s = 18.5$, area $\approx 59.8$; $s = 19$, area $\approx 61.6$. Total about 121.4 sq ft; one bag of compost covers 12 sq ft at 2 in deep, so about 10 bags.'' Look for the diagonal taped, two triangles named, each by Heron, and a sum.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $\tfrac12 \times 18 \times 18 \times \sin 45\dg = 162 \times 0.707 \approx 114.6$ sq in.
+\item $\tfrac12 \times 9 \times 14 \times \sin 65\dg = 63 \times 0.906 \approx 57.1$ sq ft.
+\item $\tfrac12 \times 10 \times 10 \times \sin 120\dg = 50 \times \sin 60\dg \approx 50 \times 0.866 = 43.3$.
+\item $b = \dfrac{12\sin 70\dg}{\sin 50\dg} = \dfrac{12 \times 0.940}{0.766} \approx 14.72$.
+\item $C = 180 - 45 - 75 = 60\dg$. $a = \dfrac{20\sin 45\dg}{\sin 60\dg} = \dfrac{20 \times 0.707}{0.866} \approx 16.33$.
+\item $2R = \dfrac{9}{\sin 30\dg} = 18$, so $R = 9$.
+\item $\sin B = \dfrac{14\sin 35\dg}{10} = \dfrac{14 \times 0.574}{10} \approx 0.803$. $B \approx 53.4\dg$ or $126.6\dg$; $35 + 126.6 < 180$, so both serve.
+\item $\sin B = \dfrac{9\sin 40\dg}{4} = \dfrac{9 \times 0.643}{4} \approx 1.45$, more than 1: no triangle.
+\item $\sin B = \dfrac{7\sin 50\dg}{12} = \dfrac{7 \times 0.766}{12} \approx 0.447$. $B \approx 26.5\dg$. The other choice, $153.5\dg$, with $50\dg$ passes $180\dg$: one triangle.
+\item $c^2 = 49 + 100 - 140\cos 50\dg \approx 149 - 140 \times 0.643 = 149 - 90.0 = 59.0$. $c \approx 7.68$.
+\item $c^2 = 14{,}400 + 22{,}500 - 36{,}000\cos 40\dg \approx 36{,}900 - 27{,}578 = 9322$. $c \approx 96.6$ ft.
+\item $\cos 120\dg = -0.5$. $c^2 = 25 + 49 - 70 \times (-0.5) = 74 + 35 = 109$. $c = \sqrt{109} \approx 10.44$.
+\item $\cos = \dfrac{36 + 49 - 81}{84} = \dfrac{4}{84} \approx 0.048$. Angle $\approx 87.3\dg$.
+\item Across from 8: $\cos = \dfrac{16 + 36 - 64}{48} = -0.25$. The acute angle with cosine 0.25 is about $75.5\dg$, so the angle is about $104.5\dg$.
+\item Across from 12: $\cos = \dfrac{64 + 64 - 144}{128} = -0.125$. Acute angle about $82.8\dg$, so the peak is about $97.2\dg$.
+\item $81$ against $25 + 49 = 74$: $81 > 74$, obtuse.
+\item $225$ against $81 + 144 = 225$: right (it is 3, 4, 5 times 3).
+\item $64$ against $36 + 49 = 85$: $64 < 85$, acute.
+\item $s = 12$. $\sqrt{12 \times 6 \times 4 \times 2} = \sqrt{576} = 24$. (Check: $\tfrac12 \times 6 \times 8 = 24$.)
+\item $s = 9$. $\sqrt{9 \times 4 \times 3 \times 2} = \sqrt{216} \approx 14.70$.
+\item $s = 18$. $\sqrt{18 \times 8 \times 5 \times 5} = \sqrt{3600} = 60$ sq ft. (Check: the height to the 10 side is $\sqrt{169 - 25} = 12$; $\tfrac12 \times 10 \times 12 = 60$.)
+\item $s = 180$. $\sqrt{180 \times 80 \times 60 \times 40} = \sqrt{34{,}560{,}000} \approx 5879$ sq ft.
+\item $T = 180 - 60 - 70 = 50\dg$. $AT = \dfrac{150\sin 70\dg}{\sin 50\dg} = \dfrac{150 \times 0.940}{0.766} \approx 184.0$ ft.
+\item Across $= AT\sin A = 184.0 \times \sin 60\dg \approx 184.0 \times 0.866 \approx 159.4$ ft.
+\item $180 - 75 - 80 = 25\dg$ (I.32).
+\item The common ratio is the diameter: $2R = 20$, $R = 10$.
+\item $c^2 = 64 + 64 - 128 \times 0.5 = 64$; $c = 8$. The triangle is equilateral.
+\item $30 = \tfrac12 \times 5 \times 12 \times \sin C = 30\sin C$, so $\sin C = 1$ and $C = 90\dg$. (Indeed 5, 12, 13.)
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,342 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad II: Measuring what you cannot reach}
+\end{center}
+
+\subsection*{What this decad is for}
+Decad I built the three ratios and a table to read them from. This decad puts them to work on the ground. A surveyor, a builder, or a farmer often needs a length he cannot tape: the height of a tree, the width of a river, the level size of a hillside field, the size of the earth. Each time a right triangle hides in the job, and one angle with one length is enough to finish it.
+
+The plates go in order of the work. Plates 1 and 2 \emph{solve} a right triangle: from one side and one acute angle, or from two sides, find all the rest. Plates 3 and 4 measure heights and widths that cannot be reached. Plates 5 to 7 are the surveyor's and road builder's tools: bearings, slope reduced to level, and the percent grade. Plates 8 and 9 measure the earth, first as Eratosthenes did and then as your student can. Plate 10 maps a field with all of it. The question to keep in view: how can one angle carry a length across ground you cannot cross?
+
+\subsection*{The opening sheet}
+Read the front together before plate 1. ``Who was stuck'' names the need before the people: lengths that cannot be walked. Heron and Liu Hui solved such problems with similar triangles, a new figure for each job (Grade 9, Decad IX did the same with the creek and the tree). ``What had to be built'' is the point of this decad: with a table of ratios, one angle and one length settle the triangle, and no second figure is needed. The back is the timeline from Thales to Gunter's chain. Liu Hui is there for plate 3, Heron for plates 4 and 6, Eratosthenes for plates 8 and 9, Snell and Gunter for plate 10 and what came after. Return to the sheet after plate 4 and again after plate 9.
+
+\subsection*{Pacing}
+About twenty days. Plates 3, 5 and 10 may each take three: plate 3 has the only real derivation of the decad, plate 5 asks your student to keep north, south, east and west straight, and plate 10 uses everything. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Protractor, ruler, squared paper, and a long tape (50 or 100 ft) for the ``your own'' problems.
+\item A calculator with sin, cos, tan and their inverses, in degree mode. Test it: $\sin 30$ must show $0.5$.
+\item A magnetic compass (a phone compass will do) for plate 5, and a level or a phone level app for plates 6 and 7.
+\item A straight stick or dowel, 3 to 6 ft, and a plumb line or level, for the noon shadow on plate 9. A sunny day near noon.
+\end{itemize}
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Choosing the wrong ratio.} Before any button is pressed, have your student name the two sides in play (the one known, the one wanted) by their place relative to the angle: opposite, next to, or the hypotenuse. Then the ratio chooses itself.
+\item \textbf{Multiplying when it should be dividing.} If the known side is the hypotenuse, multiply; if the hypotenuse is wanted, divide. A quick check: the hypotenuse must come out longest.
+\item \textbf{Bearings read from the wrong line.} N $30\dg$ E is $30\dg$ from \emph{north}, toward east, not $30\dg$ from east. So the north leg takes the cosine.
+\item \textbf{Grade and angle confused.} A 10\% grade is not $10\dg$; it is about $5.7\dg$. A 100\% grade is $45\dg$.
+\item \textbf{Rounding too early.} Keep four or more figures until the last step, especially on plate 3, where a small difference sits in the denominator.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{How do you solve a right triangle?}
+\point In a right triangle, one side and one acute angle settle everything: the other acute angle by I.32, the other sides by the ratio that joins the known side to the wanted one.
+\hist Surveyors and astronomers solved triangles for centuries as parts of other work. Regiomontanus, in \emph{On Triangles of Every Kind} (written 1464, printed 1533), set out the solving of triangles as a subject on its own, so that a builder or navigator could learn it without first learning astronomy. Euclid's I.26 is the reason it can be done: two angles and a side fix a triangle.
+\watch Using the sine where the side is next to the angle. Dividing by the cosine when the hypotenuse is given (multiply). Forgetting $B$.
+
+\begin{enumerate}
+\item Hypotenuse 10, $A = 35\dg$. $a = 10\sin 35\dg \approx 10 \times 0.5736 = 5.74$. $b = 10\cos 35\dg \approx 10 \times 0.8192 = 8.19$. $B = 90 - 35 = 55\dg$. Check: $5.74^2 + 8.19^2 \approx 32.9 + 67.1 = 100$.
+\item Leg $b = 12$ next to $A = 28\dg$. Opposite over next to is the tangent: $a = 12\tan 28\dg \approx 12 \times 0.5317 = 6.38$. Next to over hypotenuse is the cosine: $c = 12 \div \cos 28\dg \approx 12 \div 0.8829 = 13.59$.
+\item The wire is the hypotenuse, 40 ft; the height on the pole is opposite the $62\dg$ angle at the ground. Height $= 40\sin 62\dg \approx 40 \times 0.8829 = 35.3$ ft.
+\item \emph{Why?} The three angles of any triangle make $180\dg$ (I.32). One of them is $90\dg$, so the other two share the remaining $90\dg$. A good answer names I.32 and subtracts.
+\item \emph{Look back to Grade 9, Decad VIII, plate 6: opposite angles of a four-sided figure in a circle make $180\dg$.} $\angle C = 180 - 80 = 100\dg$.
+\item \emph{Drawing.} Hypotenuse 10 squares at $35\dg$ to a level leg. The legs should measure about $5.7$ and $8.2$ squares; within about $0.2$ is good. Ask which ratios those are: $\sin 35\dg$ and $\cos 35\dg$, each times 10.
+\item \emph{Proof panel: one side and one acute angle settle it.}
+\begin{itemize}
+\item A right angle, angle $A$, and one side are given. Reason: given.
+\item $B = 90\dg - A$. Reason: I.32, the angles of a triangle make two right angles.
+\item Two angles and a side settle the triangle. Reason: I.26.
+\item Each other side follows by a ratio. Reason: the ratio joining the known side to it (sine, cosine, or tangent of $A$).
+\end{itemize}
+To count, the student's wording must get the third angle from I.32 before using I.26, and must say that the ratios, fixed by the angle (Decad I, plate 1), then give the lengths.
+\item $a = 50\sin 15\dg \approx 50 \times 0.2588 = 12.94$.
+\item $a$ is opposite $A$ and the hypotenuse is wanted: $c = 9 \div \sin 24\dg \approx 9 \div 0.4067 = 22.13$. (Check: longer than 9.)
+\item \emph{Why?} I.32 gives the third angle, and then two angles with a side settle a triangle (I.26). A weaker answer says ``you can use trig'', which is how, not why the answer is the only one.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our 20 ft ladder against the house, foot 5 ft out. $\cos A = 5 \div 20 = 0.25$, so $A \approx 75.5\dg$ at the ground; the top is $\sqrt{400 - 25} \approx 19.4$ ft up; the angle at the wall is $14.5\dg$.'' Look for a measured side, an angle (measured or found), and all three sides and angles named. (Ladder makers advise about $75\dg$; a good student may notice this.)
+\end{enumerate}
+
+%==================================================
+\plate{2}{What if you know two sides?}
+\point Two sides settle a right triangle: I.47 gives the third, and an inverse ratio gives an angle.
+\hist Old tables ran from angle to ratio. To go back, from a ratio to its angle, astronomers read the table backwards, looking for the nearest entry and taking a share of the gap. The calculator's $\sin^{-1}$, $\cos^{-1}$, $\tan^{-1}$ do the same reading.
+\watch Using I.47 as if the hypotenuse were a leg ($13^2 + 5^2$ instead of $13^2 - 5^2$). Taking $\tan^{-1}$ of the wrong way up ratio, which gives the other acute angle.
+
+\begin{enumerate}
+\item Hypotenuse 13, leg 5. Other leg $= \sqrt{169 - 25} = \sqrt{144} = 12$. The angle opposite 5: $\sin A = \tfrac{5}{13}$, $A = \sin^{-1}(0.3846) \approx 22.6\dg$.
+\item Legs 9 and 40. $c = \sqrt{81 + 1600} = \sqrt{1681} = 41$. Opposite 9: $\tan^{-1}\tfrac{9}{40} \approx 12.7\dg$. The other: $90 - 12.7 = 77.3\dg$.
+\item The ramp's surface is the hypotenuse, 26 ft; the rise is opposite the angle. $\sin A = \tfrac{4}{26}$, $A \approx 8.8\dg$. Run $= \sqrt{676 - 16} = \sqrt{660} \approx 25.7$ ft.
+\item Diagonal $= \sqrt{64 + 225} = \sqrt{289} = 17$ ft. Its angle with the 15 ft side: $\tan^{-1}\tfrac{8}{15} \approx 28.1\dg$.
+\item \emph{Look back to Grade 9, Decad VIII, plate 7: crossing chords, $AE \times EB = CE \times ED$.} $6 \times 4 = 3 \times ED$, so $ED = 8$.
+\item \emph{Drawing.} Legs of 6 and 8 squares at a square corner. The hypotenuse should measure 10 squares; the angles about $37\dg$ (opposite 6) and $53\dg$ (opposite 8). They should add to $90\dg$.
+\item \emph{Proof panel: two legs settle the triangle.}
+\begin{itemize}
+\item Legs $a$ and $b$ with a right angle between. Reason: given.
+\item $c = \sqrt{a^2 + b^2}$. Reason: I.47.
+\item $\tan A = a \div b$ gives one acute angle. Reason: each value of the tangent belongs to one acute angle (Decad I).
+\item $B = 90\dg - A$. Reason: I.32.
+\end{itemize}
+To count, the student's wording must say why only one angle has that tangent: as the angle grows from $0\dg$ to $90\dg$ the tangent only grows.
+\item Other leg $= \sqrt{625 - 49} = \sqrt{576} = 24$. Opposite 7: $\sin^{-1}\tfrac{7}{25} \approx 16.3\dg$.
+\item Legs 1 and 1: $\tan A = 1$, $A = 45\dg$, and $B = 45\dg$.
+\item \emph{Why?} I.47 gives the third side, and three sides settle a triangle (I.8). A good answer may also note that any two sides of a right triangle work, because the right angle is the third thing known. For \emph{To think about}: in a triangle with no right angle, two sides alone leave the angle between them free to open and close.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our back door is 36 in wide and 80 in high. Diagonal $\sqrt{1296 + 6400} \approx 87.7$ in. Its angle with the upright side is $\tan^{-1}\tfrac{36}{80} \approx 24.2\dg$.'' Look for two measured sides, I.47, an inverse ratio, and the angle named against a side.
+\end{enumerate}
+
+%==================================================
+\plate{3}{How high is what you cannot reach?}
+\point With the foot out of reach, two sightings a known distance apart give two right triangles sharing the height; together they give it: $h = \dfrac{d\tan A\tan B}{\tan B - \tan A}$.
+\hist A surveyor in old China could not stretch a rope across the sea to an island. Liu Hui, in AD 263, added a chapter to his commentary on the \emph{Nine Chapters} that became the \emph{Sea Island Mathematical Manual}. Its first problem sights an island peak past two poles of equal height set a known distance apart, and finds both the height and the distance by proportion. Your student does the same with tangents.
+\watch Swapping $A$ and $B$ (the formula then gives a negative height). Rounding $\tan A$ and $\tan B$ to two places: the difference in the denominator loses its accuracy. Forgetting that the result is the height above eye level.
+
+\begin{enumerate}
+\item $A = 20\dg$, $B = 40\dg$, $d = 200$. $\tan 20\dg \approx 0.36397$, $\tan 40\dg \approx 0.83910$. Top: $200 \times 0.36397 \times 0.83910 \approx 61.08$. Bottom: $0.83910 - 0.36397 = 0.47513$. $h \approx 61.08 \div 0.47513 \approx 128.6$ ft.
+\item Near point to foot $= h \div \tan 40\dg \approx 128.56 \div 0.83910 \approx 153.2$ ft. (Check from the far point: $(153.2 + 200)\tan 20\dg \approx 128.6$.)
+\item \emph{When?} When the foot cannot be reached, so the distance to it cannot be taped: across water, behind a fence, inside a building. A good answer names the missing length.
+\item $\tan 25\dg \approx 0.46631$, $\tan 35\dg \approx 0.70021$. $h = \dfrac{50 \times 0.46631 \times 0.70021}{0.70021 - 0.46631} = \dfrac{16.326}{0.23390} \approx 69.8$ ft.
+\item \emph{Look back to Grade 9, Decad VIII, plate 8: tangent and cutting line, $PT^2 = PA \times PB$.} $PT^2 = 4 \times 25 = 100$, $PT = 10$.
+\item \emph{Drawing.} One square to 20 ft: the two points 5 squares apart. Sight lines at $30\dg$ and $45\dg$ meet above the ground; the upright from there should measure about $6.8$ squares, so about 137 ft (the formula gives 136.6). The near point should be about $6.8$ squares from the foot too, since $45\dg$ makes the height equal the distance.
+\item \emph{Proof panel: derive the formula.}
+\begin{itemize}
+\item Call the near point's distance to the foot $x$. Reason: the unknown.
+\item $h = x\tan B$ and $h = (x + d)\tan A$. Reason: the near and far right triangles.
+\item $x\tan B = x\tan A + d\tan A$. Reason: things equal to the same are equal.
+\item $x = \dfrac{d\tan A}{\tan B - \tan A}$. Reason: take $x\tan A$ from both sides, then divide.
+\item $h = x\tan B = \dfrac{d\tan A\tan B}{\tan B - \tan A}$. Reason: put $x$ in.
+\end{itemize}
+To count, the student's wording must set up both triangles with the far one's base as $x + d$, and must show the step that gathers the $x$ terms on one side.
+\item $\tan 30\dg \approx 0.57735$, $\tan 60\dg \approx 1.73205$. $h = \dfrac{100 \times 1}{1.15470} \approx 86.6$ ft (the top is exactly $100 \times 0.57735 \times 1.73205 = 100$).
+\item $x = h \div \tan 60\dg \approx 86.60 \div 1.73205 = 50$ ft.
+\item \emph{Why?} The two sight lines and the ground make a triangle. The near angle is an outside angle of that triangle, so it is greater than the angle at the far point (I.16). A good answer names the triangle the sight lines make, not the right triangles. For \emph{To think about}: if the angles are nearly equal, $\tan B - \tan A$ is tiny, and a small error in either angle makes a large error in the height; the points should be far enough apart.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The fir behind the fence. Far angle $28\dg$, near angle $41\dg$, 40 ft apart. $h = \dfrac{40 \times 0.5317 \times 0.8693}{0.8693 - 0.5317} \approx 54.8$ ft, plus my eye height of 5 ft: about 60 ft.'' Look for both angles, the distance, the formula with enough figures, and the eye height added.
+\end{enumerate}
+
+%==================================================
+\plate{4}{How wide is the river?}
+\point A baseline laid square to the line across, and one angle sighted at its end, carries the baseline across the water: width $=$ baseline $\times \tan B$.
+\hist Generals and engineers needed widths of rivers they could not cross under fire or without a boat. Thales, by tradition, found a ship's distance from shore by equal triangles. Heron of Alexandria, around AD 60, wrote \emph{On the Dioptra}, a handbook for a sighting instrument on a stand; among its problems are finding the width of a river and the distance to a point that cannot be reached. Heron built a small similar triangle on his own side; the tangent table does that work in one step.
+\watch Taking the tangent of the angle at the tree instead of at the baseline's end. Using a baseline that is not square to the line across.
+
+\begin{enumerate}
+\item Width $= 60\tan 35\dg \approx 60 \times 0.7002 = 42.0$ ft.
+\item Width $= 80\tan 62\dg \approx 80 \times 1.8807 = 150.5$ ft.
+\item \emph{Why square?} Then the triangle has its right angle at the starting point, and the tangent (opposite over next to) applies. A good answer names the right angle.
+\item $45\dg$: $\tan 45\dg = 1$, so width $=$ baseline.
+\item \emph{Look back to Grade 9, Decad VIII, plate 9: an arc is its angle's share of the circumference.} $\tfrac{120}{360} \times 2 \times 3.14 \times 9 = \tfrac13 \times 56.52 = 18.84$. (With the calculator's $\pi$: $18.85$. Either is right.)
+\item \emph{Drawing.} A baseline of 10 squares, a square corner at one end, and a $40\dg$ sight line from the other end. Where it meets the line across, the width should measure about $8.4$ squares ($10\tan 40\dg \approx 8.39$).
+\item \emph{Proof panel: width $=$ baseline $\times\tan B$.}
+\begin{itemize}
+\item $A$ opposite the tree $T$; $AB$ laid square to $AT$. Reason: I.11, a line drawn square to another.
+\item The angle at $B$ is sighted. Reason: the measurement.
+\item $\tan B = AT \div AB$. Reason: opposite over next to.
+\item $AT = AB\tan B$. Reason: equals multiplied by equals.
+\end{itemize}
+To count, the student's wording must say why the angle at $A$ is right, and which side is opposite $B$.
+\item Width $= 150\tan 20\dg \approx 150 \times 0.3640 = 54.6$ ft.
+\item $\tan B = 90 \div 120 = 0.75$, $B = \tan^{-1} 0.75 \approx 36.9\dg$.
+\item \emph{Why?} At $45\dg$ both acute angles are $45\dg$; equal angles stand opposite equal sides (I.6), so the width equals the baseline. A weaker answer says ``$\tan 45\dg = 1$'', which is true but is the calculator's reason, not Euclid's. Either can count if explained.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Across the creek to a cedar. Baseline 80 ft along our bank; angle at the end $38\dg$. Width $\approx 80 \times 0.7813 = 62.5$ ft.'' Look for the square corner set out (a 3--4--5 rope triangle will do), a measured angle, and the tangent used. For \emph{To think about}: one angle is simpler, but it trusts the protractor; a second triangle trusts the tape. Both are honest answers.
+\end{enumerate}
+
+%==================================================
+\plate{5}{How far north, how far east?}
+\point A walk of $d$ on bearing N $A$ E is the hypotenuse of a right triangle: $d\cos A$ north (the leg next to $A$) and $d\sin A$ east (the leg opposite).
+\hist Anyone running a property line through woods needed a direction that did not depend on landmarks. The magnetic needle is described in China by Shen Kuo about 1088, and in Europe by Alexander Neckam about 1190. Surveyors took it up, giving each line of a boundary as a bearing from north or south, the form still used in land deeds.
+\watch Taking the sine for the north leg. Getting the letters of a return bearing wrong: the way back from N $30\dg$ E is S $30\dg$ W. On problem 4, adding the two walks' lengths instead of their legs.
+
+\begin{enumerate}
+\item North $= 500\cos 60\dg = 250$ ft. East $= 500\sin 60\dg \approx 433.0$ ft.
+\item South $= 200\cos 45\dg \approx 141.4$ ft. West $= 200\sin 45\dg \approx 141.4$ ft.
+\item Back to the start: 400 ft south and 300 ft west. Distance $= \sqrt{160{,}000 + 90{,}000} = 500$ ft. Angle from south toward west: $\tan^{-1}\tfrac{300}{400} \approx 36.9\dg$. So S $36.9\dg$ W.
+\item First walk: north $100\cos 30\dg \approx 86.60$, east $100\sin 30\dg = 50$. Second: north $100\cos 60\dg = 50$, east $100\sin 60\dg \approx 86.60$. Totals: $136.60$ north, $136.60$ east. Distance $= \sqrt{2 \times 136.60^2} \approx 193.2$ ft. Equal legs: N $45\dg$ E.
+\item \emph{Look back to Grade 9, Decad VIII, plate 10: radius from string and rise, $r = \dfrac{(\tfrac12\text{string})^2 + \text{rise}^2}{2 \times \text{rise}}$.} $\dfrac{144 + 36}{12} = 15$ ft.
+\item \emph{Drawing.} One square to 25 ft: the walk is 12 squares at $30\dg$ east of the north line. The north leg should measure about $10.4$ squares (260 ft) and the east leg 6 squares (150 ft).
+\item \emph{Proof panel: north $= d\cos A$, east $= d\sin A$.}
+\begin{itemize}
+\item The walk is the hypotenuse. Reason: its legs run north and east.
+\item The legs meet square. Reason: north is square to east.
+\item The angle at the start, from north, is $A$. Reason: the bearing.
+\item North $= d\cos A$. Reason: the leg next to $A$.
+\item East $= d\sin A$. Reason: the leg opposite $A$.
+\end{itemize}
+To count, the student's wording must say that the angle is measured from the north line, so the north leg is the one next to it.
+\item North $= 250\cos 20\dg \approx 234.9$ ft. West $= 250\sin 20\dg \approx 85.5$ ft.
+\item Back: 120 ft south, 160 ft west. Distance $= \sqrt{14{,}400 + 25{,}600} = 200$ ft. From south toward west: $\tan^{-1}\tfrac{160}{120} \approx 53.1\dg$. S $53.1\dg$ W.
+\item \emph{Why?} The bearing is measured from north, so the north leg lies next to the angle; next to over hypotenuse is the cosine. A weaker answer says ``north goes with cosine'' as a rule to remember. For \emph{To think about}: the compass needle points north, and the north star stands over it; north is the line anyone can find.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``From the back porch to the woodshed: 150 ft at N $70\dg$ E by the phone compass. North $150\cos 70\dg \approx 51.3$ ft; east $150\sin 70\dg \approx 141.0$ ft.'' Look for a bearing written in the N\,/\,S, angle, E\,/\,W form and both legs. (A magnetic compass near Olympia reads about $15\dg$ east of true north; any student who notices this deserves credit.)
+\end{enumerate}
+
+%==================================================
+\plate{6}{Is land measured on the slope?}
+\point A tape on a slope measures the hypotenuse; level distance $=$ slope distance $\times\cos A$, and rise $=$ slope distance $\times\sin A$.
+\hist Land is sold and taxed by its area on a map, which is flat. Roman land surveyors measured hillsides by holding their rods level and stepping down the slope a rod's length at a time. Heron's \emph{Dioptra} also shows how to find differences in height. A surveyor with a tape and an angle does the same with the cosine.
+\watch Using the sine for the level distance. On problem 8, multiplying by $\cos 8\dg$ when the level distance is given (divide to get the longer surface). On this plate, problems 6 to 11 are six short boxes; there is no drawing or proof panel.
+
+\begin{enumerate}
+\item Level $= 200\cos 10\dg \approx 200 \times 0.9848 = 197.0$ ft. Rise $= 200\sin 10\dg \approx 200 \times 0.1736 = 34.7$ ft.
+\item Level width $= 300\cos 20\dg \approx 300 \times 0.9397 = 281.9$ ft.
+\item Climb $= 80\sin 12\dg \approx 80 \times 0.2079 = 16.6$ ft.
+\item \emph{Why?} The surface is the hypotenuse of each little triangle under it, and longer than the level leg; the map shows only the level legs. A good answer says the surface is longer and the map shows the level measure. For \emph{To think about}: both are true measures of different things; the map is right for boundaries and the hillside for seed, fertiliser, or fencing on the ground.
+\item \emph{Look back to Grade 9, Decad IX, plate 1: a proportion.} $9 \times 20 = 12x$, $x = 180 \div 12 = 15$.
+\item Level $= 150\cos 25\dg \approx 150 \times 0.9063 = 135.9$ ft.
+\item Rise $= 150\sin 25\dg \approx 150 \times 0.4226 = 63.4$ ft.
+\item Surface $= 400 \div \cos 8\dg \approx 400 \div 0.9903 = 403.9$ ft.
+\item $\sin A = 50 \div 300 \approx 0.1667$, $A \approx 9.6\dg$.
+\item \emph{Why?} The level distance is a leg; the slope is the hypotenuse, which faces the right angle, the greatest angle, so it is the longest side (I.19). A weaker answer says ``the cosine is less than 1'', which is true but needs the reason it is.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Down the bank to the garden: 60 ft of tape, slope $8\dg$ by the phone level. Level $60\cos 8\dg \approx 59.4$ ft; drop $60\sin 8\dg \approx 8.4$ ft.'' Look for a taped length, a measured angle, and the cosine used for level.
+\end{enumerate}
+
+%==================================================
+\plate{7}{What does a grade mean?}
+\point Percent grade is the rise for every 100 across: $100 \times \tan A$.
+\hist Roads and railways must climb gently enough for a loaded wagon, a locomotive, or a wheelchair. Builders state steepness as a percent because it compares directly with what they measure: rise and run. US accessibility standards for ramps commonly use 1 in 12. No single inventor; this plate is a working habit, not a discovery.
+\watch Using the length along the road (the hypotenuse) as ``across''. Reading a percent as degrees. Mixing inches and feet on problem 9.
+
+\begin{enumerate}
+\item Grade $= 150 \div 2{,}500 = 0.06 = 6\%$. Angle $= \tan^{-1} 0.06 \approx 3.4\dg$.
+\item 1 in 12: run $= 12 \times 2.5 = 30$ ft. Length $= \sqrt{900 + 6.25} \approx 30.1$ ft.
+\item $1 \div 8 = 0.125 = 12.5\%$. A 1-in-12 ramp is $1 \div 12 \approx 8.3\%$, so this one is steeper and would not pass the common rule.
+\item $100\tan 10\dg \approx 100 \times 0.1763 = 17.6\%$.
+\item \emph{Look back to Grade 9, Decad IX, plate 2: triangles of one height go as their bases.} $18 \times \tfrac{10}{4} = 45$.
+\item $\tan^{-1} 0.08 \approx 4.6\dg$.
+\item $100\tan 2\dg \approx 100 \times 0.0349 = 3.5\%$.
+\item $400 \div 5{,}280 \approx 0.0758 = 7.6\%$.
+\item Run $= 12 \times 18 = 216$ in $= 18$ ft.
+\item \emph{Why?} At 100\% the rise equals the run, and $\tan 45\dg = 1$; the right triangle then has two equal legs and so two $45\dg$ angles. A good answer gives the rise-equals-run step, not only the number. For \emph{To think about}: the driver feels the climb against the distance driven; a carpenter cuts with a square or a saw set to an angle.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our driveway: a level 20 ft board held flat from the top, and the ground 1.2 ft below its far end. Grade $1.2 \div 20 = 6\%$; angle about $3.4\dg$.'' Look for rise and run measured across (level), not along the slope.
+\end{enumerate}
+
+%==================================================
+\plate{8}{How did Eratosthenes measure the earth?}
+\point The shadow angle at Alexandria equals the angle at the earth's centre between Syene and Alexandria; so the distance between them is that share of the whole circumference.
+\hist Eratosthenes, librarian at Alexandria in the third century before Christ, wanted the size of the earth, which no one could walk around. His own book is lost. The argument comes down to us through Cleomedes, writing some centuries later: at Syene the noon sun at midsummer stood overhead, at Alexandria an upright's shadow put it one-fiftieth of a circle from overhead, and Alexandria was taken as 5{,}000 stades north. The length of the stade he used is not known for certain, so his answer in miles is a range.
+\watch Dividing the angle by 360 instead of 360 by the angle. On problem 1, taking $\tan^{-1}\tfrac{10}{1.26}$, the angle at the ground, instead of the angle from upright.
+
+\begin{enumerate}
+\item The shadow is opposite the angle from upright: $\tan^{-1}\tfrac{1.26}{10} \approx 7.18\dg$, about $7.2\dg$.
+\item $\tfrac{360}{7.2} \times 500 = 50 \times 500 = 25{,}000$ miles.
+\item \emph{Why parallel?} The sun is so far away that rays reaching places a few hundred miles apart differ in direction by almost nothing. A good answer says the distance to the sun is huge compared with the earth.
+\item Radius $= 25{,}000 \div 2\pi \approx 3{,}979$ miles.
+\item \emph{Look back to Grade 9, Decad IX, plate 3: a parallel cuts the sides in proportion.} $\tfrac{5}{10} = \tfrac{4}{EC}$, $EC = 8$.
+\item \emph{Drawing.} A circle, two radii $30\dg$ apart, and parallel rays coming in. The ray down the first radius points at the centre; at the second place, the angle between the ray and the radius (carried up as an upright) should measure $30\dg$, the same as the angle at the centre: alternate angles.
+\item \emph{Proof panel: the shadow angle is the angle at the centre.}
+\begin{itemize}
+\item The rays at Syene and Alexandria are parallel. Reason: the sun is very far.
+\item At Syene the ray points to the centre. Reason: the sun is overhead.
+\item Alexandria's upright points to the centre. Reason: an upright lies on a radius.
+\item The shadow angle equals the centre angle. Reason: alternate angles (I.29); the radius through Alexandria cuts both parallels.
+\item $7.2\dg$ is $\tfrac{1}{50}$ of $360\dg$: the earth is $50 \times 5{,}000$ stades. Reason: arcs go as their centre angles.
+\end{itemize}
+To count, the student's wording must name the line that cuts the two parallels (the radius through Alexandria) and call the angles alternate.
+\item $\tfrac{360}{7} \times 490 = 25{,}200$ miles.
+\item $250{,}000 \times 515 = 128{,}750{,}000$ ft; $\div 5{,}280 \approx 24{,}384$ miles.
+\item \emph{Why?} The radius through Alexandria cuts two parallel rays, so the angles it makes are alternate and equal (I.29). A weaker answer says ``they look equal''.
+\item \emph{Your own.} A good answer names: two places on one north--south line (or the north--south distance between them), that distance measured, and the noon sun's angle taken at both on the same day. A strong answer adds that he would not need the sun overhead at either, which is plate 9. For \emph{To think about}: a known distance, a shadow, and Euclid.
+\end{enumerate}
+
+%==================================================
+\plate{9}{Can you measure the earth yourself?}
+\point Two noon angles measured on one day at places on one north--south line differ by the angle at the earth's centre between them: circumference $= \tfrac{360}{\text{difference}} \times$ distance.
+\hist The need was to check Eratosthenes without a place where the sun stands overhead. Astronomers under the caliph al-Ma'm\=un, in the 830s, measured the length of a degree on the plain of Sinjar; al-B\=\i r\=un\=\i, about 1025, measured the earth from a mountain's horizon instead. This plate is the method any two classes in different towns can share.
+\watch Adding the angles instead of subtracting (both suns on the same side). Using the angle at the ground. On this plate, problems 6 to 11 are short boxes.
+
+\begin{enumerate}
+\item $\tfrac{360}{8.7} \times 600 \approx 41.38 \times 600 \approx 24{,}830$ miles.
+\item $\tan^{-1}\tfrac{5}{6} \approx 39.8\dg$ from upright.
+\item \emph{Why noon?} The sun is then highest and due south (north of the tropics), on the north--south line, so both shadows lie along it and both angles are measured in the same plane as the earth's centre. A good answer mentions the north--south line, not only ``highest''.
+\item \emph{Why the same day?} The noon sun stands at a different height each day; on different days the difference would include the sun's own change.
+\item \emph{Look back to Grade 9, Decad IX, plate 5: areas go as the squares of the sides.} $2^2 : 3^2 = 4 : 9$.
+\item $\tfrac{360}{14.5} \times 1{,}000 \approx 24{,}830$ miles.
+\item $\tan^{-1}\tfrac{3.36}{4} \approx 40.0\dg$.
+\item $24{,}900 \div 360 \approx 69.2$ miles.
+\item $207 \div 69.2 \approx 2.99$, about $3\dg$.
+\item \emph{Why?} Each upright lies on a radius and meets the parallel rays at its own angle (I.29); the difference of the two angles is the angle between the two radii. A good answer names the radii and the parallels.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A 6 ft stick, made upright with a level, at 12:15 pm (our local noon). Shadow 6.4 ft. $\tan^{-1}\tfrac{6.4}{6} \approx 46.8\dg$ from upright.'' Look for an upright checked with a level, the shortest shadow of the day (local noon is not 12:00 on the clock), and the angle from upright. For \emph{To think about}: a shadow turns an angle in the sky into lengths on the ground.
+\end{enumerate}
+
+%==================================================
+\plate{10}{Mapping the back field}
+\point Every tool at once: the bearing gives $C$'s place north and east of $A$, I.47 gives the side through the brush, and the right triangle's legs give the area.
+\hist Surveyors had to measure farms quickly and in a unit fit for sale. Edmund Gunter, in 1620, gave them a chain of 66 ft in 100 links: ten square chains make one acre, 43{,}560 sq ft. Snell, in 1617, had shown how a chain of triangles, each solved from one measured base and its angles, could map a whole country.
+\watch Taking $C$ as 100 ft east of $A$ (it is $300 - 100 = 200$). The angle at $B$: it is between $BA$ (west) and $BC$ (N $30\dg$ W), so $60\dg$, not $30\dg$.
+
+\begin{enumerate}
+\item $CA = \sqrt{200^2 + 173.2^2} = \sqrt{40{,}000 + 30{,}000} = \sqrt{70{,}000} \approx 264.6$ ft.
+\item $\tan^{-1}\tfrac{173.2}{200} \approx 40.9\dg$.
+\item Area $= \tfrac12 \times 300 \times 173.2 \approx 25{,}980$ sq ft. $\div 43{,}560 \approx 0.60$ acre.
+\item Fence $= 300 + 200 + 264.6 = 764.6$ ft. $764.6 \times 3.50 \approx \$2{,}676$.
+\item \emph{Look back to Grade 9, Decad IX, plate 7: the arithmetic and geometric means.} $(9 + 16) \div 2 = 12.5$; $\sqrt{9 \times 16} = 12$.
+\item \emph{Drawing.} One square to 25 ft: $AB$ 12 squares east, $BC$ 8 squares at $30\dg$ west of north. $CA$ should measure about $10.6$ squares, so about 265 ft.
+\item \emph{Proof panel: find $CA$ and the area, with reasons.}
+\begin{itemize}
+\item $C$ is 100 ft west and 173.2 ft north of $B$. Reason: bearings (plate 5).
+\item $C$ is 200 ft east and 173.2 ft north of $A$. Reason: $300 - 100$.
+\item $CA = \sqrt{200^2 + 173.2^2} \approx 264.6$ ft. Reason: I.47.
+\item Area $= \tfrac12 \times 300 \times 173.2 \approx 25{,}980$ sq ft. Reason: half base times height (a triangle is half the parallelogram on its base and height, I.41).
+\end{itemize}
+To count, the student's wording must say that the height of the field above $AB$ is $C$'s north distance, 173.2 ft.
+\item Inside angle at $B$: $BA$ points west, $BC$ points $30\dg$ west of north, which is $60\dg$ from west. So $60\dg$.
+\item $180 - 40.9 - 60 = 79.1\dg$ (I.32).
+\item \emph{Why?} The bearings place $C$ north and east of $A$; those two legs meet square, and I.47 joins them. A good answer names both steps. For \emph{To think about}: a map knows lengths no one has walked, by reasoning from those that were.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The garden: from the corner post $A$, 80 ft east along the fence to $B$, then 60 ft at N $20\dg$ W to $C$. $C$ is $80 - 20.5 = 59.5$ ft east and $56.4$ ft north of $A$. $CA \approx 82.0$ ft; area $\tfrac12 \times 80 \times 56.4 \approx 2{,}255$ sq ft, about 0.05 acre.'' Look for each side's bearing, its legs, the third side by I.47, and the area from base and height.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $a = 20\sin 30\dg = 20 \times 0.5 = 10$.
+\item $b = 12\cos 50\dg \approx 12 \times 0.6428 = 7.71$.
+\item $a = 15\tan 40\dg \approx 15 \times 0.8391 = 12.59$.
+\item Height $= 16\sin 70\dg \approx 16 \times 0.9397 = 15.0$ ft.
+\item $\sqrt{25 + 144} = 13$; $\tan^{-1}\tfrac{5}{12} \approx 22.6\dg$.
+\item $\sqrt{100 - 36} = 8$; $\sin^{-1} 0.6 \approx 36.9\dg$.
+\item $50\tan 55\dg \approx 50 \times 1.4281 = 71.4$ ft.
+\item $40\tan 52\dg \approx 40 \times 1.2799 = 51.2$ ft.
+\item $\dfrac{40 \times 0.57735 \times 1}{1 - 0.57735} = \dfrac{23.094}{0.42265} \approx 54.6$ ft.
+\item North $400\cos 25\dg \approx 362.5$ ft; east $400\sin 25\dg \approx 169.0$ ft.
+\item South $120\cos 40\dg \approx 91.9$ ft; east $120\sin 40\dg \approx 77.1$ ft.
+\item Back: 80 south, 60 west. $\sqrt{6{,}400 + 3{,}600} = 100$ ft; $\tan^{-1}\tfrac{60}{80} \approx 36.9\dg$: S $36.9\dg$ W.
+\item $50\cos 20\dg \approx 50 \times 0.9397 = 47.0$ ft.
+\item $50\sin 20\dg \approx 50 \times 0.3420 = 17.1$ ft.
+\item $\sin^{-1}\tfrac{30}{250} = \sin^{-1} 0.12 \approx 6.9\dg$.
+\item $\tan^{-1} 0.05 \approx 2.9\dg$.
+\item $100\tan 3\dg \approx 100 \times 0.0524 = 5.2\%$.
+\item $6 \div 80 = 0.075 = 7.5\%$.
+\item $12 \times 2 = 24$ ft.
+\item $\tfrac{360}{9} \times 620 = 40 \times 620 = 24{,}800$ miles.
+\item $\tan^{-1}\tfrac{2}{5} = \tan^{-1} 0.4 \approx 21.8\dg$.
+\item $24{,}900 \div 2\pi \approx 3{,}963$ miles.
+\item One degree is about 69.2 miles: $345 \div 69.2 \approx 4.99$, about $5\dg$.
+\item $8\sin 25\dg \approx 8 \times 0.4226 = 3.38$ ft.
+\item The board is the hypotenuse: $\sin^{-1}\tfrac{1.5}{6} = \sin^{-1} 0.25 \approx 14.5\dg$.
+\item $\sqrt{16 + 144} = \sqrt{160} \approx 12.65$ ft; $\tan^{-1}\tfrac{4}{12} \approx 18.4\dg$.
+\item $150\sin 40\dg \approx 150 \times 0.6428 = 96.4$ ft.
+\item $\tfrac12 \times 120 \times 90 = 5{,}400$ sq ft; $5{,}400 \div 43{,}560 \approx 0.12$ acre.
+\end{enumerate}
+
+\end{document}

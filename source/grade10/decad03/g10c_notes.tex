@@ -1,0 +1,346 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\crd}{\operatorname{crd}}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{The history.}\enspace}
+\newcommand{\think}{\par\textbf{To think about.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad III: A table of chords}
+\end{center}
+
+\subsection*{What this decad is for}
+In Decad I your student met sine, cosine and tangent as ratios that belong to angles, and used them, in Decad II, on fields, rivers and the earth itself. But where did the first numbers in such a table come from? This decad answers that the way it was first answered. Ptolemy, at Alexandria about AD 150, needed to predict the places of the sun, moon and planets, and every prediction needed the chord of some arc: the straight line joining its ends. Euclid could draw only a few chords exactly. So Ptolemy built rules that make new chords from old ones, and with them a table of chords for every half degree, which he set in the first book of the \emph{Almagest}.
+
+Ptolemy's circle has a radius of 60, so that its parts can be written in sixtieths, as the Babylonians wrote. The decad goes one plate at a time: what a chord is; the chord as twice a sine, $\crd\theta = 120\sin\tfrac{\theta}{2}$; the first chords, from Euclid's decagon and pentagon; sixtieths; partner chords, $\crd^2\theta + \crd^2(180\dg - \theta) = 120^2$; the chord of half an arc; small chords, nearly proportional to their arcs; Ptolemy's trap for the chord of $1\dg$; triangles worked by chords; and, last, the posts of a round pen spaced from the table. Decad IV finishes the job with Ptolemy's theorem. The question to keep: how can a number be known that no compass can draw?
+
+\subsection*{The opening sheet}
+The front tells who was stuck (Ptolemy, needing a chord for every arc when Euclid gave only a few), what he had (Euclid's figures in the circle, III.31, I.47, and Babylonian sixtieths), what had to be built (rules for new chords from old, and a trap for $1\dg$), and where it led (Ptolemy's theorem in Decad IV, and the sine). The back is the timeline, from Babylon to Regiomontanus, with the reason each person is on it. Read the front together on the first day. Come back to the question to keep after plate 8, when the chord of $1\dg$ has been trapped: the answer the decad gives is that a number can be known by pinning it between two bounds that agree to as many places as are needed.
+
+\subsection*{Pacing}
+About twenty days. Plates 3, 6 and 8 may each take three: plate 3 leans on Euclid XIII and the golden ratio, plate 6 uses I.47 twice in one figure, and plate 8's trap is the subtlest argument of the decad. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Compass, ruler, protractor and squared paper. A tape measure and some round things at home: a bucket, a pot lid, a plate.
+\item A calculator with sin, cos, tan and their inverses, in degree mode. A quick test: $\sin 30$ must show $0.5$.
+\end{itemize}
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Forgetting to halve the arc.} $\crd\theta = 120\sin\tfrac{\theta}{2}$, not $120\sin\theta$. And going back, $\sin A$ comes from the chord of $2A$.
+\item \textbf{Dividing by 60 instead of 120.} The sine is the half chord over the radius: $\tfrac12\crd \div 60 = \crd \div 120$.
+\item \textbf{Forgetting to scale.} The table is for radius 60. In a circle of radius $r$, multiply by $\tfrac{r}{60}$.
+\item \textbf{Reading sixtieths as decimals.} $37;4,55$ is not $37.455$. The second place is divided by 60, the third by 3600.
+\item \textbf{Partner versus complement.} The partner of $\theta$ is $180\dg - \theta$ (the arcs make a semicircle), not $90\dg - \theta$.
+\item \textbf{Leaving out $60 - d$ in the half-arc rule.} The second leg is the radius less the distance $d$, not $d$ itself.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{What is a table of chords?}
+\point In Ptolemy's circle (radius 60) every arc has a chord, and a few of them come straight from Euclid: the hexagon's side, the square's side, the triangle's side, the diameter.
+\hist Astronomers needed to turn arcs in the sky into lengths they could calculate with. Hipparchus, about 150 BC, made the first table of chords; it has not survived. Ptolemy, at Alexandria about AD 150, set out his own in the first book of the \emph{Almagest}, from $\tfrac12\dg$ to $180\dg$ by half degrees. He chose a diameter of 120 so that the radius, 60, suits Babylonian sixtieths.
+\watch Mixing up the arc (an angle) with the chord (a length). Forgetting that the table's radius is 60, not 1.
+
+\begin{enumerate}
+\item $\crd 120\dg$ is the side of the triangle in the circle. In a triangle of side $s$ inscribed in a circle of radius $r$, $s = r\sqrt3$. So $60\sqrt3 \approx 103.92$. Book IV: the triangle is IV.2 (and follows from the hexagon of IV.15 by joining every other corner).
+\item Radius 10: $\crd 60\dg$ is the hexagon's side, equal to the radius: 10. $\crd 90\dg$ is the square's side (IV.6): $\sqrt{10^2 + 10^2} = \sqrt{200} \approx 14.14$.
+\item \emph{Why?} All circles are similar: every chord of a larger circle is the same multiple of its radius. A table for radius 60 serves any circle by scaling. A good answer names the scaling; a weaker one says ``it is the same shape'' and stops.
+\item The longest chord is the diameter, 120, on an arc of $180\dg$.
+\item \emph{Look back to Grade 9, Decad IX, plate 8: the golden ratio.} The larger piece is $10 \times \tfrac{\sqrt5 - 1}{2} \approx 10 \times 0.618 = 6.18$ ft.
+\item \emph{Drawing.} A circle of radius 6 squares. Chords on $60\dg$, $90\dg$ and $120\dg$ (measure the centre angles with a protractor). They should measure about 6, $8.5$ and $10.4$ squares. Within a tenth or two of a square is good.
+\item \emph{Proof panel: find $\crd 60\dg$ and $\crd 90\dg$.}
+\begin{itemize}
+\item $\crd 60\dg$ is the hexagon's side. Reason: IV.15; six such arcs make the circle.
+\item So $\crd 60\dg = 60$. Reason: the hexagon's side equals the radius.
+\item $\crd 90\dg$ joins the ends of two radii at right angles. Reason: a quarter of the circle.
+\item $\crd^2 90\dg = 60^2 + 60^2 = 7200$. Reason: I.47.
+\item $\crd 90\dg \approx 84.85$. Reason: the square root.
+\end{itemize}
+To count, the student's wording must say why the hexagon's side is the radius (or cite IV.15) and must use I.47 on the two radii at a right angle.
+\item Radius 30: $\sqrt{30^2 + 30^2} = 30\sqrt2 \approx 42.43$.
+\item Radius 25: the hexagon's side, 25.
+\item \emph{Why must it be true?} The chord and the two radii to its ends make a triangle with $60\dg$ at the centre. The two radii are equal, so the base angles are equal (I.5); the three angles make $180\dg$ (I.32), so each base angle is $60\dg$ too. A triangle with equal angles has equal sides. A weaker answer says ``it is equilateral'' without saying why the base angles are $60\dg$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A bucket rim, radius 6 in. I laid a ruler across and marked a chord of 6 in. Since it equals the radius, the arc is $60\dg$.'' Look for a measured radius, a measured chord, and a reasoned arc: either a chord equal to the radius ($60\dg$), the diameter ($180\dg$), or the arc found from $\sin\tfrac{\theta}{2} = \tfrac{\text{chord}}{2r}$.
+\end{enumerate}
+\think Astronomers measure the sky in arcs, but they calculate with lengths. A chord turns an arc into a length.
+
+%==================================================
+\plate{2}{How is a chord a sine?}
+\point The radius square to a chord halves both chord and arc, so the half chord is $60\sin\tfrac{\theta}{2}$ and $\crd\theta = 120\sin\tfrac{\theta}{2}$; read backward, $\sin A = \crd(2A) \div 120$.
+\hist Indian astronomers found the half chord easier to work with than the whole one. \={A}ryabha\d{t}a, in AD 499, worked with it; the Sanskrit word for it, \emph{jy\={a}}, meant a bowstring. By the usual account it passed into Arabic and then into Latin as \emph{sinus}, our sine.
+\watch Forgetting to halve the arc. Using $\sin\theta$ with radius 60 and getting the half chord, then forgetting to double.
+
+\begin{enumerate}
+\item $\crd 100\dg = 120\sin 50\dg \approx 120 \times 0.76604 \approx 91.93$.
+\item $\sin 10\dg = \crd 20\dg \div 120 \approx 20.84 \div 120 \approx 0.174$. (The arc of $20\dg$ is twice the angle.)
+\item $\crd 180\dg = 120\sin 90\dg = 120 \times 1 = 120$, the diameter.
+\item \emph{Why half?} The radius square to the chord halves the centre angle; the half chord sits opposite that half angle, in a right triangle with the radius (60) for hypotenuse. A good answer names the right triangle and which angle the half chord faces.
+\item \emph{Look back to Grade 9, Decad IX, plate 10: similar triangles from shadows.} $\tfrac{5}{4} = \tfrac{h}{60}$, so $h = 75$ ft.
+\item \emph{Drawing.} A circle of radius 10, a chord on $80\dg$: about $12.9$. Its half: about $6.4$, which is $10\sin 40\dg \approx 6.43$. The square line from the centre should hit the chord at its middle.
+\item \emph{Proof panel: $\crd\theta = 120\sin\tfrac{\theta}{2}$.}
+\begin{itemize}
+\item The radius square to the chord halves it. Reason: III.3.
+\item It also halves the centre angle. Reason: the two triangles have three sides equal (I.8).
+\item The half chord is $60\sin\tfrac{\theta}{2}$. Reason: opposite over hypotenuse, with hypotenuse 60.
+\item $\crd\theta = 120\sin\tfrac{\theta}{2}$. Reason: double the half chord.
+\end{itemize}
+To count, the student's wording must show why the angle is halved (equal triangles), and must use the sine in the right triangle with hypotenuse 60.
+\item $\crd 140\dg = 120\sin 70\dg \approx 120 \times 0.93969 \approx 112.76$.
+\item $120\sin\tfrac{\theta}{2} = 60$, so $\sin\tfrac{\theta}{2} = 0.5$, $\tfrac{\theta}{2} = 30\dg$, $\theta = 60\dg$. (Check: the hexagon's side.)
+\item \emph{Why must it be true?} The two halves of the figure are equal triangles (I.8: two radii, a common side, and equal half chords), so the angles at the centre are equal, and equal centre angles stand on equal arcs (III.26). A weaker answer says ``by symmetry'' without naming the equal triangles.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A plate of radius 5 in. A chord measured 6 in. In Ptolemy's circle that is $6 \times \tfrac{60}{5} = 72$. So $\sin\tfrac{\theta}{2} = 72 \div 120 = 0.6$, and $\tfrac{\theta}{2} \approx 36.9\dg$.'' Look for scaling to radius 60 (or dividing by $2r$ directly) and a sine between 0 and 1.
+\end{enumerate}
+\think The half chord sits in a right triangle with the radius; the whole chord does not. Every right-triangle rule works on it directly.
+
+%==================================================
+\plate{3}{Where do the first chords come from?}
+\point Euclid's decagon and pentagon give the first chords that are not obvious: $\crd 36\dg = 60 \times \tfrac{\sqrt5 - 1}{2} \approx 37.08$ (XIII.9), and $\crd^2 72\dg = 60^2 + \crd^2 36\dg$ (XIII.10).
+\hist Ptolemy opens his table this way in the \emph{Almagest}, with his own short construction for the sides of the decagon and pentagon. He wrote $\crd 36\dg$ as $37;4,55$ and $\crd 72\dg$ as $70;32,3$. Both are right to his last place.
+\watch Squaring $0.618$ instead of $37.08$. Adding the chords instead of their squares in XIII.10.
+
+\begin{enumerate}
+\item $120\sin 18\dg \approx 120 \times 0.30902 \approx 37.08$. The two ways agree.
+\item $120\sin 36\dg \approx 120 \times 0.58779 \approx 70.53$. They agree.
+\item The diagonal stands on two of the five arcs, $144\dg$: $120\sin 72\dg \approx 120 \times 0.95106 \approx 114.13$.
+\item $114.13 \div 70.53 \approx 1.618$, the golden ratio.
+\item \emph{Look back to Grade 9, Decad X, plate 1.} $(6 - 2) \times 180\dg = 720\dg$; $720 \div 6 = 120\dg$.
+\item \emph{Drawing.} A circle of radius 10, arcs of $36\dg$ stepped off ten times round. The side should measure about $6.2$. If the tenth step misses the start by more than a little, the protractor slipped; that is worth noticing.
+\item \emph{Proof panel: find $\crd 72\dg$.}
+\begin{itemize}
+\item The decagon's side is the larger piece of the radius cut in extreme and mean ratio. Reason: XIII.9.
+\item $\crd 36\dg \approx 60 \times 0.618 \approx 37.08$. Reason: Grade 9, Decad IX, plate 8.
+\item Pentagon$^2$ $=$ hexagon$^2$ $+$ decagon$^2$, in the same circle. Reason: XIII.10.
+\item $\crd^2 72\dg \approx 3600 + 1374.9 = 4974.9$. Reason: put in $60^2$ and $37.08^2$.
+\item $\crd 72\dg \approx 70.53$. Reason: the square root.
+\end{itemize}
+To count, the student's wording must cite XIII.9 for the decagon and XIII.10 for the pentagon, and must remember that the hexagon's side is the radius, 60.
+\item Radius 10: $10 \times 0.618 \approx 6.18$.
+\item Radius 10: $\sqrt{100 + 6.18^2} = \sqrt{138.2} \approx 11.76$.
+\item \emph{Why must it be true?} The side and two radii make a triangle with $36\dg$ at the centre and $72\dg$, $72\dg$ at the base: the 72-72-36 triangle of Grade 9, Decad X, plate 5, whose long side over short side is the golden ratio. A weaker answer says ``because of the pentagon'' without naming the 36--72--72 triangle.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Radius 5 cm. Ten steps of $36\dg$. The side measured $3.1$ cm; $5 \times 0.618 = 3.09$.'' Look for the radius times $0.618$ as the check.
+\end{enumerate}
+\think Euclid's figures are exact. A table that starts from them starts from something proved, not measured.
+
+%==================================================
+\plate{4}{How did Ptolemy write his fractions?}
+\point Sixtieths: $a;b,c = a + \tfrac{b}{60} + \tfrac{c}{3600}$, the same scheme as hours, minutes, seconds and degrees, minutes, seconds.
+\hist The Babylonians counted in sixties by about 1800 BC and kept records of the sky in them for centuries. Greek astronomers took the system over for fractions; Ptolemy used it throughout the \emph{Almagest}. Our ``minute'' and ``second'' come from the Latin names for the first and second small parts of a sixtieth.
+\watch Reading $37;4,55$ as $37.455$. Dividing the third place by 60 instead of 3600. When going the other way, forgetting to multiply the leftover by 60 again. On this plate, problems 6 to 11 are short problems.
+
+\begin{enumerate}
+\item $1 + \tfrac{2}{60} + \tfrac{50}{3600} = 1 + 0.03333 + 0.01389 \approx 1.0472$.
+\item $84.853$: the whole part is 84. $0.853 \times 60 = 51.18$: 51. $0.18 \times 60 = 10.8$: about 11. So $84;51,11$.
+\item $2 + \tfrac{15}{60} + \tfrac{36}{3600} = 2 + 0.25 + 0.01 = 2.26$ h.
+\item \emph{Why sixty?} It divides by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, so halves, thirds, quarters, fifths and sixths come out whole. A good answer names thirds (which ten cannot do).
+\item \emph{Look back to Grade 9, Decad X, plate 2.} The triangle's side is $6\sqrt3 \approx 10.39$.
+\item $0;30 = \tfrac{30}{60} = 0.5$.
+\item $\tfrac{47}{60} + \tfrac{8}{3600} = 0.78333 + 0.00222 \approx 0.7856$.
+\item $103.923$: 103. $0.923 \times 60 = 55.38$: 55. $0.38 \times 60 = 22.8$: about 23. So $103;55,23$.
+\item $37\dg\,30' = 37 + \tfrac{30}{60} = 37.5\dg$.
+\item \emph{Why must it be true?} 60 has many divisors, so the common fractions (thirds, quarters, fifths) come out as whole numbers of sixtieths. A weaker answer says ``60 is a big number'' without naming its divisors.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``It is 2:45 in the afternoon: 14.75 hours, or $14;45$.'' With seconds: 2:45:18 is $14 + \tfrac{45}{60} + \tfrac{18}{3600} = 14.755$, or $14;45,18$. Look for both forms agreeing.
+\end{enumerate}
+\think A clock face and an hour divide easily by 2, 3, 4, 5, 6 and 12; that is why the Babylonian sixties lasted.
+
+%==================================================
+\plate{5}{What does a chord tell of its partner?}
+\point Chords on arcs that make a semicircle meet at a right angle on the circle, with the diameter as hypotenuse: $\crd^2\theta + \crd^2(180\dg - \theta) = 120^2$.
+\hist Ptolemy uses this rule early in the \emph{Almagest}: from each chord he has, it gives a second one free. III.31, the right angle in a semicircle, is by tradition credited to Thales.
+\watch Taking the partner as $90\dg - \theta$. Subtracting the chords instead of their squares.
+
+\begin{enumerate}
+\item $\crd 108\dg = \sqrt{14400 - 70.53^2} = \sqrt{14400 - 4974.5} = \sqrt{9425.5} \approx 97.09$. ($72 + 108 = 180$.)
+\item $\crd 120\dg = \sqrt{14400 - 3600} = \sqrt{10800} \approx 103.92$.
+\item The arc that is its own partner is $90\dg$: $\crd^2 90\dg + \crd^2 90\dg = 14400$, so $\crd 90\dg = \sqrt{7200} \approx 84.85$.
+\item $\crd 150\dg = \sqrt{14400 - 31.06^2} = \sqrt{14400 - 964.7} = \sqrt{13435.3} \approx 115.91$.
+\item \emph{Look back to Grade 9, Decad X, plate 3.} The right angle is at $(0, 0)$, so the hypotenuse, from $(10, 0)$ to $(0, 24)$, is a diameter (III.31). Its midpoint is $(5, 12)$; its length is $\sqrt{100 + 576} = 26$, so the radius is 13.
+\item \emph{Drawing.} A semicircle on a diameter of 12 squares. Any chord from one end, and the chord from its far end to the other end of the diameter. The squares of the two should add to about 144. For example, a chord of 6 has a partner of about $10.4$: $36 + 108 = 144$.
+\item \emph{Proof panel.}
+\begin{itemize}
+\item The two chords run from one point on the circle to the ends of a diameter. Reason: their arcs make a semicircle.
+\item The angle between them is right. Reason: III.31.
+\item The diameter, 120, is the hypotenuse. Reason: it is opposite the right angle.
+\item $\crd^2\theta + \crd^2(180\dg - \theta) = 120^2$. Reason: I.47.
+\end{itemize}
+To count, the student's wording must explain why the arcs make a semicircle and cite III.31 for the right angle.
+\item $\crd 160\dg = \sqrt{14400 - 20.84^2} = \sqrt{14400 - 434.3} \approx 118.18$.
+\item $\crd 162\dg = \sqrt{14400 - 18.77^2} = \sqrt{14400 - 352.3} \approx 118.52$.
+\item \emph{Why must it be true?} The angle stands in a semicircle, and every such angle is right (III.31). A good answer names III.31 or proves it from the two isosceles triangles at the centre.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A plate 10 in across. From one point on the rim, chords of 6 in and 8 in to the ends of a diameter. $36 + 64 = 100 = 10^2$.'' Look for the sum of squares compared with the diameter squared.
+\end{enumerate}
+\think Every chord gives its partner for nothing, so half the table comes free once the other half is made.
+
+%==================================================
+\plate{6}{How do you find the chord of half an arc?}
+\point From $\crd\theta$, I.47 twice gives $\crd\tfrac{\theta}{2}$: first the distance $d$ from the centre to the chord, then the chord of half the arc from the half chord and $60 - d$.
+\hist This is Ptolemy's half-arc rule. With it, and the chord of $12\dg$ that his rule for differences gives (Decad IV), he halved his way down to $6\dg$, $3\dg$, $1\tfrac12\dg$ and $\tfrac34\dg$.
+\watch Using $d$ in place of $60 - d$. Forgetting to halve the chord before squaring.
+
+\begin{enumerate}
+\item From $\crd 90\dg \approx 84.85$: half chord $42.43$ (more exactly $42.425$). $d = \sqrt{3600 - 1800} \approx 42.43$. $60 - d \approx 17.57$. $\crd^2 45\dg \approx 1800 + 308.7 = 2108.7$; $\crd 45\dg \approx 45.92$.
+\item From $\crd 36\dg \approx 37.08$: half chord $18.54$. $d = \sqrt{3600 - 343.7} \approx 57.06$. $60 - d \approx 2.94$. $\crd^2 18\dg \approx 343.7 + 8.6 = 352.4$; $\crd 18\dg \approx 18.77$.
+\item $120\sin 15\dg \approx 120 \times 0.25882 \approx 31.06$. It agrees.
+\item \emph{Why?} Halving has a rule: bisect the angle (I.9), or use this plate's I.47 twice. Cutting every arc in three has no compass-and-straightedge construction; Greek geometers looked for one without success, and in 1837 it was proved that none exists. A good answer says halving is always possible and cutting in three, in general, is not.
+\item \emph{Look back to Grade 9, Decad X, plate 4.} Border $6 \times 4 = 24$; area $= \tfrac12 \times 24 \times 3.46 \approx 41.5$.
+\item \emph{Drawing.} Radius 6 squares: the chord on $60\dg$ is 6; the chord of half its arc ($30\dg$) is about $3.1$. The halving point is found by bisecting the angle or the arc with the compass.
+\item \emph{Proof panel: the half-arc rule.}
+\begin{itemize}
+\item The radius through the arc's middle $M$ halves the chord at $N$, at right angles. Reason: equal centre angles; I.4.
+\item $AN = \tfrac12\crd\theta$, and $ON = d = \sqrt{60^2 - AN^2}$. Reason: I.47 in triangle $OAN$.
+\item $NM = 60 - d$. Reason: the radius $OM$ less $ON$.
+\item $AM^2 = AN^2 + NM^2$. Reason: I.47 in triangle $ANM$.
+\item $AM = \crd\tfrac{\theta}{2}$. Reason: $M$ halves the arc.
+\end{itemize}
+To count, the student's wording must name both right triangles and say why $NM$ is $60 - d$.
+\item From $\crd 30\dg \approx 31.06$: half chord $15.53$; $d = \sqrt{3600 - 241.2} \approx 57.96$; $60 - d \approx 2.04$; $\crd^2 15\dg \approx 241.2 + 4.2 = 245.4$; $\crd 15\dg \approx 15.66$.
+\item From $\crd 72\dg \approx 70.53$: half chord $35.265$; $d = \sqrt{3600 - 1243.6} \approx 48.54$; $60 - d \approx 11.46$; $\crd^2 36\dg \approx 1243.6 + 131.3 = 1374.9$; $\crd 36\dg \approx 37.08$. It matches plate 3.
+\item \emph{Why must it be true?} The radius through $M$ halves the arc, so it halves the centre angle. Then the two triangles $OAN$ and $OBN$ have two sides and the angle between them equal (I.4), so the angles at $N$ are equal; equal angles on a straight line are right. A weaker answer says ``it looks square''.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Radius 10 cm, chord on $60\dg$ measured 10 cm. I halved the arc with the compass; the new chord measured $5.2$ cm. The rule gives $5.18$.'' Look for a measured chord, a compass-halved arc, and the rule (scaled) as the check.
+\end{enumerate}
+\think Each halving takes a little more of the bend out of the arc. After a few, the chord and the arc are nearly the same length; plate 7 picks this up.
+
+%==================================================
+\plate{7}{What happens to very small chords?}
+\point For small arcs the chord is very nearly the arc, so chords become nearly proportional to their arcs; this lets you estimate a chord no rule reaches.
+\hist Archimedes, about 250 BC, used the same fact the other way round: the sides of a 96-sided figure in the circle are chords so close to their arcs that they caught $\pi$ between two bounds.
+\watch Expecting exact proportion: the ratio is a hair under 2 when the arc doubles. On this plate, problems 6 to 11 are short problems.
+
+\begin{enumerate}
+\item $4.71 \div 4.5 \approx 1.047$. (From the exact chord, $4.7112 \div 4.5 \approx 1.0469$.)
+\item If chords were proportional, $\crd 1\dg \approx 4.71 \div 4.5 \approx 1.047$. The true value is $1.0472$.
+\item No. $\crd 90\dg \approx 84.85$; twice $\crd 45\dg$ is $2 \times 45.92 = 91.84$. For large arcs the chord falls well short.
+\item The arc is $\tfrac{1}{360}$ of $2\pi \times 60$: $\tfrac{120\pi}{360} = \tfrac{\pi}{3} \approx 1.047$. Almost exactly the chord of $1\dg$.
+\item \emph{Look back to Grade 9, Decad X, plate 6.} $360 \div 12 = 30\dg$.
+\item $\crd 7\tfrac12\dg = 120\sin 3.75\dg \approx 120 \times 0.06540 \approx 7.85$.
+\item $15.66 \div 7.85 \approx 1.995$. (With unrounded chords, $15.663 \div 7.848 \approx 1.996$. Accept either.)
+\item $\crd 3\dg \approx 7.85 \times \tfrac{3}{7.5} = 7.85 \times 0.4 = 3.14$. (From the unrounded $7.848$, $3.139$.) The true value is $3.141$.
+\item \emph{Why low?} The chord of the larger arc falls further short of its arc. So $\crd 7\tfrac12\dg$ is less than $2.5$ times $\crd 3\dg$, and $0.4 \times \crd 7\tfrac12\dg$ comes out under $\crd 3\dg$. A good answer names which chord falls short, and why that makes the estimate low.
+\item \emph{Why must it be true?} A small arc is nearly straight, so its chord nearly equals it; and arcs are exactly proportional to their angles. A weaker answer says ``small things are nearly the same'' without the second half.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The round pen, radius 30 ft. I laid a tape along the rail for 2 ft of arc; the straight chord measured 2 ft as well.'' The rule gives $2 \times 30\sin(\tfrac{1}{30}\text{ rad}) \approx 1.9996$ ft. Look for the honest remark that no tape can tell them apart.
+\end{enumerate}
+\think A curve is as good as straight when the difference is smaller than you can measure, or smaller than the table's last place.
+
+%==================================================
+\plate{8}{How did Ptolemy trap the chord of one degree?}
+\point Chords grow more slowly than their arcs, so $\crd 1\dg$ lies below $\tfrac43\crd\tfrac34\dg$ and above $\tfrac23\crd 1\tfrac12\dg$; the two bounds agree to the place Ptolemy kept, $1;2,50$.
+\hist Halving from $12\dg$ gave Ptolemy $1\tfrac12\dg$ and $\tfrac34\dg$ but never $1\dg$, and no construction cuts an arc in three. So he used an inequality: if one arc is larger than another, its chord is larger in a smaller ratio. Greek geometers before him, Aristarchus among them, had used inequalities of this kind.
+\watch Setting the bounds the wrong way round. A note for you: Ptolemy's $1;34,15$ for $\crd 1\tfrac12\dg$ is rounded up a hair (true $1.57075$), so $\tfrac23 \times 1.5708 = 1.04722$ sits a hair above the true $\crd 1\dg = 1.04718$. At four places, as on the plate, both bounds read $1.0472$ and the point stands. On this plate, problems 6 to 11 are short problems.
+
+\begin{enumerate}
+\item Upper: $\tfrac43 \times 1.5708 \approx 2.0944$. Lower: $\tfrac23 \times 3.1412 \approx 2.0941$. The true $\crd 2\dg = 120\sin 1\dg \approx 2.0943$ falls between.
+\item $120\sin\tfrac12\dg \approx 120 \times 0.0087265 \approx 1.0472$. At four places it falls between the bounds; with more places it sits a hair under the lower one, because Ptolemy's $1;34,15$ is rounded up (see the note above).
+\item Halving $3\dg$ gives $1\tfrac12\dg$, then $\tfrac34\dg$, $\tfrac38\dg$, \dots: each is $3 \div 2^n$, never $1\dg$, since 3 is not a power of 2.
+\item $1 + \tfrac{2}{60} + \tfrac{50}{3600} \approx 1.0472$.
+\item \emph{Look back to Grade 9, Decad X, plate 7.} 8 triangles, 4 at each corner.
+\item $1 + \tfrac{34}{60} + \tfrac{15}{3600} = 1 + 0.56667 + 0.00417 \approx 1.5708$.
+\item $\tfrac23 \times 1.5708 = 1.0472$.
+\item Less. $\crd 1\dg$ is less than twice $\crd\tfrac12\dg$, since chords grow more slowly than arcs.
+\item $1.0472 \div 2 = 0.5236$ (true $0.52360$).
+\item \emph{Why must it be true?} As an arc grows it bends further from straight, so its chord falls further short of it; doubling the arc less than doubles the chord. A weaker answer just restates the rule.
+\item \emph{Your own.} Sample: $\sqrt2$. $1.41^2 = 1.9881$ is under 2 and $1.42^2 = 2.0164$ is over, so $1.41 < \sqrt2 < 1.42$. Look for a number with an upper and a lower bound, each checked, and the bounds as close as the student can make them.
+\end{enumerate}
+\think A number trapped between two bounds that agree to the last place you keep is known to that place, which is all any table knows.
+
+%==================================================
+\plate{9}{How do you work a triangle with chords?}
+\point Ptolemy's table is a table of sines in disguise: $\sin A = \crd(2A) \div 120$, so any right triangle can be worked by chords.
+\hist Astronomers worked their triangles with chords until the half chord took over: in India from \={A}ryabha\d{t}a's time, and in the Islamic world in the tables of al-Batt\={a}n\={\i} about 900. Regiomontanus, in 1464, wrote trigonometry with sines as a subject of its own.
+\watch Looking up the chord of $A$ instead of $2A$. Dividing by 60. On this plate, problems 6 to 11 are short problems.
+
+\begin{enumerate}
+\item $\sin 25\dg = 50.71 \div 120 \approx 0.4226$.
+\item Opposite $= 30 \times \sin 35\dg = 30 \times 68.83 \div 120 \approx 17.21$.
+\item $\cos 25\dg = \sin 65\dg = \crd 130\dg \div 120 \approx 108.76 \div 120 \approx 0.9063$.
+\item Height $= 20\sin 70\dg = 20 \times 112.76 \div 120 \approx 18.79$ ft.
+\item \emph{Look back to Grade 9, Decad X, plate 9.} $\sqrt{4^2 + 4^2 + 7^2} = \sqrt{81} = 9$.
+\item $\crd 60\dg = 60$, so $\sin 30\dg = 60 \div 120 = 0.5$.
+\item $91.93 \div 120 \approx 0.766$.
+\item $12 \times 77.13 \div 120 \approx 7.71$.
+\item $\crd 2A = 120\sin A = 120 \times 0.8 = 96$.
+\item \emph{Why must it be true?} The sine is the half chord over the radius: $\tfrac12\crd \div 60$, which is $\crd \div 120$. A good answer names both the halving and the radius.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A 14 ft ladder against the house at $75\dg$. $\crd 150\dg \approx 115.91$; height $= 14 \times 115.91 \div 120 \approx 13.52$ ft.'' Look for the chord of twice the angle and the division by 120.
+\end{enumerate}
+\think The half chord sits in the right triangle and needs no halving at each step; that is why it won.
+
+%==================================================
+\plate{10}{Posts for the round pen}
+\point The decad together: post spacing on a circle is a chord, and the table, scaled from radius 60 to radius 30, gives every spacing: $60\sin\tfrac{180}{n}$ ft for $n$ posts.
+\hist None of its own: this is a plan for a farm, worked with Ptolemy's table.
+\watch Forgetting to scale by $\tfrac{30}{60}$. Using $\tfrac{360}{n}$ inside the sine without halving.
+
+\begin{enumerate}
+\item 12 posts: arcs of $30\dg$. $\crd 30\dg \approx 31.06$; $\times \tfrac12 = 15.53$ ft.
+\item 20 posts: arcs of $18\dg$. $\crd 18\dg \approx 18.77$; $\times\tfrac12 \approx 9.39$ ft.
+\item 24 rails of $7.83$ ft each round, three rounds: $72 \times 7.83 \approx 564$ ft.
+\item Spacing $60\sin\tfrac{180}{n} \le 10$, so $\sin\tfrac{180}{n} \le \tfrac16$, $\tfrac{180}{n} \le 9.59\dg$, $n \ge 18.8$. So 19 posts (18 posts give $10.42$ ft; 19 give $9.88$ ft).
+\item \emph{Look back to Grade 10, Decad I, plate 4.} $9 \div 12 = 0.75$.
+\item \emph{Drawing.} One square to 5 ft: radius 6 squares. Twelve posts, $30\dg$ apart. A rail should measure about $3.1$ squares, which is $15.5$ ft.
+\item \emph{Proof panel: spacing for $n$ posts.}
+\begin{itemize}
+\item Each rail stands on an arc of $\tfrac{360}{n}$ degrees. Reason: equal arcs round the circle.
+\item In Ptolemy's circle its chord is $\crd\tfrac{360}{n}$. Reason: the table.
+\item The pen's chord is $\tfrac{30}{60}$ of that. Reason: chords scale with the radius (Book VI).
+\item Spacing $= \tfrac12 \times 120\sin\tfrac{180}{n} = 60\sin\tfrac{180}{n}$ ft. Reason: plate 2.
+\end{itemize}
+To count, the student's wording must find the arc, scale from 60 to 30, and halve the arc inside the sine.
+\item The gate replaces one rail: about $7.83$ ft.
+\item Circumference $2\pi \times 30 \approx 188.5$ ft. Rails: $24 \times 7.83 \approx 187.9$ ft (with the unrounded $7.8316$, $188.0$). The rails are about half a foot shorter.
+\item \emph{Why must it be true?} Circles are similar, so every chord is the same multiple of its radius; one table, scaled, serves them all. A weaker answer says ``all circles are round''.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A round herb bed, radius 4 ft, with 8 stakes. Arcs of $45\dg$; $\crd 45\dg \approx 45.92$; $\times\tfrac{4}{60} \approx 3.06$ ft apart.'' Look for the arc $\tfrac{360}{n}$, the chord from the table or $120\sin$, and the scaling.
+\end{enumerate}
+\think A table is quicker and more exact than a protractor laid on rough ground: the builder needs a length to cut, not an angle.
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item The hexagon's side: 60.
+\item $\sqrt{60^2 + 60^2} = \sqrt{7200} \approx 84.85$.
+\item $\sqrt{14400 - 3600} = \sqrt{10800} \approx 103.92$, or $120\sin 60\dg$.
+\item $120\sin 25\dg \approx 120 \times 0.42262 \approx 50.71$.
+\item $77.13 \div 120 \approx 0.643$.
+\item $120\sin\tfrac{\theta}{2} = 120$, so $\tfrac{\theta}{2} = 90\dg$, $\theta = 180\dg$: the diameter.
+\item $\tfrac{15}{60} = 0.25$.
+\item $2 + \tfrac{30}{60} + \tfrac{36}{3600} = 2 + 0.5 + 0.01 = 2.51$.
+\item $0.75 \times 60 = 45$: $15;45$.
+\item $1 + \tfrac{24}{60} + \tfrac{36}{3600} = 1 + 0.4 + 0.01 = 1.41$ h.
+\item $0.5 \times 60 = 30$: $22\dg\,30'$.
+\item $37.08 \times \tfrac{15}{60} = 9.27$.
+\item $\sqrt{14400 - 3600} \approx 103.92$.
+\item $\sqrt{14400 - 41.04^2} = \sqrt{14400 - 1684.3} \approx 112.76$.
+\item $\sqrt{14400 - 91.93^2} = \sqrt{14400 - 8451.1} \approx 77.13$.
+\item $90\dg$, its own partner.
+\item Half chord 30; $d = \sqrt{3600 - 900} = \sqrt{2700} \approx 51.96$.
+\item Half chord $51.96$; $d = \sqrt{3600 - 2699.8} \approx 30.00$; $60 - d \approx 30.00$; $\crd^2 60\dg \approx 2699.8 + 900 = 3599.8$; $\crd 60\dg \approx 60$.
+\item Half chord $45.965$; $d = \sqrt{3600 - 2112.8} \approx 38.56$; $60 - d \approx 21.44$; $\crd^2 50\dg \approx 2112.8 + 459.5 = 2572.3$; $\crd 50\dg \approx 50.72$. (The true value is $50.71$; the difference comes from rounding $91.93$.)
+\item $2.0943 \div 2 \approx 1.047$.
+\item $3 \times 1.0472 = 3.1416$, about $3.142$. The true $\crd 3\dg$ is $3.141$; the estimate is a hair high, as it should be, since chords grow more slowly than arcs.
+\item Both bounds round to $1.047$.
+\item $60 \div 120 = 0.5$.
+\item $16 \times 112.76 \div 120 \approx 15.03$ ft.
+\item $12 \times 50.71 \div 120 \approx 5.07$ ft.
+\item Arcs of $30\dg$: $31.06 \times \tfrac{6}{60} \approx 3.11$ ft.
+\item Six equal arcs of $60\dg$: the chord equals the radius, 4 ft.
+\item Arcs of $12\dg$: $12.54 \times \tfrac{30}{60} \approx 6.27$ ft.
+\end{enumerate}
+
+\end{document}

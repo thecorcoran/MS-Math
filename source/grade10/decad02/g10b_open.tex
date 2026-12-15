@@ -1,0 +1,61 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{10}{II}{Opening}{Measuring what you cannot reach}
+\col{4.9in}
+\head{Who was stuck}
+Surveyors had to measure what they could not walk: the width of a river, the height of a wall from outside it, the level size of a hillside field. Heron of Alexandria, around AD 60, wrote a book on his sighting instrument, the \emph{dioptra}, for such jobs. In China in AD 263, Liu Hui asked how high an island peak stood, and how far off, seen from across the sea.
+
+\head{What they had}
+Euclid's equal and similar triangles. Heron laid out a small triangle on dry ground like the large one across the river, and scaled it up. Liu Hui sighted the peak past two poles a known distance apart, and worked it out by proportion. Each job needed its own figure, built on the spot.
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[thick] (-0.5,0)--(10.5,0);\draw[very thick,river] (9.5,0)--(9.5,4.2);\fill[river] (0,0) circle (3pt);\fill[river] (4,0) circle (3pt);\draw[soft,dashed] (0,0)--(9.5,4.2);\draw[soft,dashed] (4,0)--(9.5,4.2);\node[below] at (0,-0.1) {far};\node[below] at (4,-0.1) {near};\node[right] at (9.6,2.1) {peak};\end{tikzpicture}\end{center}
+{\color{soft}Two sightings of one height: the near angle is the larger.}
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+One method for every right triangle: a table of ratios, so that one angle and one length give all the rest. Indian astronomers tabled the sine; later astronomers added the tangent. Regiomontanus, in 1464, showed how to solve any triangle from such tables. In 1620 Edmund Gunter gave surveyors a chain of 66 ft: ten square chains make an acre.
+
+\head{Where it led}
+To the earth itself, measured by a chain of triangles. Willebrord Snell did it across Holland and published it in 1617, and whole countries were later mapped the same way. Next, Decad III goes back to ask how Ptolemy made his table of chords at all.
+
+\head{Pacing}
+About twenty days. Plates 3, 5, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Solving a right triangle.
+\item When two sides are known.
+\item A height from two sightings.
+\item Across the river.
+\item Bearings: north and east.
+\item Slope and level.
+\item Grades.
+\item Eratosthenes measures the earth.
+\item Measuring the earth yourself.
+\item Mapping the back field.
+\end{enumerate}
+\head{The question to keep}
+How can one angle carry a length across ground you cannot cross?
+\end{minipage}
+\backplain{10}{Decad II \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 600 BC}/Thales/{By tradition, a ship's distance by equal triangles.}/1,
+5.2/{c.\ 300 BC}/Euclid/{What settles a triangle; I.47.}/-1,
+8.8/{c.\ 240 BC}/Eratosthenes/{The earth measured by one angle.}/1,
+12.4/{c.\ 150 BC}/Hipparchus/{The first table of chords.}/-1,
+16.0/{c.\ AD 60}/Heron/{The \emph{Dioptra}: rivers and heights by sighting.}/1,
+19.6/{AD 263}/Liu Hui/{The sea island: a height from two sightings.}/-1,
+23.2/{AD 499}/\={A}ryabha\d{t}a/{The half chord: the sine.}/1,
+26.8/{c.\ 1025}/al-B\={\i}r\={u}n\={\i}/{The earth's size from a mountain's horizon.}/-1,
+30.4/1464/Regiomontanus/{Trigonometry as a subject of its own: every triangle solved.}/1,
+34.0/1617/Snell/{The earth measured by a chain of triangles.}/-1,
+37.6/1620/Gunter/{The surveyor's chain; ten square chains to the acre.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad II puts the ratios to work on the ground: heights, rivers, roads, fields, and the earth itself.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each person is here because of a problem they had: Thales, by tradition, wanted a ship's distance from the shore; Euclid needed to know what settles a triangle; Eratosthenes wanted the size of the earth; Hipparchus wanted to predict the sky, and needed chords to do it; Heron and Liu Hui had to measure what they could not reach; Indian astronomers found the half chord easier to use; al-B\={\i}r\={u}n\={\i} measured the earth again; Regiomontanus wanted triangles solved apart from astronomy; Snell wanted the earth's size more exactly than one long walk could give; Gunter wanted land measured quickly, in acres. Not to scale.};
+\end{tikzpicture}
+\end{document}

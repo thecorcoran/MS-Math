@@ -1,0 +1,61 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{10}{III}{Opening}{A table of chords}
+\col{4.9in}
+\head{Who was stuck}
+Ptolemy, at Alexandria about AD 150, wanted to predict the places of the sun, the moon, and the planets. Every prediction ran through circles and triangles, and every triangle needed the chord of some arc. Euclid could draw only a few chords exactly. The chord of 1\textdegree\ cannot be drawn with compass and straightedge at all. Hipparchus had made a table of chords long before, but it has not survived.
+
+\head{What he had}
+Euclid's figures in the circle: the square (IV.6), the hexagon and the triangle (IV.15), the decagon and the pentagon (XIII.9, XIII.10). The right angle in a semicircle (III.31), and I.47. Babylonian sixtieths, for writing the parts.
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[thick] (0,0) circle (3.2);\fill (0,0) circle (2pt);\node[below] at (0,-0.1) {centre};\draw[river,very thick] (2.77,1.6)--(-2.77,1.6);\draw[soft] (0,0)--(2.77,1.6);\draw[soft] (0,0)--(-2.77,1.6);\draw[soft,dashed] (0,0)--(0,1.6);\node[above] at (0,1.62) {chord};\node[below right] at (1.3,0.75) {60};\end{tikzpicture}\end{center}
+{\color{soft}Ptolemy's circle: radius 60, and a chord on its arc. The dashed line halves it.}
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Rules that make new chords from old ones. The chord of what an arc lacks of a semicircle, by III.31 and I.47. The chord of half an arc, by I.47 twice. For 1\textdegree, which no rule reaches, a trap between two bounds, as Archimedes had trapped $\pi$. Then the table itself: a chord for every half degree from $\tfrac{1}{2}$\textdegree\ to 180\textdegree, written in sixtieths, in the first book of the \emph{Almagest}.
+
+\head{Where it led}
+In Decad IV, to Ptolemy's theorem, which gives the chord of a sum and of a difference and so fills the table. Beyond that, to the sine: Indian astronomers kept the half chord, and in time tables of sines took the place of tables of chords.
+
+\head{Pacing}
+About twenty days. Plates 3, 6, and 8 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Ptolemy's circle and its chords.
+\item The chord as twice a sine.
+\item Decagon and pentagon.
+\item Writing in sixtieths.
+\item Partner chords.
+\item The chord of half an arc.
+\item Very small chords.
+\item Trapping the chord of 1\textdegree.
+\item Triangles by chords.
+\item Posts for the round pen.
+\end{enumerate}
+\head{The question to keep}
+How can a number be known that no compass can draw?
+\end{minipage}
+\backplain{10}{Decad III \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 1800 BC}/Babylon/{Counting in sixties.}/1,
+5.2/{c.\ 600 BC}/Thales/{By tradition, a height from its shadow.}/-1,
+8.8/{c.\ 300 BC}/Euclid/{The decagon and pentagon in the circle.}/1,
+12.4/{c.\ 270 BC}/Aristarchus/{The sun's distance from a right triangle.}/-1,
+16.0/{c.\ 250 BC}/Archimedes/{$\pi$ caught between two bounds.}/1,
+19.6/{c.\ 240 BC}/Eratosthenes/{The earth measured by one angle.}/-1,
+23.2/{c.\ 150 BC}/Hipparchus/{The first table of chords.}/1,
+26.8/{c.\ AD 150}/Ptolemy/{The \emph{Almagest}: chords every half degree.}/-1,
+30.4/{AD 499}/\={A}ryabha\d{t}a/{The half chord: the sine.}/1,
+34.0/{c.\ 900}/al-Batt\={a}n\={\i}/{Sines in place of chords; tables of shadows.}/-1,
+37.6/1464/Regiomontanus/{Trigonometry as a subject of its own.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad III builds the first rows of Ptolemy's table from Euclid's figures, as the \emph{Almagest} does.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each person is here because of a problem they had: the Babylonians needed fine parts for their records of the sky; Thales wanted a height he could not climb; Euclid needed to know what follows from what; Aristarchus wanted the sun's distance; Archimedes wanted the measure of the circle, and trapped what he could not reach; Eratosthenes wanted the size of the earth; Hipparchus and Ptolemy wanted to predict the sky and needed a chord for every arc; Indian astronomers found the half chord easier to use; al-Batt\={a}n\={\i} wanted shadows and sines worked out, not drawn; Regiomontanus wanted triangles solved apart from astronomy. Not to scale.};
+\end{tikzpicture}
+\end{document}

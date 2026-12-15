@@ -1,0 +1,349 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\newcommand{\crd}{\operatorname{crd}}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad IV: Ptolemy's theorem}
+\end{center}
+
+\subsection*{What this decad is for}
+In Decad III your student built the first rows of Ptolemy's table of chords: the chords Euclid's figures give, the partner chord by I.47, the chord of half an arc, and a trap for the chord of $1\dg$. But Ptolemy, at Alexandria about AD 150, needed a chord for every half degree, 360 entries, and halving alone reaches very few of them. He needed a way to make a third chord out of two he already had. This decad is that way.
+
+It begins with one theorem: in any four-sided figure with its corners on a circle, the rectangle of the diagonals equals the two rectangles of opposite sides, added. Plates 1 and 2 state it and prove it, as Ptolemy did, with one well-chosen point. Plate 3 turns it into the chord of a difference, and so finds crd $12\dg$ from crd $72\dg$ and crd $60\dg$. Plates 4 to 7 write the same rules in the language of sines: the sine of a difference, of a sum, of a double angle, of a half angle. Abū al-Wafā', in Baghdad around 980, worked with such rules in sines. Plate 8 shows how Ptolemy filled his whole table with them. Plate 9 divides sine by cosine to get the tangent of a difference, which finds the angle where two lines cross. Plate 10 answers a question Regiomontanus asked in 1471: where should you stand to see a hanging rod (here, a hayloft door) at its largest? The question to keep in view: how can one figure in a circle hold a whole table of chords?
+
+\subsection*{The opening sheet}
+Read the front with your student before plate 1. The order matters: first Ptolemy's need (a chord for every half degree), then what he had (Euclid's circle theorems and the chords of Decad III), then what he built. On the back, the timeline shows eleven people or peoples; each is there because of a problem. Ask your student to name the problem for two or three of them. Abū al-Wafā' is new to the line; Fincke returns from Decad I because plate 9 leans on the tangent, which he named.
+
+\subsection*{Pacing}
+About twenty days. Plates 2, 3 and 5 may each take three: plate 2 is Ptolemy's proof, the longest in the decad; plate 3 is the first time the theorem is put to work, with four chords to keep straight; plate 5 is the sum rule, whose figure takes care to draw. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Compass, protractor, ruler, squared paper.
+\item A calculator with sin, cos, tan and their inverses, set to degrees. A quick test: $\sin 30$ should show $0.5$.
+\item The chord table your student made in Decad III, if it was kept, and the chord values: crd $36\dg \approx 37.08$, crd $60\dg = 60$, crd $72\dg \approx 70.53$, crd $90\dg \approx 84.85$, crd $108\dg \approx 97.08$, crd $120\dg \approx 103.92$, crd $144\dg \approx 114.13$ (all on Ptolemy's diameter of 120, so crd $\theta = 120\sin\tfrac{\theta}{2}$).
+\end{itemize}
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Pairing the wrong sides in Ptolemy's theorem.} The products are of \emph{opposite} sides, never of neighbours. Have your student trace the figure: $AB$ is opposite $CD$, $AD$ is opposite $BC$. The diagonals join opposite corners.
+\item \textbf{Mixing the signs in the sum and difference rules.} For the sine, the sign in the middle matches the sign in the angle: $\sin(A - B)$ has a minus. For the cosine it is the other way: $\cos(A - B)$ has a plus. Each plate's prompt asks this question; let it be asked every time.
+\item \textbf{Thinking $\sin(A + B) = \sin A + \sin B$.} Try it on $30\dg + 60\dg$: $0.5 + 0.866 = 1.366$, more than 1, which no sine can be. Plate 5's question to think about is aimed at this.
+\item \textbf{Mixing up partner chords.} The partner of crd $\theta$ is crd$(180\dg - \theta)$, the chord of what the arc lacks of a semicircle (Decad III, plate 5). In plate 3's rule, crd $\alpha$ is multiplied by the partner of $\beta$, and crd $\beta$ by the partner of $\alpha$.
+\item \textbf{Rounding drift.} Given values are rounded to four places, so answers may differ from the calculator in the last place (plate 8, problem 6 gives $0.1046$; the calculator's $\sin 6\dg$ is $0.1045$). Answers worked from the given values are correct.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{What does Ptolemy's theorem say?}
+\point For any four-sided figure with its corners on a circle, $AC \times BD = AB \times CD + AD \times BC$: the diagonals multiplied equal the opposite sides multiplied, pair by pair, and added. For a rectangle this is I.47.
+\hist Ptolemy needed a chord for every half degree and had only a few. In the first book of the \emph{Almagest} he proves this theorem as a lemma, a tool for the table, and the theorem now bears his name. It may be older; Hipparchus also made a table of chords, but his work is lost, and the \emph{Almagest} is the first place we find it.
+\watch Multiplying neighbouring sides. Forgetting that the theorem needs the corners on a circle.
+
+\begin{enumerate}
+\item Square of side 1. Each diagonal is $\sqrt{1^2 + 1^2} = \sqrt2$. Opposite sides: 1 and 1, 1 and 1. Theorem: $\sqrt2 \times \sqrt2 = 1 \times 1 + 1 \times 1$, that is $2 = 2$.
+\item Trapezoid, parallel sides 4 and 10, legs 5. The two diagonals are equal, call each $d$. Opposite pairs: the legs (5 and 5) and the parallel sides (4 and 10). $d \times d = 5 \times 5 + 4 \times 10 = 25 + 40 = 65$, so $d = \sqrt{65} \approx 8.06$.
+\item By I.47. The long side overhangs the short by $(10 - 4) \div 2 = 3$ at each end. Height: $\sqrt{5^2 - 3^2} = \sqrt{16} = 4$. A diagonal runs $4 + 3 = 7$ across and 4 up: $\sqrt{49 + 16} = \sqrt{65} \approx 8.06$. The two methods agree.
+\item No. Its opposite angles are not supplementary (they are equal, and not right), so its corners cannot all lie on one circle (III.22). The theorem says nothing about it.
+\item \emph{Look back to Grade 9, Decad VIII, plate 3: the distance to the horizon.} Grade 9's rule, $t^2 \approx 1.5h$ with $h$ in feet: $t^2 \approx 1.5 \times 96 = 144$, so $t \approx 12$ miles. (By the radius: $\sqrt{2 \times 3960 \times 0.0182} \approx 12$ too.)
+\item Rectangle 5 by 12: $d \times d = 5 \times 5 + 12 \times 12 = 25 + 144 = 169$, $d = 13$.
+\item Parallel sides 6 and 12, legs 5: $d^2 = 5 \times 5 + 6 \times 12 = 25 + 72 = 97$, $d = \sqrt{97} \approx 9.85$. (Check: overhang 3, height 4, diagonal $\sqrt{9^2 + 4^2} = \sqrt{97}$.)
+\item $P$ on the arc $BC$ that does not hold $A$. The figure $ABPC$ has its corners on the circle in that order, so its diagonals are $AP$ and $BC$, and its opposite pairs are $AB$ with $PC$, and $BP$ with $CA$. Ptolemy: $PA \cdot BC = PB \cdot AC + PC \cdot AB$. All three sides of the triangle are equal, say $s$: $PA \cdot s = PB \cdot s + PC \cdot s$. Divide by $s$: $PA = PB + PC$. A good answer names the four-sided figure and its order of corners before using the theorem.
+\item Square of side 2: diagonals $\sqrt{8} = 2\sqrt2$. $2\sqrt2 \times 2\sqrt2 = 8$; $2 \times 2 + 2 \times 2 = 8$.
+\item \emph{Why?} A rectangle's diagonals are equal, and each is the hypotenuse of a right triangle with legs $a$ and $b$; its opposite sides are equal in pairs, $a$ with $a$ and $b$ with $b$. So the theorem reads $d \cdot d = a \cdot a + b \cdot b$, which is I.47. To count, the answer must say both things: the diagonals are equal (so their product is a square) and the opposite sides are equal (so each product is a square). A weaker answer says ``it has right angles'' without showing the squares appear.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Circle of radius 5 cm. $AB = 6.1$, $BC = 7.4$, $CD = 7.9$, $DA = 6.8$, $AC = 10.0$, $BD = 9.8$. $AC \times BD = 98.0$; $AB \times CD + AD \times BC = 48.2 + 50.3 = 98.5$.'' Look for six measurements, the right pairs, and the two sides of the theorem agreeing within about 1\%.
+\end{enumerate}
+
+%==================================================
+\plate{2}{Why is Ptolemy's theorem true?}
+\point Choose $E$ on the diagonal $AC$ so that $\angle ABE = \angle DBC$; two pairs of similar triangles each give one rectangle, and $AE + EC = AC$ adds them.
+\hist This is Ptolemy's own proof, from the \emph{Almagest}, Book I. He needed the theorem to be certain, because every chord in his table would rest on it; a theorem checked on a few drawings would not do.
+\watch Naming the similar triangles with their corners out of order, which pairs the wrong sides. Forgetting to say why $\angle BAE = \angle BDC$ (both stand on arc $BC$).
+
+\begin{enumerate}
+\item In triangles $ABE$ and $DBC$: $\angle ABE = \angle DBC$, because $E$ was chosen so. $\angle BAE$ is $\angle BAC$, which stands on arc $BC$; $\angle BDC$ stands on the same arc. Angles on one arc are equal (III.21). Two angles equal, so the triangles are similar (the third angles are then equal by I.32).
+\item Matching sides: $AE$ (opposite $\angle ABE$) goes with $DC$ (opposite $\angle DBC$), and $AB$ (opposite the angle at $E$) goes with $DB$ (opposite the angle at $C$). So $AE : AB = CD : BD$, and cross-multiplying gives $AE \times BD = AB \times CD$.
+\item $\angle ABD = \angle ABE + \angle EBD$, and $\angle EBC = \angle EBD + \angle DBC$. The first parts are equal by choice; the second part is shared. Equals added to equals are equal.
+\item $E$ was marked on $AC$, between $A$ and $C$, so the two pieces make the whole.
+\item \emph{Look back to Grade 9, Decad VIII, plate 5: the rim angle is half the centre angle on the same arc (III.20).} $110 \div 2 = 55\dg$.
+\item \emph{Drawing.} Any four-sided figure with its corners on a circle, for example on a circle of radius 4 cm. A typical set: sides 5.7, 5.7, 6.6, 4.6 cm, diagonals 8.0 and 7.9 cm; $8.0 \times 7.9 = 63.2$ and $5.7 \times 6.6 + 4.6 \times 5.7 = 37.6 + 26.2 = 63.8$. Agreement within about 1\% is good measuring.
+\item \emph{Proof panel: Ptolemy's theorem.}
+\begin{itemize}
+\item Mark $E$ on $AC$ with $\angle ABE = \angle DBC$. Reason: an angle can be copied (I.23).
+\item $\triangle ABE \sim \triangle DBC$, so $AE \times BD = AB \times CD$. Reason: $\angle BAE = \angle BDC$ on arc $BC$ (III.21), then equiangular triangles have proportional sides (VI.4).
+\item $\angle ABD = \angle EBC$ and $\angle ADB = \angle ECB$. Reason: add $\angle EBD$ to the equal angles; $\angle ADB$ and $\angle ACB$ stand on arc $AB$ (III.21).
+\item $\triangle ABD \sim \triangle EBC$, so $EC \times BD = AD \times BC$. Reason: VI.4; $EC$ matches $AD$, $BC$ matches $BD$.
+\item $AC \times BD = AB \times CD + AD \times BC$. Reason: add the two results; $AE + EC = AC$.
+\end{itemize}
+To count, the student's wording must give the reason for each pair of equal angles (by choice, by III.21, by adding a shared angle), name both pairs of similar triangles, and end by adding $AE$ and $EC$.
+\item Parallel sides 8 and 14, legs 5: $d^2 = 5 \times 5 + 8 \times 14 = 25 + 112 = 137$, $d = \sqrt{137} \approx 11.70$. (Check: overhang 3, height 4, $\sqrt{11^2 + 4^2} = \sqrt{137}$.)
+\item From the first pair: $AE \times BD = AB \times CD$, so $AE \times 10 = 6 \times 5 = 30$, $AE = 3$.
+\item \emph{Why?} The proof's equal angles come from III.21, which is true only of angles standing on one arc of a circle. If the corners are off the circle, $\angle BAE$ and $\angle BDC$ need not be equal, and the triangles need not be similar. A good answer names the step that fails.
+\item \emph{Your own.} Look for: the figure drawn on a circle; $E$ placed on $AC$ by copying the angle at $B$; the two pairs of triangles pointed out (perhaps shaded in two colours); and the final adding of $AE$ and $EC$. An explanation that shows only one pair has done half the work.
+\end{enumerate}
+
+%==================================================
+\plate{3}{How do you find the chord of a difference?}
+\point With a diameter $AD = 120$ and arcs $AB = \beta$, $AC = \alpha$ on one half, Ptolemy's theorem gives $120 \cdot \crd(\alpha - \beta) = \crd\alpha \cdot \crd(180\dg - \beta) - \crd\beta \cdot \crd(180\dg - \alpha)$.
+\hist Ptolemy had crd $72\dg$ (from the pentagon) and crd $60\dg$ (from the hexagon), but no figure that gave crd $12\dg$. In \emph{Almagest} I.10 he takes the difference by exactly this figure, then halves $12\dg$ again and again. The arc of $12\dg$ mattered because halving it reaches the small steps the table needed.
+\watch Pairing crd $\alpha$ with its own partner. Subtracting before multiplying. Dividing by 60 (the radius) instead of 120 (the diameter).
+
+\begin{enumerate}
+\item $\sin 6\dg \approx 0.104528$; $120 \times 0.104528 \approx 12.54$. It matches the worked example.
+\item $\alpha = 90\dg$, $\beta = 60\dg$. Partner of $\beta$: crd $120\dg \approx 103.92$. Partner of $\alpha$: crd $90\dg \approx 84.85$ (a right angle's partner is itself). $84.85 \times 103.92 \approx 8817.6$; $60 \times 84.85 = 5091.0$. Difference $3726.6$; divide by 120: about $31.06$. (Check: $120\sin 15\dg \approx 31.06$.)
+\item The four-sided figure $ABCD$ has diagonals $AC$ and $BD$ and sides $AB$, $BC$, $CD$, $DA$. $BD$ and $CD$ are chords of the arcs from $B$ and $C$ to the far end of the diameter, $180\dg - \beta$ and $180\dg - \alpha$. The theorem needs every side and diagonal, so it needs these.
+\item $\alpha = 60\dg$, $\beta = 36\dg$. $60 \times 114.13 = 6847.8$; $37.08 \times 103.92 \approx 3853.4$. Difference $2994.4$; $\div 120 \approx 24.95$.
+\item \emph{Look back to Grade 9, Decad VIII, plate 7: crossing chords, $AE \times EB = CE \times ED$.} $3 \times 8 = 4 \times ED$, so $ED = 6$.
+\item \emph{Drawing.} A semicircle on a diameter of 12 squares (radius 6). Arcs of $60\dg$ and $72\dg$ from one end, marked with a protractor at the centre. The chord from the $60\dg$ mark to the $72\dg$ mark should measure about $1.25$ squares ($12\sin 6\dg$). It is small, so readings from $1.1$ to $1.4$ show the idea; scaled by 10 it is crd $12\dg \approx 12.5$ on a diameter of 120.
+\item \emph{Proof panel: the chord of a difference.}
+\begin{itemize}
+\item $AD$ is a diameter; $B$ and $C$ on one half, arc $AB = \beta$, arc $AC = \alpha$. Reason: the figure.
+\item $BC = \crd(\alpha - \beta)$; $BD = \crd(180\dg - \beta)$; $CD = \crd(180\dg - \alpha)$. Reason: each arc is taken from another, the semicircle being $180\dg$.
+\item $AC \cdot BD = AB \cdot CD + AD \cdot BC$. Reason: Ptolemy's theorem.
+\item $120 \cdot \crd(\alpha - \beta) = \crd\alpha \cdot BD - \crd\beta \cdot CD$. Reason: put in $AD = 120$, $AC = \crd\alpha$, $AB = \crd\beta$, and take $AB \cdot CD$ from both sides.
+\end{itemize}
+To count, the student's wording must say why each of $BC$, $BD$, $CD$ is the chord it is (arcs subtracted from arcs), and that the last line comes from the theorem by taking equals from equals.
+\item $48\dg = 108\dg - 60\dg$: $\alpha = 108\dg$, $\beta = 60\dg$. Partners: crd $120\dg \approx 103.92$ and crd $72\dg \approx 70.53$. $97.08 \times 103.92 \approx 10088.6$; $60 \times 70.53 = 4231.8$. Difference $5856.8$; $\div 120 \approx 48.81$.
+\item $12.5434$: whole part 12. $0.5434 \times 60 = 32.604$: 32 sixtieths. $0.604 \times 60 \approx 36.2$: 36 second sixtieths. So $12;32,36$. (Ptolemy's own entry for $12\dg$ is $12;32,36$.)
+\item \emph{Why?} $B$ and $C$ are on the same half of the circle, on the same side of $A$, so the arc from $B$ to $C$ is what is left of arc $AC$ when arc $AB$ is taken away: $\alpha - \beta$. A good answer says ``same side'': if $B$ and $C$ were on opposite sides of $A$, arc $BC$ would be the sum.
+\item \emph{Your own.} Sample: ``crd $36\dg$ from crd $96\dg \approx 89.18$ and crd $60\dg$. Partners: crd $120\dg \approx 103.92$, crd $84\dg \approx 80.30$. $(89.18 \times 103.92 - 60 \times 80.30) \div 120 \approx 37.08$. By sines: $120\sin 18\dg \approx 37.08$.'' Look for the right partners, the division by 120, and a check by $120\sin\tfrac{\theta}{2}$.
+\end{enumerate}
+
+%==================================================
+\plate{4}{What is the sine of a difference?}
+\point Dividing the chord rule by $120 \times 120$ turns it into $\sin(A - B) = \sin A\cos B - \cos A\sin B$; the cosine rule is $\cos(A - B) = \cos A\cos B + \sin A\sin B$. The cosine rule is the partner of the sine rule: squared, $(\sin A\cos B - \cos A\sin B)^2 + (\cos A\cos B + \sin A\sin B)^2 = 1$, by I.47.
+\hist Ptolemy's rule is in chords. Indian astronomers had changed chords to half chords, our sines; al-Battānī and others in the Islamic world took the sine up. Abū al-Wafā' (940--998), working in Baghdad, used the sum and difference rules written for sines, with the half-angle rule, to make sine tables finer than Ptolemy's.
+\watch Using a plus in the sine of a difference. Forgetting that the cosine rule has the opposite sign.
+
+\begin{enumerate}
+\item $\cos 15\dg = \cos 45\dg\cos 30\dg + \sin 45\dg\sin 30\dg = \tfrac{\sqrt2}{2}\cdot\tfrac{\sqrt3}{2} + \tfrac{\sqrt2}{2}\cdot\tfrac12 = \tfrac{\sqrt6 + \sqrt2}{4} \approx \tfrac{2.449 + 1.414}{4} \approx 0.9659$.
+\item $\sin 6\dg = \sin 36\dg\cos 30\dg - \cos 36\dg\sin 30\dg \approx 0.5878 \times 0.8660 - 0.8090 \times 0.5 \approx 0.5090 - 0.4045 = 0.1045$.
+\item $B = A$: $\sin A\cos A - \cos A\sin A = 0$, and $\sin(A - A) = \sin 0\dg = 0$. The rule passes.
+\item $\cos(90\dg - A) = \cos 90\dg\cos A + \sin 90\dg\sin A = 0 \cdot \cos A + 1 \cdot \sin A = \sin A$. The cosine of the complement is the sine, as it should be.
+\item \emph{Look back to Grade 9, Decad IX, plate 2: triangles of the same height have areas as their bases (VI.1).} Smaller $= 50 \times \tfrac{6}{15} = 20$.
+\item \emph{Drawing.} A circle of radius 10 squares, with arms at $45\dg$ and $30\dg$ and a third at $15\dg$. The height of the tip at $15\dg$ should be about $2.6$ squares ($10\sin 15\dg = 2.59$). Heights at $45\dg$ and $30\dg$: about $7.1$ and $5$. The point is that the small height is fixed by the two larger ones, without measuring.
+\item \emph{Proof panel: the chord rule becomes the sine rule.}
+\begin{itemize}
+\item $\crd\theta \div 120 = \sin\tfrac{\theta}{2}$. Reason: Decad III, plate 2: the half chord over the radius 60.
+\item $\crd(180\dg - \theta) \div 120 = \cos\tfrac{\theta}{2}$. Reason: it is $\sin(90\dg - \tfrac{\theta}{2})$, the sine of the complement.
+\item Divide plate 3's rule by $120 \times 120$. Reason: equals divided by equals.
+\item $\sin(A - B) = \sin A\cos B - \cos A\sin B$. Reason: put $A = \tfrac{\alpha}{2}$, $B = \tfrac{\beta}{2}$; the left side is $\crd(\alpha - \beta) \div 120 = \sin(A - B)$.
+\end{itemize}
+To count, the student's wording must show where each of the four chords goes (two become sines, two become cosines) and why dividing by $120 \times 120$ is allowed: one 120 for the left side, one for each chord in each product.
+\item $\sin 24\dg = \sin 60\dg\cos 36\dg - \cos 60\dg\sin 36\dg \approx 0.8660 \times 0.8090 - 0.5 \times 0.5878 \approx 0.7006 - 0.2939 = 0.4067$.
+\item $\cos 6\dg = \cos 36\dg\cos 30\dg + \sin 36\dg\sin 30\dg \approx 0.8090 \times 0.8660 + 0.5878 \times 0.5 \approx 0.7006 + 0.2939 = 0.9945$.
+\item \emph{Why?} The partner chord stands on $180\dg - \theta$; over 120 it is the sine of half that, $90\dg - \tfrac{\theta}{2}$, and the sine of a complement is the cosine. A good answer names the complement; a weaker one says only ``it's the other side of the triangle.''
+\item \emph{Your own.} Sample: ``$\sin 20\dg = \sin(50\dg - 30\dg) \approx 0.7660 \times 0.8660 - 0.6428 \times 0.5 \approx 0.6634 - 0.3214 = 0.3420$. Calculator: $0.3420$.'' Look for an angle written as a difference of two whose sines and cosines are known, the minus sign, and a check.
+\end{enumerate}
+
+%==================================================
+\plate{5}{What is the sine of a sum?}
+\point With a diameter of 1 as one diagonal, every chord is a sine, and Ptolemy's theorem reads $\sin(A + B) = \sin A\cos B + \cos A\sin B$. The cosine rule follows from plate 4: $\cos(A + B) = \sin\bigl((90\dg - A) - B\bigr) = \cos A\cos B - \sin A\sin B$.
+\hist Ptolemy also gave the chord of a sum, from the same theorem; he needed it to step forward from one known chord to the next. Writing the figure with a diameter of 1, so that the chords are sines, is a later way of setting out the same theorem.
+\watch Adding the sines ($\sin A + \sin B$) instead of using the rule. Putting $Q$ and $S$ on the same side of the diameter, which gives a difference instead of a sum.
+
+\begin{enumerate}
+\item $A$ from 3, 4, 5: $\sin A = \tfrac35$, $\cos A = \tfrac45$. $B$ from 5, 12, 13: $\sin B = \tfrac{5}{13}$, $\cos B = \tfrac{12}{13}$. $\sin(A + B) = \tfrac35\cdot\tfrac{12}{13} + \tfrac45\cdot\tfrac{5}{13} = \tfrac{36}{65} + \tfrac{20}{65} = \tfrac{56}{65} \approx 0.8615$.
+\item $\cos(A + B) = \tfrac45\cdot\tfrac{12}{13} - \tfrac35\cdot\tfrac{5}{13} = \tfrac{48}{65} - \tfrac{15}{65} = \tfrac{33}{65} \approx 0.5077$. (Check: $56^2 + 33^2 = 3136 + 1089 = 4225 = 65^2$.)
+\item $\cos 75\dg = \cos 45\dg\cos 30\dg - \sin 45\dg\sin 30\dg = \tfrac{\sqrt6}{4} - \tfrac{\sqrt2}{4} = \tfrac{\sqrt6 - \sqrt2}{4} \approx 0.2588$.
+\item $\sin 90\dg = \sin 30\dg\cos 60\dg + \cos 30\dg\sin 60\dg = \tfrac12\cdot\tfrac12 + \tfrac{\sqrt3}{2}\cdot\tfrac{\sqrt3}{2} = \tfrac14 + \tfrac34 = 1$. Right.
+\item \emph{Look back to Grade 9, Decad IX, plate 4: shadows at one time are proportional.} $\tfrac45 = \tfrac{h}{40}$, $h = 32$ ft.
+\item \emph{Drawing.} Diameter $PR$ of 10 squares; $\angle RPQ = 30\dg$ above, $\angle RPS = 45\dg$ below, with $Q$ and $S$ on the circle. $QS$ should measure about $9.7$ squares ($10\sin 75\dg = 9.66$). Other lengths: $PQ \approx 8.7$, $QR = 5$, $PS = RS \approx 7.1$. Check: $10 \times 9.66 \approx 8.66 \times 7.07 + 7.07 \times 5 \approx 61.2 + 35.4 = 96.6$.
+\item \emph{Proof panel: the sine of a sum.}
+\begin{itemize}
+\item In a circle of diameter 1, a chord is the sine of a rim angle standing on it. Reason: the chord is the diameter times the sine of half its centre angle (Decad III, plate 2), and the rim angle is half the centre angle (III.20).
+\item $QR = \sin A$, $PQ = \cos A$, $RS = \sin B$, $PS = \cos B$. Reason: the angles at $Q$ and $S$ are right (III.31), so these are the sides of right triangles with hypotenuse 1.
+\item $QS = \sin(A + B)$. Reason: $\angle QPS = A + B$ is a rim angle standing on $QS$.
+\item $PR \cdot QS = PQ \cdot RS + PS \cdot QR$. Reason: Ptolemy's theorem on $PQRS$.
+\item $\sin(A + B) = \sin A\cos B + \cos A\sin B$. Reason: put in $PR = 1$ and the four sides.
+\end{itemize}
+To count, the student's wording must say why each chord is a sine (diameter 1, and III.20 or III.31), why $QS$ goes with $A + B$, and must pair opposite sides correctly.
+\item $\sin 105\dg = \sin 60\dg\cos 45\dg + \cos 60\dg\sin 45\dg \approx 0.8660 \times 0.7071 + 0.5 \times 0.7071 \approx 0.6124 + 0.3536 = 0.9659$. (Same as $\sin 75\dg$: the two angles make $180\dg$.)
+\item $0.6 \times 0.6 + 0.8 \times 0.8 = 0.36 + 0.64 = 1$. A sine of 1 means $A + B = 90\dg$. (Here $\sin B = \cos A$: $B$ is the complement of $A$.)
+\item \emph{Why?} A chord equals the diameter times the sine of half the centre angle on it; half the centre angle is the rim angle (III.20); with the diameter 1, the chord is just that sine. A good answer has all three links.
+\item \emph{Your own.} Sample: ``$\sin 80\dg = \sin(50\dg + 30\dg) \approx 0.7660 \times 0.8660 + 0.6428 \times 0.5 \approx 0.6634 + 0.3214 = 0.9848$. Calculator: $0.9848$.'' Look for a plus sign and a check.
+\end{enumerate}
+
+%==================================================
+\plate{6}{What is the sine of a double angle?}
+\point Put $B = A$ in the sum rules: $\sin 2A = 2\sin A\cos A$ and $\cos 2A = \cos^2 A - \sin^2 A = 1 - 2\sin^2 A$.
+\hist No separate history: once the sum rule is known, the double rule comes free, and it is found wherever the sum rule is. Ptolemy's direction was the other one, from an arc to its half; plate 7 turns this rule round to do that.
+\watch Writing $\sin 2A = 2\sin A$. Reading $\sin^2 A$ as $\sin(A^2)$.
+
+\begin{enumerate}
+\item $\sin 60\dg = 2\sin 30\dg\cos 30\dg = 2 \cdot \tfrac12 \cdot \tfrac{\sqrt3}{2} = \tfrac{\sqrt3}{2} \approx 0.866$. Note that $2\sin 30\dg = 1$, which is not $\sin 60\dg$.
+\item $\sin A = \tfrac{5}{13}$, $\cos A = \tfrac{12}{13}$. $\sin 2A = 2 \cdot \tfrac{5}{13} \cdot \tfrac{12}{13} = \tfrac{120}{169} \approx 0.710$. $\cos 2A = \tfrac{144}{169} - \tfrac{25}{169} = \tfrac{119}{169} \approx 0.704$. (Check: $120^2 + 119^2 = 28561 = 169^2$.)
+\item No. $\sin 2A = 2\sin A\cos A$, and for acute $A$, $\cos A < 1$, so $\sin 2A < 2\sin A$. Example: $\sin 60\dg \approx 0.866$, but $2\sin 30\dg = 1$.
+\item $2\sin 45\dg\cos 45\dg = 2 \times 0.7071 \times 0.7071 = 1$. ($\sin 90\dg = 1$.)
+\item \emph{Look back to Grade 9, Decad IX, plate 6: the height to the hypotenuse is the mean proportional, $h^2 = pq$.} $h = \sqrt{3 \times 12} = \sqrt{36} = 6$.
+\item \emph{Drawing.} Two 3-4-5 triangles, back to back along the leg 4, so the bases of 3 make one base of 6 and the hypotenuses of 5 meet at the top. Each half of the top angle is $A$ with $\sin A = \tfrac35$, about $36.9\dg$; the whole top angle should measure about $74\dg$ ($73.7\dg$). Its sine by the rule: $2 \times 0.6 \times 0.8 = 0.96$, and $\sin 73.7\dg \approx 0.96$.
+\item \emph{Proof panel: the double-angle rules.}
+\begin{itemize}
+\item $\sin(A + B) = \sin A\cos B + \cos A\sin B$. Reason: plate 5.
+\item Put $B = A$. Reason: the rule holds for any $B$, so for this one.
+\item $\sin 2A = \sin A\cos A + \cos A\sin A = 2\sin A\cos A$. Reason: the two terms are equal, and equals added.
+\item $\cos 2A = \cos A\cos A - \sin A\sin A = \cos^2 A - \sin^2 A$. Reason: the same, from $\cos(A + B)$.
+\end{itemize}
+To count, the student's wording must say why $B = A$ is allowed (the rule is for every pair of angles) and must show the two equal terms becoming one doubled term.
+\item $\sin 2A = 2 \times 0.28 \times 0.96 = 0.5376$.
+\item $\cos 2A = \cos^2 A - \sin^2 A = (1 - \sin^2 A) - \sin^2 A = 1 - 2\sin^2 A$.
+\item \emph{Why?} $\sin 2A = 2\sin A \times \cos A$, and $\cos A$ is less than 1 for any acute $A$ above $0\dg$; multiplying by something less than 1 makes it smaller. A good answer names the factor $\cos A$.
+\item \emph{Your own.} Sample: ``Our shed roof is pitched 6 in 12 on both sides. At the peak each rafter makes angle $A$ with the upright, $\tan A = \tfrac{12}{6} = 2$, so $\sin A \approx 0.894$, $\cos A \approx 0.447$. The peak angle is $2A$: $\sin 2A \approx 0.80$, $\cos 2A \approx 0.20 - 0.80 = -0.60$. The cosine is negative, so the peak is obtuse: about $126.9\dg$.'' Look for a real double angle, the rule used, and (in a strong answer) the sign of $\cos 2A$ used to tell acute from obtuse.
+\end{enumerate}
+
+%==================================================
+\plate{7}{What is the sine of half an angle?}
+\point From $\cos 2A = 1 - 2\sin^2 A$, the half angle: $\sin^2\tfrac{A}{2} = \tfrac{1 - \cos A}{2}$ and $\cos^2\tfrac{A}{2} = \tfrac{1 + \cos A}{2}$.
+\hist This is Ptolemy's half-arc rule of Decad III, plate 6, in sines. It was the rule he leaned on hardest: from crd $12\dg$ it gave $6\dg$, $3\dg$, $1\tfrac12\dg$ and $\tfrac34\dg$. Abū al-Wafā' used the same rule, in sines, for his finer tables.
+\watch Forgetting the square root. Mixing the minus (sine) and plus (cosine). Using the cosine of the half angle in place of the whole.
+
+\begin{enumerate}
+\item $\sin 22.5\dg = \sqrt{\tfrac{1 - 0.7071}{2}} = \sqrt{0.14645} \approx 0.3827$.
+\item $\cos 15\dg = \sqrt{\tfrac{1 + 0.8660}{2}} = \sqrt{0.9330} \approx 0.9659$.
+\item $\sin 7.5\dg = \sqrt{\tfrac{1 - 0.9659}{2}} = \sqrt{0.01705} \approx 0.1306$. (The calculator's $\sin 7.5\dg$ is $0.1305$; the difference comes from the rounded $0.9659$.)
+\item Each halving gives the cosine of the new half angle too (by the plus rule), and that cosine is all the next halving needs. So the step can be taken again as often as one likes.
+\item \emph{Look back to Grade 9, Decad X, plate 3: the circle around a right triangle has the hypotenuse as diameter.} Hypotenuse from $(16, 0)$ to $(0, 12)$: midpoint $(8, 6)$, length $\sqrt{256 + 144} = 20$, radius 10.
+\item \emph{Drawing.} A circle of radius 10 squares with arms at $60\dg$ and $30\dg$. Heights about $8.7$ and $5$. Check by the rule: $\sin 30\dg = \sqrt{\tfrac{1 - \cos 60\dg}{2}} = \sqrt{0.25} = 0.5$, so a height of 5 on radius 10. The run at $60\dg$ is 5, so $\cos 60\dg = 0.5$, and the rule gives the half.
+\item \emph{Proof panel: the half-angle rule.}
+\begin{itemize}
+\item $\cos 2A = \cos^2 A - \sin^2 A$. Reason: plate 6.
+\item $\cos^2 A = 1 - \sin^2 A$. Reason: I.47, divided through by the square on the hypotenuse.
+\item $\cos 2A = 1 - 2\sin^2 A$. Reason: put in.
+\item $\sin^2 A = \tfrac{1 - \cos 2A}{2}$. Reason: take $\cos 2A$ from both sides and add $2\sin^2 A$; then halve.
+\item $\sin^2\tfrac{A}{2} = \tfrac{1 - \cos A}{2}$. Reason: the rule holds for every angle, so write $\tfrac{A}{2}$ for $A$.
+\end{itemize}
+To count, the student's wording must show the step from $\cos^2 A - \sin^2 A$ to $1 - 2\sin^2 A$ and the renaming of $A$ as $\tfrac{A}{2}$ at the end.
+\item $\sin 30\dg = \sqrt{\tfrac{1 - 0.5}{2}} = \sqrt{0.25} = 0.5$.
+\item $\cos 22.5\dg = \sqrt{\tfrac{1 + 0.7071}{2}} = \sqrt{0.85355} \approx 0.9239$.
+\item \emph{Why?} The rule gives only the square, and both roots square to it. For an angle under $180\dg$, half is under $90\dg$, and the sine of an acute angle is positive. A good answer says why the half is acute.
+\item \emph{Your own.} Sample: ``From $60\dg$ ($\cos 0.5$): $\sin 30\dg = 0.5$, $\cos 30\dg \approx 0.8660$. Then $\sin 15\dg \approx 0.2588$, $\cos 15\dg \approx 0.9659$. Then $\sin 7.5\dg \approx 0.1306$.'' Look for the cosine found at each step (not only the sine) so the next halving can be done.
+\end{enumerate}
+
+%==================================================
+\plate{8}{How did Ptolemy fill his table?}
+\point From $72\dg$ and $60\dg$ the difference gives $12\dg$; halving gives down to $\tfrac34\dg$; sums and differences step by $1\tfrac12\dg$; the trapped crd $1\dg$, halved and combined, fills the half degrees.
+\hist This is \emph{Almagest} I.10 and I.11. Ptolemy's finished table gives the chord of every arc from $\tfrac12\dg$ to $180\dg$ by half degrees, in sixtieths, with a third column, one thirtieth of each step, to help read between the lines. His crd $1\dg$ is $1;2,50$, which is $120\sin\tfrac12\dg$ to the last place he gave.
+\watch Using the sine rule when the cosine is needed. Losing a decimal place in the small products.
+
+\begin{enumerate}
+\item $\sin 19.5\dg = \sin 18\dg\cos 1.5\dg + \cos 18\dg\sin 1.5\dg \approx 0.3090 \times 0.9997 + 0.9511 \times 0.0262 \approx 0.3089 + 0.0249 = 0.3338$.
+\item $\sin 16.5\dg = \sin 18\dg\cos 1.5\dg - \cos 18\dg\sin 1.5\dg \approx 0.3089 - 0.0249 = 0.2840$.
+\item $90 \div 1.5 = 60$.
+\item $12 \div 2 = 6$; $6 \div 2 = 3$; $3 \div 2 = 1\tfrac12$; $1\tfrac12 \div 2 = \tfrac34$.
+\item \emph{Look back to Grade 9, Decad X, plate 5: a pentagon's diagonal is the side times the golden ratio, about 1.618.} $10 \times 1.618 \approx 16.18$.
+\item $\sin 6\dg = \sqrt{\tfrac{1 - 0.9781}{2}} = \sqrt{0.01095} \approx 0.1046$. (The calculator gives $0.1045$; the given $0.9781$ is rounded.)
+\item $\sin 31.5\dg = \sin 30\dg\cos 1.5\dg + \cos 30\dg\sin 1.5\dg \approx 0.5 \times 0.9997 + 0.8660 \times 0.0262 \approx 0.4999 + 0.0227 = 0.5225$.
+\item From $\tfrac12\dg$ to $180\dg$ by halves: $180 \div \tfrac12 = 360$ entries.
+\item \emph{Why?} Every arc these rules build starts from $60\dg$ and $72\dg$, both multiples of $3\dg$ ($60 = 20 \times 3$, $72 = 24 \times 3$); differences keep multiples of $3\dg$, halving gives $3\dg$ times a fraction with a power of 2 below, and sums keep that form. $1\dg$ is $3\dg \times \tfrac13$, and no power of 2 is divisible by 3. A good answer says something like: ``you can only halve, never cut into three.'' (That is why Ptolemy had to trap crd $1\dg$ in Decad III.)
+\item \emph{Why?} Halving only goes down: $12\dg$, $6\dg$, $3\dg$, \ldots. It never reaches $4\tfrac12\dg$ or $19\tfrac12\dg$. Sums of the small arcs with known ones fill in the steps between.
+\item \emph{Your own.} Sample: ``Start from $\sin 4.5\dg \approx 0.07846$ (the calculator's; the worked example gets 0.07847 from rounded values), $\sin 1.5\dg \approx 0.02618$, $\cos 1.5\dg \approx 0.99966$. $\cos 4.5\dg \approx 0.99692$ by I.47. $\sin 6\dg \approx 0.07846 \times 0.99966 + 0.99692 \times 0.02618 \approx 0.10453$; then $\sin 7.5\dg \approx 0.13053$; then $\sin 9\dg \approx 0.15644$.'' Look for each new cosine found (by I.47) before the next sum, and a check against the calculator.
+\end{enumerate}
+
+%==================================================
+\plate{9}{At what angle do two lines cross?}
+\point The tangent of a line's angle is its slope, and $\tan(A - B) = \dfrac{\tan A - \tan B}{1 + \tan A\tan B}$ gives the angle between two lines from their slopes; slopes multiplying to $-1$ give square lines.
+\hist No single person stands behind this plate. The tangent was named by Thomas Fincke in 1583, from the touching line; the slope as a number came with coordinates. Builders who join roofs and surveyors who meet two roads at a corner need exactly this angle.
+\watch Subtracting the slopes and stopping, without dividing. Taking $\tan^{-1}$ of each slope and forgetting to subtract (that works too, but then the rule is not being practised). Reading a 6 in 12 pitch as slope 2 instead of $\tfrac12$.
+
+\begin{enumerate}
+\item Slopes 3 and 1: $\tan\theta = \tfrac{3 - 1}{1 + 3} = \tfrac24 = 0.5$; $\theta = \tan^{-1} 0.5 \approx 26.6\dg$.
+\item Slopes 2 and $-\tfrac12$: the bottom is $1 + 2 \times (-\tfrac12) = 1 - 1 = 0$. The tangent has no value; the lines are square.
+\item Slopes $\tfrac{6}{12} = 0.5$ and $\tfrac{12}{12} = 1$: $\tan\theta = \tfrac{1 - 0.5}{1 + 0.5} = \tfrac{0.5}{1.5} = \tfrac13$; $\theta \approx 18.4\dg$.
+\item $\tan 15\dg = \tfrac{1 - 0.5774}{1 + 0.5774} = \tfrac{0.4226}{1.5774} \approx 0.2679$.
+\item \emph{Look back to Grade 10, Decad I, plate 3: the adjacent side is the hypotenuse times the cosine.} $16 \times \cos 60\dg = 16 \times 0.5 = 8$ ft.
+\item \emph{Drawing.} Two lines through one point, one rising 2 squares for each 1 across, the other 1 for each 2. The angle between should measure about $37\dg$ ($36.9\dg$). The lines are mirror images across the line of slope 1.
+\item \emph{Proof panel: the tangent rule.}
+\begin{itemize}
+\item $\tan A = \sin A \div \cos A$. Reason: opposite and adjacent, each over the hypotenuse; the hypotenuses cancel.
+\item $\tan(A - B) = \dfrac{\sin A\cos B - \cos A\sin B}{\cos A\cos B + \sin A\sin B}$. Reason: plate 4, both rules.
+\item Divide top and bottom by $\cos A\cos B$. Reason: equals divided by equals leave the fraction unchanged.
+\item $\tan(A - B) = \dfrac{\tan A - \tan B}{1 + \tan A\tan B}$. Reason: each piece becomes a tangent, and $\tfrac{\cos A\cos B}{\cos A\cos B} = 1$.
+\end{itemize}
+To count, the student's wording must name the divisor $\cos A\cos B$ and show each of the four pieces becoming a tangent or 1.
+\item Slopes 4 and 1: $\tfrac{4 - 1}{1 + 4} = \tfrac35 = 0.6$; $\theta \approx 31.0\dg$.
+\item Slopes 1 and $-1$: $1 + (1)(-1) = 0$. Square.
+\item \emph{Why?} If $m_1 m_2 = -1$, the bottom $1 + m_1 m_2$ is 0, and a fraction with bottom 0 has no value. The tangent grows without end as the angle nears $90\dg$, so ``no value'' means the angle is $90\dg$. A good answer ties the zero to the right angle, not just to ``you can't divide by zero.''
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The house roof is 8 in 12 and the porch roof below it is 3 in 12. Slopes $0.667$ and $0.25$: $\tan\theta = \tfrac{0.417}{1.167} \approx 0.357$, $\theta \approx 19.7\dg$.'' Look for slopes taken as rise over run, the rule used, and the angle given in degrees.
+\end{enumerate}
+
+%==================================================
+\plate{10}{Seeing the hayloft door}
+\point The door's angle at the eye is $\tan(B - A) = \dfrac{10d}{d^2 + 144}$; it is largest where $d + \tfrac{144}{d}$ is least, at $d = \sqrt{8 \times 18} = 12$ ft.
+\hist In 1471 Regiomontanus put a question to Christian Roder, a professor at Erfurt: from what point on the ground does a hanging rod look largest? It is often called the first problem of finding a greatest value since the Greeks. The plate asks his question of a hayloft door.
+\watch Using the heights the wrong way up ($\tan = \tfrac{d}{8}$). Thinking that nearer is always better. Forgetting that the best distance is the mean proportional of the two heights, not their average.
+
+\begin{enumerate}
+\item At $d = 6$: $\tan(B - A) = \tfrac{60}{36 + 144} = \tfrac{60}{180} = \tfrac13$, about $18.4\dg$. At $d = 24$: $\tfrac{240}{576 + 144} = \tfrac{240}{720} = \tfrac13$, also about $18.4\dg$.
+\item At $d = 12$: $\tfrac{120}{144 + 144} = \tfrac{120}{288} \approx 0.4167$, about $22.6\dg$.
+\item $\tan(B - A) = \dfrac{10}{d + 144/d}$, largest when the bottom is least. By the two means (Grade 9, Decad IX, plate 7), $d + \tfrac{144}{d} \ge 2\sqrt{144} = 24$, with equality only at $d = \tfrac{144}{d}$, $d = 12$. A good answer names the bottom as the thing to make small.
+\item Heights 9 and 16: best $d = \sqrt{9 \times 16} = 12$ ft. Angle: $\tan = \tfrac{7 \times 12}{144 + 144} = \tfrac{84}{288} \approx 0.2917$, about $16.3\dg$.
+\item \emph{Look back to Grade 10, Decad I, plate 7: the angle of a pitch.} $\tan^{-1}\tfrac{6}{12} = \tan^{-1} 0.5 \approx 26.6\dg$.
+\item \emph{Drawing.} Wall upright, eye-level line across, one square to 2 ft. The door from 4 to 9 squares up the wall. Eyes at 3, 6 and 12 squares from the wall. Measured angles should come out about $18\dg$, $23\dg$, $18\dg$: the middle one largest, the near and far ones equal.
+\item \emph{Proof panel: 12 ft is best.}
+\begin{itemize}
+\item $\tan(B - A) = \dfrac{10}{d + 144/d}$. Reason: divide top and bottom of $\tfrac{10d}{d^2 + 144}$ by $d$.
+\item $d + \tfrac{144}{d} \ge 2\sqrt{144} = 24$. Reason: the arithmetic mean of two numbers is never less than their geometric mean (Grade 9, Decad IX, plate 7), and here the product is 144.
+\item Equal only when $d = \tfrac{144}{d}$, so $d = 12$. Reason: the two means agree only for equal numbers.
+\item The largest angle is $\tan^{-1}\tfrac{10}{24} \approx 22.6\dg$. Reason: for acute angles, a larger tangent means a larger angle.
+\end{itemize}
+To count, the student's wording must explain why the product $d \times \tfrac{144}{d}$ is fixed at 144 and why a smaller bottom gives a larger angle.
+\item At $d = 8$: $\tfrac{80}{64 + 144} = \tfrac{80}{208} \approx 0.3846$, about $21.0\dg$. At $d = 18$: $\tfrac{180}{324 + 144} = \tfrac{180}{468} \approx 0.3846$, about $21.0\dg$.
+\item Heights 2 and 5: best $d = \sqrt{2 \times 5} = \sqrt{10} \approx 3.16$ ft.
+\item \emph{Why?} Put $\tfrac{144}{d}$ in place of $d$: $\tfrac{10 \cdot 144/d}{(144/d)^2 + 144}$; multiply top and bottom by $\tfrac{d^2}{144}$ to get $\tfrac{10d}{144 + d^2}$, the same. In words: $8 \times 18 = 144$, so 8 and 18 are a pair on either side of 12, just as 6 and 24 are. A good answer either shows the algebra or names the pairing $d \times d' = 144$.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The window over our garage runs from 3 ft to 7 ft above my eye. Best distance $\sqrt{21} \approx 4.6$ ft; the angle there is $\tan^{-1}\tfrac{4}{2 \times 4.58} \approx 23.6\dg$.'' Look for two heights measured from eye level (not from the ground), the square root of their product, and an angle.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item $d \times d = 9 \times 9 + 12 \times 12 = 81 + 144 = 225$; $d = 15$.
+\item The board is a rectangle with corners on the rim, so its diagonal is the diameter, 5 ft. $5 \times 5 = 3 \times 3 + L \times L$, so $L^2 = 16$, $L = 4$ ft.
+\item The square's diagonal is the window's diameter. $d \times d = 2 \times 2 + 2 \times 2 = 8$; $d = \sqrt8 \approx 2.83$ ft.
+\item $d^2 = 5 \times 5 + 5 \times 11 = 25 + 55 = 80$; $d = \sqrt{80} \approx 8.94$.
+\item $d^2 = 5 \times 5 + 2 \times 8 = 25 + 16 = 41$; $d = \sqrt{41} \approx 6.40$.
+\item $AB \times CD$ and $AD \times BC$: the opposite sides.
+\item Ptolemy on $ABPC$: $PA \times 7 = PB \times 7 + PC \times 7$, so $PA = 3 + 5 = 8$.
+\item $\sin 20\dg \approx 0.34202$; $120 \times 0.34202 \approx 41.04$.
+\item The partner is crd $120\dg = \sqrt{120^2 - 60^2} = \sqrt{14400 - 3600} = \sqrt{10800} \approx 103.92$ (Decad III, plate 5).
+\item $18 = 90 - 72$: $\alpha = 90\dg$, $\beta = 72\dg$. Partners: crd $108\dg$ for $\beta$, crd $90\dg$ for $\alpha$. $(84.85 \times 97.08 - 70.53 \times 84.85) \div 120 = 84.85 \times 26.55 \div 120 \approx 18.77$. (Check: $120\sin 9\dg \approx 18.77$.)
+\item $0.54 \times 60 = 32.4$: 32; $0.4 \times 60 = 24$. So $12;32,24$.
+\item $84 = 144 - 60$: $\alpha = 144\dg$, $\beta = 60\dg$. Partners: crd $120\dg \approx 103.92$ for $\beta$, crd $36\dg \approx 37.08$ for $\alpha$. $(114.13 \times 103.92 - 60 \times 37.08) \div 120 = (11860.4 - 2224.8) \div 120 \approx 80.30$.
+\item $0.8660 \times 0.7071 - 0.5 \times 0.7071 \approx 0.6124 - 0.3536 = 0.2588$.
+\item $0.5 \times 0.7071 + 0.8660 \times 0.7071 \approx 0.3536 + 0.6124 = 0.9659$.
+\item $\cos A = \tfrac45$, $\cos B = \tfrac{15}{17}$. $\tfrac35 \cdot \tfrac{15}{17} + \tfrac45 \cdot \tfrac{8}{17} = \tfrac{45}{85} + \tfrac{32}{85} = \tfrac{77}{85} \approx 0.906$.
+\item $\tfrac45 \cdot \tfrac{15}{17} - \tfrac35 \cdot \tfrac{8}{17} = \tfrac{60}{85} - \tfrac{24}{85} = \tfrac{36}{85} \approx 0.424$.
+\item $0.5 \times 0.7071 - 0.8660 \times 0.7071 \approx 0.3536 - 0.6124 = -0.2588$. Negative, as an angle past $90\dg$ should have.
+\item $0.8 \times 0.8 - 0.6 \times 0.6 = 0.64 - 0.36 = 0.28$.
+\item $2 \cdot \tfrac{8}{17} \cdot \tfrac{15}{17} = \tfrac{240}{289} \approx 0.830$.
+\item $\tfrac{225}{289} - \tfrac{64}{289} = \tfrac{161}{289} \approx 0.557$.
+\item $1 - 2 \times 0.36 = 1 - 0.72 = 0.28$.
+\item $\sqrt{\tfrac{1 + 0.9659}{2}} = \sqrt{0.98295} \approx 0.9914$.
+\item $\sqrt{\tfrac{1 - 0.3090}{2}} = \sqrt{0.3455} \approx 0.5878$.
+\item The angle at the top is $2 \times 25\dg = 50\dg$. $\sin 50\dg = 2 \times 0.4226 \times 0.9063 \approx 0.7660$.
+\item $\tfrac{3 - 2}{1 + 6} = \tfrac17 \approx 0.143$; $\theta \approx 8.1\dg$.
+\item $\tfrac{0.25 - 0.1}{1 + 0.025} = \tfrac{0.15}{1.025} \approx 0.146$; $\theta \approx 8.3\dg$.
+\item Slopes $\tfrac{4}{12} = \tfrac13$ and $\tfrac{9}{12} = 0.75$: $\tfrac{0.75 - 0.3333}{1 + 0.25} = \tfrac{0.4167}{1.25} = \tfrac13$; $\theta \approx 18.4\dg$.
+\item $d = \sqrt{6 \times 24} = \sqrt{144} = 12$ ft. (There the angle is $\tan^{-1}\tfrac{18}{24} \approx 36.9\dg$.)
+\end{enumerate}
+
+\end{document}

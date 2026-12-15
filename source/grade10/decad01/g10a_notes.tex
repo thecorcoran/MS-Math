@@ -1,0 +1,350 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\DeclareMathSizes{10.95}{10.95}{10}{10}
+\DeclareMathSizes{12}{12}{10}{10}
+\DeclareMathSizes{14.4}{14.4}{10.5}{10}
+\DeclareMathSizes{17.28}{17.28}{12}{10}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dg}{^\circ}
+\newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\point}{\par\textbf{The point.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
+\newcommand{\plate}[2]{\section*{Plate #1: #2}}
+\begin{document}
+
+\vspace*{-0.3in}\begin{center}
+{\Large\bfseries Teacher's notes}\\[4pt]
+{\large Grade 10, Decad I: A ratio for each angle}
+\end{center}
+
+\subsection*{What this decad is for}
+In Grade 9 your student proved that triangles with equal angles have proportional sides (Euclid I.32 and VI.4), and used that to measure trees by their shadows and creeks by sighting. This decad takes one more step. If every right triangle with a $30\dg$ angle has the same shape, then the ratio of any two of its sides belongs to the angle, not to the triangle. Those ratios get names (sine, cosine, tangent), a few get exact values, and the rest are read from a table or a calculator. With them a height, a distance or an angle can be found from one measurement and one angle, with no shadow needed.
+
+The decad builds one plate at a time: why the angle fixes the ratios (plate 1); the sine, cosine and tangent (plates 2 to 4); the exact values at $30\dg$, $45\dg$ and $60\dg$ (plate 5); how a table is made and read between its entries (plate 6); finding the angle from the sides (plate 7); Aristarchus' triangle in the sky (plate 8); elevation and depression with a homemade sighting tool (plate 9); and a woodshed roof that uses every ratio (plate 10). The question to keep in view: why should an angle, which has no length, fix the ratio of two lengths?
+
+\subsection*{The opening sheet}
+Read the front together on the first day. It tells the decad as a need and an answer: Aristarchus had a right triangle in the sky and knew its angle, but there was no list of ratios to read, so he could only trap the answer between 18 and 20. Euclid had already shown that the ratio was fixed by the angle; what was missing was the ratio itself, worked out and written down. Hipparchus and Ptolemy built tables of chords; Indian astronomers halved the chord, which became our sine; tables of shadows gave the tangent; the names came last, in 1583, 1595 and 1620. The back is the timeline, ``the river so far''. Each person on it is there because of a problem; ask your student to say the problem for two or three of them. The question on the front (why an angle should fix a ratio of lengths) is answered on plate 1 and should be asked again on plate 10.
+
+\subsection*{Pacing}
+About twenty days. Plates 5, 6 and 10 may each take three. Plate 5 has two figures to build and a proof with five steps, and its exact values are worth learning by heart. Plate 6 asks for a hand-made table of sines, measured from a drawing, and estimating between entries takes practice. Plate 10 has many steps on one roof, and the drawing with overhangs is slow. Plates 3 and 4 are lighter once plate 2 is understood. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{What to have on hand}
+\begin{itemize}
+\item Protractor, compass, ruler, squared paper.
+\item A calculator with sin, cos, tan and their inverses (from plate 7 on; plates 1 to 6 can be done without one, apart from the square roots on plate 5).
+\item For plate 9: a protractor, a drinking straw, thread and a small weight (a washer or nut), taped together as a sighting tool; a tape measure.
+\item For plates 3, 4 and 10: a board or ladder to lean, and a roof, ramp or stair to measure.
+\end{itemize}
+\textbf{About the calculator mode.} Every plate works in degrees. A calculator left in radian mode gives wrong answers that look reasonable: $\sin 30$ shows $-0.988$ instead of $0.5$. Before each lesson, have your student type $\sin 30$. If it does not show $0.5$, switch to degree mode (often marked DEG, or a MODE or DRG key).
+
+\subsection*{Common stumbles across the decad}
+\begin{enumerate}
+\item \textbf{Naming the sides from the wrong angle.} ``Opposite'' and ``adjacent'' depend on which acute angle is meant. Have your student mark the angle first, then label the side across from it (opposite), the side touching it that is not the hypotenuse (adjacent), and the hypotenuse.
+\item \textbf{Multiplying when they should divide.} If the hypotenuse is known, the legs are hypotenuse times sine or cosine. If a leg is known and the hypotenuse wanted, divide. Ask: ``Is the side you want longer or shorter than the one you have?'' The hypotenuse is always the longest.
+\item \textbf{Reading $\sin^{-1}$ as $1 \div \sin$.} $\sin^{-1} 0.5$ is the angle whose sine is $0.5$ (that is $30\dg$), not $1 \div \sin 0.5$.
+\item \textbf{Forgetting the eye height} on sighting problems (plate 9). The right triangle begins at the eye, not at the ground.
+\item \textbf{Calculator in radian mode.} See above.
+\end{enumerate}
+
+\newpage
+
+%==================================================
+\plate{1}{Why does the angle fix the ratios?}
+\point Right triangles with one equal acute angle have all their angles equal (I.32), so they are similar (VI.4), and the ratio of any two corresponding sides is the same however large the triangle. The ratio belongs to the angle.
+\hist Measuring heights by similar triangles is old. By tradition Thales, about 600 BC, found a pyramid's height from its shadow, waiting for the hour when a stick's shadow equalled the stick. Euclid, about 300 BC, gave the proofs that make the method sure: the angle sum (I.32) and equal angles giving proportional sides (VI.4). What no Greek of Thales' time had was a list of the ratios themselves; that came later, with Hipparchus.
+\watch Pairing the wrong sides (short leg of one with long leg of the other). Thinking a larger triangle has larger ratios.
+
+\begin{enumerate}
+\item The 3, 4, 5 triangle grown so the hypotenuse is 20: the scale is $20 \div 5 = 4$. Legs $3 \times 4 = 12$ and $4 \times 4 = 16$.
+\item Each ramp makes a right triangle with legs 1 and 12 (in some unit). The right angles are equal and the legs about them are in the same ratio, so the triangles are similar (VI.6), and their angles are equal. Yes, the same angle.
+\item The ratio short leg : hypotenuse is $8 : 16 = 1 : 2$ in any $30\dg$ right triangle. With short leg 5, the hypotenuse is $2 \times 5 = 10$.
+\item No. Same angle, same shape, same ratio. Only the sides grow.
+\item \emph{Look back to Grade 9, Decad VI, plate 9: which rectangle holds the most.} 80 ft of fence makes a half-perimeter of 40 ft. The area $x(40 - x)$ is greatest when $x = 20$: a 20 by 20 square, 400 sq ft.
+\item \emph{Drawing.} Right triangles with legs 2 by 4, 3 by 6 and 4 by 8 squares. The hypotenuses should measure about $4.47$, $6.71$ and $8.94$ squares ($\sqrt{20}$, $\sqrt{45}$, $\sqrt{80}$). The small angle in each is about $26.6\dg$ (readings of $26\dg$ to $27\dg$ are fine). The point the drawing must show: the same small angle in all three, and short leg $\div$ hypotenuse about $0.45$ in each.
+\item \emph{Proof panel: the ratio depends only on the angle.}
+\begin{itemize}
+\item Both triangles have a right angle and an equal angle $A$. Reason: given.
+\item Their third angles are equal. Reason: I.32, the angles of a triangle make two right angles, so the third is what remains.
+\item The triangles are similar. Reason: all three angles are equal.
+\item $a : c = a' : c'$. Reason: VI.4, equiangular triangles have proportional sides.
+\item The ratio $a : c$ is fixed by $A$ alone. Reason: any two such triangles agree.
+\end{itemize}
+To count, the student's wording must reach ``all three angles equal'' through I.32 and then use VI.4 to get the equal ratio.
+\item $5, 12, 13$ grown so the shortest side is 15: scale $15 \div 5 = 3$. Hypotenuse $13 \times 3 = 39$.
+\item Hypotenuse $\sqrt{7^2 + 24^2} = \sqrt{625} = 25$. Short leg $\div$ hypotenuse $= \tfrac{7}{25} = 0.28$.
+\item \emph{Why must it be true?} The two triangles have all three angles equal (the right angle, the given angle, and the third by I.32), so they are similar and their sides are proportional (VI.4). A weaker answer says ``they look the same'' without naming the third angle or the proportional sides.
+\item \emph{Your own.} Sample: ``The small set square in the drawer and the big triangle of the shed's corner brace both have a right angle and a $45\dg$ angle. The small one has legs 4 in, the brace 18 in.'' Look for a right angle in each, one more angle matched, and a ratio checked (here legs equal in both).
+\end{enumerate}
+
+%==================================================
+\plate{2}{What is a sine?}
+\point The sine of an acute angle in a right triangle is the side opposite it divided by the hypotenuse; given the hypotenuse and the angle, the height is hypotenuse times sine.
+\hist Greek astronomers needed to turn angles in the sky into lengths, and worked with whole chords of a circle. Indian astronomers found the half chord easier to use, since it is one side of a right triangle; \={A}ryabha\d{t}a's book of AD 499 gives a table of them. They called it \emph{jy\={a}}, a bowstring. Arabic writers took the word over as \emph{j\={\i}ba}; written without vowels, it was read as \emph{jaib}, a fold or pocket, and twelfth-century translators put that into Latin as \emph{sinus}. Hence our \emph{sine}.
+\watch Using the adjacent side instead of the opposite. Writing the ratio upside down (hypotenuse over opposite).
+
+\begin{enumerate}
+\item In 5, 12, 13 the side opposite the angle is 5 and the hypotenuse 13: $\sin A = \tfrac{5}{13} \approx 0.385$.
+\item The ramp is the hypotenuse: rise $= 16 \sin 10\dg \approx 16 \times 0.174 = 2.784$, about $2.78$ ft.
+\item No. The sine is a side over the hypotenuse, and the hypotenuse is the longest side (it faces the largest angle, I.19), so the ratio is less than 1.
+\item The string is the hypotenuse: height $= 150 \sin 40\dg \approx 150 \times 0.643 = 96.45$, about $96.5$ ft (above the hand that holds the string).
+\item \emph{Look back to Grade 9, Decad VII, plate 2: $y = x^2$.} $f(-4) = (-4)^2 = 16$.
+\item Hypotenuse $\sqrt{8^2 + 15^2} = \sqrt{289} = 17$. $\sin A = \tfrac{8}{17} \approx 0.471$.
+\item In the 30-60-90 triangle with hypotenuse 2 the short leg is 1, and it faces the $30\dg$ angle. $\sin 30\dg = \tfrac12$.
+\item $24 \sin 75\dg \approx 24 \times 0.966 = 23.18$, about $23.2$ ft.
+\item $14 \sin 25\dg \approx 14 \times 0.423 = 5.922$, about $5.92$ ft.
+\item \emph{Why must it be true?} The right angle is the largest angle of the triangle, so the side facing it, the hypotenuse, is the longest side (I.19). A side divided by a longer side is less than 1. A weaker answer says only ``the hypotenuse is biggest'' without saying why.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our stepladder leg is 6 ft long and its top is 5.6 ft up. $\sin A = 5.6 \div 6 \approx 0.93$.'' Look for a length along the slope (the hypotenuse), a height (opposite), and the division the right way round. A calculator check: $\sin^{-1} 0.93 \approx 68\dg$, which can wait for plate 7.
+\end{enumerate}
+
+%==================================================
+\plate{3}{What is a cosine?}
+\point The cosine is the side next to the angle over the hypotenuse; because the two acute angles make $90\dg$, it is the sine of the other angle: $\cos A = \sin(90\dg - A)$.
+\hist Once tables of sines existed, the side next to an angle could be found from the sine of the other angle, so there seemed no need for a second table. Medieval and early modern Latin writers called it the ``sine of the complement'' (\emph{sinus complementi}). Edmund Gunter, an English mathematician, shortened this to \emph{co.sinus} in his table of 1620, and the name stuck.
+\watch Thinking cosine is a new ratio with its own table, rather than the sine read from the other angle. Taking adjacent over opposite.
+
+\begin{enumerate}
+\item In the 30-60-90 triangle with hypotenuse 2, the side next to $60\dg$ is the short leg, 1. $\cos 60\dg = \tfrac12$.
+\item $\cos 65\dg = \sin(90\dg - 65\dg) = \sin 25\dg \approx 0.423$.
+\item The board is the hypotenuse; its foot is the side next to the $55\dg$ angle. $12 \cos 55\dg \approx 12 \times 0.574 = 6.888$, about $6.89$ ft.
+\item It shrinks, from 1 at $0\dg$ (the adjacent side is nearly the whole hypotenuse) to 0 at $90\dg$.
+\item \emph{Look back to Grade 9, Decad VII, plate 4: moving the vertex.} $y = (x - 2)^2 + 7$ has its vertex at $(2, 7)$.
+\item \emph{Drawing.} Hypotenuse 10 squares at $40\dg$ to the base. The base (adjacent) should measure about $7.7$ squares and the upright leg about $6.4$. Divided by 10: $\cos 40\dg \approx 0.766$ and $\sin 40\dg \approx 0.643$. Readings within about $0.1$ square are fine. The other acute angle is $50\dg$, and the base is opposite it: $\sin 50\dg \approx 0.766$ too.
+\item \emph{Proof panel: $\cos A = \sin(90\dg - A)$.}
+\begin{itemize}
+\item The acute angles $A$ and $B$ make $90\dg$. Reason: I.32; with the right angle they make $180\dg$.
+\item The side next to $A$ is opposite $B$. Reason: the figure; the leg that touches $A$ faces $B$.
+\item $\cos A = \tfrac{b}{c} = \sin B$. Reason: the definitions (adjacent over hypotenuse for $A$, opposite over hypotenuse for $B$).
+\item $\cos A = \sin(90\dg - A)$. Reason: $B = 90\dg - A$.
+\end{itemize}
+To count, the student's wording must say both that the acute angles add to $90\dg$ and that the same leg is adjacent to one and opposite the other.
+\item $20 \cos 65\dg \approx 20 \times 0.423 = 8.46$, about $8.46$ ft out.
+\item $\cos A = 0.6 = \tfrac35$: adjacent 3, hypotenuse 5, so the opposite side is 4 (I.47). $\sin A = \tfrac45 = 0.8$.
+\item \emph{Why must it be true?} The two acute angles make $90\dg$, and the side next to $A$ is the side opposite $B = 90\dg - A$, so the same fraction is the cosine of one and the sine of the other. A weaker answer quotes the rule without naming the shared side.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A 6 ft board leaned on the shed, its foot 2.5 ft out. $\cos A = 2.5 \div 6 \approx 0.42$.'' Look for the foot as the adjacent side, the board as hypotenuse, and the division the right way round.
+\end{enumerate}
+
+%==================================================
+\plate{4}{What is a tangent?}
+\point The tangent is opposite over adjacent, the rise over the run: it is the slope of the angle's arm. Unlike sine and cosine it has no upper limit.
+\hist Shadows gave the tangent before it had its name. A stick set upright casts a shadow whose length, for a given height of the sun, is fixed; Islamic astronomers such as al-Batt\={a}n\={\i}, about AD 900, made tables of shadows for every angle of the sun. The name came from the circle: Thomas Fincke, a Danish mathematician, called the ratio \emph{tangens} (``touching'') in 1583, after the line that touches the circle, described in words in the plate's Today (draw it for your student: a circle of radius 1, the angle at the centre, and the line touching the circle at the end of one arm, cut off by the other arm).
+\watch Using the hypotenuse. Thinking tangents, like sines, stop at 1.
+
+\begin{enumerate}
+\item In 3, 4, 5 the side opposite the angle is 3 and the adjacent side 4. $\tan A = \tfrac34 = 0.75$.
+\item Rise 1 over run 20: $\tan A = 0.05$, a 5\% grade.
+\item In the $45\dg$ right triangle the legs are equal, so opposite over adjacent is 1.
+\item Yes. Past $45\dg$ the rise is longer than the run, so the ratio passes 1, and it grows without limit as the angle nears $90\dg$.
+\item \emph{Look back to Grade 9, Decad VII, plate 6: where the curve crosses the line.} $x^2 - 5x + 6 = (x - 2)(x - 3)$, so the zeros are 2 and 3.
+\item \emph{Drawing.} From one point, a line going 2 across and 1 up (slope $\tfrac12$), one going 1 and 1 (slope 1), one going 1 across and 2 up (slope 2). The angles with the level should read about $26.6\dg$, $45\dg$ and $63.4\dg$. Doubling the slope does not double the angle: that is worth remarking.
+\item \emph{Proof panel: the slope of the arm is $\tan A$.}
+\begin{itemize}
+\item From the corner, go 1 across and up to the arm. Reason: this makes a right triangle.
+\item Its opposite side is the rise. Reason: it is square to the level.
+\item Its adjacent side is the run, 1. Reason: it lies along the level.
+\item Slope $=$ rise $\div$ run $= \tan A$. Reason: the definitions (slope from Grade 8, tangent from today).
+\end{itemize}
+To count, the student's wording must name the rise as the opposite side and the run as the adjacent side, both seen from the angle $A$.
+\item Above the eye: $60 \tan 40\dg \approx 60 \times 0.839 = 50.34$ ft. Add the eye's 5 ft: about $55.3$ ft.
+\item Rise 4 over run 12: $\tan A = \tfrac13 \approx 0.333$.
+\item \emph{Why must it be true?} In a right triangle with a $45\dg$ angle the other acute angle is also $45\dg$; equal angles face equal sides (I.6), so rise equals run and the ratio is 1. A weaker answer says ``because it is half of $90\dg$'' without the equal sides.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The ramp to the shop door rises 8 in over 6 ft (72 in) of run. Slope $= 8 \div 72 \approx 0.11$.'' Look for rise and run in the same units and the rise on top.
+\end{enumerate}
+
+%==================================================
+\plate{5}{Which angles have exact ratios?}
+\point Halving an equilateral triangle gives the $30\dg$-$60\dg$-$90\dg$ triangle with sides $1, \sqrt3, 2$; cutting a square on its diagonal gives the $45\dg$-$45\dg$-$90\dg$ triangle with sides $1, 1, \sqrt2$. From these the ratios of $30\dg$, $45\dg$ and $60\dg$ are exact.
+\hist Every table of chords had to start from lengths known exactly. Ptolemy, in the \emph{Almagest} (about AD 150), began his table from the sides of regular figures inscribed in a circle: the hexagon (the chord of $60\dg$), the square ($90\dg$), the pentagon and the decagon. All the rest he reached from these by halving and combining. The two triangles on this plate are the first of those starting points.
+\watch Swapping $\tfrac12$ and $\tfrac{\sqrt3}{2}$ (the short leg is opposite the small angle). Writing the $45\dg$ hypotenuse as $2$ instead of $\sqrt2$.
+
+\begin{enumerate}
+\item $\cos 30\dg$: adjacent $\sqrt3$ over hypotenuse 2, so $\tfrac{\sqrt3}{2} \approx 0.866$.
+\item $\tan 60\dg$: the side opposite $60\dg$ is $\sqrt3$, the adjacent side 1. $\sqrt3 \approx 1.732$.
+\item Scale the sides $1, \sqrt3, 2$ by 6: legs 6 and $6\sqrt3 \approx 10.39$.
+\item The diagonal is $\sqrt2$ times the side, so the side is $10 \div \sqrt2 = 5\sqrt2 \approx 7.07$.
+\item \emph{Look back to Grade 9, Decad VIII, plate 2: how far a chord is from the centre.} Half the chord is 6; with the radius 10 as hypotenuse, the distance is $\sqrt{100 - 36} = 8$.
+\item \emph{Drawing.} An equilateral triangle of side 8 squares, halved by a line from the top to the middle of the base. The height should measure about $6.9$ squares (exactly $4\sqrt3 \approx 6.93$). Each half has hypotenuse 8, short leg 4: $\sin 30\dg = \tfrac48 = \tfrac12$, and $\sin 60\dg \approx 6.9 \div 8 \approx 0.87$.
+\item \emph{Proof panel: $\sin 30\dg = \tfrac12$ and $\sin 60\dg = \tfrac{\sqrt3}{2}$.}
+\begin{itemize}
+\item An equilateral triangle of side 2 has angles of $60\dg$. Reason: I.5 makes its angles equal, and I.32 makes them add to $180\dg$.
+\item The line from a corner to the base's middle is square to it. Reason: I.8; the two halves have three sides equal, so the angles at the base's middle are equal, and two equal angles on a line are right.
+\item Each half has hypotenuse 2, short leg 1, angles $30\dg$ and $60\dg$. Reason: the base and the top angle are halved.
+\item The long leg is $\sqrt3$. Reason: I.47, $2^2 - 1^2 = 3$.
+\item $\sin 30\dg = \tfrac12$, $\sin 60\dg = \tfrac{\sqrt3}{2}$. Reason: the definition, opposite over hypotenuse.
+\end{itemize}
+To count, the student's wording must show why the halving line is square to the base and why the top angle is halved, and must find the long leg by I.47.
+\item $\sin 45\dg = \tfrac{1}{\sqrt2} = \tfrac{\sqrt2}{2} \approx 0.7071$, so $0.707$.
+\item Half the span is 12 ft; at $45\dg$ the rise is also 12, and the rafter is the hypotenuse: $12\sqrt2 \approx 16.97$ ft.
+\item \emph{Why must it be true?} The side opposite $30\dg$ is half the base of the equilateral triangle, and the hypotenuse is a whole side of it; the sides are equal, so the ratio is exactly one half. A weaker answer says ``because $30$ is half of $60$'', which is not the reason (and $\sin 60\dg$ is not $2 \times \sin 30\dg$).
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A floor tile cut corner to corner: side 12 in, diagonal $17$ in. $12 \div 17 \approx 0.706$, close to $\sin 45\dg \approx 0.707$.'' Look for a real $45\dg$ or $30\dg$ angle, two measured sides, and a comparison with the exact value.
+\end{enumerate}
+
+%==================================================
+\plate{6}{How is a table of ratios made?}
+\point A table lists the ratio angle by angle; a rough one can be made by measuring the heights on a quarter circle of radius 10. Between two entries, estimate in proportion; for the sine such estimates come out a little low.
+\hist Astronomers needed the ratios for angles no figure gives exactly. Hipparchus, about 150 BC, is reported to have made the first table of chords; it has not survived. Ptolemy's table in the \emph{Almagest} gives chords every half degree, with a column of sixtieths to help estimate between entries, the same proportional estimate as on this plate. Later tables gave sines in place of chords, and in the fifteenth century Regiomontanus computed sine tables of great precision.
+\watch Estimating halfway when the angle is not halfway (for $\sin 72\dg$, the estimate is $\tfrac{2}{10}$ of the way, not $\tfrac12$). Subtracting the entries the wrong way.
+
+\begin{enumerate}
+\item $\sin 25\dg$ lies halfway between $\sin 20\dg \approx 0.342$ and $\sin 30\dg = 0.500$: $(0.342 + 0.500) \div 2 = 0.421$. True value $0.423$.
+\item $0.7$ lies between $\sin 40\dg \approx 0.643$ and $\sin 50\dg \approx 0.766$. The step is $0.766 - 0.643 = 0.123$; $0.7$ is $0.057$ along it, a share of $0.057 \div 0.123 \approx 0.46$. So the angle is about $40 + 4.6 = 44.6\dg$. True value $44.4\dg$.
+\item $\cos 20\dg = \sin 70\dg \approx 0.940$ (plate 3).
+\item The sine's steps get smaller as the angle grows (from $0.174$ for the first $10\dg$ to $0.015$ for the last). The curve bends downward, so the straight line between two entries runs just below it, and a halfway estimate falls a little short.
+\item \emph{Look back to Grade 9, Decad VIII, plate 4: the angle in a half circle is right.} The arms meet at a right angle, so $\sqrt{17^2 - 8^2} = \sqrt{225} = 15$.
+\item \emph{Drawing.} A quarter circle of radius 10 squares, with points every $10\dg$. The heights should read about $1.7$, $3.4$, $5.0$, $6.4$, $7.7$, $8.7$, $9.4$, $9.8$, $10$ for $10\dg$ to $90\dg$. Divided by 10 these are the table on the plate. Readings within $0.1$ or $0.2$ square are good for a ruler.
+\item \emph{Proof panel: the height at angle $A$ is $10 \sin A$.}
+\begin{itemize}
+\item A point $P$ on the circle, at angle $A$ from the base. Reason: the figure.
+\item Drop $P$ square to the base at $Q$. Reason: I.12.
+\item Triangle $OQP$ is right, with hypotenuse 10. Reason: $OP$ is a radius.
+\item $PQ = 10 \sin A$. Reason: the definition, $\sin A = PQ \div 10$.
+\end{itemize}
+To count, the student's wording must name $OP$ as a radius (so the hypotenuse is 10) and $PQ$ as the side opposite $A$.
+\item $\sin 30\dg = 0.500$ in the table: $30\dg$.
+\item Halfway between $\sin 70\dg \approx 0.940$ and $\sin 80\dg \approx 0.985$: $(0.940 + 0.985) \div 2 = 0.9625$, about $0.963$. True value $0.966$.
+\item \emph{Why must it be true?} On a circle of radius 10, every point's height over the radius is the sine of its angle, so one drawing gives every angle at once. A weaker answer says ``you measure all the heights'' without saying why a height divided by 10 is a sine.
+\item \emph{Your own.} The table compared with the plate's: a good answer lists both, notes the largest difference (often $0.01$ or $0.02$), and says where it was worst (often the steep end near $80\dg$, where the heights are hard to read).
+\end{enumerate}
+
+%==================================================
+\plate{7}{How do you find the angle from the sides?}
+\point When the sides are known and the angle wanted, form the ratio and read it backward: $\sin^{-1}$, $\cos^{-1}$, $\tan^{-1}$ (``the angle whose sine is''). For acute angles each ratio gives exactly one angle.
+\hist There is no single discoverer here: reading a table backward is as old as tables. The notation $\sin^{-1}$ is usually credited to John Herschel in 1813. Builders kept their own measure, the pitch (rise in 12 of run), which is a tangent in all but name.
+\watch Reading $\sin^{-1} x$ as $1 \div \sin x$. Choosing a ratio the sides do not give (if you have rise and run, use the tangent). On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
+
+\begin{enumerate}
+\item The ladder is the hypotenuse and 18 ft is opposite: $\sin A = 18 \div 20 = 0.9$. $A = \sin^{-1} 0.9 \approx 64.2\dg$.
+\item Rise 300 over run $10{,}560$: $\tan A \approx 0.0284$. $A = \tan^{-1} 0.0284 \approx 1.6\dg$.
+\item $\tan A = \tfrac34$: $A \approx 36.9\dg$. The other is $90 - 36.9 = 53.1\dg$.
+\item $\tan A = 1$: $A = 45\dg$.
+\item \emph{Look back to Grade 9, Decad VIII, plate 5: a rim angle is half the centre angle.} $2 \times 25\dg = 50\dg$.
+\item $\tan A = \tfrac{8}{12} \approx 0.667$; $A \approx 33.7\dg$.
+\item The board is the hypotenuse, 4 ft opposite: $\sin A = \tfrac{4}{15} \approx 0.267$; $A \approx 15.5\dg$.
+\item The smaller angle faces the shorter leg: $\tan A = \tfrac{7}{24} \approx 0.292$; $A \approx 16.3\dg$.
+\item Foot out $= 16 \cos 75\dg \approx 16 \times 0.259 = 4.14$ ft. (The rule of thumb ``one foot out for every four up'' gives nearly the same, about $76\dg$.)
+\item \emph{Why must it be true?} From $0\dg$ to $90\dg$ the sine only grows (plate 6's table rises at every step), so no two acute angles have the same sine. A weaker answer says ``the calculator gives one answer'', which describes the machine, not the reason.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our basement stairs rise 7.5 in per step and run 10 in. $\tan A = 0.75$, $A \approx 36.9\dg$.'' Look for rise and run in the same units, the tangent chosen, and an angle that makes sense (stairs are usually between $30\dg$ and $40\dg$).
+\end{enumerate}
+
+%==================================================
+\plate{8}{How far is the sun?}
+\point At half moon the earth, moon and sun make a right angle at the moon; then moon's distance $\div$ sun's distance $= \cos E$, where $E$ is the angle at the earth between moon and sun. The method is right, but the answer is very touchy near $90\dg$.
+\hist Aristarchus of Samos, in the third century before Christ, wanted to know how far the sun was compared with the moon. His treatise \emph{On the Sizes and Distances of the Sun and Moon} survives. He took the angle at the earth to be $87\dg$ and, with no table of ratios, proved by careful inequalities that the sun is more than 18 and less than 20 times as far as the moon. The true angle is about $89.85\dg$, far too close to $90\dg$ to measure by eye, and the true ratio about 390. He was wrong in his measurement, not in his geometry.
+\watch Using the sine of $87\dg$ (which is nearly 1) instead of the cosine. Forgetting to turn the ratio over: $\cos E$ gives moon over sun, and the question asks sun over moon.
+
+\begin{enumerate}
+\item $\cos 89\dg \approx 0.01745$. $1 \div 0.01745 \approx 57.3$, about 57 times.
+\item $\cos E = \tfrac{1}{390} \approx 0.002564$. $E = \cos^{-1} 0.002564 \approx 89.85\dg$.
+\item The cosine falls towards 0 as the angle nears $90\dg$, and dividing by a number near 0 gives a huge result. A change of one degree, from $87\dg$ to $88\dg$, takes the answer from 19 to 29.
+\item $239{,}000 \div 0.0523 \approx 4{,}570{,}000$: about $4.6$ million miles. (The true figure is about 93 million.)
+\item \emph{Look back to Grade 9, Decad IX, plate 4: how tall is the tree.} The shadows are in the same ratio as the heights: $6 : 9 = h : 36$, so $h = 36 \times 6 \div 9 = 24$ ft.
+\item \emph{Drawing.} A right angle at the moon, $80\dg$ at the earth. With earth to moon drawn as 2 squares, earth to sun should measure about $11.5$ squares: the sun about $5.8$ times as far. ($1 \div \cos 80\dg \approx 5.76$.) A long sheet or a short moon line helps; the point is how fast the sun runs away as the angle grows.
+\item \emph{Proof panel: sun $\div$ moon $= 1 \div \cos E$.}
+\begin{itemize}
+\item Sunlight meets the half moon square to our sight. Reason: the edge between light and dark lies along our line of sight.
+\item The angle at the moon is right. Reason: the line to the sun is square to our sight.
+\item Earth to sun is the hypotenuse. Reason: it is opposite the right angle.
+\item $\cos E = EM \div ES$. Reason: the definition, adjacent over hypotenuse.
+\item $ES \div EM = 1 \div \cos E$. Reason: both sides turned over.
+\end{itemize}
+To count, the student's wording must say why the angle at the moon is right, and must name earth--moon as the side adjacent to $E$ and earth--sun as the hypotenuse.
+\item $1 \div \cos 88\dg \approx 1 \div 0.0349 \approx 28.7$ times.
+\item $1 \div \cos 86\dg \approx 1 \div 0.0698 \approx 14.3$ times.
+\item \emph{Why must it be true?} We see the line between light and dark as straight, edge-on, so our line of sight lies in the plane that divides the lit half from the dark; the sunlight falls square to that plane, so it meets our line of sight at a right angle. A weaker answer says ``half moon means a right angle'' without the edge-on reason.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``At 4 pm on the first-quarter day, the moon was high in the south-east and the sun low in the south-west. Arms spread, I guessed the angle between them at about $90\dg$.'' Look for an honest estimate and a remark that a hand-held estimate cannot tell $87\dg$ from $89.85\dg$. Never look at the sun directly; point at it with an arm only.
+\end{enumerate}
+
+%==================================================
+\plate{9}{How do you measure without a shadow?}
+\point The angle of elevation (looking up from level) or depression (looking down) and one distance give a height or a distance by the tangent; add the eye height when the sighting is made from the eye.
+\hist Surveyors needed heights and distances on cloudy days and at any hour. Heron of Alexandria, in the first century AD, described the \emph{dioptra}, a sighting instrument on a stand, and how to find with it the height of a wall or the width of a river. Later centuries used the quadrant and the cross-staff. The homemade tool on this plate (protractor, straw and weighted string) is a small quadrant.
+\watch Leaving out the eye height. Measuring the angle from the upright instead of from the level (with the hanging-string tool, the reading must be taken away from $90\dg$ if the protractor is read from the string).
+
+\begin{enumerate}
+\item $80 \tan 20\dg + 5 \approx 80 \times 0.364 + 5 = 29.12 + 5 = 34.12$, about $34.1$ ft.
+\item The bluff's height is opposite the depression angle as seen at the boat, and the distance out is adjacent: distance $= 40 \div \tan 8\dg \approx 40 \div 0.141 \approx 283.7$, about 284 ft.
+\item The level line at the top and the level ground are parallel, and the line of sight cuts both; the depression and the elevation are alternate angles, so they are equal (I.29).
+\item $30 \tan 45\dg + 5 = 30 + 5 = 35$ ft.
+\item \emph{Look back to Grade 9, Decad IX, plate 6: the height to the hypotenuse.} $h^2 = pq = 2 \times 18 = 36$, so $h = 6$.
+\item \emph{Drawing.} One square to 10 ft: the eye 5 squares from the fir and half a square up; a line at $58\dg$ from the eye's level meets the tree about 8 squares above the eye, so the top is about $8.5$ squares up: 85 ft. Within half a square (5 ft) is good.
+\item \emph{Proof panel: height $= d \tan E + e$.}
+\begin{itemize}
+\item The level line from the eye meets the tree square. Reason: the tree stands upright.
+\item Opposite: the height above the eye; adjacent: $d$. Reason: the figure.
+\item $\tan E = (h - e) \div d$. Reason: the definition.
+\item $h = d \tan E + e$. Reason: equals multiplied by $d$, then $e$ added.
+\end{itemize}
+To count, the student's wording must place the right angle at the level of the eye, not the ground, and so explain why $e$ is added.
+\item $120 \tan 25\dg + 5 \approx 120 \times 0.4663 + 5 \approx 55.96 + 5 = 60.96$, about 61 ft.
+\item $60 \div \tan 30\dg = 60\sqrt3 \approx 103.9$, about 104 ft.
+\item \emph{Why must it be true?} The right triangle has its corner at the eye's level, so the tangent gives only the part of the height above the eye; the part below, from the ground to the eye, must be added. A weaker answer says ``because you are standing'' without the triangle.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Paced 66 ft from the flagpole, sighted the top at $35\dg$, eye 5 ft up. $66 \times 0.700 + 5 \approx 51$ ft.'' Look for a measured distance, an angle read from level, the eye height added, and if possible a second sighting from another distance as a check.
+\end{enumerate}
+
+%==================================================
+\plate{10}{Pitching the woodshed roof}
+\point Every ratio of the decad has a job on one roof: the tangent gives the angle from the pitch, I.47 or the cosine gives the rafter, and the sine and cosine of a 5-12-13 triangle come out exact.
+\hist This plate has no history of its own; it is the decad's tools at work. Builders' pitches (rise in 12) are tangents in all but name.
+\watch Using the whole span (12 ft) instead of the half span (6 ft). Adding the overhang along the slope instead of level: 1 ft level is $\tfrac{13}{12} \approx 1.08$ ft along the rafter.
+
+\begin{enumerate}
+\item With 1 ft of overhang, the level run of the rafter is $6 + 1 = 7$ ft. Rafter $= 7 \div \cos A = 7 \div \tfrac{12}{13} = \tfrac{91}{12} \approx 7.58$ ft.
+\item The roof's triangle is similar to 5, 12, 13: $\sin A = \tfrac{5}{13} \approx 0.385$, $\cos A = \tfrac{12}{13} \approx 0.923$.
+\item Two sides, each $7.58 \times 16$: $2 \times 7.58 \times 16 = 242.56$, about 243 sq ft. (Buy a little more for laps and waste.)
+\item Half span 6 ft at 8 in 12: rise $= 6 \times \tfrac{8}{12} = 4$ ft. $\tan A = \tfrac{8}{12}$, $A \approx 33.7\dg$.
+\item \emph{Look back to Grade 9, Decad IX, plate 9: how wide is the creek.} The two triangles are similar, so across $: 50 = 7 : 10$, and across $= 50 \times 7 \div 10 = 35$ ft.
+\item \emph{Drawing.} One square to 1 ft. The walls 12 squares apart; the ridge $2.5$ squares above the wall tops at the middle; each rafter carried 1 square past the wall, level, which drops it about $0.4$ square ($1 \times \tfrac{5}{12}$) below the wall top. The angle at the eave should read about $22\dg$ to $23\dg$ ($22.6\dg$).
+\item \emph{Proof panel: the rafter to the ridge is 6.5 ft, two ways.}
+\begin{itemize}
+\item Rise 2.5, run 6. Reason: 5 in 12 over half the span, $6 \times \tfrac{5}{12} = 2.5$.
+\item $\text{rafter}^2 = 36 + 6.25$. Reason: I.47.
+\item Rafter $= 6.5$ ft. Reason: $\sqrt{42.25} = 6.5$.
+\item Also $6 \div \cos A = 6 \div \tfrac{12}{13} = 6.5$. Reason: the cosine is adjacent over hypotenuse.
+\end{itemize}
+To count, the student's wording must give both ways and show they agree; the cosine way must use $\tfrac{12}{13}$ from the 5-12-13 triangle (or the calculator's $0.923$, giving $6.50$).
+\item The ridge board is upright; the rafter makes $22.6\dg$ with the level, so with the upright it makes $90 - 22.6 = 67.4\dg$.
+\item Along 16 ft at 2 ft apart: $16 \div 2 = 8$ spaces, so 9 rafters (one at each end). Both sides: 18.
+\item \emph{Why must it be true?} Rise and run are $2.5$ and $6$, in the ratio $5 : 12$; with the right angle between them the triangle is similar to 5, 12, 13 (VI.6), so its hypotenuse is in the same ratio and its sines and cosines are whole-number fractions. A weaker answer says ``because $5^2 + 12^2 = 13^2$'' without connecting the roof to that triangle.
+\item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A doghouse 3 ft wide, roof 6 in 12. Half span 1.5 ft, rise 0.75 ft, angle $26.6\dg$, rafter to the ridge $\sqrt{1.5^2 + 0.75^2} \approx 1.68$ ft, plus a 4 in overhang.'' Look for half the span used, the angle from the tangent, and the rafter by I.47 or the cosine.
+\end{enumerate}
+
+%==================================================
+\section*{The 28 practice problems}
+\begin{enumerate}
+\item Opposite 6, hypotenuse 10: $\sin A = 0.6$.
+\item Adjacent 8, hypotenuse 10: $\cos A = 0.8$.
+\item Opposite 6, adjacent 8: $\tan A = 0.75$.
+\item $\sin A = \tfrac{20}{29} \approx 0.690$.
+\item Height $= 10 \sin 60\dg = 10 \times \tfrac{\sqrt3}{2} = 5\sqrt3 \approx 8.66$ ft.
+\item Foot $= 10 \cos 60\dg = 10 \times \tfrac12 = 5$ ft.
+\item $\cos 50\dg = \sin(90\dg - 50\dg) = \sin 40\dg \approx 0.643$.
+\item $\tan A = \tfrac{3}{12} = 0.25$.
+\item The hypotenuse is twice the short leg: 14.
+\item The hypotenuse is $\sqrt2$ times a leg: $9\sqrt2 \approx 12.73$.
+\item Opposite 1, adjacent $\sqrt3$: $\tan 30\dg = \tfrac{1}{\sqrt3} \approx 0.577$.
+\item Scale $51 \div 17 = 3$: legs $8 \times 3 = 24$ and $15 \times 3 = 45$.
+\item $(0.174 + 0.342) \div 2 = 0.258$. (True value $0.259$.)
+\item $(0.866 + 0.940) \div 2 = 0.903$. (True value $0.906$.)
+\item $\sin^{-1} 0.5 = 30\dg$.
+\item $\tan^{-1} 1 = 45\dg$.
+\item $\tan A = \tfrac{6}{12} = 0.5$; $A \approx 26.6\dg$.
+\item $\tan A = \tfrac{2}{24} \approx 0.0833$; $A \approx 4.8\dg$.
+\item $\sin A = \tfrac{12}{13} \approx 0.923$; $A \approx 67.4\dg$.
+\item The smaller angle faces the shorter leg: $\tan A = \tfrac{5}{12}$; $A \approx 22.6\dg$.
+\item $100 \tan 30\dg + 5 \approx 100 \times 0.577 + 5 = 62.7$ ft.
+\item Distance $= 50 \div \tan 20\dg \approx 50 \div 0.364 \approx 137.4$, about 137 ft.
+\item $40 \tan 45\dg + 5 = 40 + 5 = 45$ ft.
+\item $200 \sin 35\dg \approx 200 \times 0.574 = 114.8$ ft.
+\item $12 \cos 50\dg \approx 12 \times 0.643 = 7.716$, about $7.72$ ft.
+\item Half span 5 ft: rise $= 5 \times \tfrac{6}{12} = 2.5$ ft.
+\item Rafter $= \sqrt{5^2 + 2.5^2} = \sqrt{31.25} \approx 5.59$ ft.
+\item Sun over moon $= 1 \div \cos 85\dg \approx 1 \div 0.0872 \approx 11.5$.
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,61 @@
+\documentclass[12pt]{article}\usepackage{riverx}\begin{document}
+\openmast{10}{I}{Opening}{A ratio for each angle}
+\col{4.9in}
+\head{Who was stuck}
+Aristarchus of Samos, in the third century before Christ, found a right triangle in the sky. At half moon the angle at the moon is right, and he judged the angle at the earth to be 87\textdegree. Then the sun's distance over the moon's is fixed. But no one had a list of such ratios, so he could only trap it between 18 and 20.
+
+\head{What he had}
+Euclid's similar triangles. Two right triangles with one more angle equal have the same angles (I.32), and so the same ratios of sides (VI.4). The ratio belonged to the angle. It only had to be found and written down.
+\begin{center}\begin{tikzpicture}[x=0.6cm,y=0.6cm]\draw[thick] (0,0)--(8,0)--(0,2.4)--cycle;\draw (0,0.4)--(0.4,0.4)--(0.4,0);\fill[river] (0,2.4) circle (3pt);\node[left] at (-0.1,2.4) {earth};\fill[soft] (0,0) circle (3pt);\node[left] at (-0.1,0) {moon};\fill[orange!70!black] (8,0) circle (5pt);\node[below] at (8,-0.2) {sun};\node[right] at (0.5,1.75) {87\textdegree};\end{tikzpicture}\end{center}
+{\color{soft}Not to scale: the true triangle is far thinner.}
+\end{minipage}\sep
+\col{5.6in}
+\head{What had to be built}
+Ratios that belong to angles, and tables of them. Hipparchus made the first table of chords; Ptolemy set chords every half degree in the \emph{Almagest}. Indian astronomers halved the chord and called it \emph{jyā}; in Latin it became \emph{sinus}, our sine. Shadow tables gave the tangent. Regiomontanus made trigonometry a subject of its own in 1464. The names came last: \emph{tangent} in 1583, \emph{trigonometry} in 1595, \emph{cosine} in 1620.
+
+\head{Where it led}
+To measuring what cannot be reached: the height of a tree, the width of a river, the grade of a road, and, in Decad II, the size of the earth.
+
+\head{Pacing}
+About twenty days. Plates 5, 6, and 10 may each take three.
+\end{minipage}\sep
+\col{4.6in}
+\head{This decad}
+\begin{enumerate}\setlength\itemsep{1pt}
+\item A ratio that belongs to an angle.
+\item The sine.
+\item The cosine.
+\item The tangent.
+\item Thirty, forty-five, sixty.
+\item A table of sines.
+\item The angle from the sides.
+\item Aristarchus and the sun.
+\item Elevation and depression.
+\item Pitching the woodshed roof.
+\end{enumerate}
+\head{The question to keep}
+Why should an angle, which has no length, fix the ratio of two lengths?
+\end{minipage}
+\backplain{10}{Decad I \enspace$\cdot$\enspace The river so far}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,very thick,->] (0,0)--(40.2,0);
+\foreach \x/\yr/\nm/\tx/\s in {
+1.6/{c.\ 600 BC}/Thales/{By tradition, a height from its shadow.}/1,
+5.2/{c.\ 300 BC}/Euclid/{Similar triangles: I.32 and VI.4.}/-1,
+8.8/{c.\ 270 BC}/Aristarchus/{The sun's distance from a right triangle.}/1,
+12.4/{c.\ 150 BC}/Hipparchus/{The first table of chords.}/-1,
+16.0/{c.\ AD 150}/Ptolemy/{The \emph{Almagest}: chords every half degree.}/1,
+19.6/{AD 499}/\={A}ryabha\d{t}a/{The half chord: the sine.}/-1,
+23.2/{c.\ 900}/al-Batt\={a}n\={\i}/{Sines in place of chords; tables of shadows.}/1,
+26.8/1464/Regiomontanus/{Trigonometry as a subject of its own.}/-1,
+30.4/1583/Fincke/{The name \emph{tangent}.}/1,
+34.0/1595/Pitiscus/{The word \emph{trigonometry}.}/-1,
+37.6/1620/Gunter/{The name \emph{cosine}.}/1}{
+\fill[river] (\x,0) circle (4pt);
+\draw[soft] (\x,0)--(\x,{\s*1.2});
+\node[anchor={\ifnum\s>0 south\else north\fi},text width=3.3cm,align=center] at (\x,{\s*1.25}) {{\color{soft}\yr}\\\textbf{\nm}\\\tx};}
+\draw[river,thick,rounded corners=3pt] (32.2,-6.6) rectangle (40.2,-9.6);
+\node[text width=7.4cm,align=left] at (36.2,-8.1) {\textbf{You are here.} Decad I turns Euclid's similar triangles into ratios that belong to angles, as Hipparchus did.};
+\node[anchor=north west,text width=29cm] at (0,-6.6) {\textbf{How to read this line.} Each person is here because of a problem they had: Thales wanted a height he could not climb; Euclid needed to know what follows from what; Aristarchus wanted the sun's distance; Hipparchus and Ptolemy wanted to predict the sky and needed ratios for every angle; Indian astronomers found the half chord easier to use; al-Batt\={a}n\={\i} wanted shadows and sines worked out, not drawn; Regiomontanus wanted triangles solved apart from astronomy; Fincke, Pitiscus and Gunter needed names for what everyone was using. Not to scale.};
+\end{tikzpicture}
+\end{document}
