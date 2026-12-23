@@ -315,7 +315,7 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 
 - [x] Cover sheet for each grade, plates and key, with a printing guide on the back
 - [x] Full-year notes as one book: contents, one run of page numbers
-- [ ] Copyright line and family-use terms: Jon decides (COPY and TERMS in `source/front/front.py`)
+- [x] Copyright line and family-use terms: free to copy for your own family, not to distribute (in `source/front/front.py`)
 - [ ] A test decad printed on 11 x 17 and marked up
 
 ## Notes that do not answer "To think about" (367 plates)

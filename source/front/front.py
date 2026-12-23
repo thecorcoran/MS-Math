@@ -6,8 +6,9 @@ import sys,os,re,glob,subprocess,shutil
 from math import sin,pi
 import pypdf
 ROOT=os.path.abspath(os.path.dirname(__file__)+'/../..');OUT=os.path.abspath(sys.argv[1]);G=sys.argv[2:] or list('6789')+['10']
-COPY=r'Copyright \copyright\ 2026 Jonathan M.\ Corcoran'   # name, year and family-use terms: Jon decides
-TERMS=''
+COPY=r'Copyright \copyright\ 2026 Jonathan M.\ Corcoran'   # settled with Jon, December 22, 2026
+TERMS=r'''. All rights reserved.\par\medskip
+You may print and copy these pages for the children of your own family. Please do not give away, share, post or sell copies, on paper or as files.'''
 R='I II III IV V VI VII VIII IX X'.split()
 def titles(g):
     T=[]
