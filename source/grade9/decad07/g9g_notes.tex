@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together before plate 1. ``Who was stuck'' puts the need first: p
 
 \subsection*{Pacing}
 About twenty days. Plates 5, 8 and 10 may each take three. Plate 5 completes the square with letters, and the proof panel's second line is the hardest algebra of the decad; give a day to doing it with numbers first ($y = 2x^2 - 12x + 7$) and then with $a$, $b$, $c$. Plate 8 joins two motions at once; the table of (forward, drop) points in box 6 and a real ball rolled off a table make it believable, and that takes a day of its own. Plate 10 uses decimals and a square root, and its box 11 needs a hose outdoors. Plates 1 to 4 are lighter: each is one idea with a graph. Plates 6, 7 and 9 take about two days each. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -71,6 +75,7 @@ Decad V factored quadratics and Decad VI completed the square and found the form
 \item $16t^2 = 400$, so $t^2 = 25$ and $t = 5$ s.
 \item \emph{Look back to Grade 9, Decad III, plate 3: when lines must be parallel.} Yes. Equal alternate angles where a line crosses two others make the two parallel (I.27).
 \item \emph{Drawing.} One square in the corner; an L of 3 squares wrapped round it to make a 2 by 2; an L of 5 to make a 3 by 3; an L of 7 to make a 4 by 4. Look for each gnomon shaded differently and the totals 1, 4, 9, 16 written beside.
+\gfig{0.48}{\fill[groupfill] (4,2) rectangle (8,6);\fill[white] (4,2) rectangle (7,5);\fill[groupfill] (4,2) rectangle (6,4);\fill[white] (4,2) rectangle (5,3);\draw[kd] (4,2) rectangle (8,6);\draw[kd] (4,3)--(5,3)--(5,2);\draw[kd] (4,4)--(6,4)--(6,2);\draw[kd] (4,5)--(7,5)--(7,2);\draw[river,thin] (5,2)--(5,6);\draw[river,thin] (4,3)--(8,3);\draw[river,thin] (6,2)--(6,6);\draw[river,thin] (4,4)--(8,4);\draw[river,thin] (7,2)--(7,6);\draw[river,thin] (4,5)--(8,5);\node[kl,anchor=center] at (4.5,1.5) {1};\node[kl,anchor=center] at (5.5,1.5) {3};\node[kl,anchor=center] at (6.5,1.5) {5};\node[kl,anchor=center] at (7.5,1.5) {7};\node[kl,anchor=center] at (6,7.2) {$1, \quad 1 + 3 = 4, \quad 4 + 5 = 9, \quad 9 + 7 = 16$};}
 \item \emph{Proof panel: $1 + 3 + \dots + (2n - 1) = n^2$.}
 \begin{itemize}
 \item Each gnomon wraps $(k - 1)^2$ into $k^2$. Reason: the figure.
@@ -85,6 +90,7 @@ To count, the student's wording must say why the gnomon with $k$ is $2k - 1$ for
 \item \emph{Why must the sum be a square?} The answer must contain the picture: each odd number is a gnomon, an L that fits round a square and makes the next square. Starting from one square, adding the odd numbers in order builds squares, so every running total is a square. A strong answer adds why the L is odd: two equal arms of $k - 1$ and the corner, $2(k - 1) + 1$.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``From the hay loft door, 12 ft up, I dropped a tennis ball five times. Times: 0.9, 0.8, 0.9, 0.9, 0.8 s; about 0.86 s. The rule gives $16 \times 0.86^2 \approx 11.8$ ft. Close; my thumb on the timer is slow.'' Look for a measured height, several timings averaged, the rule worked, and a word on why they differ (reaction time; a light ball slowed by air).
 \end{enumerate}
+\textit{To think about.} Because it gains the same amount of speed in every equal time, so each stretch is longer than the last by the same amount: 1, then 1 and 2, then 1 and 4. The odd numbers are the numbers that grow by 2. Galileo measured that it is so; why weight should add speed evenly he said he did not know, and left to others.
 
 %==================================================
 \plate{2}{What does $y = x^2$ look like?}
@@ -99,6 +105,7 @@ To count, the student's wording must say why the gnomon with $k$ is $2k - 1$ for
 \item $(4, 16)$: $4^2 = 16$, yes. $(-2, -4)$: $(-2)^2 = 4$, not $-4$, no. $(0.5, 0.25)$: $0.5^2 = 0.25$, yes.
 \item \emph{Look back to Grade 9, Decad III, plate 5: the parallel through a point.} One (Playfair's form of the fifth postulate).
 \item \emph{Drawing.} Points $(-3, 9)$, $(-2, 4)$, $(-1, 1)$, $(0, 0)$, $(1, 1)$, $(2, 4)$, $(3, 9)$, joined by a smooth curve. Look for the vertex marked and labelled, and the two halves matching across the $y$-axis.
+\gfig{0.48}{\draw[river,thick,->] (1.5,0)--(10.5,0);\draw[river,thick,->] (6,0)--(6,9);\draw[kd] plot[smooth] coordinates {(3,9) (3.1,8.41) (3.2,7.84) (3.3,7.29) (3.4,6.76) (3.5,6.25) (3.6,5.76) (3.7,5.29) (3.8,4.84) (3.9,4.41) (4,4) (4.1,3.61) (4.2,3.24) (4.3,2.89) (4.4,2.56) (4.5,2.25) (4.6,1.96) (4.7,1.69) (4.8,1.44) (4.9,1.21) (5,1) (5.1,0.81) (5.2,0.64) (5.3,0.49) (5.4,0.36) (5.5,0.25) (5.6,0.16) (5.7,0.09) (5.8,0.04) (5.9,0.01) (6,0) (6.1,0.01) (6.2,0.04) (6.3,0.09) (6.4,0.16) (6.5,0.25) (6.6,0.36) (6.7,0.49) (6.8,0.64) (6.9,0.81) (7,1) (7.1,1.21) (7.2,1.44) (7.3,1.69) (7.4,1.96) (7.5,2.25) (7.6,2.56) (7.7,2.89) (7.8,3.24) (7.9,3.61) (8,4) (8.1,4.41) (8.2,4.84) (8.3,5.29) (8.4,5.76) (8.5,6.25) (8.6,6.76) (8.7,7.29) (8.8,7.84) (8.9,8.41) (9,9)};\fill[river] (3,9) circle (2.5pt);\fill[river] (4,4) circle (2.5pt);\fill[river] (5,1) circle (2.5pt);\fill[river] (6,0) circle (2.5pt);\fill[river] (7,1) circle (2.5pt);\fill[river] (8,4) circle (2.5pt);\fill[river] (9,9) circle (2.5pt);\node[kl,anchor=west] at (7.5,0.5) {vertex $(0, 0)$};\node[kl,anchor=west] at (9.25,8.5) {$(3, 9)$};\node[kl,anchor=west] at (8.3,4) {$(2, 4)$};\node[kl,anchor=east] at (3.7,4) {$(-2, 4)$};}
 \item \emph{Proof panel: the graph is its own mirror.}
 \begin{itemize}
 \item $(-x)^2 = (-x)(-x)$. Reason: what a square means.
@@ -112,6 +119,7 @@ To count, the student's wording must say what ``mirror point'' means: the segmen
 \item \emph{Why is $(0, 0)$ the lowest point?} The answer must contain both halves: a square is never negative, so no point is below 0; and only $x = 0$ gives 0, so the lowest point is that one.
 \item \emph{Your own.} Sample: ``The price of eggs: each number of dozens gives one cost.'' ``The oven dial: each setting gives one temperature.'' Look for one input giving exactly one output. A rule like ``a person to their phone numbers'' is not a function if someone has two; a student who notices this has understood the definition.
 \end{enumerate}
+\textit{To think about.} On a line equal steps across give equal steps up. Here the first step up from 0 is 1, the next is 3, the next 5. Each step is steeper than the last, so the graph must bend. And it must turn at the bottom, because $-2$ and 2 have the same square.
 
 %==================================================
 \plate{3}{How do stretching and flipping change it?}
@@ -132,6 +140,7 @@ To count, the student's wording must say what ``mirror point'' means: the segmen
 \item \emph{Why does a negative $a$ turn the curve upside down?} The answer must say that $x^2$ is never negative, so $a x^2$ with $a$ negative is never positive; its greatest value is 0, at $x = 0$, and it falls away on both sides. A strong answer notes that each point $(x, y)$ of $y = x^2$ becomes $(x, -y)$ on $y = -x^2$: a mirror in the $x$-axis.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our deck is 10 ft up. $10 - 16t^2 = 0$: $t^2 = 0.625$, $t \approx 0.79$ s. I timed a stone at about 0.8 s.'' Look for the height named, the equation set to zero, a square root taken, and ideally a timed check.
 \end{enumerate}
+\textit{To think about.} Anything thrown: a ball, a jet of water, a stone from a sling. The top of a stone arch may look like one, but many are parts of circles. A hanging chain opens up and is a different curve, though a near one. Look for something that rises, slows, turns and falls.
 
 %==================================================
 \plate{4}{How do you move the vertex?}
@@ -146,6 +155,7 @@ To count, the student's wording must say what ``mirror point'' means: the segmen
 \item $-(x - 1)^2 + 9 = 0$, so $(x - 1)^2 = 9$, $x - 1 = 3$ or $-3$, $x = 4$ or $-2$.
 \item \emph{Look back to Grade 9, Decad III, plate 10: squaring the beds.} $\sqrt{6^2 + 8^2} = \sqrt{100} = 10$ ft each, and equal.
 \item \emph{Drawing.} Points $(1, 6)$, $(2, 3)$, $(3, 2)$, $(4, 3)$, $(5, 6)$, a smooth curve, the dashed line $x = 3$. Look for the vertex labelled and the matching heights on each side of the axis.
+\gfig{0.48}{\draw[river,thick,->] (0.5,1)--(11.5,1);\draw[river,thick,->] (3,0)--(3,8.8);\node[river,below,inner sep=2pt] at (4,1) {$1$};\node[river,below,inner sep=2pt] at (5,1) {$2$};\node[river,below,inner sep=2pt] at (7,1) {$4$};\node[river,below,inner sep=2pt] at (8,1) {$5$};\node[river,below,inner sep=2pt] at (9,1) {$6$};\node[river,left,inner sep=2pt] at (3,3) {$2$};\node[river,left,inner sep=2pt] at (3,4) {$3$};\node[river,left,inner sep=2pt] at (3,7) {$6$};\draw[kd] plot[smooth] coordinates {(4,7) (4.067,6.738) (4.133,6.484) (4.2,6.24) (4.267,6.004) (4.333,5.778) (4.4,5.56) (4.467,5.351) (4.533,5.151) (4.6,4.96) (4.667,4.778) (4.733,4.604) (4.8,4.44) (4.867,4.284) (4.933,4.138) (5,4) (5.067,3.871) (5.133,3.751) (5.2,3.64) (5.267,3.538) (5.333,3.444) (5.4,3.36) (5.467,3.284) (5.533,3.218) (5.6,3.16) (5.667,3.111) (5.733,3.071) (5.8,3.04) (5.867,3.018) (5.933,3.004) (6,3) (6.067,3.004) (6.133,3.018) (6.2,3.04) (6.267,3.071) (6.333,3.111) (6.4,3.16) (6.467,3.218) (6.533,3.284) (6.6,3.36) (6.667,3.444) (6.733,3.538) (6.8,3.64) (6.867,3.751) (6.933,3.871) (7,4) (7.067,4.138) (7.133,4.284) (7.2,4.44) (7.267,4.604) (7.333,4.778) (7.4,4.96) (7.467,5.151) (7.533,5.351) (7.6,5.56) (7.667,5.778) (7.733,6.004) (7.8,6.24) (7.867,6.484) (7.933,6.738) (8,7)};\fill[river] (4,7) circle (2.5pt);\fill[river] (5,4) circle (2.5pt);\fill[river] (6,3) circle (2.5pt);\fill[river] (7,4) circle (2.5pt);\fill[river] (8,7) circle (2.5pt);\draw[kh] (6,0.3)--(6,8.6);\node[kl,anchor=center] at (7.3,2.5) {vertex $(3, 2)$};\node[kl,anchor=center] at (6,8.6) {$x = 3$};\node[kl,anchor=center] at (9.2,7) {$(5, 6)$};}
 \item \emph{Proof panel: $(h, k)$ is lowest when $a > 0$.}
 \begin{itemize}
 \item $(x - h)^2 \geq 0$. Reason: a square is never less than zero.
@@ -159,6 +169,7 @@ To count, the student's wording must use $a > 0$ in line 2 (with $a < 0$ the ine
 \item \emph{Why does $x - 3$ move the vertex right?} The answer must say where the bracket is zero: $y = x^2$ has its lowest value at $x = 0$, and $(x - 3)^2$ has the same value where $x - 3 = 0$, at $x = 3$. Every value of the old curve now comes 3 later along the axis, which is to the right.
 \item \emph{Your own.} Sample: ``Vertex $(2, -1)$, opening up: $y = (x - 2)^2 - 1$. Points $(0, 3)$, $(1, 0)$, $(2, -1)$, $(3, 0)$, $(4, 3)$.'' Look for the form $a(x - h)^2 + k$ with the student's own $h$, $k$, a table of at least five points matching across the axis, and the graph.
 \end{enumerate}
+\textit{To think about.} The curve has its lowest point where the thing being squared is zero. $x - 3$ is zero at $x = 3$, not at $-3$. Think of it as being late: the curve does at $x = 3$ what the old one did at 0. With $x + 3$ it would be early.
 
 %==================================================
 \plate{5}{Where is the vertex of any parabola?}
@@ -173,6 +184,7 @@ To count, the student's wording must use $a > 0$ in line 2 (with $a < 0$ the ine
 \item $x^2 - 6x + 5 = (x - 1)(x - 5) = 0$: at $x = 1$ and $x = 5$. (Or $(x - 3)^2 = 4$, $x = 3 \pm 2$.)
 \item \emph{Look back to Grade 9, Decad IV, plate 1: equal figures.} A rhombus is a parallelogram: base times height, $5 \times 4 = 20$.
 \item \emph{Drawing.} Points $(0, 5)$, $(1, 0)$, $(2, -3)$, $(3, -4)$, $(4, -3)$, $(5, 0)$, $(6, 5)$. Look for the vertex $(3, -4)$ and the crossings at 1 and 5 marked, and the axis $x = 3$ halfway between them.
+\gfig{0.48}{\draw[river,thick,->] (0.5,4)--(11.5,4);\draw[river,thick,->] (3,0)--(3,9);\node[river,below,inner sep=2pt] at (5,4) {$2$};\node[river,below,inner sep=2pt] at (7,4) {$4$};\node[river,below,inner sep=2pt] at (9,4) {$6$};\node[river,left,inner sep=2pt] at (3,0) {$-4$};\node[river,left,inner sep=2pt] at (3,2) {$-2$};\node[river,left,inner sep=2pt] at (3,6) {$2$};\node[river,left,inner sep=2pt] at (3,9) {$5$};\draw[kd] plot[smooth] coordinates {(3,9) (3.1,8.41) (3.2,7.84) (3.3,7.29) (3.4,6.76) (3.5,6.25) (3.6,5.76) (3.7,5.29) (3.8,4.84) (3.9,4.41) (4,4) (4.1,3.61) (4.2,3.24) (4.3,2.89) (4.4,2.56) (4.5,2.25) (4.6,1.96) (4.7,1.69) (4.8,1.44) (4.9,1.21) (5,1) (5.1,0.81) (5.2,0.64) (5.3,0.49) (5.4,0.36) (5.5,0.25) (5.6,0.16) (5.7,0.09) (5.8,0.04) (5.9,0.01) (6,0) (6.1,0.01) (6.2,0.04) (6.3,0.09) (6.4,0.16) (6.5,0.25) (6.6,0.36) (6.7,0.49) (6.8,0.64) (6.9,0.81) (7,1) (7.1,1.21) (7.2,1.44) (7.3,1.69) (7.4,1.96) (7.5,2.25) (7.6,2.56) (7.7,2.89) (7.8,3.24) (7.9,3.61) (8,4) (8.1,4.41) (8.2,4.84) (8.3,5.29) (8.4,5.76) (8.5,6.25) (8.6,6.76) (8.7,7.29) (8.8,7.84) (8.9,8.41) (9,9)};\fill[river] (3,9) circle (2.5pt);\fill[river] (4,4) circle (2.5pt);\fill[river] (5,1) circle (2.5pt);\fill[river] (6,0) circle (2.5pt);\fill[river] (7,1) circle (2.5pt);\fill[river] (8,4) circle (2.5pt);\fill[river] (9,9) circle (2.5pt);\draw[kh] (6,0)--(6,8.6);\node[kl,anchor=west] at (7.5,0.35) {vertex $(3, -4)$};\node[kl,anchor=center] at (4.7,4.8) {$(1, 0)$};\node[kl,anchor=west] at (8.3,4.65) {$(5, 0)$};\node[kl,anchor=center] at (6.8,7.6) {$x = 3$};}
 \item \emph{Proof panel: the axis is at $x = -\tfrac{b}{2a}$.}
 \begin{itemize}
 \item $y = a(x^2 + \tfrac{b}{a}x) + c$. Reason: II.1 (taking $a$ out of the first two terms).
@@ -186,6 +198,7 @@ The second line in full: half of $\tfrac{b}{a}$ is $\tfrac{b}{2a}$; adding and t
 \item \emph{Why is the vertex a top?} The answer must complete the square to show $y = 5 - (x - 2)^2$ (check: $5 - x^2 + 4x - 4 = -x^2 + 4x + 1$), and say that a square is taken away from 5, so $y$ is never more than 5, and is 5 only at $x = 2$.
 \item \emph{Your own.} Sample: ``$y = x^2 + 6x + 2$. Completing: $(x + 3)^2 - 9 + 2 = (x + 3)^2 - 7$, vertex $(-3, -7)$. By the rule: $x = -\tfrac{6}{2} = -3$, $y = 9 - 18 + 2 = -7$. They agree.'' Look for both methods carried out and the same vertex, and for a quadratic with $a \ne 1$ from stronger students.
 \end{enumerate}
+\textit{To think about.} Because the curve is its own mirror there. Once you know the axis, every point you find gives you another for nothing, and the vertex sits on it. It is like finding the middle of a door before hanging the knocker.
 
 %==================================================
 \plate{6}{Where does the curve cross the line?}
@@ -200,6 +213,7 @@ The second line in full: half of $\tfrac{b}{a}$ is $\tfrac{b}{2a}$; adding and t
 \item Above $x = \tfrac{2 + 10}{2} = 6$.
 \item \emph{Look back to Grade 9, Decad IV, plate 2: a triangle is half its parallelogram.} $\tfrac12 \times 24 \times 8 = 96$ sq ft.
 \item \emph{Drawing.} Points $(-2, 0)$, $(-1, -5)$, $(0, -8)$, $(1, -9)$, $(2, -8)$, $(3, -5)$, $(4, 0)$. Look for the zeros $-2$ and 4 marked on the axis, the vertex $(1, -9)$, and the axis $x = 1$ drawn.
+\gfig{0.48}{\draw[river,thick,->] (0.5,9)--(11.5,9);\draw[river,thick,->] (4,0)--(4,9);\node[river,left,inner sep=2pt] at (4,7) {$-2$};\node[river,left,inner sep=2pt] at (4,5) {$-4$};\node[river,left,inner sep=2pt] at (4,3) {$-6$};\draw[kd] plot[smooth] coordinates {(2,9) (2.1,8.41) (2.2,7.84) (2.3,7.29) (2.4,6.76) (2.5,6.25) (2.6,5.76) (2.7,5.29) (2.8,4.84) (2.9,4.41) (3,4) (3.1,3.61) (3.2,3.24) (3.3,2.89) (3.4,2.56) (3.5,2.25) (3.6,1.96) (3.7,1.69) (3.8,1.44) (3.9,1.21) (4,1) (4.1,0.81) (4.2,0.64) (4.3,0.49) (4.4,0.36) (4.5,0.25) (4.6,0.16) (4.7,0.09) (4.8,0.04) (4.9,0.01) (5,0) (5.1,0.01) (5.2,0.04) (5.3,0.09) (5.4,0.16) (5.5,0.25) (5.6,0.36) (5.7,0.49) (5.8,0.64) (5.9,0.81) (6,1) (6.1,1.21) (6.2,1.44) (6.3,1.69) (6.4,1.96) (6.5,2.25) (6.6,2.56) (6.7,2.89) (6.8,3.24) (6.9,3.61) (7,4) (7.1,4.41) (7.2,4.84) (7.3,5.29) (7.4,5.76) (7.5,6.25) (7.6,6.76) (7.7,7.29) (7.8,7.84) (7.9,8.41) (8,9)};\fill[river] (2,9) circle (2.5pt);\fill[river] (3,4) circle (2.5pt);\fill[river] (4,1) circle (2.5pt);\fill[river] (5,0) circle (2.5pt);\fill[river] (6,1) circle (2.5pt);\fill[river] (7,4) circle (2.5pt);\fill[river] (8,9) circle (2.5pt);\draw[kh] (5,0)--(5,9);\node[kl,anchor=center] at (1.2,8.4) {$(-2, 0)$};\node[kl,anchor=center] at (9,8.4) {$(4, 0)$};\node[kl,anchor=west] at (6.3,0.35) {vertex $(1, -9)$};\node[kl,anchor=center] at (5.8,6) {$x = 1$};}
 \item \emph{Proof panel: the axis is halfway between the zeros.}
 \begin{itemize}
 \item $y = a(x - r)(x - s)$. Reason: zeros $r$ and $s$.
@@ -213,6 +227,7 @@ To count, the student's wording must name $\tfrac{r + s}{2}$ as the middle of $r
 \item \emph{Why never three crossings?} The answer must say that each crossing is an answer of $ax^2 + bx + c = 0$, and a quadratic equation has at most two answers: once it has an answer $r$ it factors as $a(x - r)(x - s)$, and a product is zero only if a factor is (Decad V). A strong answer adds the picture: the curve falls to its vertex and then rises, so it can meet a level line at most once on each side.
 \item \emph{Your own.} Sample: ``Zeros $-1$ and 5: $y = (x + 1)(x - 5) = x^2 - 4x - 5$. Axis $x = 2$, vertex $(2, -9)$.'' Look for the factored form built from the chosen zeros, multiplied out, and checked by putting a zero back in. Strong students note that $y = 3(x + 1)(x - 5)$ has the same zeros: many parabolas share them.
 \end{enumerate}
+\textit{To think about.} That no number makes the expression zero: the equation has no answer among the numbers we know. The discriminant is negative, and completing the square would ask for the root of a negative. The curve still tells you something, its least value and where that happens.
 
 %==================================================
 \plate{7}{How high does a thrown ball go?}
@@ -233,6 +248,7 @@ To count, the student's wording must name $\tfrac{r + s}{2}$ as the middle of $r
 \item \emph{Why is the top halfway?} The answer must say that the height curve is its own mirror in its axis (plate 4), that the axis passes through the vertex, which is the top, and that two times with the same height are mirror points, equally far before and after the axis.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``I threw a ball straight up and caught it at the same height. Five throws: 2.4, 2.6, 2.5, 2.5, 2.4 s; about 2.5 s. Halfway is 1.25 s, so it fell 1.25 s from the top: $16 \times 1.25^2 = 25$ ft above my hand.'' Look for the half-time used and $16t^2$ for the drop from the top. A student who instead finds $v = 32 \times 1.25 = 40$ ft/s and uses $h = -16t^2 + 40t$ at the vertex gets the same 25 ft.
 \end{enumerate}
+\textit{To think about.} For an instant it goes neither up nor down: its speed is zero. But it does not rest there. Its speed is still changing by the same 32 ft/s each second; a moment before it was rising, a moment after it is falling. A strong answer sees that ``not moving at that instant'' is different from ``staying still.
 
 %==================================================
 \plate{8}{What path does a thrown stone take?}
@@ -247,6 +263,7 @@ To count, the student's wording must name $\tfrac{r + s}{2}$ as the middle of $r
 \item No. The drop is $16t^2$ whatever the forward speed, so every ball off that edge lands at the same time; the faster one lands farther out.
 \item \emph{Look back to Grade 9, Decad IV, plate 5: the square on the hypotenuse.} $\sqrt{81 + 144} = \sqrt{225} = 15$.
 \item \emph{Drawing.} $t = 0, \tfrac18, \tfrac14, \tfrac38, \tfrac12$: forward 0, 1, 2, 3, 4 ft; drop 0, 0.25, 1, 2.25, 4 ft. At two squares to a foot: across 0, 2, 4, 6, 8 squares; down 0, $\tfrac12$, 2, $4\tfrac12$, 8 squares. Look for equal steps across and drops growing as 1, 3, 5, 7 quarter-feet, and a smooth half-parabola.
+\gfig{0.48}{\draw[river,thick,->] (1,9)--(11,9);\draw[river,thick,->] (1,9)--(1,.3);\draw[kd] plot[smooth] coordinates {(1,9) (1.133,8.998) (1.267,8.991) (1.4,8.98) (1.533,8.964) (1.667,8.944) (1.8,8.92) (1.933,8.891) (2.067,8.858) (2.2,8.82) (2.333,8.778) (2.467,8.731) (2.6,8.68) (2.733,8.624) (2.867,8.564) (3,8.5) (3.133,8.431) (3.267,8.358) (3.4,8.28) (3.533,8.198) (3.667,8.111) (3.8,8.02) (3.933,7.924) (4.067,7.824) (4.2,7.72) (4.333,7.611) (4.467,7.498) (4.6,7.38) (4.733,7.258) (4.867,7.131) (5,7) (5.133,6.864) (5.267,6.724) (5.4,6.58) (5.533,6.431) (5.667,6.278) (5.8,6.12) (5.933,5.958) (6.067,5.791) (6.2,5.62) (6.333,5.444) (6.467,5.264) (6.6,5.08) (6.733,4.891) (6.867,4.698) (7,4.5) (7.133,4.298) (7.267,4.091) (7.4,3.88) (7.533,3.664) (7.667,3.444) (7.8,3.22) (7.933,2.991) (8.067,2.758) (8.2,2.52) (8.333,2.278) (8.467,2.031) (8.6,1.78) (8.733,1.524) (8.867,1.264) (9,1)};\fill[river] (1,9) circle (2.5pt);\fill[river] (3,8.5) circle (2.5pt);\fill[river] (5,7) circle (2.5pt);\fill[river] (7,4.5) circle (2.5pt);\fill[river] (9,1) circle (2.5pt);\node[kl,anchor=center] at (9.6,8.4) {forward, ft};\node[kl,anchor=west] at (1.2,0.6) {drop, ft};\node[kl,anchor=east] at (2.8,7.8) {$(1, \frac{1}{4})$};\node[kl,anchor=east] at (4.7,6.6) {$(2, 1)$};\node[kl,anchor=east] at (6.7,4.1) {$(3, 2\frac{1}{4})$};\node[kl,anchor=east] at (8.6,1.1) {$(4, 4)$};}
 \item \emph{Proof panel: the path is $y = 4 - \tfrac{x^2}{4}$.}
 \begin{itemize}
 \item $x = 8t$. Reason: steady speed forward.
@@ -261,6 +278,7 @@ To count, the student's wording must say that $y$ is the height above the floor 
 \item \emph{Why does forward speed not change the time?} The answer must say that the two motions go on together without changing each other: the drop in any time is $16t^2$, as for a ball simply let go, so the time to fall a given height is the same. A strong answer cites box 8, or a test: two coins, one flicked off a table and one pushed gently, land with one click.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Table 2.5 ft high. $16t^2 = 2.5$: $t \approx 0.40$ s. The marble landed 1.6 ft out, so it left the edge at about $1.6 \div 0.40 = 4$ ft/s.'' Look for the height measured, the time from $16t^2$, the landing distance measured, and the speed worked back. Rolling down a short ramp onto the table from the same mark each time makes the landings repeat.
 \end{enumerate}
+\textit{To think about.} Many had seen it and not trusted their eyes. The teaching handed down was that a thrown thing goes by its push until the push is spent, and then drops; gunners drew it as a slant and a fall. The path is quick and hard to look at. Galileo's step was to take the two motions apart, forward and down, and to measure each by itself.
 
 %==================================================
 \plate{9}{How do you know a quadratic from a table?}
@@ -288,6 +306,7 @@ To count, the student's wording must show line 1 worked out, $(n + 1 - n)(n + 1 
 \item \emph{Why are a line's first differences equal?} The answer must say that each step of 1 in $x$ adds the same amount to $y$, the slope $m$: $(m(x + 1) + c) - (mx + c) = m$.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Square tablecloths 1, 2, 3, 4 ft across need 1, 4, 9, 16 sq ft of cloth: second differences 2, quadratic. Our water bill by month: 31, 29, 34, 30: neither.'' Look for both rows of differences worked, a verdict, and honesty when the table is neither.
 \end{enumerate}
+\textit{To think about.} Because it tells you what kind of change you have. If the readings go up by equal amounts, the cause is steady. If the \emph{differences} go up by equal amounts, something is being added all the time, as weight adds speed to a stone. From a table alone you could tell a leak that holds steady from one that is growing.
 
 %==================================================
 \plate{10}{The arc of the hose}
@@ -302,6 +321,7 @@ To count, the student's wording must show line 1 worked out, $(n + 1 - n)(n + 1 
 \item $y = 2$: $-0.05x^2 + 0.8x = 0$, $x(-0.05x + 0.8) = 0$, $x = 0$ or $x = 16$. Again at 16 ft out.
 \item \emph{Look back to Grade 9, Decad IV, plate 8: Garfield's proof.} The trapezoid has parallel sides 3 and 4 and height $3 + 4 = 7$: $\tfrac12 (3 + 4) \times 7 = 24.5$.
 \item $x = 0, 4, 8, 12, 16$: $y = 2, 4.4, 5.2, 4.4, 2$. At one square to 2 ft across and 1 ft up: across 0, 2, 4, 6, 8 squares. Look for the matching heights on each side of $x = 8$ and a smooth arch.
+\gfig{0.48}{\draw[river,thick,->] (0.3,1)--(11.6,1);\draw[river,thick,->] (1,0.3)--(1,8.6);\draw[kd] plot[smooth] coordinates {(1,3) (1.152,3.238) (1.303,3.467) (1.455,3.687) (1.607,3.897) (1.758,4.098) (1.91,4.29) (2.062,4.473) (2.213,4.647) (2.365,4.811) (2.517,4.966) (2.668,5.112) (2.82,5.249) (2.971,5.377) (3.123,5.495) (3.275,5.605) (3.426,5.705) (3.578,5.796) (3.73,5.877) (3.881,5.95) (4.033,6.013) (4.185,6.067) (4.336,6.112) (4.488,6.148) (4.64,6.174) (4.791,6.191) (4.943,6.199) (5.095,6.198) (5.246,6.188) (5.398,6.168) (5.55,6.14) (5.701,6.102) (5.853,6.055) (6.004,5.998) (6.156,5.933) (6.308,5.858) (6.459,5.774) (6.611,5.681) (6.763,5.579) (6.914,5.467) (7.066,5.346) (7.218,5.216) (7.369,5.077) (7.521,4.929) (7.673,4.771) (7.824,4.605) (7.976,4.429) (8.128,4.244) (8.279,4.049) (8.431,3.846) (8.583,3.633) (8.734,3.411) (8.886,3.18) (9.037,2.94) (9.189,2.69) (9.341,2.432) (9.492,2.164) (9.644,1.887) (9.796,1.6) (9.947,1.305) (10.099,1)};\fill[river] (1,3) circle (2.5pt);\fill[river] (3,5.4) circle (2.5pt);\fill[river] (5,6.2) circle (2.5pt);\fill[river] (7,5.4) circle (2.5pt);\fill[river] (9,3) circle (2.5pt);\draw[kh] (5,1)--(5,7.4);\node[river,below,inner sep=2pt] at (3,1) {4};\node[river,below,inner sep=2pt] at (5,1) {8};\node[river,below,inner sep=2pt] at (7,1) {12};\node[river,below,inner sep=2pt] at (9,1) {16};\node[river,left,inner sep=2pt] at (1,3) {$2$};\node[river,left,inner sep=2pt] at (1,5) {$4$};\node[kl,anchor=center] at (5,6.8) {top: 5.2 ft at $x = 8$};\node[river,below,inner sep=2pt] at (10.2,1) {18.2};\node[kl,anchor=center] at (1.7,8.2) {ft up};}
 \item \emph{Proof panel: vertex form.}
 \begin{itemize}
 \item $y = -0.05(x^2 - 16x) + 2$. Reason: II.1 ($0.8 \div -0.05 = -16$).
@@ -348,5 +368,6 @@ To count, the student's wording must show the 64 added and taken away inside the
 \item Apollonius of Perga, about 200 BC, in the \emph{Conics}.
 \item Both drop $16t^2$ in any time $t$; going forward does not change the fall, so the same height takes the same time.
 \end{enumerate}
+\textit{To think about.} The air. It slows the water and breaks it into drops, so the far side falls more steeply than the near side rose. A slow, thick stream comes nearest. The parabola is what the water would do with weight alone acting on it, and it is close enough for watering beans.
 
 \end{document}

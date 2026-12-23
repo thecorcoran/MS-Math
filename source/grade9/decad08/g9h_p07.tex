@@ -30,11 +30,13 @@ How would a mason use this before cutting stone?
 \end{minipage}
 \backhead{9}{7}{Euclid III.35.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares and a chord 8 long, square to a diameter. Multiply the pieces of each.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a circle of radius 5 squares and a chord 8 long, square to a diameter. Multiply the pieces of each.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove III.35 when a diameter $AB$ cuts chord $CD$ square at $E$.}{{$OE = d$; \ $AE = r + d$, \ $EB = r - d$}/{the pieces},{$AE \times EB = r^2 - d^2$}/{difference of squares (II.5)},{$r^2 - d^2 = CE^2$}/{I.47 in triangle $OEC$},{$CE = ED$, so $CE^2 = CE \times ED$}/{III.3}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{$AE = 2$, $EB = 18$, $CE = ED$. Each?}{6.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{An arch spans 16 ft and rises 4 ft. Its radius?}{10 ft.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the rectangle the same for every chord through $E$?}{Each equals $r^2 - OE^2$, which depends only on where $E$ is.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure the span and rise of a bowl or arch, and find its radius.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[river,thick] (8,6) circle (5);\draw[kd] (4,9)--(12,9);\draw[kd] (8,1)--(8,11);\draw[river,thin] (8.4,9)--(8.4,9.4)--(8,9.4);\fill[river] (8,6) circle (2.5pt);\fill[river] (4,9) circle (2.5pt);\fill[river] (12,9) circle (2.5pt);\fill[river] (8,1) circle (2.5pt);\fill[river] (8,11) circle (2.5pt);\fill[river] (8,9) circle (2.5pt);\node[kl,anchor=center] at (6,9.6) {4};\node[kl,anchor=center] at (10,9.6) {4};\node[kl,anchor=center] at (8.5,10) {2};\node[kl,anchor=center] at (8.5,4) {8};\node[kl,anchor=center] at (8.5,7.5) {3};\node[river,inner sep=1pt] at ([shift={(200:0.4cm)}]8,6) {$O$};\node[kl,anchor=center] at (13.2,2) {$4 \times 4 = 2 \times 8$};\end{scope}}
 \end{backpic}
 \end{document}

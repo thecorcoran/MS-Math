@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together before plate 1. ``Who was stuck'' joins two needs: the p
 
 \subsection*{Pacing}
 About twenty days. Plates 3, 6 and 8 may each take three. Plate 3's proof is the hardest in the decad: it uses I.37 (triangles on one base between parallels are equal) and VI.1 twice, with the height taken from a different corner each time, and the student must see two pairs of triangles in one figure. Plate 6 has three similar triangles in one drawing, and the student must learn which piece of the hypotenuse goes with which leg; cut the three triangles out of card and lay them on one another. Plate 8 joins a proportion, a quadratic, and the Fibonacci numbers; give a day to computing the ratios by hand. Plates 1, 2, 4 and 9 are lighter. Plate 4 and plate 9 want a sunny hour and an open bank outside if you can manage it. Plate 10 takes a day on paper and an hour with a tree. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -90,6 +94,7 @@ Grade 9's earlier decads proved equal triangles (Decad II), parallels and the an
 \item The parallel fences give the same height: $300 : 200 = 3 : 2$.
 \item \emph{Look back, Grade 9, Decad V, plate 8.} A difference of two squares: $(2x)^2 - 3^2 = (2x + 3)(2x - 3)$.
 \item \emph{Drawing.} One apex, two bases on one line. With the apex 5 squares above the line: $\tfrac12 \times 4 \times 5 = 10$ and $\tfrac12 \times 8 \times 5 = 20$ squares. Whatever height, the second is twice the first. Look for the shared apex and the areas counted or computed.
+\gfig{0.48}{\draw[river,thick] (0,2)--(12,2);\draw[kd] (0,2)--(4,2)--(4,7)--cycle;\draw[kd] (4,2)--(12,2)--(4,7)--cycle;\draw[kh] (4,2)--(4,7);\fill[river] (4,7) circle (2.5pt);\node[kl,anchor=center] at (2,1.4) {base 4};\node[kl,anchor=center] at (8,1.4) {base 8};\node[kl,anchor=center] at (4.45,4.2) {5};\node[kl,anchor=center] at (2.7,3.2) {10};\node[kl,anchor=center] at (6.4,3.2) {20};\node[kl,anchor=center] at (4,7.7) {one height, so $10 : 20 = 4 : 8$};}
 \item \emph{Proof panel: $\triangle ABC : \triangle ACD = BC : CD$.}
 \begin{itemize}
 \item Both have the same height $h$. Reason: one apex, bases on one line.
@@ -102,6 +107,7 @@ To count, the student's wording must say why the heights are equal (the same per
 \item \emph{Why does the ratio hold for any height?} The answer must say that the same height is in both areas, so it divides out; the ratio of areas depends only on the bases.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A triangular bed with a 12 ft base. Lettuce gets 4 ft of base, beans 8 ft, both from the point: the beans get twice the ground.'' Look for lines from the apex and shares named as fractions of the base.
 \end{enumerate}
+\textit{To think about.} Because both triangles have it. When you compare two amounts and each contains the same factor, the factor tells you nothing about how they differ. Two gardens of one width compare as their lengths. Change the height as you like: both areas change together and the ratio stands still.
 
 %==================================================
 \plate{3}{What does a parallel do to a triangle's sides?}
@@ -116,6 +122,7 @@ To count, the student's wording must say why the heights are equal (the same per
 \item $4 \times 9 = 36 = 6 \times 6$: the ratios agree, so yes (this is VI.2 run backward, which Euclid also proves).
 \item \emph{Look back, Grade 9, Decad V, plate 9.} $x^2 - 9x = 0$, $x(x - 9) = 0$: $x = 0$ or $x = 9$. Do not divide by $x$.
 \item \emph{Drawing.} Any triangle; a line parallel to the base (by sliding a set square, or by equal distances from the base at two points). The four pieces should give $AD : DB$ and $AE : EC$ equal within measuring error. Look for the four lengths written and the two ratios worked out as decimals.
+\gfig{0.48}{\draw[kd] (4,8.5)--(1,1)--(11,1)--cycle;\draw[kd] (2.2,4)--(8.2,4);\fill[river] (4,8.5) circle (2.5pt);\fill[river] (1,1) circle (2.5pt);\fill[river] (11,1) circle (2.5pt);\fill[river] (2.2,4) circle (2.5pt);\fill[river] (8.2,4) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]4,8.5) {$A$};\node[river,inner sep=1pt] at ([shift={(-100:0.4cm)}]1,1) {$B$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]11,1) {$C$};\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]2.2,4) {$D$};\node[river,inner sep=1pt] at ([shift={(30:0.4cm)}]8.2,4) {$E$};\node[kl,anchor=center] at (2.3,6.4) {4.8};\node[kl,anchor=center] at (0.95,2.7) {3.2};\node[kl,anchor=center] at (6.9,6.4) {6.2};\node[kl,anchor=center] at (10.2,2.7) {4.1};\node[kl,anchor=center] at (9.3,8.4) {both ratios 1.5};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: $AD : DB = AE : EC$.}
 \begin{itemize}
 \item $\triangle DEB = \triangle DEC$. Reason: one base $DE$, between parallels (I.37).
@@ -129,6 +136,7 @@ To count, the student's wording must draw $BE$ and $CD$, must say that $ADE$ and
 \item \emph{Why are $DEB$ and $DEC$ equal?} The answer must name the shared base $DE$ and the parallels $DE$ and $BC$: $B$ and $C$ lie on a line parallel to $DE$, so the two triangles have the same height (I.37).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A $7\tfrac14$ in board into 3 strips. I laid the ruler slant until 9 in spanned it and marked at 3 and 6; did the same near the other end and snapped lines. The strips measured $2\tfrac{7}{16}$, $2\tfrac{3}{8}$, $2\tfrac{7}{16}$.'' Look for a whole number divisible by the number of strips, marks at both ends of the board, and a check.
 \end{enumerate}
+\textit{To think about.} The slant changes how long the pieces are, but it stretches both pieces of a side alike. Parallels cross any slanting line at the same share of the way. That is why you can divide a board into five equal strips by laying a ruler across it on a slant until the marks fit.
 
 %==================================================
 \plate{4}{How tall is the tree?}
@@ -143,6 +151,7 @@ To count, the student's wording must draw $BE$ and $CD$, must say that $ADE$ and
 \item No: equal angles fix the shape, not the size. A 3, 4, 5 triangle and a 6, 8, 10 triangle have the same angles.
 \item \emph{Look back, Grade 9, Decad V, plate 10.} The outer square is $10 + 3 + 3 = 16$ ft: $16^2 - 10^2 = 256 - 100 = 156$ sq ft.
 \item \emph{Drawing.} Hypotenuses 5 and 10; the angles in both about $37\dg$ and $53\dg$ besides the right angle (exactly $36.87\dg$ and $53.13\dg$). Look for the angles measured equal and the sides found doubled.
+\gfig{0.48}{\draw[kd] (0,1)--(4,1)--(0,4)--cycle;\draw[kd] (4,1)--(12,1)--(4,7)--cycle;\draw[river,thin] (0.35,1)--(0.35,1.35)--(0,1.35);\draw[river,thin] (4.35,1)--(4.35,1.35)--(4,1.35);\node[kl,anchor=center] at (1.6,0.55) {4};\node[kl,anchor=center] at (0.5,2.3) {3};\node[kl,anchor=center] at (2.6,2.8) {5};\node[kl,anchor=center] at (8,0.6) {8};\node[kl,anchor=center] at (4.5,3.6) {6};\node[kl,anchor=center] at (8.5,4.5) {10};\node[kl,anchor=center] at (2.65,1.3) {37\textdegree};\node[kl,anchor=center] at (10,1.5) {37\textdegree};\node[kl,anchor=center] at (4.75,5.6) {53\textdegree};\node[kl,anchor=center] at (7,8) {equal angles; sides doubled};}
 \item \emph{Proof panel: the shadow rule.}
 \begin{itemize}
 \item The sun's rays are parallel. Reason: the sun is very far.
@@ -157,6 +166,7 @@ To count, the student's wording must say that the ground is level (one straight 
 \item \emph{Why must the triangles have equal angles?} The answer must name all three: the right angles (upright on level ground), the equal angles where the parallel rays meet the ground (I.29), and the third angles (I.32).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``At 3 o'clock our yardstick cast 2 ft 3 in, that is $2.25$ ft. The cedar cast 52 ft. $3 : 2.25 = h : 52$, $h \approx 69$ ft.'' Look for both shadows measured within a few minutes, from the foot of each, on level ground, and the proportion written in order.
 \end{enumerate}
+\textit{To think about.} The sun's rays come so nearly parallel that at one moment every upright thing on level ground makes a triangle of the same shape with its shadow. A stick you can measure tells you that shape. The shadow gives the size, and the tree's height follows.
 
 %==================================================
 \plate{5}{How does area grow when size grows?}
@@ -191,6 +201,7 @@ To count, the student's wording must say that the ground is level (one straight 
 \item $36 = 3q$, $q = 12$.
 \item \emph{Look back, Grade 9, Decad VI, plate 2.} $x^2 + 6x = 40$: add 9, $(x + 3)^2 = 49$, $x + 3 = 7$, $x = 4$.
 \item \emph{Drawing.} The hypotenuse measures 10 squares; the height about 4.8; the pieces about 3.6 and 6.4. Check: $3.6 \times 6.4 = 23.04 = 4.8^2$.
+\gfig{0.48}{\draw[kd] (2,1)--(2,7)--(10,1)--cycle;\draw[kh] (2,1)--(4.88,4.84);\draw[river,thin] (2.35,1)--(2.35,1.35)--(2,1.35);\draw[river,thin] (4.67,4.56)--(4.95,4.35)--(5.16,4.63);\fill[river] (4.88,4.84) circle (2.5pt);\node[kl,anchor=center] at (1.5,4) {6};\node[kl,anchor=center] at (6,0.5) {8};\node[kl,anchor=center] at (3.85,2.7) {4.8};\node[kl,anchor=center] at (3.9,6.4) {3.6};\node[kl,anchor=center] at (8,3.4) {6.4};\node[kl,anchor=center] at (8,7.4) {$3.6 \times 6.4 = 4.8^2$};}
 \item \emph{Proof panel: I.47 by similar triangles.}
 \begin{itemize}
 \item The whole and both parts have equal angles. Reason: a right angle and a shared angle (I.32).
@@ -204,6 +215,7 @@ To count, the student's wording must pair the triangles correctly: the small tri
 \item \emph{Why are the three triangles similar?} The answer must say: each small triangle has a right angle (at the foot of the height) and shares one acute angle with the whole; so the third angles are equal too (I.32), and the two small ones, each similar to the whole, have the same angles as each other.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A shelf bracket with legs 9 and 12 in and a 15 in brace. The height from the corner to the brace: $9 \times 12 \div 15 = 7.2$ in. I measured 7 and a bit.'' Look for a real right triangle, its hypotenuse, and the height found by area or by $h^2 = pq$.
 \end{enumerate}
+\textit{To think about.} Because one line, dropped from the square corner, makes the triangle into two copies of itself. Each leg then belongs to two similar triangles at once, and that ties its square to a piece of the hypotenuse. The two pieces make the whole, and so the two squares do. Book I had no ratios and had to do it with areas.
 
 %==================================================
 \plate{7}{Which middle is which?}
@@ -218,6 +230,7 @@ To count, the student's wording must pair the triangles correctly: the small tri
 \item Area $4 \times 25 = 100$ sq units: the square of equal area has side $\sqrt{100} = 10$ (the mean proportional). Fence $2(4 + 25) = 58$: the square of equal fence has side $58 \div 4 = 14.5$ (the arithmetic mean).
 \item \emph{Look back, Grade 9, Decad VI, plate 3.} Add 9: $(x - 3)^2 = 16$, $x - 3 = \pm 4$, $x = 7$ or $-1$.
 \item \emph{Drawing.} A diameter of 13 squares, the join at 4 from one end. The upright measures 6, the radius 6.5.
+\gfig{0.36}{\draw[kd] (1.5,2)--(14.5,2);\draw[kd] (14.5,2) arc (0:180:6.5);\draw[kd] (5.5,2)--(5.5,8);\draw[kh] (8,2)--(8,8.5);\draw[river,thin] (5.9,2)--(5.9,2.4)--(5.5,2.4);\fill[river] (1.5,2) circle (2.5pt);\fill[river] (5.5,2) circle (2.5pt);\fill[river] (8,2) circle (2.5pt);\fill[river] (14.5,2) circle (2.5pt);\fill[river] (5.5,8) circle (2.5pt);\fill[river] (8,8.5) circle (2.5pt);\node[kl,anchor=center] at (3.5,1.4) {4};\node[kl,anchor=center] at (10,1.4) {9};\node[kl,anchor=center] at (4.9,5) {6};\node[kl,anchor=center] at (8.7,5) {6.5};\node[kl,anchor=center] at (8,10) {$\sqrt{4 \times 9} = 6$ is less than $\frac{4 + 9}{2} = 6.5$};}
 \item \emph{Proof panel: $\sqrt{ab} \le \tfrac{a + b}{2}$.}
 \begin{itemize}
 \item The upright at the join is $\sqrt{ab}$. Reason: VI.13, as II.14.
@@ -232,6 +245,7 @@ To count, the student's wording must say that $d$ is the distance from the centr
 \item \emph{Why equal only when $a = b$?} The answer must use the figure: the upright equals the radius only when it stands at the centre, and the join is at the centre only when the two pieces $a$ and $b$ are equal.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our two hens laid 4 and 16 eggs this week. Arithmetic mean 10, mean proportional 8. The arithmetic is larger, as it must be.'' Look for both means worked and compared.
 \end{enumerate}
+\textit{To think about.} It depends on what is being shared out. For amounts that are added, such as two wages, the half-sum is the fair middle: each gives up as much as the other gains. For things that multiply, such as growth or scale, the root of the product is: 4 is to 6 as 6 is to 9. The second is never larger than the first.
 
 %==================================================
 \plate{8}{What is the golden ratio?}
@@ -246,6 +260,7 @@ To count, the student's wording must say that $d$ is the distance from the centr
 \item $21 + 34 = 55$; $55 \div 34 \approx 1.6176$, about 1.618.
 \item \emph{Look back, Grade 9, Decad VI, plate 4.} Add 4: $(x + 2)^2 = 5$, $x = -2 \pm \sqrt5$, about $0.24$ or $-4.24$.
 \item \emph{Drawing.} After the 8 by 8 square is cut off, an 8 by 5 rectangle is left: nearly the same shape as the first ($13 : 8 = 1.625$, $8 : 5 = 1.6$). Cutting a 5 by 5 square from it leaves 5 by 3, and so on down the Fibonacci numbers.
+\gfig{0.36}{\fill[groupfill] (9,2) rectangle (14,10);\draw[kd] (1,2) rectangle (14,10);\draw[kd] (9,2)--(9,10);\draw[kh] (9,5)--(14,5);\node[kl,anchor=center] at (5,6) {square, 8 by 8};\node[kl,anchor=center] at (11.5,7.5) {5 by 5};\node[kl,anchor=center] at (11.5,3.5) {5 by 3};\node[kl,anchor=center] at (7.5,1.4) {13};\node[kl,anchor=center] at (0.4,6) {8};\node[kl,anchor=center] at (7.5,11) {left: 5 by 8, nearly the same shape};}
 \item \emph{Proof panel: $\phi^2 = \phi + 1$, and $\phi$.}
 \begin{itemize}
 \item $\phi : 1 = 1 : (\phi - 1)$. Reason: extreme and mean ratio.
@@ -259,6 +274,7 @@ To count, the student's wording must name the whole ($\phi$), the larger piece (
 \item \emph{Why is $\tfrac1\phi = \phi - 1$?} The answer must start from $\phi^2 = \phi + 1$, divide every term by $\phi$ (allowed, since $\phi$ is not 0) to get $\phi = 1 + \tfrac1\phi$, and subtract 1.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A recipe card, 5 by 3 in: $1.67$. A window, 34 by 21 in: $1.62$. The card is near; the window very near.'' Look for the long side divided by the short, compared with 1.618, and honesty when nothing is close.
 \end{enumerate}
+\textit{To think about.} Each new number is made of the two before it, so an early oddness is mixed in with more and more and soon counts for little. If the ratio is too large at one step it comes out too small at the next, but by less each time. Start from any two numbers you like, such as 3 and 10, and it settles to the same place. Try it.
 
 %==================================================
 \plate{9}{How wide is the creek?}
@@ -273,6 +289,7 @@ To count, the student's wording must name the whole ($\phi$), the larger piece (
 \item Yes: $50 - 45 = 5$ ft to spare (less what the knots take).
 \item \emph{Look back, Grade 9, Decad VI, plate 5.} The side is the mean proportional: $\sqrt{8 \times 2} = \sqrt{16} = 4$.
 \item \emph{Drawing.} $AB = 8$ squares, $BC = 2$, $CD = 3$. $AT$ measures 12 squares, that is 60 ft. Look for the right angles at $A$ and $C$ and the line $TBD$ straight.
+\gfig{0.36}{\draw[kd] (0,1)--(12,1);\draw[kd] (12,1)--(12,11);\draw[kd] (12,11)--(15,11);\draw[kh] (0,1)--(15,11);\draw[river,thin] (12,1.4)--(11.6,1.4)--(11.6,1);\draw[river,thin] (12,10.6)--(12.4,10.6)--(12.4,11);\fill[river] (0,1) circle (2.5pt);\fill[river] (12,1) circle (2.5pt);\fill[river] (12,9) circle (2.5pt);\fill[river] (12,11) circle (2.5pt);\fill[river] (15,11) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]0,1) {$T$};\node[river,inner sep=1pt] at ([shift={(-20:0.4cm)}]12,1) {$A$};\node[river,inner sep=1pt] at ([shift={(-40:0.4cm)}]12,9) {$B$};\node[river,inner sep=1pt] at ([shift={(110:0.4cm)}]12,11) {$C$};\node[river,inner sep=1pt] at ([shift={(60:0.4cm)}]15,11) {$D$};\node[kl,anchor=center] at (6,0.4) {12 squares: 60 ft};\node[kl,anchor=center] at (12.6,5) {8};\node[kl,anchor=center] at (11.4,10.2) {2};\node[kl,anchor=center] at (13.5,11.55) {3};}
 \item \emph{Proof panel: $AT = AB \times CD \div CB$.}
 \begin{itemize}
 \item $\angle A$ and $\angle C$ are right. Reason: laid out square.
@@ -287,6 +304,7 @@ To count, the student's wording must say that $T$, $B$, $D$ are on one straight 
 \item \emph{Why are the angles at $B$ equal?} The answer must say that $TD$ and $AC$ are straight lines crossing at $B$, so the angles opposite each other are vertical angles, equal by I.15.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Across the pond to the big alder. $AB = 50$ ft along our shore, $BC = 10$ ft, then square to $D$, 7 ft, where the stake lined up with the alder through $B$. $AT = 50 \times 7 \div 10 = 35$ ft.'' Look for the right angles at $A$ and $C$, the sight line through $B$, and the proportion in order.
 \end{enumerate}
+\textit{To think about.} The width of a river, the height of a cliff or a steeple, the distance of a ship, the depth of a well with a stick across the top, and the moon. In each you need one triangle you can measure that has the same shape as the one you cannot. A good answer names both triangles.
 
 %==================================================
 \plate{10}{Felling the fir}
@@ -301,6 +319,7 @@ To count, the student's wording must say that $T$, $B$, $D$ are on one straight 
 \item $1.2 \times 20 = 24$ ft and $1.8 \times 20 = 36$ ft: $24 \times 36 = 864$ sq ft. (Or $1.2 \times 1.8 = 2.16$ sq in, times $20^2 = 400$: 864.)
 \item \emph{Look back, Grade 9, Decad VI, plate 6.} $10 \times 0.618 \approx 6.18$ ft.
 \item \emph{Drawing.} The fir 8 squares from the shop; a circle of radius 9 squares (90 ft) about the fir reaches a square past the shop. Look for a stated scale, the circle drawn by compass, and the directions where it is clear.
+\gfig{0.3}{\draw[river,thick] (9,9) circle (9);\draw[kh] (9,9)--(17,9);\draw[river,thick,fill=groupfill] (16.5,8.5) rectangle (17.5,9.5);\draw[kh] (9,9)--(4.5,16.794);\fill[river] (9,9) circle (2.5pt);\node[kl,anchor=center] at (13,8) {80 ft};\node[kl,anchor=center] at (5.2,12.5) {90 ft};\node[kl,anchor=center] at (9,7.8) {fir};\node[kl,anchor=center] at (20.8,9) {shop};\node[kl,anchor=center] at (9,3) {reached by the falling fir};\node[kl,anchor=west] at (18.6,16.6) {1 square = 10 ft};}
 \item \emph{Proof panel: the ruler sighting.}
 \begin{itemize}
 \item Ruler and fir are parallel. Reason: both stand upright.
@@ -348,5 +367,6 @@ To count, the student's wording must say that the ruler and the fir are both cro
 \item $AT = 50 \times 14 \div 10 = 70$ ft.
 \item $5 : 3 = h : 18$, $3h = 90$, $h = 30$ ft.
 \end{enumerate}
+\textit{To think about.} Each can go wrong in its own way. The shadow needs level ground, a clear sun, and quickness, since it moves. The ruler needs a steady hand and a good distance from the tree. If the two agree within a foot or so, trust both more than either alone. If they do not, look for the mistake before felling anything.
 
 \end{document}

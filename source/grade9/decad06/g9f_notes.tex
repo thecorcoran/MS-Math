@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -35,6 +36,9 @@ Read the front together before plate 1. ``Who was stuck'' names the need: a squa
 
 \subsection*{Pacing}
 About twenty days. Plates 4, 6 and 7 may each take three. Plate 4 asks for two new things at once: dividing by the number in front before completing, and answers that are roots, given to two places and checked by putting them back. Plate 6 is the hardest construction in Book II; the student must see why $EF = EB$ and why $AF$ is the answer before the five-line proof means anything. Plate 7 is the first long piece of algebra with letters in place of numbers; work the same steps side by side with a numerical example (the plate's own $2x^2 + 7x + 3 = 0$) until each line of the derivation has its twin. Plates 1, 3, 8 and 9 are lighter. Plate 10 can take a day on paper and an hour outside with a tape and stakes. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -71,6 +75,7 @@ Decad V read Euclid's Book II as the algebra of products: the square of a sum (I
 \item Half of 4 is 2; add 4: $(x + 2)^2 = 16$, $x + 2 = 4$, $x = 2$. Check: $4 + 8 = 12$.
 \item \emph{Look back to Grade 9, Decad II, plate 1.} Yes, by I.4: two sides and the angle between them ($\angle B$ between $AB$ and $BC$, $\angle E$ between $DE$ and $EF$) are equal, so the third sides are equal.
 \item \emph{Drawing.} A $5 \times 5$ square of squares for $x^2$; a $5 \times 3$ strip on the right and a $3 \times 5$ strip on top (two strips of $3x$, together $6x$); the $3 \times 3$ gap at the corner shaded. Count: $25 + 15 + 15 = 55$ squares drawn, $9$ missing, $64 = 8^2$ in the whole. Look for both strips the same width (3, half of 6) and the corner left as a gap, not filled in.
+\gfig{0.48}{\fill[groupfill] (7,5.5) rectangle (10,8.5);\draw[kd] (2,0.5) rectangle (10,8.5);\draw[kd] (7,0.5)--(7,8.5);\draw[kd] (2,5.5)--(10,5.5);\node[kl,anchor=center] at (4.5,3) {$x^2 = 25$};\node[kl,anchor=center] at (8.5,3) {$3x = 15$};\node[kl,anchor=center] at (4.5,7) {$3x = 15$};\node[kl,anchor=center] at (8.5,7) {9};}
 \item \emph{Proof panel: $x^2 + bx + (\tfrac{b}{2})^2 = (x + \tfrac{b}{2})^2$.}
 \begin{itemize}
 \item The square on $x + \tfrac{b}{2}$. Reason: I.46 (a square on a given line).
@@ -84,6 +89,7 @@ To count, the student's wording must name II.4 as the reason the square splits i
 \item \emph{Why $(\tfrac{b}{2})^2$ and not $b^2$?} The answer must say that the strips were split, so each strip is $\tfrac{b}{2}$ wide, and that the missing corner sits between two strips and is as wide as each in both directions: $\tfrac{b}{2}$ by $\tfrac{b}{2}$. A square $b$ by $b$ would be four times too big.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A square of side $x$ and strips $14x$. Each strip is 7 wide; the corner is 49. If $x^2 + 14x = 51$, then $(x + 7)^2 = 100$ and $x = 3$. Check: $9 + 42 = 51$.'' Look for the strips halved, the corner squared, the corner added to both sides, and a check.
 \end{enumerate}
+\textit{To think about.} The strips together are $bx$, so each of the two is $\frac{b}{2}$ wide. The gap they leave is as wide as one strip and as tall as the other, a square of side $\frac{b}{2}$. The figure leaves no choice in it. ``Half, then square'' is only the picture put into words.
 
 %==================================================
 \plate{2}{How did al-Khw\={a}rizm\={\i} solve it?}
@@ -98,6 +104,7 @@ To count, the student's wording must name II.4 as the reason the square splits i
 \item The square of 3 is 9; ten roots are 30; $9 + 30 = 39$.
 \item \emph{Look back to Grade 9, Decad II, plate 4.} Yes: the sides 6, 8, 10 match one for one, and three sides settle the angles (I.8). The angle opposite 10 in one equals the angle opposite 10 in the other, and so on.
 \item \emph{Drawing.} A $3 \times 3$ square in the middle; strips of $2 \times 3$ on all four sides (four strips of $2x$, together $8x$); the four $2 \times 2$ corners shaded. The whole is $7 \times 7 = 49$ squares: $9 + 24 = 33$ drawn, $16$ in the corners. So $33 + 16 = 49$, the side is 7, and $x = 7 - 2 - 2 = 3$. Look for the count of the whole, not only the drawing.
+\gfig{0.48}{\fill[groupfill] (2.5,1) rectangle (4.5,3);\fill[groupfill] (2.5,6) rectangle (4.5,8);\fill[groupfill] (7.5,1) rectangle (9.5,3);\fill[groupfill] (7.5,6) rectangle (9.5,8);\draw[kd] (2.5,1) rectangle (9.5,8);\draw[kd] (4.5,1)--(4.5,8);\draw[kd] (7.5,1)--(7.5,8);\draw[kd] (2.5,3)--(9.5,3);\draw[kd] (2.5,6)--(9.5,6);\node[kl,anchor=center] at (6,4.5) {9};\node[kl,anchor=center] at (6,2) {6};\node[kl,anchor=center] at (6,7) {6};\node[kl,anchor=center] at (3.5,4.5) {6};\node[kl,anchor=center] at (8.5,4.5) {6};\node[kl,anchor=center] at (3.5,2) {4};\node[kl,anchor=center] at (3.5,7) {4};\node[kl,anchor=center] at (8.5,2) {4};\node[kl,anchor=center] at (8.5,7) {4};\node[kl,anchor=center] at (6,8.55) {$9 + 24 + 16 = 49 = 7^2$};}
 \item \emph{Proof panel: his answer, 3, is right.}
 \begin{itemize}
 \item $x^2 + 10x = 39$. Reason: the problem.
@@ -111,6 +118,7 @@ To count, the student's wording must say that the 25 goes to both sides, and mus
 \item \emph{Why add 25 to both sides?} The answer must say that equals added to equals are equal (common notion 2): the two sides were equal before, so they stay equal only if the same amount goes to each. Added to one side, the statement becomes false. A strong answer names the balance, his \emph{muq\=abala}.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A square and fourteen roots equal fifty-one. Half the roots is seven; seven times seven is forty-nine; add it to fifty-one: one hundred. Its root is ten; take away seven: the root is three, and the square nine.'' Look for no letters and no signs, the steps in order, and a check in words.
 \end{enumerate}
+\textit{To think about.} With a strip on all four sides the figure stays even about its middle, and one sees at once that four small squares are missing. With two strips there is one larger corner to fill, which is quicker. He gives both. The answer is the same, since four corners $\frac{b}{4}$ wide have the same area as one corner $\frac{b}{2}$ wide.
 
 %==================================================
 \plate{3}{What about the other answer?}
@@ -165,6 +173,7 @@ To count, the student's wording must say that the 25 goes to both sides, and mus
 \item $160 \times 40 = 6400$ sq ft; the square's side is $\sqrt{6400} = 80$ ft.
 \item \emph{Look back to Grade 9, Decad II, plate 8.} The path square to the road (I.12): every other path is the long side of a right triangle.
 \item \emph{Drawing.} A line of 13 squares, the join at 9; the centre at $6\h$; a semicircle of radius $6\h$; the upright at the join, which measures 6 squares. Then the square of side 6 drawn beside the $9 \times 4$ rectangle: both 36 squares. Look for the centre found by halving (not guessed) and the upright square to the line.
+\gfig{0.36}{\draw[kd] (1,5)--(14,5);\draw[river,thick] (14,5) arc (0:180:6.5);\draw[kd] (10,5)--(10,11);\draw[river,thin] (10.4,5)--(10.4,5.4)--(10,5.4);\draw[kh] (10,5) rectangle (16,11);\draw[kd] (1,0.7) rectangle (10,4.7);\fill[river] (1,5) circle (2.5pt);\fill[river] (7.5,5) circle (2.5pt);\fill[river] (10,5) circle (2.5pt);\fill[river] (14,5) circle (2.5pt);\fill[river] (10,11) circle (2.5pt);\node[kl,anchor=center] at (5.5,2.7) {$9 \times 4 = 36$};\node[kl,anchor=center] at (13,8.2) {$6 \times 6 = 36$};\node[kl,anchor=center] at (9.5,7.6) {6};\node[kl,anchor=center] at (5,5.6) {9};\node[kl,anchor=center] at (12,5.6) {4};}
 \item \emph{Proof panel: $h^2 = ab$.}
 \begin{itemize}
 \item Centre $O$ halves $a + b$; radius $r = \tfrac{a + b}{2}$. Reason: I.10.
@@ -193,6 +202,7 @@ To count, the student's wording must name the right triangle (centre, join, top 
 \item Add 25: $(x + 5)^2 = 125$; $x = -5 + \sqrt{125} \approx -5 + 11.180 = 6.18$ (the other root, $-16.18$, is not a piece of a line). This is the cut of a line of 10.
 \item \emph{Look back to Grade 9, Decad III, plate 6.} The third angle is $180 - 40 - 75 = 65\dg$, and the outside angle there is $180 - 65 = 115\dg$, the sum of the two inside angles across (I.32).
 \item \emph{Drawing.} $AB = 10$ squares; the square $ABDC$ on it, downward; $E$ at the middle of $AC$, 5 below $A$; with the compass at $E$ through $B$ (radius $\sqrt{125} \approx 11.18$), an arc up to the line $CA$ extended, at $F$, about 6.18 above $A$; the square on $AF$ marks $H$ on $AB$, about 6.18 from $A$. Look for the compass used to carry $EB$, not a ruler.
+\gfig{0.3}{\draw[river,thick] (7,1) rectangle (17,11);\draw[kh] (7,6)--(17,11);\draw[kd] (7,11)--(7,17.18);\draw[river,thin] (17,11) arc (26.565:90:11.18);\draw[kd] (7,11) rectangle (13.18,17.18);\draw[kh] (13.18,11)--(13.18,1);\fill[river] (7,11) circle (2.5pt);\fill[river] (17,11) circle (2.5pt);\fill[river] (7,6) circle (2.5pt);\fill[river] (7,17.18) circle (2.5pt);\fill[river] (13.18,11) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]7,11) {$A$};\node[river,inner sep=1pt] at ([shift={(20:0.4cm)}]17,11) {$B$};\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]7,6) {$E$};\node[river,inner sep=1pt] at ([shift={(150:0.4cm)}]7,17.18) {$F$};\node[river,inner sep=1pt] at ([shift={(45:0.4cm)}]13.18,11) {$H$};\node[kl,anchor=center] at (10,14) {6.18};\node[kl,anchor=east] at (6.5,8.6) {$AH$ about 6.18};}
 \item \emph{Proof panel: $AH$ is the golden cut.}
 \begin{itemize}
 \item Want $x^2 + ax = a^2$. Reason: II.1 (box 2).
@@ -234,6 +244,7 @@ To count, the student's wording must show where $(\tfrac{b}{2a})^2$ comes from (
 \item \emph{Why must $a$ not be 0?} The answer must give both reasons: the first step divides by $a$, and no one may divide by 0; and with $a = 0$ there is no $x^2$, so the equation is not a quadratic at all ($bx + c = 0$, solved in Grade 8).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``$x^2 - 2x - 8 = 0$. Completing: $(x - 1)^2 = 9$, 4 or $-2$. Formula: $\tfrac{2 \pm \sqrt{4 + 32}}{2} = \tfrac{2 \pm 6}{2}$, 4 or $-2$. Factoring checks: $(x - 4)(x + 2)$.'' Look for both methods carried to the end and agreeing.
 \end{enumerate}
+\textit{To think about.} The formula is fast and works every time; the picture tells you why it works and lets you rebuild it if you forget. A good answer is ``both, for different days.'' Someone who keeps only the formula has nothing left when it slips; someone who keeps only the picture will be slow.
 
 %==================================================
 \plate{8}{How many answers can there be?}
@@ -268,6 +279,7 @@ To count, the student's wording must show where $(\tfrac{b}{2a})^2$ comes from (
 \item $x^2 - 8x + 20 = (x^2 - 8x + 16) + 4 = (x - 4)^2 + 4$. The square is never less than 0, so the least value is 4, at $x = 4$.
 \item \emph{Look back to Grade 9, Decad III, plate 7.} Opposite angles of a parallelogram are equal, and angles next to each other make $180\dg$: $110\dg$, $70\dg$, $110\dg$.
 \item \emph{Drawing.} Half the perimeter is 10. Rectangles $1 \times 9$ (area 9), $2 \times 8$ (16), $3 \times 7$ (21), $4 \times 6$ (24), $5 \times 5$ (25). Look for the areas written, and the notice that each falls short of 25 by a square: 16, 9, 4, 1, 0.
+\gfig{0.36}{\draw[kd] (0,0) rectangle (9,1);\node[kl,anchor=center] at (4.5,0.5) {$9 \times 1$: 9};\draw[kd] (0,2) rectangle (8,4);\node[kl,anchor=center] at (4,3) {$8 \times 2$: 16};\draw[kd] (0,5) rectangle (7,8);\node[kl,anchor=center] at (3.5,6.5) {$7 \times 3$: 21};\draw[kd] (10,0) rectangle (16,4);\node[kl,anchor=center] at (13,2) {$6 \times 4$: 24};\draw[kd] (10,5) rectangle (15,10);\node[kl,anchor=center] at (12.5,7.5) {$5 \times 5$: 25};\node[kl,anchor=center] at (5,9.6) {each perimeter is 20};}
 \item \emph{Proof panel: the square is largest.}
 \begin{itemize}
 \item Cut 20 in half at 10, and unequally at $x$. Reason: the setting of II.5.
@@ -295,6 +307,7 @@ To count, the student's wording must identify the parts in II.5: the unequal pie
 \item $x^2 - 30x + 250 = 0$; $900 - 1000 = -100 < 0$: no. The largest is 450 sq ft.
 \item \emph{Look back to Grade 9, Decad III, plate 8.} $-\tfrac{3}{2}$: a quarter turn sends the step $(3, 2)$ to $(-2, 3)$, slope $-\tfrac{3}{2}$ (the slopes multiply to $-1$).
 \item \emph{Drawing.} One square to 3 ft: the wall along the top; the garden 10 squares along it and 5 squares deep; the fence on the two short sides and the long side away from the wall: $5 + 10 + 5 = 20$ squares, 60 ft. Look for the scale and the fence marked on three sides only.
+\gfig{0.48}{\draw[river,line width=3pt] (0.3,7)--(11.7,7);\draw[kd] (1,2) rectangle (11,7);\node[kl,anchor=center] at (6,7.6) {wall};\node[kl,anchor=center] at (6,4.5) {garden, 450 sq ft};\node[kl,anchor=center] at (6,1.4) {fence, 30 ft};\node[kl,anchor=center] at (2.2,3) {15 ft};\node[kl,anchor=center] at (9.8,3) {15 ft};\node[kl,anchor=center] at (2.6,8.5) {1 square = 3 ft};}
 \item \emph{Proof panel: the area is $450 - 2(15 - x)^2$.}
 \begin{itemize}
 \item Area $= x(60 - 2x) = 2x(30 - x)$. Reason: II.1.
@@ -341,5 +354,6 @@ To count, the student's wording must name the cuts for II.5 (30 halved at 15, cu
 \item Al-Khw\={a}rizm\={\i}'s, about 820, in Baghdad; \emph{al-jabr} is restoring or completing.
 \item Half the perimeter is 8: $w(8 - w) = 20$, $w^2 - 8w + 20 = 0$; $64 - 80 = -16 < 0$: no. The most 16 ft of fence holds is $4 \times 4 = 16$ sq ft.
 \end{enumerate}
+\textit{To think about.} The wall does the work of one side for nothing, so the same fence reaches farther. A square garden with 60 ft of fence on all four sides is 15 by 15, or 225 sq ft; against the wall it is 15 by 30, which is 450. Think of the wall as a mirror: with its reflection the garden is a 30 ft square.
 
 \end{document}

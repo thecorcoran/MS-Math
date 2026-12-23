@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together before plate 1. ``Who was stuck'' gives three workers, e
 
 \subsection*{Pacing}
 About twenty days. Plates 3, 5 and 7 may each take three. Plate 3 turns $t^2 = 2rh + h^2$ into the rule $t^2 \approx 1.5h$, with $h$ in feet and $t$ in miles; give a day to where the 1.5 comes from and why $h^2$ can be dropped, and a day outdoors if there is a high place. Plate 5's proof draws a diameter and uses the outside angle of a triangle twice; it is the hardest proof of the decad and covers only the case with the centre inside the angle. Plate 7 needs the step from ``span and rise'' to the pieces $\tfrac{s}{2}$, $\tfrac{s}{2}$, $h$ and $2r - h$, which students find slippery until they draw the whole circle. Plates 4, 6 and 8 are lighter, each one step from the plate before. Plate 9 is mostly arithmetic with $3.14$. Plate 10 can take a day on paper and an hour outside with string and stakes. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -70,6 +74,7 @@ Decad VII left Euclid for the parabola; this decad returns to him, with Book III
 \item From $(4, 3)$ to $(0, 0)$: $\sqrt{4^2 + 3^2} = \sqrt{25} = 5$ (I.47). Check to $(8, 0)$ and $(0, 6)$: also 5.
 \item \emph{Look back to Grade 9, Decad III, plate 10: squaring the raised beds.} Measure the four sides and the two diagonals. Opposite sides equal makes a parallelogram; equal diagonals as well make it a rectangle. Accept ``equal sides and equal diagonals''.
 \item \emph{Drawing.} Three points, the two chords joining them, the square line through the middle of each (by I.10 and I.11, arcs left visible), the crossing marked as centre, and the circle drawn through all three points. Look for the circle passing through all three to within a pencil width. If the points lie in a line there is no circle; a student who tries it has found something true.
+\gfig{0.48}{\draw[river,thick] (6,4.4) circle (3.8);\draw[river,thick] (2.556,2.794)--(5.669,8.186);\draw[kh] (3.679,5.74)--(6.606,4.05);\draw[river,thin] (3.609,5.922) arc (71.393:87.393:3.3);\draw[river,thin] (5.336,4.572) arc (32.607:48.607:3.3);\draw[river,thin] (2.889,6.407) arc (-147.393:-131.393:3.3);\draw[river,thin] (4.616,5.058) arc (-108.607:-92.607:3.3);\draw[river,thin] (4.372,5.34)--(4.522,5.6)--(4.262,5.75);\draw[river,thick] (5.669,8.186)--(9.444,2.794);\draw[kh] (7.966,5.777)--(5.427,3.998);\draw[river,thin] (8.143,5.753) arc (-44.511:-28.511:3.47);\draw[river,thin] (6.182,4.754) arc (-81.489:-65.489:3.47);\draw[river,thin] (8.93,6.226) arc (98.511:114.511:3.47);\draw[river,thin] (6.969,5.227) arc (135.489:151.489:3.47);\draw[river,thin] (7.311,5.318)--(7.483,5.072)--(7.728,5.244);\fill[river] (2.556,2.794) circle (2.5pt);\fill[river] (5.669,8.186) circle (2.5pt);\fill[river] (9.444,2.794) circle (2.5pt);\fill[river] (6,4.4) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]6,4.4) {$O$};\node[river,inner sep=1pt] at ([shift={(205:0.4cm)}]2.556,2.794) {$A$};\node[river,inner sep=1pt] at ([shift={(60:0.4cm)}]5.669,8.186) {$B$};\node[river,inner sep=1pt] at ([shift={(-25:0.4cm)}]9.444,2.794) {$C$};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: the centre is on the square line through $D$.}
 \begin{itemize}
 \item $OA = OB$. Reason: radii are equal.
@@ -83,6 +88,7 @@ To count, the student's wording must name the triangles $ODA$ and $ODB$, list th
 \item \emph{Why must the centre lie on that line for every chord?} The answer must contain both steps: the centre is as far from one end of any chord as from the other (radii are equal), and every point as far from both ends lies on the line square to the chord at its middle (the triangles of box 7, by I.8).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The round top of the kitchen stool. I laid a straightedge across it twice and drew two chords in pencil, 9 in and 11 in. I marked the middle of each with a ruler and drew a line square to it with a carpenter's square. They crossed about $6\tfrac{1}{4}$ in from the rim all round.'' Look for two chords that are not parallel, their middles, the square lines, and a check that the point is equally far from the rim.
 \end{enumerate}
+\textit{To think about.} We usually see the rim, and Euclid defines the circle by the centre: every point the same distance from one point inside. This plate shows that the rim is enough to find the centre again. So each gives the other. A wheelwright begins from the centre; someone who finds a broken plate begins from the rim.
 
 %==================================================
 \plate{2}{How far is a chord from the centre?}
@@ -97,6 +103,7 @@ To count, the student's wording must name the triangles $ODA$ and $ODB$, list th
 \item The one 2 in from the centre. In the same circle, $(\text{half chord})^2 = r^2 - d^2$, and a smaller $d$ leaves more.
 \item \emph{Look back to Grade 9, Decad IV, plate 7: the converse of I.47.} $5^2 + 12^2 = 25 + 144 = 169 = 13^2$, so the angle opposite 13 is right (I.48).
 \item \emph{Drawing.} A circle of radius 5 squares, a chord 8 squares long (its ends where it crosses the circle), the line from the centre square to it. The distance measures 3 squares: $\sqrt{25 - 16} = 3$.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kd] (4,9)--(12,9);\draw[kh] (8,6)--(8,9);\draw[kh] (8,6)--(4,9);\draw[river,thin] (7.6,9)--(7.6,8.6)--(8,8.6);\fill[river] (8,6) circle (2.5pt);\fill[river] (4,9) circle (2.5pt);\fill[river] (12,9) circle (2.5pt);\fill[river] (8,9) circle (2.5pt);\node[kl,anchor=center] at (6,9.6) {4};\node[kl,anchor=center] at (10,9.6) {4};\node[kl,anchor=center] at (8.6,7.6) {3};\node[kl,anchor=center] at (5.6,7) {5};\node[river,inner sep=1pt] at ([shift={(-60:0.4cm)}]8,6) {$O$};}
 \item \emph{Proof panel: $(\text{half chord})^2 + d^2 = r^2$.}
 \begin{itemize}
 \item $OA = OB$. Reason: radii.
@@ -110,6 +117,7 @@ To count, the student's wording must show the right angle at $M$ before using I.
 \item \emph{Why is the diameter the longest chord?} The answer must say that $(\text{half chord})^2 = r^2 - d^2$ is largest when $d = 0$, which is the chord through the centre, and that its half is then $r$; any other chord has $d > 0$ and a half shorter than $r$.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A dinner plate 10 in across, so $r = 5$. A ruler laid across it touched the rim 8 in apart. Half chord 4: $d = \sqrt{25 - 16} = 3$ in. Measured from the centre (found as in plate 1), it was just over 3 in.'' Look for the radius from a measured diameter, the half chord, I.47, and a check.
 \end{enumerate}
+\textit{To think about.} The line across is widest through the middle, and as you move the cut outward the circle is falling away on both sides. The right triangle says it exactly: the radius stays the same, so as the distance from the centre grows the half chord must shrink.
 
 %==================================================
 \plate{3}{Why is the horizon where it is?}
@@ -124,6 +132,7 @@ To count, the student's wording must show the right angle at $M$ before using I.
 \item Yes. The answer is the same as box 10.
 \item \emph{Look back to Grade 9, Decad IV, plate 9: the trapezoid.} Half the sum of the parallel sides times the distance between: $\tfrac{300 + 200}{2} \times 150 = 250 \times 150 = 37{,}500$ sq ft.
 \item \emph{Drawing.} Circle of radius 3, point $P$ 5 from the centre. A good tangent: halve $OP$ and draw the circle on $OP$ as diameter; where it cuts the first circle is the touching point $T$ (the angle at $T$ is in a semicircle, plate 4). Students may draw the tangent by laying a ruler. The tangent measures 4 ($\sqrt{25 - 9}$).
+\gfig{0.48}{\draw[river,thick] (3.5,4.5) circle (3);\draw[river,thin,dashed] (6,4.5) circle (2.5);\draw[river,thick] (3.5,4.5)--(8.5,4.5);\draw[river,thick] (3.5,4.5)--(5.3,6.9);\draw[kd] (8.5,4.5)--(4.34,7.62);\draw[kh] (8.5,4.5)--(4.34,1.38);\draw[river,thin] (5.09,6.62)--(5.37,6.41)--(5.58,6.69);\fill[river] (3.5,4.5) circle (2.5pt);\fill[river] (8.5,4.5) circle (2.5pt);\fill[river] (5.3,6.9) circle (2.5pt);\fill[river] (5.3,2.1) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]3.5,4.5) {$O$};\node[river,inner sep=1pt] at ([shift={(0:0.4cm)}]8.5,4.5) {$P$};\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]5.3,6.9) {$T$};\node[kl,anchor=center] at (4,6.1) {3};\node[kl,anchor=center] at (5,4.1) {5};\node[kl,anchor=center] at (7.4,6.1) {4};}
 \item \emph{Proof panel: $t^2 = 2rh + h^2$.}
 \begin{itemize}
 \item The sight line touches the earth at $T$. Reason: it is a tangent.
@@ -137,6 +146,7 @@ To count, the student's wording must say why $OE = r + h$ (the eye is $h$ above 
 \item \emph{Why are two tangents from one point equal?} The answer must name the two right triangles $OTP$ and $OT'P$ (right at the touching points by III.18), the shared hypotenuse $OP$, and the equal radii $OT = OT'$; then $PT^2 = OP^2 - OT^2 = PT'^2$ by I.47.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The bluff above the inlet is about 120 ft above the water, and my eye is 5 ft more. $t^2 \approx 1.5 \times 125 = 187.5$, so about 13.7 miles. That is about as far as the far shore of the Sound.'' Look for a height in feet, the rule, a distance in miles, and some check against a map.
 \end{enumerate}
+\textit{To think about.} A ship going away loses its hull first and its mast last, as if going down over a hill. New stars rise as you sail south, and old ones sink behind you. In an eclipse the earth's shadow on the moon is always round. Learned people had known it since the Greeks; the tangent in this plate even lets you say how far off the horizon is.
 
 %==================================================
 \plate{4}{Why is the angle in a half circle right?}
@@ -151,6 +161,7 @@ To count, the student's wording must say why $OE = r + h$ (the eye is $h$ above 
 \item $4^2 + 7^2 = 16 + 49 = 65$, but $9^2 = 81$. The angle at $C$ is not right (I.48 would need equality; here the square on $AB$ is the larger, so the angle at $C$ is obtuse), and $C$ is not on that circle. It lies inside it: points inside see the diameter at more than a right angle, points outside at less.
 \item \emph{Look back to Grade 9, Decad IV, plate 10: measuring the pasture.} Half the base times the height: $\tfrac{1}{2} \times 240 \times 200 = 24{,}000$ sq ft.
 \item \emph{Drawing.} A semicircle on a diameter of 10 squares; three points on the arc, each joined to both ends. All three angles measure $90\dg$, within a degree or two.
+\gfig{0.48}{\draw[kd] (1,2)--(11,2);\draw[kd] (11,2) arc (0:180:5);\draw[river,thick] (1,2)--(9.94,5.078)--(11,2);\draw[river,thin] (9.609,4.964)--(9.723,4.633)--(10.054,4.747);\draw[kh] (1,2)--(6.436,6.981)--(11,2);\draw[river,thin] (6.178,6.745)--(6.414,6.486)--(6.672,6.723);\draw[river,thick,dotted] (1,2)--(2.17,5.214)--(11,2);\draw[river,thin] (2.05,4.885)--(2.379,4.765)--(2.499,5.094);\fill[river] (1,2) circle (2.5pt);\fill[river] (11,2) circle (2.5pt);\fill[river] (6,2) circle (2.5pt);\fill[river] (9.94,5.078) circle (2.5pt);\fill[river] (6.436,6.981) circle (2.5pt);\fill[river] (2.17,5.214) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(215:0.4cm)}]1,2) {$A$};\node[river,inner sep=1pt] at ([shift={(-35:0.4cm)}]11,2) {$B$};\node[kl,anchor=center] at (6,1.2) {every one is a right angle};}
 \item \emph{Proof panel: $\angle ACB$ is right.}
 \begin{itemize}
 \item $OA = OB = OC$. Reason: radii.
@@ -165,6 +176,7 @@ To count, the student's wording must name the two isosceles triangles $OAC$ and 
 \item \emph{Why does it hold for every point of the semicircle?} The answer must say that the proof used nothing about $C$ except that $OC$ is a radius, $OA = OB = OC$, which is true wherever $C$ is on the circle.
 \item \emph{Your own.} Sample: ``I set the corner of the carpenter's square on the rim of a pot lid and marked where the two arms crossed the rim. Then the same again with the corner elsewhere. The two lines between the marks crossed at the knob.'' Look for two diameters found and their crossing as the centre.
 \end{enumerate}
+\textit{To think about.} Because the proof never asks where on the half circle the point is. Wherever it stands, the radius to it cuts the figure into two triangles with equal sides, and their angles pair off to make half of $180\dg$. Move the corner toward one end and one angle grows just as fast as the other shrinks.
 
 %==================================================
 \plate{5}{How does a rim angle compare with a centre angle?}
@@ -179,6 +191,7 @@ To count, the student's wording must name the two isosceles triangles $OAC$ and 
 \item $90\dg$: the centre angle is $180\dg$.
 \item \emph{Look back to Grade 9, Decad V, plate 1: the rectangle as a product.} $6(x + 4) = 6x + 24$.
 \item \emph{Drawing.} A circle, $A$ and $B$ on it, the centre angle $AOB$, three rim angles on the far arc. The three rim angles measure equal, each half the centre angle, within a degree or two.
+\gfig{0.48}{\draw[river,thick] (6,4.5) circle (4);\draw[kd] (2.723,2.206)--(6,4.5)--(9.277,2.206);\draw[river,thin] (5.427,4.098) arc (215:325:0.7);\draw[river,thick] (2.723,2.206)--(8.571,7.564)--(9.277,2.206);\draw[kh] (2.723,2.206)--(5.86,8.498)--(9.277,2.206);\draw[river,thick,dotted] (2.723,2.206)--(2.936,7.071)--(9.277,2.206);\fill[river] (2.723,2.206) circle (2.5pt);\fill[river] (9.277,2.206) circle (2.5pt);\fill[river] (6,4.5) circle (2.5pt);\fill[river] (8.571,7.564) circle (2.5pt);\fill[river] (5.86,8.498) circle (2.5pt);\fill[river] (2.936,7.071) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(215:0.4cm)}]2.723,2.206) {$A$};\node[river,inner sep=1pt] at ([shift={(-35:0.4cm)}]9.277,2.206) {$B$};\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]6,4.5) {$O$};\node[kl,anchor=center] at (6,3.4) {110\textdegree};\node[kl,anchor=center] at (8.992,7.918) {55\textdegree};\node[kl,anchor=center] at (5.86,9.048) {55\textdegree};\node[kl,anchor=center] at (2.485,7.387) {55\textdegree};\node[kl,anchor=west] at (0.15,0.05) {Sample: 110 is twice 55.};}
 \item \emph{Proof panel: $\angle AOB = 2\angle ACB$, centre inside.}
 \begin{itemize}
 \item Draw the diameter $CD$ through $C$. Reason: postulates 1 and 2.
@@ -193,6 +206,7 @@ To count, the student's wording must name both isosceles triangles, must say tha
 \item \emph{Why is the semicircle's right angle a case of this?} The answer must say that when $AB$ is a diameter the angle $AOB$ is a straight line, $180\dg$, and half of it is $90\dg$.
 \item \emph{Your own: a clock face.} Each hour is $360 \div 12 = 30\dg$ of centre angle. For 12 to 4: the arc is $\tfrac{4}{12}$ of the circle, centre angle $120\dg$, and any rim angle on it (corner on the other arc) $60\dg$. Look for the centre angle found first, then halved, with the corner of the rim angle on the far side of the arc.
 \end{enumerate}
+\textit{To think about.} Because it is always half of the same centre angle, and that does not move. As the corner slides around, one arm swings and the other swings with it by the same amount. Try it with two nails and the corner of a card: the corner traces an arc.
 
 %==================================================
 \plate{6}{What do angles on one arc share?}
@@ -213,6 +227,7 @@ To count, the student's wording must name both isosceles triangles, must say tha
 \item \emph{Why do opposite angles add to $180\dg$?} The answer must say each opposite angle is half the centre angle on its own arc (III.20), and that the two arcs together make the whole circle, $360\dg$; half of $360\dg$ is $180\dg$.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Four points on a circle of radius 4 cm. Angles measured: $70\dg$, $95\dg$, $110\dg$, $85\dg$. Opposite pairs: $70 + 110 = 180$, $95 + 85 = 180$.'' Look for the opposite angles paired and added, and an allowance for a degree or two of error.
 \end{enumerate}
+\textit{To think about.} Every rectangle does, and so does every trapezoid with equal slanting sides, and any other whose opposite angles make $180\dg$. A leaning parallelogram does not, since its opposite angles are equal and are not right. Three points always lie on a circle; the fourth has to be just so.
 
 %==================================================
 \plate{7}{When two chords cross, what is equal?}
@@ -227,6 +242,7 @@ To count, the student's wording must name both isosceles triangles, must say tha
 \item Half span 10, rise 5: $100 = 5(2r - 5)$, $2r - 5 = 20$, $r = 12.5$ ft.
 \item \emph{Look back to Grade 9, Decad V, plate 3: two sums multiplied.} $(x + 2)(x + 5) = x^2 + 5x + 2x + 10 = x^2 + 7x + 10$.
 \item \emph{Drawing.} Radius 5, chord 8, square to a diameter. The chord is 3 from the centre, so the diameter is cut into $5 + 3 = 8$ and $5 - 3 = 2$: $8 \times 2 = 16$. The chord is cut into $4$ and $4$: $16$. Look for both products.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kd] (4,9)--(12,9);\draw[kd] (8,1)--(8,11);\draw[river,thin] (8.4,9)--(8.4,9.4)--(8,9.4);\fill[river] (8,6) circle (2.5pt);\fill[river] (4,9) circle (2.5pt);\fill[river] (12,9) circle (2.5pt);\fill[river] (8,1) circle (2.5pt);\fill[river] (8,11) circle (2.5pt);\fill[river] (8,9) circle (2.5pt);\node[kl,anchor=center] at (6,9.6) {4};\node[kl,anchor=center] at (10,9.6) {4};\node[kl,anchor=center] at (8.5,10) {2};\node[kl,anchor=center] at (8.5,4) {8};\node[kl,anchor=center] at (8.5,7.5) {3};\node[river,inner sep=1pt] at ([shift={(200:0.4cm)}]8,6) {$O$};\node[kl,anchor=center] at (13.2,2) {$4 \times 4 = 2 \times 8$};}
 \item \emph{Proof panel: III.35 when a diameter cuts a chord square at $E$.}
 \begin{itemize}
 \item $OE = d$; $AE = r + d$, $EB = r - d$. Reason: the pieces of the diameter.
@@ -240,6 +256,7 @@ To count, the student's wording must show where $r + d$ and $r - d$ come from on
 \item \emph{Why is the rectangle the same for every chord through $E$?} The answer must say that for the chord square to $OE$ the rectangle is $r^2 - OE^2$ (box 7), and that this number depends only on the radius and where $E$ is, not on which chord; Euclid's III.35 shows every chord through $E$ gives it.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The salad bowl: a ruler across the top, 11 in; a second ruler down from it to the bottom, 3 in. $5.5^2 = 30.25 = 3(2r - 3)$, $2r = 13.08$, $r \approx 6.5$ in.'' Look for span and rise measured, the half span squared, and the equation solved.
 \end{enumerate}
+\textit{To think about.} He is told how wide the opening is and how high the arch rises. From these the rule gives the radius, so he can set a stake for the centre, swing a rope, and draw the arch full size on the ground. Then each stone can be cut to the line before any is lifted.
 
 %==================================================
 \plate{8}{What does a tangent share with a cutting line?}
@@ -260,6 +277,7 @@ To count, the student's wording must show where $r + d$ and $r - d$ come from on
 \item \emph{Why does $PA \times PB$ equal $PT^2$ through the centre?} With $d$ the distance from $P$ to the centre: $PA = d - r$, $PB = d + r$, so $PA \times PB = d^2 - r^2$ (II.5). And $PT^2 = d^2 - r^2$ because the angle at $T$ is right (III.18) and I.47 applies. The answer must have both halves.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Circle of radius 4 cm, $P$ 7 cm from the centre. Tangent measured 5.7 cm; $5.7^2 \approx 32.5$. A cutting line: outside part 3.5 cm, whole 9.4 cm: $32.9$.'' (True value: $49 - 16 = 33$.) Look for the products compared and a remark on drawing error.
 \end{enumerate}
+\textit{To think about.} Swing the cutting line outward and its two crossings come nearer and nearer together; at the last they become one, and the line is a tangent. The rectangle $PA \times PB$ never changed on the way, so at the end it is $PT \times PT$. The tangent is a cutting line whose two points have met.
 
 %==================================================
 \plate{9}{How long is an arc?}
@@ -294,6 +312,7 @@ To count, the student's wording must show where $r + d$ and $r - d$ come from on
 \item $314 \div 4 = 78.5$ sq ft.
 \item \emph{Look back to Grade 9, Decad V, plate 6: factoring.} Two numbers with product 30 and sum 11: 5 and 6. $(x + 5)(x + 6)$.
 \item \emph{Drawing.} One square to 2 ft: the string 8 squares, the rise 2 squares from its middle, square to it. The centre is on the rise's line, 5 squares from the arc's top (3 squares below the string). Look for the circle of radius 5 squares through both ends of the string and the top of the rise.
+\gfig{0.36}{\draw[kd] (12,9) arc (36.87:143.13:5);\draw[kh] (4,9) arc (143.13:396.87:5);\draw[kd] (4,9)--(12,9);\draw[river,thick] (8,11)--(8,6);\draw[river,thin] (7.6,9)--(7.6,8.6)--(8,8.6);\draw[river,thick] (8,6)--(12,9);\fill[river] (8,6) circle (2.5pt);\fill[river] (4,9) circle (2.5pt);\fill[river] (12,9) circle (2.5pt);\fill[river] (8,9) circle (2.5pt);\fill[river] (8,11) circle (2.5pt);\node[kl,anchor=center] at (5.3,8.2) {string, 16 ft};\node[kl,anchor=west] at (8.3,10) {rise, 4 ft};\node[kl,anchor=center] at (10.9,7.2) {10 ft};\node[kl,anchor=center] at (7.1,6.9) {6 ft};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]8,6) {$O$};}
 \item \emph{Proof panel: the radius by I.47.}
 \begin{itemize}
 \item Half string 8, rise 4; the centre on the rise's line. Reason: III.1.
@@ -340,5 +359,6 @@ To count, the student's wording must say why the distance from the centre to the
 \item $3\tfrac{10}{71}$ and $3\tfrac{1}{7}$, in \emph{Measurement of a Circle}.
 \item The centre is equally far from both ends of each chord (radii), and every such point lies on the line square to that chord at its middle (III.1, by I.8). So the centre is on both lines, and two lines that are not the same cross at only one point.
 \end{enumerate}
+\textit{To think about.} A wheel from part of its rim, a pot from a shard, a bell from a chip of its lip, a round tower from the curve of its foundation. Those who dig up old towns do just this. Ask what else besides the circle one would have to guess: a circle can be rebuilt surely, a handle cannot.
 
 \end{document}

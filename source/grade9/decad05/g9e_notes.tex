@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -35,6 +36,9 @@ Read the front together before plate 1. ``Who was stuck'' names two needs: findi
 \subsection*{Pacing}
 About twenty days. Plates 5, 7 and 9 may each take three. Plate 5 asks the student to cut a gnomon and rearrange it, and the picture must be made by hand before the identity is trusted. Plate 7 brings negative pieces and a number in front of $x^2$; the guessing of pairs takes practice, and the check by multiplying back must become a habit. Plate 9 is the first time factoring solves anything, and the zero rule, the rejection of answers that do not fit, and the warning against dividing by $x$ each need a day. Plates 1 to 4 are lighter for a student secure in Grade 8 algebra; plate 3 can be joined to plate 2 if it goes quickly. Plate 10 takes a day, more if the path is laid out outdoors. The 28 practice problems can be spread across the decad or saved for review.
 
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
+
 \subsection*{What to have on hand}
 \begin{itemize}
 \item Squared paper, pencil, ruler, coloured pencils (to shade the pieces of each rectangle).
@@ -65,11 +69,13 @@ Book I ended with the squares on a right triangle (Decad IV). Book II, short and
 
 \begin{enumerate}
 \item The rectangle is 4 high, with a piece $x$ wide and a piece 6 wide: $4x + 24$. The drawing must show both pieces with height 4.
+\pfig{0.562}{\draw[kd] (0,0) rectangle (3.4,4);\draw[kd] (3.4,0) rectangle (9.4,4);\node[river] at (1.7,2) {$4x$};\node[river] at (6.4,2) {24};\node[river,below] at (1.7,0) {$x$};\node[river,below] at (6.4,0) {6};\node[river,left] at (0,2) {4};}
 \item $8 \times 106 = 8 \times 100 + 8 \times 6 = 800 + 48 = 848$.
 \item $4 \times (6 + 5 + 3) = 4 \times 14 = 56$ sq ft; $24 + 20 + 12 = 56$ sq ft.
 \item $5 \times 2x - 5 \times 3 = 10x - 15$.
 \item \emph{Look back to Grade 8, Decad IX, plate 9: a cone.} $V = \tfrac13 \times 3.14 \times 10^2 \times 12 = \tfrac13 \times 3.14 \times 1200 = 1256$ cu ft.
 \item \emph{Drawing.} A rectangle 5 squares high and 9 long, cut by upright lines after 2 and after 6 squares. Pieces of 10, 20 and 15 squares; the whole is 45. Look for the count done both ways.
+\gfig{0.48}{\draw[kd] (1.5,2) rectangle (10.5,7);\draw[kd] (3.5,2)--(3.5,7);\draw[kd] (7.5,2)--(7.5,7);\node[kl,anchor=center] at (2.5,4.5) {10};\node[kl,anchor=center] at (5.5,4.5) {20};\node[kl,anchor=center] at (9,4.5) {15};\node[kl,anchor=center] at (2.5,1.5) {2};\node[kl,anchor=center] at (5.5,1.5) {4};\node[kl,anchor=center] at (9,1.5) {3};\node[kl,anchor=center] at (1,4.5) {5};\node[kl,anchor=center] at (6,7.9) {$10 + 20 + 15 = 45 = 5 \times 9$};}
 \item \emph{Proof panel: II.1.}
 \begin{itemize}
 \item The rectangle on $a$ and $b + c + d$. Reason: drawn by I.46's method.
@@ -97,6 +103,7 @@ To count, the student's wording must say why every piece has the same height $a$
 \item The new side is $x + 2$: $(x + 2)^2 = x^2 + 4x + 4$ sq ft.
 \item \emph{Look back to Grade 8, Decad IX, plate 10.} 12 ft across, so the radius is 6 ft. $V = \tfrac13 \times 3.14 \times 36 \times 5 = 188.4$ cu ft.
 \item \emph{Drawing.} A square 10 by 10, cut at 7 each way. Pieces: $49$, $21$, $21$, $9$; total $100$. Look for both rectangles labelled.
+\gfig{0.36}{\draw[kd] (3,1) rectangle (13,11);\draw[kd] (10,1)--(10,11);\draw[kd] (3,8)--(13,8);\node[kl,anchor=center] at (6.5,4.5) {49};\node[kl,anchor=center] at (11.5,4.5) {21};\node[kl,anchor=center] at (6.5,9.5) {21};\node[kl,anchor=center] at (11.5,9.5) {9};\node[kl,anchor=center] at (6.5,0.4) {7};\node[kl,anchor=center] at (11.5,0.4) {3};\node[kl,anchor=center] at (2.4,4.5) {7};\node[kl,anchor=center] at (2.4,9.5) {3};}
 \item \emph{Proof panel: II.4.}
 \begin{itemize}
 \item The square on $a + b$. Reason: I.46.
@@ -111,6 +118,7 @@ To count, the student's wording must show why the corner pieces are squares (eac
 \item \emph{Why are there two rectangles?} The answer must say that the cut runs both ways: along the bottom the pieces are $a$ then $b$, and up the side they are also $a$ then $b$, so the $a$-piece of one side meets the $b$-piece of the other twice, once in each corner.
 \item \emph{Your own.} Sample: $34^2 = (30 + 4)^2 = 900 + 240 + 16 = 1156$. Look for the split into tens and units, both rectangles ($2 \times 30 \times 4$), and a check (for example $34 \times 34$ by long multiplication).
 \end{enumerate}
+\textit{To think about.} Because the words ``square of a sum'' sound like ``sum of the squares'', and the eye goes to the two squares first. The rectangles are left to be noticed. Draw the figure and they cannot be missed. Try it with numbers too: $(3 + 4)^2 = 49$, and $9 + 16$ is only 25.
 
 %==================================================
 \plate{3}{How do two sums multiply?}
@@ -125,6 +133,7 @@ To count, the student's wording must show why the corner pieces are squares (eac
 \item $x^2 - 2x + 6x - 12 = x^2 + 4x - 12$.
 \item \emph{Look back to Grade 8, Decad X, plate 3.} $y = 2 \times 9.5 - 2 = 19 - 2 = 17$ pounds.
 \item \emph{Drawing.} With $x$ as 5 squares, a rectangle $(5 + 3)$ by $(5 + 4)$, that is 8 by 9, cut at 5 both ways. Pieces: $x^2 = 25$, $4x = 20$, $3x = 15$, $12$; total $72 = 8 \times 9$. Look for each piece labelled in letters and counted in squares.
+\gfig{0.48}{\draw[kd] (1.5,0.5) rectangle (10.5,8.5);\draw[kd] (6.5,0.5)--(6.5,8.5);\draw[kd] (1.5,5.5)--(10.5,5.5);\node[kl,anchor=center] at (4,3) {$x^2 = 25$};\node[kl,anchor=center] at (8.5,3) {$4x = 20$};\node[kl,anchor=center] at (4,7) {$3x = 15$};\node[kl,anchor=center] at (8.5,7) {12};\node[kl,anchor=center] at (1,3) {$x$};\node[kl,anchor=center] at (1,7) {3};}
 \item \emph{Proof panel.}
 \begin{itemize}
 \item $(a + b)(c + d) = a(c + d) + b(c + d)$. Reason: II.1, cutting $a + b$.
@@ -138,6 +147,7 @@ To count, the student's wording must treat $c + d$ as one line in the first step
 \item \emph{Why four pieces?} The answer must say that each of the two pieces on one side meets each of the two on the other: $2 \times 2 = 4$. A strong answer adds that three pieces on one side and two on the other would make six.
 \item \emph{Your own.} Sample: $36 \times 24 = (30 + 6)(20 + 4) = 600 + 120 + 120 + 24 = 864$. Look for the rectangle drawn with four labelled pieces and a check.
 \end{enumerate}
+\textit{To think about.} When you work $23 \times 14$ you find $20 \times 10$, $20 \times 4$, $3 \times 10$ and $3 \times 4$ and add them. Those are the four pieces of a rectangle $20 + 3$ by $10 + 4$. The columns of the usual way keep the tens and ones apart, just as the cuts in the figure do.
 
 %==================================================
 \plate{4}{What is the square of a difference?}
@@ -152,6 +162,7 @@ To count, the student's wording must treat $c + d$ as one line in the first step
 \item $9 - 6y + y^2$.
 \item \emph{Look back to Grade 8, Decad X, plate 7.} $22 \div 30 \approx 73\%$; $8 \div 20 = 40\%$. The rates differ widely, so the two seem linked (in these figures; a link is not yet a cause).
 \item \emph{Drawing.} A 9 by 9 square, with the 7 by 7 square shaded in one corner. Left over: $81 - 49 = 32$ squares, which is two strips 2 by 7 (14 each) and the corner 2 by 2 (4). Look for the count of 32 and, in a strong answer, $81 - 2 \times 18 + 4 = 49$ (two strips 2 by 9 taken off, the corner put back).
+\gfig{0.48}{\fill[groupfill] (1.5,0) rectangle (8.5,7);\draw[kd] (1.5,0) rectangle (10.5,9);\draw[kd] (8.5,0)--(8.5,9);\draw[kd] (1.5,7)--(10.5,7);\node[kl,anchor=center] at (5,3.5) {49};\node[kl,anchor=center] at (9.5,3.5) {14};\node[kl,anchor=center] at (5,8) {14};\node[kl,anchor=center] at (9.5,8) {4};\node[kl,anchor=center] at (11.4,5.4) {32 left};}
 \item \emph{Proof panel.}
 \begin{itemize}
 \item $a = (a - b) + b$. Reason: the line cut.
@@ -166,6 +177,7 @@ To count, the student's wording must apply II.4 to the pieces $a - b$ and $b$ (n
 \item \emph{Why is $b^2$ added back?} The answer must say that the two strips taken off ($a$ by $b$ each) overlap in the corner square $b$ by $b$, so that square was taken away twice and must be returned once.
 \item \emph{Your own.} Sample: $79^2 = (80 - 1)^2 = 6400 - 160 + 1 = 6241$. Look for a round number, $2ab$ subtracted, and $b^2$ added.
 \end{enumerate}
+\textit{To think about.} His letters stand for lines, and a line less than nothing means nothing to him. So he says what is \emph{equal}: the square on the whole and the square on one piece together equal twice the rectangle and the square on the other. Everything there can be drawn. We write the same fact with a minus sign and must remember that the sign stands for cutting off.
 
 %==================================================
 \plate{5}{What is a difference of squares?}
@@ -180,6 +192,7 @@ To count, the student's wording must apply II.4 to the pieces $a - b$ and $b$ (n
 \item $x^2 - 9^2 = (x + 9)(x - 9)$.
 \item \emph{Look back to Grade 8, Decad X, plate 10.} $y = 2 \times 11 - 13 = 9$ eggs.
 \item \emph{Drawing and cutting.} $64 - 9 = 55$ squares. Cut across at height 5: a strip 8 by 5 and a strip 5 by 3 (or 3 by 5). Stand the second beside the first: a rectangle 11 by 5, which is $(8 + 3)$ by $(8 - 3)$. Look for the cut, the moved piece, and $11 \times 5 = 55$.
+\gfig{0.36}{\fill[groupfill] (1,2)--(9,2)--(9,7)--(6,7)--(6,10)--(1,10)--cycle;\draw[kd] (1,2)--(9,2)--(9,7)--(6,7)--(6,10)--(1,10)--cycle;\draw[kh] (1,7)--(6,7);\draw[river,thin,dashed] (6,10)--(9,10)--(9,7);\fill[groupfill] (10.5,0.5) rectangle (15.5,11.5);\draw[kd] (10.5,0.5) rectangle (15.5,11.5);\draw[kh] (10.5,8.5)--(15.5,8.5);\node[kl,anchor=center] at (5,4.5) {40};\node[kl,anchor=center] at (3.5,8.5) {15};\node[kl,anchor=center] at (7.5,8.5) {9 off};\node[kl,anchor=center] at (13,4.5) {40};\node[kl,anchor=center] at (13,10) {15};\node[kl,anchor=center] at (5,1.3) {8};\node[kl,anchor=center] at (13,-0.1) {5};\node[kl,anchor=center] at (5,11.3) {$64 - 9 = 55 = 11 \times 5$};}
 \item \emph{Proof panel.}
 \begin{itemize}
 \item $(a + b)(a - b) = a^2 - ab + ba - b^2$. Reason: every piece meets every piece.
@@ -192,6 +205,7 @@ To count, the student's wording must say why $ab = ba$ (the same rectangle turne
 \item \emph{Why does the L fold into the rectangle?} The answer must name the two strips: the L is a strip $a$ long and $a - b$ wide, and a strip $b$ long and $a - b$ wide; both have the width $a - b$, so end to end they make one strip $a + b$ long and $a - b$ wide. A good answer adds that nothing is lost or added in moving them.
 \item \emph{Your own.} Two numbers the same distance either side of a round number. Sample: $63 \times 57 = (60 + 3)(60 - 3) = 3600 - 9 = 3591$. Look for the middle number named and the square of the distance subtracted.
 \end{enumerate}
+\textit{To think about.} The shape is an upright and a base square to it, like the pin of a sundial with its plate, or a carpenter's square. The Greek word means ``one that knows'' or ``shows'', since the pin's shadow tells the hour. Laid round a square, a gnomon makes a larger square: the form stays and the size grows.
 
 %==================================================
 \plate{6}{How do you undo a multiplication?}
@@ -206,6 +220,7 @@ To count, the student's wording must say why $ab = ba$ (the same rectangle turne
 \item No. The only whole-number pair with product 5 is 1 and 5 (sum 6). No pair gives sum 3, so no rectangle with whole-number pieces.
 \item \emph{Look back to Grade 9, Decad I, plate 2.} The third postulate: to describe a circle with any centre and distance.
 \item \emph{Arranging.} With $x$ as 4 squares: one 4 by 4 square, six 4 by 1 strips, eight unit squares. They fit as a rectangle $(x + 2)$ by $(x + 4)$, that is 6 by 8 squares: $16 + 24 + 8 = 48$. Look for the square in one corner, strips along two sides (two on one side, four on the other), and the units filling the far corner 2 by 4.
+\gfig{0.48}{\fill[groupfill] (2,1) rectangle (6,5);\draw[kd] (2,1) rectangle (10,7);\draw[kd] (6,1)--(6,7);\draw[kd] (2,5)--(10,5);\draw[river,thin] (7,1)--(7,5);\draw[river,thin] (8,1)--(8,5);\draw[river,thin] (9,1)--(9,5);\draw[river,thin] (10,1)--(10,5);\draw[river,thin] (2,6)--(10,6);\draw[river,thin] (7,5)--(7,7);\draw[river,thin] (8,5)--(8,7);\draw[river,thin] (9,5)--(9,7);\node[kl,anchor=center] at (4,3) {$x^2$};\node[kl,anchor=center] at (8,3) {$4x$};\node[kl,anchor=center] at (4,6) {$2x$};\node[kl,anchor=center] at (8,6) {8};\node[kl,anchor=center] at (4,0.5) {$x$};\node[kl,anchor=center] at (8,0.5) {4};\node[kl,anchor=center] at (1.5,3) {$x$};\node[kl,anchor=center] at (1.5,6) {2};\node[kl,anchor=center] at (6,7.9) {$(x + 2)(x + 4)$};}
 \item \emph{Proof panel.}
 \begin{itemize}
 \item $(x + p)(x + q) = x^2 + qx + px + pq$. Reason: every piece meets every piece.
@@ -218,6 +233,7 @@ To count, the student's wording must see the middle step as the distributive law
 \item \emph{Why the product and the sum?} The answer must multiply $(x + p)(x + q)$ back and point to where $pq$ and $(p + q)x$ come from: $pq$ is the corner of units, $px$ and $qx$ are the strips, which join as $(p + q)x$.
 \item \emph{Your own.} Sample: ``I chose $(x + 3)(x + 7)$ and gave my brother $x^2 + 10x + 21$. He tried 1 and 21 first, then found 3 and 7.'' Look for the multiplying done correctly and the factoring checked.
 \end{enumerate}
+\textit{To think about.} It often is. To multiply, you follow a rule and arrive. To factor, you have the answer and must find the question, and many tries may fail. It is the same with taking apart a knot, or finding the recipe from the bread. But the picture helps in both directions.
 
 %==================================================
 \plate{7}{What if the signs are negative?}
@@ -258,6 +274,7 @@ To count, the student's wording must see the middle step as the distributive law
 \item \emph{Why twice the product?} The answer must point to the figure of II.4: the square on $a + b$ contains two rectangles $a$ by $b$, one along each side, so the middle term is $2ab$.
 \item \emph{Your own.} Sample: $x^2 + 6x + 9$; $x^2 - 8x + 16$; $x^2 - 49$. Look for each pattern correct, and the partner's factoring checked.
 \end{enumerate}
+\textit{To think about.} $a^2 - b^2$ is a square with a corner missing, and the L that is left can be cut once and laid out as a rectangle. $a^2 + b^2$ is two separate squares, and no rule lays them out as a rectangle whose sides are simple sums of $a$ and $b$. With letters: $(a + b)(a - b)$ makes the middle terms cancel, and no signs can do that and leave a plus.
 
 %==================================================
 \plate{9}{How does factoring solve an equation?}
@@ -272,6 +289,7 @@ To count, the student's wording must see the middle step as the distributive law
 \item Dividing by $x$ supposes $x$ is not zero. But $x = 0$ makes $x^2 = 9x$ true ($0 = 0$), so dividing throws away a true answer.
 \item \emph{Look back to Grade 9, Decad II, plate 2.} $\angle C = 70\dg$ (I.5); $\angle A = 180 - 70 - 70 = 40\dg$.
 \item \emph{Drawing.} A rectangle 4 squares by 6, labelled $w$ and $w + 2$, with $w = 4$ marked and the area 24 checked.
+\gfig{0.48}{\draw[kd] (3,2) rectangle (9,6);\node[kl,anchor=center] at (6,4) {24 sq ft};\node[kl,anchor=center] at (6,1.5) {$w + 2 = 6$ ft};\node[kl,anchor=center] at (1.9,4) {$w = 4$ ft};}
 \item \emph{Proof panel.}
 \begin{itemize}
 \item $(x - 4)(x + 3) = 0$. Reason: factoring, product $-12$, sum $-1$.
@@ -285,6 +303,7 @@ To count, the student's wording must say ``or'' (not ``and'': $x$ is one number)
 \item \emph{Why must one factor be zero?} The answer must argue from the opposite: if neither factor were zero, the product of two nonzero numbers is not zero. A strong answer adds that this is special to zero: $ab = 6$ says nothing like it.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A deck 2 ft longer than wide, 48 sq ft of boards. $w(w + 2) = 48$, $w^2 + 2w - 48 = 0$, $(w + 8)(w - 6) = 0$; the width is 6 ft and the length 8 ft; $-8$ does not fit.'' Look for the equation set to zero, the factoring, and the answer that does not fit thrown out with a reason.
 \end{enumerate}
+\textit{To think about.} Because the equation is only about the numbers, and does not know that $w$ was the width of a bed. It finds every number that fits, and a negative one can fit as well as a positive. The words that were left out when the equation was written must come back at the end, and they do the choosing.
 
 %==================================================
 \plate{10}{The path around the garden}
@@ -299,6 +318,7 @@ To count, the student's wording must say ``or'' (not ``and'': $x$ is one number)
 \item With the path the bed is $(8 + 6)$ by $(12 + 6) = 14$ by 18: $252 - 96 = 156$ sq ft.
 \item \emph{Look back to Grade 9, Decad II, plate 5.} $30\dg$.
 \item \emph{Drawing.} At one square to 2 ft, the garden is 6 by 6 squares and the whole 9 by 9. Path: $81 - 36 = 45$ squares, each 4 sq ft: 180 sq ft. Look for the scale named, and each square counted as 4 sq ft, not 2.
+\gfig{0.48}{\fill[groupfill] (1.5,0) rectangle (10.5,9);\fill[white] (3,1.5) rectangle (9,7.5);\draw[kd] (1.5,0) rectangle (10.5,9);\draw[kd] (3,1.5) rectangle (9,7.5);\node[kl,anchor=center] at (6,4.5) {garden, 12 ft};\node[kl,anchor=center] at (6,0.75) {path, 3 ft};\node[kl,anchor=center] at (6,8.25) {$81 - 36 = 45$ squares: 180 sq ft};}
 \item \emph{Proof panel.}
 \begin{itemize}
 \item Whole square $= (x + 6)^2$. Reason: side $x$ plus 3 ft each side.
@@ -345,5 +365,6 @@ To count, the student's wording must say that the path adds 3 ft on \emph{both} 
 \item The product of zero with any number, fortune or debt, is zero.
 \item No: $(2 + 3)^2 = 25$, but $4 + 9 = 13$. The missing $6x = 12$ is the two rectangles.
 \end{enumerate}
+\textit{To think about.} Your student may prefer either, and should say why. The picture shows what is happening and guards against a forgotten corner. The letters go faster, and still work when the numbers will not fit on the paper. Many people draw first and then write.
 
 \end{document}

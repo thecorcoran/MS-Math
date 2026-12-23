@@ -29,7 +29,19 @@ class Dec:
                 if c==n+1: break
         else: raise AssertionError((k,n,'item not found'))
         p=a+x.start();open(s.path('notes'),'w').write(t[:p].rstrip()+'\n'+code.strip()+'\n'+t[p:])
-    def key(s,k,col,row,code,n=None,scale=.48,notes=True):
+    def paper(s,k,cell,col=0):
+        """smaller squares in a row-0 squared box, so that the drawing asked for fits"""
+        p=s.path(k);t=open(p).read();m=re.search(r'(?m)^\\gbox\{%d\}\{0\}\{(.*)\}$'%col,t);assert m,(p,'gbox')
+        x=col*13.55
+        open(p,'w').write(t[:m.start()]+f'\\gridin[{cell}]{{{x+.4:g}}}{{2.2}}{{12.3}}{{9.3}}\n\\panel{{{x:g}}}{{0}}{{13.1}}{{11.9}}{{{m[1]}}}'+t[m.end():])
+    def key(s,k,col,row,code,n=None,scale=.48,notes=True,cell=1):
+        if cell!=1:
+            s.paper(k,cell,col);t=open(s.path(k)).read()
+            open(s.path(k),'w').write(t.replace('\\end{backpic}',f'\\keygrid{{{col}}}{{{row}}}{{\\begin{{scope}}[scale={cell}]{code.strip()}\\end{{scope}}}}\n\\end{{backpic}}'))
+            if notes: s.fig(k,n or 6+col+3*row,f'\\gfig{{{round(scale*cell,3)}}}{{{code.strip()}}}')
+            return
+        return s.key1(k,col,row,code,n,scale,notes)
+    def key1(s,k,col,row,code,n=None,scale=.48,notes=True):
         """a drawing on box (col,row)'s squared paper, in the key and in the notes"""
         t=open(s.path(k)).read();tag=f'\\keygrid{{{col}}}{{{row}}}{{'
         assert t.count('\\end{backpic}')==1,(s.path(k),'no backpic');assert tag not in t,(k,tag)

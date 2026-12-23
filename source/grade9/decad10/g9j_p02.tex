@@ -29,11 +29,13 @@ Why does the hexagon come out so neatly, and the others with roots?
 \end{minipage}
 \backhead{9}{2}{Euclid IV.2, IV.6, IV.15.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares. Step the radius around; draw the hexagon, then the triangle.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a circle of radius 5 squares. Step the radius around; draw the hexagon, then the triangle.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the hexagon's side equals the radius.}{{six equal angles of 60\textdegree\ at the centre}/{$360 \div 6$},{each triangle has two radii for sides}/{radii are equal},{its other angles are equal, each 60\textdegree}/{I.5 and I.32},{all three sides are equal: side $= r$}/{I.6}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{$r = 8$: the triangle's side?}{About 13.86.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$r = 12$: the hexagon's border?}{72.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is the square's side $r\sqrt{2}$?}{It joins the ends of two radii at right angles: $r^2 + r^2 = 2r^2$ (I.47).}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: draw a hexagon with a compass and nothing else.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[river,thick] (8,6) circle (5);\draw[river,thick] (13,6)--(10.5,10.33)--(5.5,10.33)--(3,6)--(5.5,1.67)--(10.5,1.67)--cycle;\draw[kd] (10.5,10.33)--(3,6)--(10.5,1.67)--cycle;\draw[kh] (8,6)--(13,6);\fill[river] (8,6) circle (2.5pt);\fill[river] (13,6) circle (2.5pt);\fill[river] (10.5,10.33) circle (2.5pt);\fill[river] (5.5,10.33) circle (2.5pt);\fill[river] (3,6) circle (2.5pt);\fill[river] (5.5,1.67) circle (2.5pt);\fill[river] (10.5,1.67) circle (2.5pt);\draw[river,thin] (11.127,10.636) arc (112:128:5);\draw[river,thin] (5.549,11.026) arc (172:188:5);\draw[river,thin] (2.422,6.39) arc (-128:-112:5);\draw[river,thin] (4.873,1.364) arc (-68:-52:5);\draw[river,thin] (10.451,0.974) arc (-8:8:5);\draw[river,thin] (13.578,5.61) arc (52:68:5);\node[kl,anchor=center] at (9.2,6.5) {5};\node[kl,anchor=center] at (8,11.65) {triangle side about 8.7};\node[kl,anchor=center] at (8.2,1.2) {5};\end{scope}}
 \end{backpic}
 \end{document}

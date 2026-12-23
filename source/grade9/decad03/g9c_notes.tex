@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together before plate 1. ``Who was stuck'' is Euclid himself: he 
 
 \subsection*{Pacing}
 About twenty days. Plates 4, 6 and 9 may each take three. Plate 4 is the first proof that uses the postulate, by contradiction, with ``equals added to unequals''; plate 6 is the angle sum and its uses for many-sided figures, which want practice; plate 9 asks for a proof by slopes, with a good deal of arithmetic to get right first. Plates 1 and 5 are lighter. Plate 10's arithmetic takes a day; squaring a real frame, an afternoon. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -69,12 +73,15 @@ Decad I gave the postulates and the first constructions; Decad II, the triangle 
 \item Rows in a garden, rails of a fence or gate, the two rails of a track, boards of a floor, rafters. Any two that are meant to keep the same distance apart.
 \item \emph{Look back to Grade 8, Decad VII, plate 4: turns about a point.} A half turn sends $(x, y)$ to $(-x, -y)$: $(-2, -5)$.
 \item \emph{Drawing.} A crossing line near the left of the box; two lines leaving it at $80\dg$ and $75\dg$ on the right, measured inside, from the crossing line. They close in toward each other and meet to the right, making a triangle with the crossing line. If the two crossing points are 3 cm apart, the lines meet about 7 cm to the right. Look for the angles measured on the inside, between the two lines.
+\gfig{0.48}{\draw[river,thick] (1,0.6)--(1,8.2);\draw[kd] (1,6)--(10.116,4.393);\draw[kd] (1,3)--(10.071,5.431);\fill[river] (1,6) circle (2.5pt);\fill[river] (1,3) circle (2.5pt);\fill[river] (7.753,4.809) circle (2.5pt);\draw[river,thin] (1,5.2) arc (-90:-10:0.8);\draw[river,thin] (1.773,3.207) arc (15:90:0.8);\node[kl,anchor=center] at (2.2,5.1) {80\textdegree};\node[kl,anchor=center] at (2.1,4) {75\textdegree};\node[kl,anchor=center] at (7.753,5.809) {they meet};}
 \item \emph{Drawing.} Both lines square to the crossing line, running across the box; they stay the same distance apart as far as the box goes. Ask: does the box prove they never meet? (No; that is the point of box 10.)
+\gfig{0.48}{\draw[river,thick] (2,1)--(2,8);\draw[kd] (0.3,6)--(11.7,6);\draw[kd] (0.3,3)--(11.7,3);\draw[river,thin] (2.35,3)--(2.35,3.35)--(2,3.35);\draw[river,thin] (2,5.65)--(2.35,5.65)--(2.35,6);\node[kl,anchor=center] at (3.1,5.4) {90\textdegree};\node[kl,anchor=center] at (3.1,3.6) {90\textdegree};\node[kl,anchor=center] at (8.4,4.5) {always the same distance apart};}
 \item The three angles of the triangle make $180\dg$ (Grade 8, proved on plate 6): $180 - (80 + 75) = 25\dg$.
 \item Yes: $89 + 90 = 179\dg$, less than $180\dg$, so they meet on that side. A drawing can barely show it; the lines close by about one degree, and if they start 2 in apart they meet roughly 10 ft away.
 \item \emph{Why grant it rather than prove it?} A good answer has two parts: the postulate is about what happens without end, which no drawing or measurement can check; and it could not be proved from the other postulates (every attempted proof assumed something equal to it, as Proclus found with Ptolemy's). A strong answer adds that Euclid used it only where he had to.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The two edges of the kitchen table. I measured across at both ends: 35 in and $35\tfrac14$ in. Then I laid a carpenter's square at each corner: both looked square.'' Look for a way of checking that uses the decad's tools: equal distances apart at two places, or equal angles made with a crossing line. Measuring angles anticipates plate 3; ask which check proves more.
 \end{enumerate}
+\textit{To think about.} Because it asks you to trust. A proof shows its reasons, and you may check them; a postulate only says ``grant me this.'' And this one speaks of what happens far off, where no one can look. Many good minds tried for two thousand years to turn it into a proved thing, and could not.
 
 %==================================================
 \plate{2}{Why is the outside angle larger?}
@@ -89,6 +96,7 @@ Decad I gave the postulates and the first constructions; Decad II, the triangle 
 \item Each vertical angle makes two right angles with the same angle between them (I.13). Things equal to the same thing are equal, so they are equal to each other (I.15).
 \item \emph{Look back to Grade 8, Decad VII, plate 9: congruence by motion.} A quarter turn anticlockwise sends $(x, y)$ to $(-y, x)$: $(4, 0) \to (0, 4)$ and $(0, 3) \to (-3, 0)$. The first triangle lands on the second: congruent.
 \item \emph{Drawing.} A triangle $ABC$, side $BC$ extended to $D$; the middle $E$ of $AC$ found by I.10 (or measured, for the drawing); $BE$ extended to $F$ with $EF = BE$; $FC$ joined. $F$ should fall inside the angle $ACD$. Have your student measure $\angle BAC$ and $\angle ECF$: they should agree.
+\gfig{0.48}{\draw[kd] (3,7)--(1,2)--(6,2)--cycle;\draw[kd] (6,2)--(11.5,2);\draw[kh] (1,2)--(8,7);\draw[river,thick] (8,7)--(6,2);\fill[river] (3,7) circle (2.5pt);\fill[river] (1,2) circle (2.5pt);\fill[river] (6,2) circle (2.5pt);\fill[river] (4.5,4.5) circle (2.5pt);\fill[river] (8,7) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]3,7) {$A$};\node[river,inner sep=1pt] at ([shift={(-120:0.4cm)}]1,2) {$B$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]6,2) {$C$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]11.5,2) {$D$};\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]4.5,4.5) {$E$};\node[river,inner sep=1pt] at ([shift={(45:0.4cm)}]8,7) {$F$};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: prove $\angle ACD > \angle BAC$.}
 \begin{itemize}
 \item $AE = EC$. Reason: $AC$ is bisected (I.10).
@@ -118,6 +126,7 @@ To count, the student's wording must match the parts correctly ($A$ with $C$, $B
 \item Each rail meets the post at a right angle; these are corresponding angles at the two crossings, and they are equal, so the rails are parallel (I.28). (The post must be one straight line, and the rails in one plane with it.)
 \item \emph{Look back to Grade 8, Decad VIII, plate 4.} $180 - 90 - 32 = 58\dg$.
 \item \emph{Drawing.} Two lines crossed by a third, made with equal alternate angles (by protractor, or by copying an angle with the compass). Extended across the box they stay apart, the same distance at both ends.
+\gfig{0.48}{\draw[kd] (0.3,3)--(11.7,3);\draw[kd] (0.3,6)--(11.7,6);\draw[river,thick] (3.8,0.922)--(7.932,8.078);\draw[river,thin] (5.8,3) arc (0:60:0.8);\draw[river,thin] (5.932,6) arc (180:240:0.8);\node[kl,anchor=center] at (6.192,3.634) {$a$};\node[kl,anchor=center] at (5.54,5.366) {$a$};\fill[river] (5,3) circle (2.5pt);\fill[river] (6.732,6) circle (2.5pt);\node[kl,anchor=center] at (9,4.5) {they never meet};}
 \item \emph{Proof panel: prove I.27 by contradiction.}
 \begin{itemize}
 \item Suppose the lines meet at $G$. Reason: to be refuted.
@@ -133,6 +142,7 @@ To count, the student's wording must state the supposition plainly, show which a
 \item \emph{Why would meeting contradict I.16?} The meeting point makes a triangle with the crossing line; one of the equal alternate angles is then an outside angle of that triangle and the other an inside angle across from it. I.16 makes the outside angle greater, but they are equal. A good answer names the triangle and the outside angle.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``I held a straight stick slanting across two shelves and measured the angle it made with each. Top shelf $71\dg$ above the stick on the right, bottom shelf $71\dg$ below on the left: alternate angles equal, so parallel by I.27.'' Look for alternate or corresponding angles named and a proposition cited.
 \end{enumerate}
+\textit{To think about.} Yes, and that is what I.27 does. You need not follow them at all. If they met anywhere, they would make a triangle that breaks a rule already proved, and so they meet nowhere. A proof can reach where no one could walk.
 
 %==================================================
 \plate{4}{Why do parallels make equal angles?}
@@ -147,6 +157,7 @@ To count, the student's wording must state the supposition plainly, show which a
 \item I.29.
 \item \emph{Look back to Grade 8, Decad VIII, plate 7: a parallel cuts sides in proportion.} $\tfrac{5}{15} = \tfrac13$; $\tfrac13 \times 24 = 8$ from the top.
 \item \emph{Drawing.} Two parallels (drawn along the edges of a ruler, or by plate 5's construction) and a crossing line at $70\dg$. Eight angles marked: four of $70\dg$ and four of $110\dg$, the $70\dg$ angles alternate, corresponding and vertical to one another.
+\gfig{0.48}{\draw[kd] (0.3,3)--(11.7,3);\draw[kd] (0.3,6)--(11.7,6);\draw[river,thick] (4.111,0.557)--(6.913,8.255);\node[kl,anchor=center] at (5.881,3.572) {70\textdegree};\node[kl,anchor=center] at (4.325,3.804) {110\textdegree};\node[kl,anchor=center] at (4.119,2.428) {70\textdegree};\node[kl,anchor=center] at (5.675,2.196) {110\textdegree};\node[kl,anchor=center] at (6.973,6.572) {70\textdegree};\node[kl,anchor=center] at (5.417,6.804) {110\textdegree};\node[kl,anchor=center] at (5.211,5.428) {70\textdegree};\node[kl,anchor=center] at (6.767,5.196) {110\textdegree};}
 \item \emph{Proof panel: prove $a = b$.}
 \begin{itemize}
 \item Suppose $a > b$. Reason: to be refuted.
@@ -162,6 +173,7 @@ To count, the student's wording must identify $c$ and $b$ as the inside angles o
 \item \emph{Why the postulate?} Only it says that inside angles less than two right angles make lines meet; without it, the supposition $a > b$ leads to nothing impossible. A good answer names the step where it is used.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The stair rail crosses the balusters. The top of one baluster meets the rail at $54\dg$ on the downhill side, and the next baluster at $54\dg$ on the same side: corresponding angles, equal, as I.29 says.'' Look for the student naming which angles I.29 makes equal, and measured values within a degree or two.
 \end{enumerate}
+\textit{To think about.} Because knowing that equal angles \emph{make} parallels does not tell you what every pair of parallels must do; perhaps some parallels have unequal angles. To rule those out Euclid must say that lines leaning toward each other do meet, and only the fifth postulate says so.
 
 %==================================================
 \plate{5}{How do you draw a parallel through a point?}
@@ -171,11 +183,13 @@ To count, the student's wording must identify $c$ and $b$ as the inside angles o
 
 \begin{enumerate}
 \item \emph{Drawing.} A line, a point 3 cm above it, a line from the point to the line, and the angle copied as an alternate angle; the new line stays 3 cm above the old. Parallel by I.27.
+\pfig{0.75}{\draw[kd] (0,0)--(9,0);\draw[river,thick] (2.02,3.64)--(4.75,0);\draw[kd] (0,3)--(9,3);\draw[river,thin] (4.171,1.051) arc (118.87:188:1.2);\draw[river,thin] (3.079,1.949) arc (-61.13:8:1.2);\draw[river,thin] (3.859,2.902) arc (53.435:73.435:1.073);\draw[river,thin] (3.391,0.098) arc (-126.565:-106.565:1.073);\fill[river] (2.5,3) circle (2.5pt);\fill[river] (4.75,0) circle (2.5pt);\draw[kh] (0.6,0)--(0.6,3);\node[river,right] at (.7,1.5) {3 cm};\node[river,above right] at (2.6,3) {$A$};}
 \item No. If two different lines through $A$ were both parallel to $BC$, then by I.29 each would make with $AD$ an angle equal to $\angle ADB$ on the same side, so they would make the same angle with $AD$ and be the same line. That uses I.29, so the fifth postulate.
 \item Stretch a rope from the stake to any point on the fence. Measure (or copy with a second rope and stakes) the angle it makes with the fence, and make the same angle at the stake on the other side of the rope. The row along that angle is parallel. A simpler answer, measuring the same distance from the fence at two places, also works, but it rests on I.34 (plate 7).
 \item I.30.
 \item \emph{Look back to Grade 8, Decad VIII, plate 10: measuring across the cove.} Similar triangles: $\tfrac{\text{width}}{AB} = \tfrac{CD}{BC}$, so width $= 400 \times \tfrac{30}{40} = 300$ ft.
 \item \emph{Drawing.} As problem 1, with the compass construction of a copied angle (Decad II) at $A$. Look for the arcs left visible.
+\gfig{0.48}{\draw[kd] (0.3,2)--(11.7,2);\draw[river,thick] (3.02,6.64)--(6.5,2);\draw[kd] (0.3,6)--(11.7,6);\draw[river,thin] (5.776,3.314) arc (118.87:188:1.5);\draw[river,thin] (4.224,4.686) arc (-61.13:8:1.5);\draw[river,thin] (5.199,5.878) arc (53.435:73.435:1.342);\draw[river,thin] (4.801,2.122) arc (-126.565:-106.565:1.342);\fill[river] (3.5,6) circle (2.5pt);\fill[river] (6.5,2) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(120:0.4cm)}]3.5,6) {$A$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]6.5,2) {$D$};\node[kl,anchor=center] at (9.3,6.6) {parallel (I.27)};}
 \item \emph{Proof panel: prove the line through $A$ is parallel to $BC$.}
 \begin{itemize}
 \item Join $AD$. Reason: the first postulate.
@@ -189,6 +203,7 @@ To count, the student's wording must say on which side of $AD$ the angle is copi
 \item \emph{Why parallel?} It makes equal alternate angles with the crossing line $AD$, and by I.27 lines making equal alternate angles never meet. A good answer names the angles and the proposition.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A row of beans parallel to the south fence through a stake 6 ft out. Rope from the stake to a fence post made $52\dg$ with the fence; I set a second stake so the row made $52\dg$ with the rope on the other side. Checked: 6 ft from the fence at both ends.'' Look for the angle copied, not only distances measured.
 \end{enumerate}
+\textit{To think about.} No. Turn a line through the point by a hair and it still looks parallel across the whole page. The eye cannot tell one parallel from a thousand. ``Only one'' is something we grant, and in the 1800s others found that a sound geometry can be made by denying it.
 
 %==================================================
 \plate{6}{Why do a triangle's angles make two right angles?}
@@ -203,6 +218,7 @@ To count, the student's wording must say on which side of $AD$ the angle is copi
 \item $(6 - 2) \times 180 = 720\dg$; $720 \div 6 = 120\dg$.
 \item \emph{Look back to Grade 8, Decad IX, plate 4: the cone's side.} $\pi r s = 3.14 \times 4 \times 7 = 87.92$.
 \item \emph{Drawing.} A triangle $ABC$, side $BC$ extended to $D$, and through $C$ the line $CE$ parallel to $AB$ (plate 5). Have your student measure $\angle ACE$ and $\angle A$, $\angle ECD$ and $\angle B$.
+\gfig{0.48}{\draw[kd] (3.5,7.5)--(1,2)--(7,2)--cycle;\draw[kd] (7,2)--(11.5,2);\draw[kd] (7,2)--(9.5,7.5);\fill[river] (3.5,7.5) circle (2.5pt);\fill[river] (1,2) circle (2.5pt);\fill[river] (7,2) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(90:0.4cm)}]3.5,7.5) {$A$};\node[river,inner sep=1pt] at ([shift={(-110:0.4cm)}]1,2) {$B$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]7,2) {$C$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]11.5,2) {$D$};\node[river,inner sep=1pt] at ([shift={(60:0.4cm)}]9.5,7.5) {$E$};\draw[river,thin] (7.9,2) arc (0:65.556:0.9);\draw[river,thin] (1.9,2) arc (0:65.556:0.9);\draw[river,thin] (7.29,2.637) arc (65.556:122.471:0.7);\draw[river,thin] (3.21,6.863) arc (-114.444:-57.529:0.7);\draw[river,thin] (3.161,6.753) arc (-114.444:-57.529:0.82);\draw[river,thin] (7.339,2.747) arc (65.556:122.471:0.82);\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: prove I.32.}
 \begin{itemize}
 \item Draw $CE$ parallel to $AB$. Reason: I.31.
@@ -231,6 +247,7 @@ To count, the student's wording must name the crossing line for each use of I.29
 \item $180\dg$: they are inside angles on one side of a line crossing two parallels (I.29).
 \item \emph{Look back to Grade 8, Decad IX, plate 8: similar solids.} The filled part is a cone similar to the glass with half the height; volume scales as the cube: $(\tfrac12)^3 = \tfrac18$.
 \item \emph{Drawing.} Two pairs of parallels crossing to make a slanted parallelogram, with both diagonals. Unless it is a rectangle, the diagonals have different lengths; the student should record both.
+\gfig{0.48}{\draw[kd] (1,2)--(8,2)--(11,7)--(4,7)--cycle;\draw[kh] (1,2)--(11,7);\draw[kh] (8,2)--(4,7);\node[kl,anchor=center] at (8.6,5.4) {11.2};\node[kl,anchor=center] at (5,5.4) {6.4};\node[kl,anchor=center] at (6,0.9) {The diagonals differ, and each cuts the other in half.};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: prove $AB = CD$ and $AD = BC$.}
 \begin{itemize}
 \item $\angle BAC = \angle DCA$. Reason: alternate angles, $AB \parallel DC$ (I.29).
@@ -245,6 +262,7 @@ To count, the student's wording must name which pair of parallels gives each pai
 \item \emph{Why are opposite angles equal?} $\angle B = \angle D$ directly from the equal triangles. $\angle A = \angle BAC + \angle CAD$ and $\angle C = \angle DCA + \angle ACB$; the pieces are equal in pairs (the alternate angles of box 7), so the wholes are equal (equals added to equals). A good answer names the two pieces of each angle.
 \item \emph{Your own.} The four sides keep their lengths; the angles change, and so do the diagonals (one grows, the other shrinks) and the area. Sample, with made-up figures to show the shape of an answer: ``Square: diagonals 17 and 17 in. Pushed: $20\tfrac34$ and 12 in. Sides all still 12 in.''
 \end{enumerate}
+\textit{To think about.} Every rectangle is a parallelogram, since its opposite sides are parallel. Not every parallelogram is a rectangle; it may lean. ``All of these are those'' does not turn around, which is the lesson about converses in Decad I.
 
 %==================================================
 \plate{8}{What slopes meet at right angles?}
@@ -259,6 +277,7 @@ To count, the student's wording must name which pair of parallels gives each pai
 \item No: $3 \times (-3) = -9$, not $-1$. They are mirror images in the $y$-axis and meet at about $37\dg$ (and $143\dg$), not $90\dg$.
 \item \emph{Look back to Grade 8, Decad X, plate 2: association.} Warmer days, less firewood: a negative association.
 \item \emph{Drawing.} Axes; $y = \tfrac13 x$ through $(0, 0)$ and $(3, 1)$; the perpendicular $y = -3x$ through $(0, 0)$ and $(1, -3)$ or $(-1, 3)$. Check the corner with a carpenter's square or the corner of a card.
+\gfig{0.48}{\draw[river,thick,->] (0,4.5)--(11.9,4.5);\draw[river,thick,->] (6,0.1)--(6,8.9);\draw[kd] (0.3,2.6)--(11.7,6.4);\draw[kd] (4.6,8.7)--(7.4,0.3);\draw[river,thin] (6.379,4.626)--(6.253,5.006)--(5.874,4.879);\fill[river] (9,5.5) circle (2.5pt);\fill[river] (5,7.5) circle (2.5pt);\node[kl,anchor=center] at (9.4,4.95) {$(3, 1)$};\node[kl,anchor=center] at (3.9,7.5) {$(-1, 3)$};\node[kl,anchor=center] at (10.3,6.7) {$y = \frac{1}{3}x$};\node[kl,anchor=center] at (8.4,1) {$y = -3x$};}
 \item \emph{Proof panel: prove the slopes multiply to $-1$.}
 \begin{itemize}
 \item The line steps $(1, m)$. Reason: slope $m$.
@@ -273,6 +292,7 @@ To count, the student's wording must apply the quarter turn to the step, not to 
 \item \emph{Why $-\tfrac1m$?} A quarter turn makes the old rise the new run, with its sign changed, and the old run the new rise. Slope is rise over run, so the new slope is $1 \div (-m)$. A good answer says what happens to the run and the rise separately.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``On our town map with a grid, Main St goes from $(1, 2)$ to $(9, 6)$: slope $\tfrac12$. Fourth Ave goes from $(4, 8)$ to $(7, 2)$: slope $-2$. Product $-1$: they meet square.'' Look for the two slopes worked from read-off points and the product checked; a near miss (say $-0.9$) is a good occasion to talk about reading a map.
 \end{enumerate}
+\textit{To think about.} One line climbs to the right. Turn it a quarter turn, and what was going right now goes up, and what was going up now goes left; so the turned line falls to the right. The only lines that escape are level and upright, and the upright one has no slope at all.
 
 %==================================================
 \plate{9}{How do you prove a shape on a grid?}
@@ -287,6 +307,7 @@ To count, the student's wording must apply the quarter turn to the step, not to 
 \item Base 6, height 3 (the distance between the level sides): $6 \times 3 = 18$. (Decad IV will prove the parallelogram equals the rectangle on the same base and height.)
 \item \emph{Look back to Grade 8, Decad X, plate 5: residuals.} Actual less predicted: $20 - 17 = 3$.
 \item \emph{Drawing.} The four points of the worked example, joined in order: a slanted parallelogram leaning right. Look for $D(2, 4)$ correctly placed and sides that look parallel.
+\gfig{0.48}{\draw[river,thick,->] (0.2,1)--(11.8,1);\draw[river,thick,->] (1,0.2)--(1,8.8);\node[river,below,inner sep=2pt] at (2,1) {$1$};\node[river,below,inner sep=2pt] at (3,1) {$2$};\node[river,below,inner sep=2pt] at (5,1) {$4$};\node[river,below,inner sep=2pt] at (6,1) {$5$};\node[river,below,inner sep=2pt] at (7,1) {$6$};\node[river,below,inner sep=2pt] at (9,1) {$8$};\node[river,left,inner sep=2pt] at (1,2) {$1$};\node[river,left,inner sep=2pt] at (1,3) {$2$};\node[river,left,inner sep=2pt] at (1,5) {$4$};\node[river,left,inner sep=2pt] at (1,6) {$5$};\node[river,left,inner sep=2pt] at (1,7) {$6$};\draw[kd] (2,2)--(6,3)--(7,6)--(3,5)--cycle;\fill[river] (2,2) circle (2.5pt);\fill[river] (6,3) circle (2.5pt);\fill[river] (7,6) circle (2.5pt);\fill[river] (3,5) circle (2.5pt);\node[kl,anchor=center] at (2.9,1.6) {$(1, 1)$};\node[kl,anchor=center] at (7.1,2.7) {$(5, 2)$};\node[kl,anchor=center] at (8,6.2) {$(6, 5)$};\node[kl,anchor=center] at (2.9,5.6) {$(2, 4)$};}
 \item \emph{Proof panel: prove the figure is a rectangle.}
 \begin{itemize}
 \item Slopes: $\tfrac12$, $-2$, $\tfrac12$, $-2$. Reason: rise over run, side by side.
@@ -301,6 +322,7 @@ To count, the student's wording must show the four slope computations, not just 
 \item \emph{Why do equal slopes make parallel lines?} Equal slopes give each line a slope triangle with the same run and rise; by I.4 these triangles are equal, so the lines make equal angles with the level. Those are corresponding angles on the level crossing line, so by I.28 the lines are parallel. A good answer names the level line as the crossing line.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A chicken run: $(0,0)$, $(12,0)$, $(12,8)$, $(0,8)$. Slopes 0, none, 0, none: level and upright, so square corners; opposite sides 12 and 12, 8 and 8: a rectangle.'' Look for a stated shape, the slopes, and the reason for each conclusion.
 \end{enumerate}
+\textit{To think about.} Yes, if you grant what the grid is built on. The rule about equal slopes was itself proved from Euclid. What the slopes give is speed: numbers in place of a figure to be stared at. What Euclid gives is a reason that holds for every such figure at once, though letters in place of numbers can do that too.
 
 %==================================================
 \plate{10}{Squaring the raised beds}
@@ -315,6 +337,7 @@ To count, the student's wording must show the four slope computations, not just 
 \item $(0,0)$ to $(8,0)$ and $(8,4)$ to $(0,4)$: slope 0, level. $(8,0)$ to $(8,4)$ and $(0,4)$ to $(0,0)$: run 0, upright, no slope. A level line and an upright line meet square, so every corner is right, and opposite sides are parallel: a rectangle.
 \item \emph{Look back to Grade 8, Decad X, plate 9: Hooke's law.} 1 in for each pound: $2.5 \div 1 = 2.5$ lb.
 \item \emph{Drawing.} One square to a foot: a leaning frame with sides 8 and 4 squares, then the square frame, $8 \times 4$, with its equal diagonals. Look for the leaning frame's sides still 8 and 4 long, not stretched.
+\gfig{0.48}{\draw[kd] (0.5,0.5)--(8.5,0.5)--(10.9,3.7)--(2.9,3.7)--cycle;\draw[kd] (2,4.6)--(10,4.6)--(10,8.6)--(2,8.6)--cycle;\draw[kh] (2,4.6)--(10,8.6);\draw[kh] (10,4.6)--(2,8.6);\draw[river,thin,dashed] (0.5,0.5)--(10.9,3.7);\draw[river,thin,dashed] (8.5,0.5)--(2.9,3.7);\node[kl,anchor=center] at (4.8,1) {diagonals differ};\node[kl,anchor=center] at (6,5.05) {diagonals equal};\node[kl,anchor=center] at (1.3,6.6) {4 ft};\node[kl,anchor=center] at (6,8.2) {8 ft};}
 \item \emph{Proof panel: prove a parallelogram with equal diagonals has right angles.}
 \begin{itemize}
 \item $AB = BA$, $BC = AD$, $AC = BD$. Reason: shared; opposite sides (I.34); measured equal.
@@ -362,5 +385,6 @@ To count, the student's wording must match the triangles correctly ($A$ with $B$
 \item John Playfair, in his \emph{Elements of Geometry}.
 \item Lobachevsky (1829) and J\'anos Bolyai (1832), each on his own.
 \end{enumerate}
+\textit{To think about.} A small error in a corner is hard to see and easy to miss with a short square. The diagonals are the longest lines in the frame, so the same error shows there largest. And a tape measures length better than most of us can judge an angle. The proof says that once opposite boards match, equal diagonals are enough.
 
 \end{document}

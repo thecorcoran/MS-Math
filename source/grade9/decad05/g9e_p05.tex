@@ -30,11 +30,13 @@ Why name a shape after a sundial?
 \end{minipage}
 \backhead{9}{5}{The gnomon.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a square 8 by 8 and take off a 3 by 3 corner. Cut the L and rearrange it into a rectangle.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a square 8 by 8 and take off a 3 by 3 corner. Cut the L and rearrange it into a rectangle.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove $a^2 - b^2 = (a + b)(a - b)$.}{{$(a + b)(a - b) = a^2 - ab + ba - b^2$}/{every piece meets every piece},{$-ab + ba = 0$}/{the two rectangles are equal},{$(a + b)(a - b) = a^2 - b^2$}/{equals added to equals}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{Factor $4x^2 - 25$.}{$(2x + 5)(2x - 5)$.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$101 \times 99$ in your head?}{9{,}999.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the L fold into a rectangle $a + b$ by $a - b$?}{It is a strip $a$ by $a - b$ and a strip $b$ by $a - b$; laid end to end they make one strip $a + b$ long.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: find two numbers to multiply by the difference of squares.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\fill[groupfill] (1,2)--(9,2)--(9,7)--(6,7)--(6,10)--(1,10)--cycle;\draw[kd] (1,2)--(9,2)--(9,7)--(6,7)--(6,10)--(1,10)--cycle;\draw[kh] (1,7)--(6,7);\draw[river,thin,dashed] (6,10)--(9,10)--(9,7);\fill[groupfill] (10.5,0.5) rectangle (15.5,11.5);\draw[kd] (10.5,0.5) rectangle (15.5,11.5);\draw[kh] (10.5,8.5)--(15.5,8.5);\node[kl,anchor=center] at (5,4.5) {40};\node[kl,anchor=center] at (3.5,8.5) {15};\node[kl,anchor=center] at (7.5,8.5) {9 off};\node[kl,anchor=center] at (13,4.5) {40};\node[kl,anchor=center] at (13,10) {15};\node[kl,anchor=center] at (5,1.3) {8};\node[kl,anchor=center] at (13,-0.1) {5};\node[kl,anchor=center] at (5,11.3) {$64 - 9 = 55 = 11 \times 5$};\end{scope}}
 \end{backpic}
 \end{document}

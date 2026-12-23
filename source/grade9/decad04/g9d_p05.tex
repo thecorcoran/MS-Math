@@ -29,11 +29,13 @@ A story says Pythagoras sacrificed an ox for this theorem. Why would it seem wor
 \end{minipage}
 \backhead{9}{5}{The windmill.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a right triangle with legs 3 and 4 squares. Draw the three squares outward and the line from $A$.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a right triangle with legs 3 and 4 squares. Draw the three squares outward and the line from $A$.}
 \panel{13.55}{0}{13.1}{11.9}{\bx{7}{Count the two rectangles in your drawing. Do they match the small squares?}{Yes: 9 and 16.}}
 \panel{27.1}{0}{13.1}{11.9}{\bx{8}{$AB = 5$, $AC = 12$. The two rectangles and the big square?}{25, 144, and 169.}}
 \panel{0}{12.35}{13.1}{11.9}{\bx{9}{Where along $BC$ does the line from $A$ fall when $AB = AC$?}{At the middle: the rectangles are equal.}}
 \panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does showing each rectangle equal to a square prove I.47?}{The two rectangles make up the big square, so it equals the two small squares together.}}
 \panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: draw the windmill for a triangle with legs of your choosing.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[kd] (5,4)--(8,4)--(5,8)--cycle;\draw[river,thick] (5,1) rectangle (8,4);\draw[river,thick] (1,4) rectangle (5,8);\draw[river,thick] (8,4)--(12,7)--(9,11)--(5,8)--cycle;\draw[kh] (5,4)--(10.92,8.44);\fill[river] (6.92,5.44) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(225:0.4cm)}]5,4) {$A$};\node[river,inner sep=1pt] at ([shift={(-35:0.4cm)}]8,4) {$B$};\node[river,inner sep=1pt] at ([shift={(100:0.4cm)}]5,8) {$C$};\node[kl,anchor=center] at (6.5,2.5) {9};\node[kl,anchor=center] at (3,6) {16};\node[kl,anchor=center] at (9.9,6.9) {9};\node[kl,anchor=center] at (8,9) {16};\end{scope}}
 \end{backpic}
 \end{document}

@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together before plate 1. ``Who was stuck'' puts three questions s
 
 \subsection*{Pacing}
 About twenty days. Plates 3, 5 and 10 may each take three. Plate 3 asks for a construction, a coordinate method and a proof that the third square line passes through the same point; students need time to see why. Plate 5 is the hardest proof of the year: the 72-72-36 triangle, a halved angle, two isosceles triangles and a proportion, with $\phi$ at the end. Plate 10 gathers the year and is worth doing with real boards or at least a full-size chalk drawing. Plates 7 and 8 are lighter; plate 7 wants cutting and folding (nets), so allow it a long day. The 28 practice problems can be spread across the decad or saved for review at the end of the year.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -69,6 +73,7 @@ The year began with Euclid's first things (Decad I) and has climbed through Book
 \item $\tfrac{360\dg}{n}$. Walk round the figure: at each corner you turn by the outside angle, and after $n$ equal turns you face the way you began, one full turn. Or $180 - \tfrac{(n - 2)180}{n} = \tfrac{180n - 180n + 360}{n} = \tfrac{360}{n}$.
 \item \emph{Look back to Grade 9, Decad VI, plate 7: the formula.} $x = \tfrac{4 \pm \sqrt{16 + 20}}{2} = \tfrac{4 \pm 6}{2}$: $x = 5$ or $x = -1$. Check: $25 - 20 - 5 = 0$; $1 + 4 - 5 = 0$.
 \item \emph{Drawing.} Any six-sided figure, three diagonals from one corner: 4 triangles, $4 \times 180 = 720\dg$. If drawn regular (six compass steps), each angle measures $120\dg$. Look for the triangles counted and the sum written, not only measured.
+\gfig{0.48}{\draw[kd] (2,1)--(8,1)--(11,4)--(9,8)--(4,8)--(1,5)--cycle;\draw[kh] (2,1)--(11,4);\draw[kh] (2,1)--(9,8);\draw[kh] (2,1)--(4,8);\fill[river] (2,1) circle (2.5pt);\fill[river] (8,1) circle (2.5pt);\fill[river] (11,4) circle (2.5pt);\fill[river] (9,8) circle (2.5pt);\fill[river] (4,8) circle (2.5pt);\fill[river] (1,5) circle (2.5pt);\node[kl,anchor=center] at (7.2,2) {1};\node[kl,anchor=center] at (7.6,4.4) {2};\node[kl,anchor=center] at (5.4,6) {3};\node[kl,anchor=center] at (2.2,5) {4};\node[kl,anchor=center] at (6.4,0.2) {4 triangles: $4 \times 180 = 720$\textdegree};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: each angle is $\tfrac{(n - 2)180\dg}{n}$.}
 \begin{itemize}
 \item Draw the diagonals from one corner. Reason: postulate 1.
@@ -83,6 +88,7 @@ To count, the student's wording must say why there are $n - 2$ triangles (the tw
 \item \emph{Why do triangles, squares and hexagons tile, but not pentagons?} The answer must give the angles and the division: $360 \div 60 = 6$, $360 \div 90 = 4$, $360 \div 120 = 3$, all whole; $360 \div 108 \approx 3.33$ is not, so three pentagons leave a gap of $36\dg$ and four overlap. A strong answer adds that a figure of more than six sides has angles between $120\dg$ and $180\dg$, so fewer than three but more than two would be needed: none tile.
 \item \emph{Your own.} Sample: ``The bathroom floor: squares, four at each point, $4 \times 90 = 360$. Grandma's quilt: hexagons, three at each point.'' Look for the figure named, the number meeting at a point, and the angles checked against $360\dg$. A floor of two kinds (octagons and small squares) is a good find: $135 + 135 + 90 = 360$.
 \end{enumerate}
+\textit{To think about.} Both squares and hexagons fill the space with no gap. For the same room inside, a hexagon needs less wall, so less wax; Pappus said so long ago. Whether the bees know this or it comes from the way soft wax settles between round bodies is still talked about. Your student may ask what it means for a thing to be well made by a maker who does not reckon.
 
 %==================================================
 \plate{2}{How do you fit a figure in a circle?}
@@ -97,6 +103,7 @@ To count, the student's wording must say why there are $n - 2$ triangles (the tw
 \item Six sides of 1 make 6; the circle is $2\pi \times 1 \approx 6.28$. The hexagon cuts across each arc, so its border is a little shorter.
 \item \emph{Look back to Grade 9, Decad VI, plate 8: how many answers.} $b^2 - 4ac = 16 + 28 = 44 > 0$: two answers ($-2 \pm \sqrt{11}$, not asked).
 \item \emph{Drawing.} A circle of radius 5 squares; the radius stepped round closes in exactly six steps; the hexagon joined; every other corner joined for the triangle. The triangle's side measures about $8.7$ squares ($5\sqrt3$).
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[river,thick] (13,6)--(10.5,10.33)--(5.5,10.33)--(3,6)--(5.5,1.67)--(10.5,1.67)--cycle;\draw[kd] (10.5,10.33)--(3,6)--(10.5,1.67)--cycle;\draw[kh] (8,6)--(13,6);\fill[river] (8,6) circle (2.5pt);\fill[river] (13,6) circle (2.5pt);\fill[river] (10.5,10.33) circle (2.5pt);\fill[river] (5.5,10.33) circle (2.5pt);\fill[river] (3,6) circle (2.5pt);\fill[river] (5.5,1.67) circle (2.5pt);\fill[river] (10.5,1.67) circle (2.5pt);\draw[river,thin] (11.127,10.636) arc (112:128:5);\draw[river,thin] (5.549,11.026) arc (172:188:5);\draw[river,thin] (2.422,6.39) arc (-128:-112:5);\draw[river,thin] (4.873,1.364) arc (-68:-52:5);\draw[river,thin] (10.451,0.974) arc (-8:8:5);\draw[river,thin] (13.578,5.61) arc (52:68:5);\node[kl,anchor=center] at (9.2,6.5) {5};\node[kl,anchor=center] at (8,11.65) {triangle side about 8.7};\node[kl,anchor=center] at (8.2,1.2) {5};}
 \item \emph{Proof panel: the hexagon's side equals the radius.}
 \begin{itemize}
 \item Six equal angles of $60\dg$ at the centre. Reason: $360 \div 6$.
@@ -110,6 +117,7 @@ To count, the student's wording must name one triangle (the centre and two neigh
 \item \emph{Why is the square's side $r\sqrt2$?} The answer must say that the square's two diagonals are diameters crossing at right angles, so two radii and a side make a right triangle with legs $r$ and $r$; then $s^2 = r^2 + r^2 = 2r^2$ by I.47, and $s = r\sqrt2$.
 \item \emph{Your own.} The compass set to any radius; the circle; from any point on it step the same opening round six times; join the marks. Look for a closing sixth step (if it misses, the compass slipped) and no ruler used. A good answer adds the triangle or a six-petalled flower from the same marks.
 \end{enumerate}
+\textit{To think about.} Its six spokes make triangles with three equal sides, so the side of the hexagon is the radius itself and no reckoning is needed. The square and the triangle need the diagonal of a square and the height of an equilateral triangle, and those are roots, as Grade 8 showed.
 
 %==================================================
 \plate{3}{How do you find the circle through three points?}
@@ -124,6 +132,7 @@ To count, the student's wording must name one triangle (the centre and two neigh
 \item No. Inside when every angle is less than right, on the hypotenuse when one is right, outside when one is more than right.
 \item \emph{Look back to Grade 9, Decad VI, plate 9: the greatest rectangle.} Half the fence, 30 ft, is length plus width; the square is greatest (II.5): 15 by 15, 225 sq ft.
 \item \emph{Drawing.} Any triangle; the square line through the middle of two sides, each by arcs from both ends (I.10, I.11); the crossing as centre; the circle through all three corners. Look for the circle passing through the third corner without being forced.
+\gfig{0.48}{\draw[river,thick] (6,4.4) circle (3.8);\draw[kd] (4.7,7.971)--(2.887,2.22)--(9.444,2.794)--cycle;\draw[kh] (3.222,5.276)--(6.763,4.159);\draw[kh] (6.218,1.91)--(5.93,5.197);\draw[river,thin] (4.371,4.788) arc (-95.908:-79.908:3.2);\draw[river,thin] (2.434,5.712) arc (-135.092:-119.092:3.2);\draw[river,thin] (5.154,4.48) arc (44.908:60.908:3.2);\draw[river,thin] (3.217,5.403) arc (84.092:100.092:3.2);\draw[river,thin] (6.231,3.147) arc (15.489:31.489:3.47);\draw[river,thin] (6.116,0.949) arc (-21.489:-5.489:3.47);\draw[river,thin] (6.215,4.065) arc (158.511:174.511:3.47);\draw[river,thin] (6.1,1.867) arc (-164.511:-148.511:3.47);\draw[river,thin] (4.08,5.005)--(4.17,5.292)--(3.884,5.382);\draw[river,thin] (6.139,2.806)--(5.841,2.78)--(5.867,2.481);\fill[river] (6,4.4) circle (2.5pt);\fill[river] (4.7,7.971) circle (2.5pt);\fill[river] (2.887,2.22) circle (2.5pt);\fill[river] (9.444,2.794) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(30:0.4cm)}]6,4.4) {$O$};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: the square lines meet at the centre.}
 \begin{itemize}
 \item Every point of the square line through $AB$'s middle is as far from $A$ as from $B$. Reason: I.4.
@@ -137,6 +146,7 @@ To count, the student's wording must give the I.4 triangles for the first line (
 \item \emph{Why must the third square line pass through the same point?} The answer must contain: $O$ is as far from $A$ as from $C$ (from $OA = OB = OC$); join $O$ to the middle $N$ of $AC$; triangles $ONA$ and $ONC$ have three equal sides (I.8), so the angles at $N$ are equal and right; so $O$ lies on $AC$'s square line.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``On squared paper, one square to 1 ft: the back door at $(0, 0)$, the shed door at $(30, 0)$, the hen house at $(10, 20)$. Square lines $x = 15$ and, through $(5, 10)$ square to the side of slope 2, $y = -\tfrac12x + 12.5$. They meet at $(15, 5)$, about 15.8 ft from each.'' Look for the three places, two square lines, a centre and a check of the three distances. A drawing with compass and straightedge is just as good.
 \end{enumerate}
+\textit{To think about.} Three points not in a line, always: the two square lines must cross, and where they cross is as far from each of the three. If the three lie in one line, the two square lines are parallel and there is no circle. A fourth point is usually off.
 
 %==================================================
 \plate{4}{How large is a regular figure, or a circle?}
@@ -151,6 +161,7 @@ To count, the student's wording must give the I.4 triangles for the first line (
 \item The triangle's legs are $r$ and $2\pi r$: $\tfrac12 \times 2\pi r \times r = \pi r^2$. A good answer adds that the circle is the figure of very many sides, with border $2\pi r$ and apothem $r$.
 \item \emph{Look back to Grade 9, Decad VI, plate 10: the garden against the barn.} Depth $x$, length $60 - 2x$; area $x(60 - 2x) = -2(x - 15)^2 + 450$: greatest at $x = 15$, 15 by 30 ft, 450 sq ft.
 \item \emph{Drawing.} The square 8 by 8 with both diagonals: four triangles, each base 8 and height 4 (the apothem): $4 \times \tfrac12 \times 8 \times 4 = 64$, the same as $8 \times 8$.
+\gfig{0.48}{\draw[kd] (2,0.5) rectangle (10,8.5);\draw[kd] (2,0.5)--(10,8.5);\draw[kd] (10,0.5)--(2,8.5);\draw[kh] (6,4.5)--(6,0.5);\draw[river,thin] (6.35,0.5)--(6.35,0.85)--(6,0.85);\fill[river] (6,4.5) circle (2.5pt);\node[kl,anchor=center] at (6.45,2.2) {4};\node[kl,anchor=center] at (7.8,1) {8};\node[kl,anchor=center] at (4.5,1.6) {16};\node[kl,anchor=center] at (8.6,4.5) {16};\node[kl,anchor=center] at (6,7.2) {16};\node[kl,anchor=center] at (3.4,4.5) {16};\node[kl,anchor=center] at (11.3,4.5) {64};}
 \item \emph{Proof panel: area $= \tfrac12 \times$ border $\times$ apothem.}
 \begin{itemize}
 \item Cut it into $n$ triangles at the centre. Reason: postulate 1.
@@ -164,6 +175,7 @@ To count, the student's wording must say the triangles are equal (equal sides, a
 \item \emph{Why is the apothem the height of each triangle?} The answer must say that the apothem runs from the triangle's top corner (the centre) to its base (a side) and meets it square, which is what a height is. A strong answer adds that the apothem lands at the side's middle, since the centre is as far from both ends (plate 3).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The round kitchen table: 42 in across, $r = 21$; area $3.14 \times 441 \approx 1385$ sq in, about 9.6 sq ft.'' Or a stop sign, a hexagonal nut, a pie. Look for a measured length, the right formula, and units squared.
 \end{enumerate}
+\textit{To think about.} No, though it is as near to one as you please. However many sides it has, a figure with sides has corners, and a circle has none. But whatever is true of every such figure and does not depend on how many sides there are may show us what must be true of the circle. That is how Archimedes found its area.
 
 %==================================================
 \plate{5}{How did Euclid draw the pentagon?}
@@ -178,6 +190,7 @@ To count, the student's wording must say the triangles are equal (equal sides, a
 \item 5. Each corner joins two others that are not its neighbours: $5 \times 2 = 10$, each counted twice.
 \item \emph{Look back to Grade 9, Decad VII, plate 1: the falling stone.} $16 \times 4^2 = 256$ ft.
 \item \emph{Drawing.} A base, $72\dg$ at each end, the arms crossing at $36\dg$. The halved base angle gives two $36\dg$ pieces; the small triangle cut off is again $36\dg$, $72\dg$, $72\dg$, and the other is $36\dg$, $36\dg$, $108\dg$. Look for both triangles measured.
+\gfig{0.48}{\draw[kd] (6,8.394)--(3.5,0.7)--(8.5,0.7)--cycle;\draw[kd] (8.5,0.7)--(4.455,3.639);\fill[river] (6,8.394) circle (2.5pt);\fill[river] (3.5,0.7) circle (2.5pt);\fill[river] (8.5,0.7) circle (2.5pt);\fill[river] (4.455,3.639) circle (2.5pt);\node[kl,anchor=center] at (6,7.1) {36\textdegree};\node[kl,anchor=center] at (4.2,1.15) {72\textdegree};\node[kl,anchor=center] at (4.95,3) {72\textdegree};\node[kl,anchor=center] at (7.4,1.05) {36\textdegree};\node[kl,anchor=center] at (7.75,2.1) {36\textdegree};\node[kl,anchor=west] at (4.65,4.15) {108\textdegree};\node[kl,anchor=center] at (6,0.3) {5};\node[kl,anchor=center] at (6.6,2.6) {5};\node[kl,anchor=center] at (4.6,6) {5};\node[kl,anchor=center] at (3.3,2.4) {3.1};\node[kl,anchor=center] at (7.9,4.8) {8.1};}
 \item \emph{Proof panel: diagonal : side $= \phi$.}
 \begin{itemize}
 \item $\triangle ACD$ has angles $36\dg$, $72\dg$, $72\dg$. Reason: III.20; I.32.
@@ -192,6 +205,7 @@ To count, the student's wording must give the angles of both small triangles: in
 \item \emph{Why is $CG = CD$?} The answer must give the angles of $\triangle CDG$ ($36\dg$ at $C$ as half of $72\dg$, $72\dg$ at $D$, so $180 - 36 - 72 = 72\dg$ at $G$), and say that the sides opposite the equal angles at $D$ and $G$ are $CG$ and $CD$, equal by I.6.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Five marks every $72\dg$ round a circle of radius 5 cm. Side 5.9 cm, diagonal 9.5 cm; $9.5 \div 5.9 \approx 1.61$.'' Look for a ratio close to $1.6$ and a word on why it is not exact (measuring to the millimetre).
 \end{enumerate}
+\textit{To think about.} The diagonals of the pentagon cut each other, and make a smaller pentagon inside, and so on without end. For a figure to hold a small copy of itself in this way, its long and short lengths must stand in a ratio that comes back when you cut off the short one; that ratio is the golden cut. It is a strange gift to find it in a flower with five petals.
 
 %==================================================
 \plate{6}{Which figures can be drawn?}
@@ -212,6 +226,7 @@ To count, the student's wording must give the angles of both small triangles: in
 \item \emph{Why does halving the centre angles double the sides?} The answer must say that each side cuts off an arc with its centre angle; halving the angle (I.9) halves the arc, so each old arc gives two equal arcs and each old side two new equal sides.
 \item \emph{Your own.} The marks: a circle; two diameters at right angles (I.11) giving the square; the right angles at the centre halved (I.9), giving two more diameters; eight points joined. Look for the arcs of both constructions left visible, and eight equal sides checked with the compass.
 \end{enumerate}
+\textit{To think about.} They had tried and always failed, and no one could say whether the figure was impossible or only hidden. It took a new way of asking: not ``how do I draw it?'' but ``which numbers can these tools reach at all?'' That needed algebra the Greeks did not have. Gauss was eighteen when he saw it for seventeen sides.
 
 %==================================================
 \plate{7}{Why are there only five regular solids?}
@@ -226,6 +241,7 @@ To count, the student's wording must give the angles of both small triangles: in
 \item Each angle of a hexagon is $120\dg$; three make $360\dg$ and lie flat, and three is the least that can meet.
 \item \emph{Look back to Grade 9, Decad VII, plate 3.} $144 - 16t^2 = 0$: $t^2 = 9$, $t = 3$ s.
 \item \emph{Drawing.} Any of the eleven cube nets, for example a cross: four squares in a row with one above and one below the second. Look for a net that folds with no overlap and no gap.
+\gfig{0.48}{\draw[kd] (2,3) rectangle (4,5);\draw[kd] (4,3) rectangle (6,5);\draw[kd] (6,3) rectangle (8,5);\draw[kd] (8,3) rectangle (10,5);\draw[kd] (4,5) rectangle (6,7);\draw[kd] (4,1) rectangle (6,3);\node[kl,anchor=center] at (6,8) {one of the eleven nets};\node[kl,anchor=center] at (5,4) {base};\node[kl,anchor=center] at (9,4) {top};}
 \item \emph{Proof panel: only five.}
 \begin{itemize}
 \item At least three faces meet at a corner. Reason: two cannot close a solid.
@@ -240,6 +256,7 @@ To count, the student's wording must check every face in turn and the total for 
 \item \emph{Why must the angles at a corner fall short of $360\dg$?} The answer must have both cases: at $360\dg$ the faces lie flat in one plane and make no corner; past it, they overlap and cannot all lie round one point. A strong answer adds that a corner closes only when the faces fold up out of the plane, which takes a gap to fold.
 \item \emph{Your own.} A large equilateral triangle with its three sides' middles joined: four small triangles; fold the outer three up. Look for a closed tetrahedron, with flaps for tape if the student thought of them.
 \end{enumerate}
+\textit{To think about.} Proclus thought that the five solids were the goal of the whole book. Others say Euclid simply set down what was known, the finest last. Either way they need nearly everything before: triangles, circles, the pentagon, the golden cut, lines in space. Ask your student whether the year feels as if it was going somewhere.
 
 %==================================================
 \plate{8}{What do the solids' counts share?}
@@ -260,6 +277,7 @@ To count, the student's wording must check every face in turn and the total for 
 \item \emph{Why is $E = 20 \times 3 \div 2$?} The answer must say that counting three edges for each of 20 faces counts every edge twice, since each edge borders exactly two faces.
 \item \emph{Your own.} Sample: ``A cereal box: 8, 12, 6, and $8 - 12 + 6 = 2$. The pyramid on the clock: 5, 8, 5.'' Look for the three counts with a way of keeping track (marking each edge as counted), and the rule checked. A shape with a hole (a picture frame) gives 0: if a student finds one, praise it; the plate says ``without holes''.
 \end{enumerate}
+\textit{To think about.} Stretch the solid, or make it lopsided: no corner, edge or face appears or goes away, so the count is the same. Size and angle belong to measuring; what is joined to what is another kind of truth. This was the start of a new study, in which a cup and a ring may count as alike.
 
 %==================================================
 \plate{9}{How long is the diagonal of a box?}
@@ -274,6 +292,7 @@ To count, the student's wording must check every face in turn and the total for 
 \item Six faces of $3 \times 3 = 9$: $54$.
 \item \emph{Look back to Grade 9, Decad VII, plate 5.} $x^2 + 8x + 10 = (x + 4)^2 - 16 + 10 = (x + 4)^2 - 6$: vertex $(-4, -6)$.
 \item \emph{Drawing.} A box 3 by 4 by 12 in a slant view, the floor diagonal 5 and the long diagonal 13. Look for the right angle marked between the floor diagonal and the upright edge.
+\gfig{0.48}{\draw[kd] (3.5,1)--(6.2,1)--(7.7,1.9);\draw[river,thin,dashed] (7.7,1.9)--(5,1.9)--(3.5,1);\draw[river,thin,dashed] (5,1.9)--(5,8.3);\draw[kd] (3.5,7.4)--(6.2,7.4)--(7.7,8.3)--(5,8.3)--cycle;\draw[kd] (3.5,1)--(3.5,7.4);\draw[kd] (6.2,1)--(6.2,7.4);\draw[kd] (7.7,1.9)--(7.7,8.3);\draw[kh] (3.5,1)--(7.7,1.9);\draw[kh] (3.5,1)--(7.7,8.3);\fill[river] (3.5,1) circle (2.5pt);\fill[river] (7.7,1.9) circle (2.5pt);\fill[river] (7.7,8.3) circle (2.5pt);\node[kl,anchor=center] at (4.8,0.55) {4};\node[kl,anchor=center] at (7.4,1.1) {3};\node[kl,anchor=center] at (8.3,5) {12};\node[kl,anchor=center] at (5.6,1.75) {5};\node[kl,anchor=center] at (5.2,5.4) {13};\node[kl,anchor=center] at (10,8.3) {not to scale};}
 \item \emph{Proof panel: the diagonal is $\sqrt{a^2 + b^2 + c^2}$.}
 \begin{itemize}
 \item Floor diagonal $e^2 = a^2 + b^2$. Reason: I.47.
@@ -287,6 +306,7 @@ To count, the student's wording must name the second right triangle (the floor d
 \item \emph{Why is the upright square to the floor's diagonal?} The answer must say that an upright line is square to the floor, and a line square to a plane is square to every line in that plane through its foot (Euclid's definition XI.3); the floor diagonal is such a line.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The bedroom, 12 by 10 by 8 ft: $\sqrt{144 + 100 + 64} = \sqrt{308} \approx 17.55$ ft from a floor corner to the far ceiling corner.'' Look for three measured lengths, the sum of squares, and the root.
 \end{enumerate}
+\textit{To think about.} Not one we can point to: length, width and height use up the room there is. But nothing stops the arithmetic. $\sqrt{a^2 + b^2 + c^2 + d^2}$ can be worked out, and mathematicians do speak of such spaces and prove things in them. Let your student say whether that is about something, or only a way of speaking.
 
 %==================================================
 \plate{10}{The hexagonal bed}
@@ -301,6 +321,7 @@ To count, the student's wording must name the second right triangle (the floor d
 \item The answer must say that circles laid side by side leave gaps, and that among the three figures that tile (triangle, square, hexagon) the hexagon holds most for the same border. Compare a border of 24: triangle $\tfrac{\sqrt3}{4} \times 8^2 \approx 27.7$, square 36, hexagon $41.6$.
 \item \emph{Look back to Grade 9, Decad VII, plate 6.} $x^2 - 9 = 0$: $x = 3$ or $x = -3$.
 \item \emph{Drawing.} A centre point; six spokes of 4 squares at $60\dg$; the ends joined. Look for six equal triangles and the $120\dg$ corners.
+\gfig{0.48}{\draw[kd] (10,4.5)--(8,7.964)--(4,7.964)--(2,4.5)--(4,1.036)--(8,1.036)--cycle;\draw[river,thick] (6,4.5)--(10,4.5);\draw[river,thick] (6,4.5)--(8,7.964);\draw[river,thick] (6,4.5)--(4,7.964);\draw[river,thick] (6,4.5)--(2,4.5);\draw[river,thick] (6,4.5)--(4,1.036);\draw[river,thick] (6,4.5)--(8,1.036);\fill[river] (6,4.5) circle (2.5pt);\fill[river] (10,4.5) circle (2.5pt);\fill[river] (8,7.964) circle (2.5pt);\fill[river] (4,7.964) circle (2.5pt);\fill[river] (2,4.5) circle (2.5pt);\fill[river] (4,1.036) circle (2.5pt);\fill[river] (8,1.036) circle (2.5pt);\draw[river,thin] (6.8,4.5) arc (0:60:0.8);\node[kl,anchor=center] at (7.212,5.2) {60\textdegree};\node[kl,anchor=center] at (8.2,4.1) {4 ft};\node[kl,anchor=center] at (6,0.6) {4 ft};\node[kl,anchor=center] at (6,8.75) {six equal triangles};}
 \item \emph{Proof panel: the bed's area.}
 \begin{itemize}
 \item Six equilateral triangles of side 4. Reason: plate 2.
@@ -347,5 +368,6 @@ To count, the student's wording must say where the height lands (the middle of t
 \item Pappus of Alexandria, about AD 320, in Book V of his \emph{Collection}.
 \item Carl Friedrich Gauss, on 30 March 1796, at 18; published 1801.
 \end{enumerate}
+\textit{To think about.} Leave this one to your student. Some keep a fact, some a way of asking ``why must it be so?'', some the habit of saying what is granted before starting. You might answer it too, since you have been over the same ground this year.
 
 \end{document}

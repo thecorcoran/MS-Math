@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together before plate 1. ``Who was stuck'' sets two needs side by
 
 \subsection*{Pacing}
 About twenty days. Plates 3, 4 and 9 may each take three. Plate 3 is the first proof by contradiction in Euclid's own form, and the step ``the part equals the whole'' must be seen in a drawing before it is believed. Plate 4 rests on I.7, which the plate states but does not prove; give a day to showing why two points on one side of a base cannot both sit at the same two distances. Plate 9 brings in Thales' method outdoors and asks for the four tests together. Plates 5 to 8 are lighter: each is a construction drawn and then a five-line proof, and plates 7 and 8 repeat the pattern of plate 5. Plate 10 can take a day on paper and a morning outside with rope. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -69,6 +73,7 @@ Grade 9's first decad set out Euclid's first things: definitions, postulates, co
 \item A theorem. A construction ends ``which was to be done'' and makes something; a theorem ends ``which was to be proved'' and shows something is so. I.4 makes nothing.
 \item \emph{Look back to Grade 8, Decad VI, plate 4: a missing leg.} $\sqrt{25^2 - 7^2} = \sqrt{625 - 49} = \sqrt{576} = 24$.
 \item \emph{Drawing.} Each triangle: a 6 cm side, a $45\dg$ angle at one end (protractor), and a 4 cm side along the new arm; join the ends. The third side measures about $4.25$ cm ($\sqrt{16 + 36 - 48\cos 45\dg} \approx 4.25$; do not ask for the computation). The cut-out triangle covers the other exactly. If it does not, one of the measured parts is off; find which.
+\gfig{0.48}{\draw[kd] (0.5,1)--(6.5,1)--(3.328,3.828)--cycle;\draw[kd] (11.5,8)--(5.5,8)--(8.672,5.172)--cycle;\fill[river] (0.5,1) circle (2.5pt);\fill[river] (6.5,1) circle (2.5pt);\fill[river] (3.328,3.828) circle (2.5pt);\fill[river] (11.5,8) circle (2.5pt);\fill[river] (5.5,8) circle (2.5pt);\fill[river] (8.672,5.172) circle (2.5pt);\draw[river,thin] (1.5,1) arc (0:45:1);\draw[river,thin] (10.5,8) arc (180:225:1);\node[kl,anchor=center] at (3.5,0.5) {6 cm};\node[kl,anchor=center] at (1.5,2.9) {4 cm};\node[kl,anchor=center] at (5.642,3.025) {4.25 cm};\node[kl,anchor=center] at (1.95,1.4) {45\textdegree};}
 \item \emph{Proof panel: prove $BC = EF$.}
 \begin{itemize}
 \item $A$ on $D$, $AB$ along $DE$. Reason: we place it so.
@@ -84,6 +89,7 @@ To count, the student's wording must keep the order: the side is placed first, t
 \item \emph{Why must $C$ land on $F$?} The answer must contain both facts: the equal angles at $A$ and $D$ send $AC$ along $DF$ (the same line from the same point in the same direction), and equal lengths measured from the same point along the same line end at the same point.
 \item \emph{Your own.} Sample: ``Two folding sawhorses: each leg is 30 in, and the hinge opens to the same angle; so the spread at the feet is the same.'' ``The door and its twin in the hall: equal stile and rail at a square corner, so the diagonal of each is the same.'' Look for two equal sides named, the angle \emph{between} them named, and the third part that is therefore settled.
 \end{enumerate}
+\textit{To think about.} Your student may take either side. For: if one figure would cover the other exactly, they match, and nothing could be plainer. Against: no postulate says that a figure can be carried without changing on the way. Euclid used the move as seldom as he could, and later geometers chose to grant this proposition instead of proving it.
 
 %==================================================
 \plate{2}{Why are the base angles equal?}
@@ -98,6 +104,7 @@ To count, the student's wording must keep the order: the side is placed first, t
 \item All three are equal: $AB = AC$ gives $\angle B = \angle C$, and $BA = BC$ gives $\angle A = \angle C$. Three equal angles share $180\dg$: $60\dg$ each.
 \item \emph{Look back to Grade 8, Decad VI, plate 7: the diagonal of a box.} Add the three squares and take the root: $4 + 9 + 36 = 49$, and $\sqrt{49} = 7$.
 \item \emph{Drawing.} Any base; the two 7 cm sides by compass from each end, or a 7 cm side, then a compass of 7 cm about the apex. The base angles measure equal (within a degree). A student who chose a 6 cm base gets about $64.6\dg$ each ($\cos^{-1}\tfrac{3}{7}$); do not ask for that.
+\gfig{0.48}{\draw[kd] (3,1)--(9,1)--(6,7.325)--cycle;\draw[river,thin] (4,1) arc (0:64.623:1);\draw[river,thin] (8.571,1.904) arc (115.377:180:1);\node[kl,anchor=center] at (6,0.5) {6 cm};\node[kl,anchor=center] at (3.8,4.6) {7 cm};\node[kl,anchor=center] at (8.2,4.6) {7 cm};\node[kl,anchor=center] at (4.5,1.6) {65\textdegree};\node[kl,anchor=center] at (7.5,1.6) {65\textdegree};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: I.5 as Pappus did it.}
 \begin{itemize}
 \item $AB = AC$. Reason: given.
@@ -112,6 +119,7 @@ To count, the student's wording must pair the parts in order: $AB$ with $AC$, $A
 \item \emph{Why may a triangle be compared with itself?} I.4 asks only that two triangles have certain parts equal. Read as $ACB$, the triangle is a second triangle whose sides $AC$ and $AB$ equal the first's $AB$ and $AC$, with the same angle between; nothing in I.4 asks that the triangles be different. A good answer names the pairing.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The gable of our shed. Both rafters measured 7 ft 2 in. With a bevel gauge I took each eave angle and laid it on the protractor: $33\dg$ and $34\dg$. Equal within my measuring.'' Look for the two equal sides measured first, both base angles measured, and a word on why they are not exactly equal.
 \end{enumerate}
+\textit{To think about.} Euclid's own figure has extra lines below the base and two pairs of overlapping triangles, so one has to see the same triangle twice in different company. It is also the first proof whose result looks too plain to need one. Pappus's short proof is easy to follow and, to many, harder to believe. Ask your student which he finds more convincing.
 
 %==================================================
 \plate{3}{If the base angles are equal, are the sides?}
@@ -126,6 +134,7 @@ To count, the student's wording must pair the parts in order: $AB$ with $AC$, $A
 \item In a triangle, two sides are equal exactly when the angles opposite them are equal: each gives the other.
 \item \emph{Look back to Grade 8, Decad VI, plate 10.} $\sqrt{40^2 + 30^2} = \sqrt{1600 + 900} = \sqrt{2500} = 50$ ft.
 \item \emph{Drawing.} 6 cm base, $50\dg$ at each end by protractor, the arms extended until they cross. Each side measures about $4.67$ cm ($\tfrac{3}{\cos 50\dg} \approx 4.67$; not asked). Look for both sides measured and found equal within a millimetre.
+\gfig{0.48}{\draw[kd] (3,2)--(9,2)--(6,5.575)--cycle;\draw[river,thin] (4,2) arc (0:50:1);\draw[river,thin] (8.357,2.766) arc (130:180:1);\node[kl,anchor=center] at (6,1.5) {6 cm};\node[kl,anchor=center] at (3.7,4.3) {4.7 cm};\node[kl,anchor=center] at (8.3,4.3) {4.7 cm};\node[kl,anchor=center] at (4.6,2.5) {50\textdegree};\node[kl,anchor=center] at (7.4,2.5) {50\textdegree};}
 \item \emph{Proof panel: I.6 by contradiction.}
 \begin{itemize}
 \item Suppose $AB > AC$. Reason: to be refuted.
@@ -141,6 +150,7 @@ To count, the student's wording must say plainly at the start that the inequalit
 \item \emph{Why does a contradiction prove the opposite?} Good reasoning from a true statement cannot reach a false one. The reasoning was good and the end was impossible, so the starting supposition was false, and its opposite is true. A strong answer notes that this needs only two choices: either $AB > AC$ or not (and ``not'' splits again as in box 9).
 \item \emph{Your own.} Sample: ``Suppose I left my keys in the car. Then the car was unlocked when I came in. But I heard it lock as I walked away. So the keys are not in the car.'' Look for a stated supposition, a chain of steps each sure, an end that cannot be, and the conclusion that the supposition was false. Reject arguments that stop at ``that seems unlikely''.
 \end{enumerate}
+\textit{To think about.} Because there are only two possibilities, equal or not equal. If one of them leads by good steps to something impossible, it cannot be so, and the other is all that is left. It is the way one finds a lost key by ruling out every other room. It works only when the possibilities are really all listed.
 
 %==================================================
 \plate{4}{Why do three sides settle a triangle?}
@@ -155,6 +165,7 @@ To count, the student's wording must say plainly at the start that the inequalit
 \item No. Four equal sides can make a square or any rhombus; the angles are not settled. A diagonal brace cuts the frame into two triangles, and then it holds.
 \item \emph{Look back to Grade 8, Decad VII, plate 3: flipping over a line.} Over $y = x$ the coordinates swap: $(2, 5) \mapsto (5, 2)$.
 \item \emph{Drawing.} A 7 cm base; a circle of radius 5 cm about one end and of 6 cm about the other; the crossing is the third corner. The second triangle, built the same way elsewhere, lays exactly on the first. The angles are about $44.4\dg$ (opposite 5), $57.1\dg$ (opposite 6) and $78.5\dg$ (opposite 7); students may measure them.
+\gfig{0.48}{\draw[kd] (0.5,0.4)--(7.5,0.4)--(3.214,4.599)--cycle;\draw[kd] (11.5,8.6)--(4.5,8.6)--(8.786,4.401)--cycle;\fill[river] (0.5,0.4) circle (2.5pt);\fill[river] (7.5,0.4) circle (2.5pt);\fill[river] (3.214,4.599) circle (2.5pt);\fill[river] (11.5,8.6) circle (2.5pt);\fill[river] (4.5,8.6) circle (2.5pt);\fill[river] (8.786,4.401) circle (2.5pt);\draw[river,thin] (4.028,3.943) arc (45.122:69.122:5);\draw[river,thin] (4.181,5.398) arc (123.585:147.585:6);\draw[river,thin] (7.972,5.057) arc (-134.878:-110.878:5);\draw[river,thin] (7.819,3.602) arc (-56.415:-32.415:6);\node[kl,anchor=center] at (4,0.85) {7 cm};\node[kl,anchor=center] at (1.4,2.9) {5 cm};\node[kl,anchor=center] at (6.1,2.9) {6 cm};}
 \item \emph{Proof panel: I.8.}
 \begin{itemize}
 \item Lay $BC$ on $EF$. Reason: $BC = EF$.
@@ -169,6 +180,7 @@ To count, the student's wording must place $A$ on the same side of $EF$ as $D$ (
 \item \emph{Why can there not be two such points?} The full answer, Euclid's I.7: suppose $A$ and $D$ are two such points, with $CA = CD$ and $BA = BD$. Join $AD$. Triangle $ACD$ is isosceles, so its base angles are equal (I.5); triangle $ABD$ is isosceles too. Then one angle at $D$ is both greater and less than the matching angle at $A$, which cannot be. The student's answer must mention joining the two points and using I.5 on the triangle so formed; the plate's one-line key is the summary.
 \item \emph{Your own.} The triangle holds when pushed at a corner; the four-sided frame leans into a rhombus and collapses flat. Sample: ``Three paint stirrers and three brads: pushed on the top, it would not move. Four stirrers: it leaned over until it lay almost flat. A fifth stirrer across the corners fixed it.'' Look for both frames tried and the brace added.
 \end{enumerate}
+\textit{To think about.} Four sides do not settle a shape: the corners can turn while the boards keep their lengths. Three sides do, and that is I.8. The brace makes two triangles out of the gate, and now no corner can move without a board stretching.
 
 %==================================================
 \plate{5}{How do you halve an angle?}
@@ -183,6 +195,7 @@ To count, the student's wording must place $A$ on the same side of $EF$ as $D$ (
 \item A quarter.
 \item \emph{Look back to Grade 8, Decad VII, plate 8: two flips.} Over $x = 1$: $(0, 1) \mapsto (2, 1)$. Then over $x = 4$: $(2, 1) \mapsto (6, 1)$. (Two flips over parallel lines 3 apart slide the point $2 \times 3 = 6$.)
 \item \emph{Drawing.} The construction marks: equal arcs on the two arms, two arcs of equal radius crossing beyond, the bisector, and the same again inside one half. The pieces measure half and a quarter of the original.
+\gfig{0.48}{\draw[kd] (1,1.2)--(11.5,1.2);\draw[kd] (1,1.2)--(4.507,8.39);\draw[river,thin] (4.491,0.956) arc (-4:68:3.5);\draw[river,thin] (6.732,4.162) arc (53:71:3.709);\draw[river,thin] (6.216,3.894) arc (-7:11:3.709);\draw[kd] (1,1.2)--(8.293,5.757);\draw[river,thin] (6.041,2.361) arc (37:55:1.929);\draw[river,thin] (5.744,2.301) arc (-23:-5:1.929);\draw[kh] (1,1.2)--(10.228,3.846);\fill[river] (1,1.2) circle (2.5pt);\fill[river] (4.5,1.2) circle (2.5pt);\fill[river] (2.534,4.346) circle (2.5pt);\fill[river] (6.241,4.475) circle (2.5pt);\fill[river] (3.968,3.055) circle (2.5pt);\fill[river] (5.84,2.588) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(215:0.4cm)}]1,1.2) {$A$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]4.5,1.2) {$D$};\node[river,inner sep=1pt] at ([shift={(150:0.4cm)}]2.534,4.346) {$E$};\node[river,inner sep=1pt] at ([shift={(100:0.4cm)}]6.241,4.475) {$F$};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: $AF$ bisects $\angle DAE$.}
 \begin{itemize}
 \item $AD = AE$. Reason: cut off equal (I.3).
@@ -194,6 +207,7 @@ To count, the student's wording must place $A$ on the same side of $EF$ as $D$ (
 To count, the student's wording must name the two triangles ($ADF$ and $AEF$), list three pairs of equal sides, and say the angles at $A$ are \emph{opposite} the equal sides $DF$ and $EF$.
 \item Two right angles. (This is I.11 in another dress: plate 7.)
 \item At one point, the centre. In an equilateral triangle each bisector is also the line from a corner to the middle of the opposite side and square to it (plates 6 and 7).
+\pfig{0.75}{\draw[kd] (0,0)--(4,0)--(2,3.464)--cycle;\draw[kh] (0,0)--(3,1.732);\draw[kh] (4,0)--(1,1.732);\draw[kh] (2,3.464)--(2,0);\fill[river] (2,1.155) circle (2.5pt);}
 \item \emph{Why are the two angles at $A$ equal?} The answer must name the triangles $ADF$ and $AEF$, the three equal pairs ($AD = AE$ by cutting, $DF = EF$ as sides of the equilateral triangle, $AF$ shared), the test I.8, and that the angles at $A$ are corresponding angles of the equal triangles.
 \item \emph{Your own.} Yes: the fold lays one arm on the other, so the two parts of the angle coincide, and things that coincide are equal. Sample: ``I drew an angle on tracing paper and folded so the arms lay on each other. The crease halved it: $27\dg$ and $27\dg$. It is I.4 or I.9 done by folding: each point on one arm lands on a point of the other.'' Look for the reason (coinciding), not only ``yes''.
 \end{enumerate}
@@ -211,6 +225,7 @@ To count, the student's wording must name the two triangles ($ADF$ and $AEF$), l
 \item A quarter.
 \item \emph{Look back to Grade 8, Decad VIII, plate 3: parallels.} $72\dg$: corresponding angles at a line crossing two parallels are equal.
 \item \emph{Drawing.} The equilateral triangle on 10 cm (two arcs of 10 cm), the bisector of its top angle, and the same on each 5 cm half. Look for marks at 2.5, 5 and 7.5 cm, checked with the ruler afterwards.
+\gfig{0.48}{\draw[kd] (1,0.2)--(11,0.2);\draw[river,thin] (7.018,8.186) arc (53:67:10);\draw[river,thin] (7.093,9.405) arc (113:127:10);\draw[kh] (6,8.86)--(6,0.2);\draw[river,thin] (4.147,4.086) arc (51:69:5);\draw[river,thin] (4.208,4.868) arc (111:129:5);\draw[kh] (3.5,4.53)--(3.5,0.2);\draw[river,thin] (9.147,4.086) arc (51:69:5);\draw[river,thin] (9.208,4.868) arc (111:129:5);\draw[kh] (8.5,4.53)--(8.5,0.2);\fill[river] (1,0.2) circle (2.5pt);\fill[river] (11,0.2) circle (2.5pt);\fill[river] (6,8.86) circle (2.5pt);\fill[river] (3.5,0.2) circle (2.5pt);\fill[river] (6,0.2) circle (2.5pt);\fill[river] (8.5,0.2) circle (2.5pt);\fill[river] (3.5,4.53) circle (2.5pt);\fill[river] (8.5,4.53) circle (2.5pt);\node[kl,anchor=center] at (3.5,0.75) {2.5};\node[kl,anchor=center] at (6,0.75) {5};\node[kl,anchor=center] at (8.5,0.75) {7.5};}
 \item \emph{Proof panel: $AD = DB$.}
 \begin{itemize}
 \item $CA = CB$. Reason: sides of the equilateral triangle (I.1).
@@ -225,6 +240,7 @@ To count, the student's wording must check that the angle at $C$ lies \emph{betw
 \item \emph{Why is $D$ the middle?} The answer must name triangles $ACD$ and $BCD$, the two pairs of sides with the angle between ($CA = CB$, $CD$ shared, the halves of $\angle C$), the test I.4, and that $AD$ and $DB$ are the bases, equal by I.4.
 \item \emph{Your own.} A string longer than half the board, a nail tied at each end. Swing an arc from each end of the board above it and below it with the same length of string, and lay a straightedge through the two crossings; it cuts the board at the middle. Sample: ``A 41 in board. String set to about 30 in. The line through the crossings hit the edge at $20\tfrac12$ in.'' Look for the same string length from both ends, and arcs on both sides.
 \end{enumerate}
+\textit{To think about.} Yes. Lay a rope along the board, and fold the rope in half. Or set two equal ropes, or a compass, from the two ends and join the crossings. A number is needed only when you must tell the middle to someone who is not there.
 
 %==================================================
 \plate{7}{How do you raise a line square to another?}
@@ -239,6 +255,7 @@ To count, the student's wording must check that the angle at $C$ lies \emph{betw
 \item The fourth: all right angles are equal to one another.
 \item \emph{Look back to Grade 8, Decad VIII, plate 5: similar triangles.} The third angles are $180 - 50 - 70 = 60\dg$ and $180 - 70 - 60 = 50\dg$; both triangles have $50\dg$, $60\dg$, $70\dg$, so they are similar.
 \item \emph{Drawing.} As in problem 1; look for the arcs left visible and the small square drawn at $C$.
+\gfig{0.48}{\draw[kd] (0.5,2)--(11.5,2);\draw[river,thin] (3.046,2.521) arc (170:190:3);\draw[river,thin] (8.954,1.479) arc (-10:10:3);\draw[river,thin] (6.776,6.663) arc (51:69:6);\draw[river,thin] (6.85,7.601) arc (111:129:6);\draw[kd] (6,2)--(6,7.196);\draw[river,thin] (6.35,2)--(6.35,2.35)--(6,2.35);\fill[river] (6,2) circle (2.5pt);\fill[river] (3,2) circle (2.5pt);\fill[river] (9,2) circle (2.5pt);\fill[river] (6,7.196) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]6,2) {$C$};\node[river,inner sep=1pt] at ([shift={(-60:0.4cm)}]3,2) {$D$};\node[river,inner sep=1pt] at ([shift={(-120:0.4cm)}]9,2) {$E$};\node[river,inner sep=1pt] at ([shift={(60:0.4cm)}]6,7.196) {$F$};}
 \item \emph{Proof panel: $FC$ is perpendicular to $DE$.}
 \begin{itemize}
 \item $DC = CE$. Reason: cut equal (I.3).
@@ -253,6 +270,7 @@ To count, the student's wording must name the triangles $FCD$ and $FCE$, say the
 \item \emph{Why are the two angles at $C$ right?} The answer must contain both steps: the angles are equal (triangles $FCD$ and $FCE$, three equal sides, I.8), and equal adjacent angles are right (definition).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Stake $C$ at the corner of the bed. Stakes $D$ and $E$ 4 ft each way along the string line. Two ropes of 7 ft from $D$ and $E$ met at $F$, and we ran the new string from $C$ through $F$. Check: 3 ft along the old string, 4 ft along the new, and 5 ft between, to within half an inch.'' Look for the equal marks, the equal ropes, and some check.
 \end{enumerate}
+\textit{To think about.} A relation. Euclid defines it by two angles side by side being equal, with no number anywhere. Ninety is our name for it, after someone chose to cut the turn into 360 parts. A carpenter tests a square by flipping it over and seeing whether the two lines agree, and that is exactly the definition.
 
 %==================================================
 \plate{8}{How do you drop a line square from a point?}
@@ -267,6 +285,7 @@ To count, the student's wording must name the triangles $FCD$ and $FCE$, say the
 \item The perpendicular, the path square to the road.
 \item \emph{Look back to Grade 8, Decad VIII, plate 9: the size of the moon.} Half as wide. By similar triangles from the eye, the width seen is in proportion to the true width over the distance; double the distance and it halves.
 \item \emph{Drawing.} As in problem 1; look for a circle large enough and the arcs of the bisection left visible.
+\gfig{0.48}{\draw[kd] (0.5,4)--(11.5,4);\draw[river,thin] (3.123,4.491) arc (235:305:5.016);\draw[river,thin] (5.433,0.266) arc (-69:-51:4);\draw[river,thin] (5.483,0.891) arc (-129:-111:4);\draw[kd] (6,8.6)--(6,4);\draw[kh] (6,4)--(6,0.536);\draw[river,thin] (6.35,4)--(6.35,4.35)--(6,4.35);\fill[river] (6,8.6) circle (2.5pt);\fill[river] (4,4) circle (2.5pt);\fill[river] (8,4) circle (2.5pt);\fill[river] (6,4) circle (2.5pt);\fill[river] (6,0.536) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(20:0.4cm)}]6,8.6) {$C$};\node[river,inner sep=1pt] at ([shift={(150:0.4cm)}]4,4) {$G$};\node[river,inner sep=1pt] at ([shift={(30:0.4cm)}]8,4) {$E$};\node[river,inner sep=1pt] at ([shift={(135:0.4cm)}]6,4) {$H$};}
 \item \emph{Proof panel: $CH$ is perpendicular to $GE$.}
 \begin{itemize}
 \item $CG = CE$. Reason: radii of the circle about $C$.
@@ -281,6 +300,7 @@ To count, the student's wording must name the triangles $CHG$ and $CHE$, give ea
 \item \emph{Why are the angles at $H$ right?} The answer must contain both steps: triangles $CHG$ and $CHE$ have three equal sides, so the angles at $H$ are equal (I.8); equal adjacent angles are right (definition).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``From the back step to the fence line. I stretched a rope from the step and swung it until it touched the fence at two posts, 26 ft apart. Halfway between them, 13 ft from each, is the nearest point; the step is 18 ft from it. To the gate, 20 ft along the fence from there, it is $\sqrt{18^2 + 20^2} \approx 26.9$ ft.'' Look for I.12 used as the method and a measured shortest distance.
 \end{enumerate}
+\textit{To think about.} The plumb line hangs straight toward the ground's pull, and still water settles level, square to that pull on every side. So the two are not joined by chance: both answer to the same downward direction. Your student may check a floor with a plumb line and a carpenter's square.
 
 %==================================================
 \plate{9}{Why do two angles and a side settle a triangle?}
@@ -295,6 +315,7 @@ To count, the student's wording must name the triangles $CHG$ and $CHE$, give ea
 \item Not settled. Equal angles give the same shape (similar, Grade 8), but one may be larger than the other.
 \item \emph{Look back to Grade 8, Decad IX, plate 2: a cone.} $V = \tfrac13 \times 3.14 \times 2^2 \times 6 = \tfrac13 \times 3.14 \times 24 = 25.12$ cubic units.
 \item \emph{Drawing.} A 6 cm base, $40\dg$ at one end, $70\dg$ at the other, arms extended to cross. The second triangle lays on the first. The third angle is $70\dg$, equal to the one at the base, so the side opposite it is also 6 cm (I.6) and the side opposite $40\dg$ about $4.10$ cm; the student may notice the two equal sides.
+\gfig{0.48}{\draw[kd] (0.5,0.6)--(6.5,0.6)--(5.096,4.457)--cycle;\draw[kd] (11.5,8.4)--(5.5,8.4)--(6.904,4.543)--cycle;\fill[river] (0.5,0.6) circle (2.5pt);\fill[river] (6.5,0.6) circle (2.5pt);\fill[river] (5.096,4.457) circle (2.5pt);\fill[river] (11.5,8.4) circle (2.5pt);\fill[river] (5.5,8.4) circle (2.5pt);\fill[river] (6.904,4.543) circle (2.5pt);\draw[river,thin] (1.5,0.6) arc (0:40:1);\draw[river,thin] (6.158,1.54) arc (110:180:1);\node[kl,anchor=center] at (2.05,1.1) {40\textdegree};\node[kl,anchor=center] at (5.1,1.2) {70\textdegree};\node[kl,anchor=center] at (3.5,0.15) {6 cm};\node[kl,anchor=center] at (2.3,3) {6 cm};\node[kl,anchor=center] at (7,2.6) {4.1 cm};}
 \item \emph{Proof panel: the ship is as far as the mark.}
 \begin{itemize}
 \item $\angle STA = \angle PTA$. Reason: sighted at the same angle.
@@ -309,6 +330,7 @@ To count, the student's wording must say that the tower stands square to level g
 \item \emph{Why do two angles and the side between settle it?} The side fixes two corners. Each angle fixes the direction of the other side from its corner. Two straight lines in fixed directions from two fixed points can cross at only one point, so the third corner, and with it the whole triangle, is fixed. (Euclid's own proof of I.26 is by contradiction, like I.6; this reasoning is enough here.)
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Standing on the bank, I held a stick level at eye height and tipped it until it pointed at the foot of the alder across the creek. Keeping the tilt, I turned round and saw where it pointed on our side: a stone. I paced to the stone: 31 paces, about 78 ft.'' Look for the angle held fixed while turning, the measurement on land, and a word on what could go wrong (ground not level, the tilt slipping).
 \end{enumerate}
+\textit{To think about.} That the two triangles, on land and at sea, really match: that his sighted angles were copied truly, that the side he paced was measured well, and that two angles and a side settle a triangle. The last he could prove. The first two he had to do with care. A proof makes the reasoning sure, and not the measuring.
 
 %==================================================
 \plate{10}{Setting out the fence corner}
@@ -323,6 +345,7 @@ To count, the student's wording must say that the tower stands square to level g
 \item Straight to the nearest point of the road, square to it (I.12): 45 ft.
 \item \emph{Look back to Grade 8, Decad IX, plate 6: the skin of a ball.} $4 \times 3.14 \times 10^2 = 1256$ square units.
 \item \emph{Drawing.} A scale such as 1 cm to 5 ft. The road along the bottom; $C$ with $D$ and $E$ 6 ft each way and $F$ 8 ft up; the 16 ft gate opening with its middle marked; the well 45 ft from the road with the square pipe run, and the slanting run to the gate 60 ft along (75 ft). Look for a stated scale and lengths that check.
+\gfig{0.39}{\draw[kd] (0,1)--(16,1);\draw[kd] (1,10)--(1,1);\draw[kh] (1,10)--(13,1);\draw[kd] (6,1)--(6,4.6);\draw[river,thin] (4.8,1)--(6,2.6)--(7.2,1);\draw[river,line width=3pt] (11.4,1)--(14.6,1);\draw[river,thin] (1.35,1)--(1.35,1.35)--(1,1.35);\fill[river] (1,10) circle (2.5pt);\fill[river] (1,1) circle (2.5pt);\fill[river] (6,1) circle (2.5pt);\fill[river] (4.8,1) circle (2.5pt);\fill[river] (7.2,1) circle (2.5pt);\fill[river] (6,2.6) circle (2.5pt);\fill[river] (13,1) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]6,1) {$C$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]4.8,1) {$D$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]7.2,1) {$E$};\node[river,inner sep=1pt] at ([shift={(25:0.4cm)}]6,2.6) {$F$};\node[kl,anchor=west] at (1.4,10.5) {well};\node[kl,anchor=west] at (1.5,5) {45 ft};\node[kl,anchor=west] at (8.6,5.8) {75 ft};\node[kl,anchor=west] at (12.6,2.4) {gate, 16 ft};\node[kl,anchor=center] at (10,0.3) {60 ft};\node[kl,anchor=center] at (3.4,0.3) {road};\node[kl,anchor=center] at (9.2,11.2) {1 square = 5 ft};}
 \item \emph{Proof panel: the fence leaves the road square.}
 \begin{itemize}
 \item $DC = CE$. Reason: 6 ft each way.
@@ -370,5 +393,6 @@ To count, the student's wording must say that $D$, $C$, $E$ lie on the straight 
 \item The \emph{pons asinorum}, the bridge of asses.
 \item Three sides settle the angles (I.8), so a triangle of fixed rods cannot change shape; four sides do not settle the angles, and the frame can lean into a rhombus.
 \end{enumerate}
+\textit{To think about.} It depends on the job. A line of posts that wanders is weak and wastes wire; a corner a little off square holds stock just as well. But a gate, or a shed built against the corner, needs it square. A good answer says what goes wrong in each case.
 
 \end{document}

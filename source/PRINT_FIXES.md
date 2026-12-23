@@ -6,19 +6,20 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 
 ## Single fixes
 
-- [ ] G9 IV notes: "48,000 ÷ 60 = 400" should be "24,000 ÷ 60 = 400"
+- [x] G9 IV notes: "48,000 ÷ 60 = 400" should be "24,000 ÷ 60 = 400"
 - [x] G6 VIII.5: place names cover axis numbers and dots
 - [x] G6 VIII.7, VIII.8 and IX.5: axis numbers covered by the figure or by each other
 - [x] G7 I.2 box 8, I.3 box 7, II.1 box 8: number-line ticks too close together to use
 - [x] G7 III.4 box 7: the graph's axis runs into the question
 - [x] G7 VIII.4 key: box 6 says "about 46 to 50", box 9 says 46 to 54; the true area is 50.24
-- [ ] G9 II.4: labels C and E overlap
+- [x] G9 II.4: labels C and E overlap
 - [ ] G10 III.7: the 1/2 touches the line below
 - [ ] G10 IX notes, plates 4-9: titles differ from the plates
 - [ ] G10 VI-VIII notes: no history on any of the 30 plates
 - [x] G8 VII.10 box 6: asked for a block 12 squares wide on paper only 9 squares high; the paper is now 16 by 12
+- [x] G9, 15 plates: box 6 asked for a drawing larger than its squared paper (12 by 9): II 10; IV 5; V 2, 5; VI 5, 6, 9; VIII 2, 7, 10; IX 7, 8, 9, 10; X 2. The squares are now smaller, so each drawing fits
 - [x] G6 X.10: "To think about" is a statement, not a question
-- [ ] All plate backs: decad missing from the header (Grades 6, 7 and 8 done)
+- [ ] All plate backs: decad missing from the header (Grades 6 to 9 done)
 
 ## Drawn answers missing from the key (255 problems on 198 plates)
 
@@ -139,94 +140,94 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 
 | Done | Plate | Problem | Kind | Asks for |
 | --- | --- | --- | --- | --- |
-| [ ] | I.2 | 6B | exact | Mark two points. Draw the line through them, and the circle about each through the other. |
-| [ ] | I.2 | 7B | exact | Draw a segment $AB$. Extend it to twice its length, with only these tools. |
-| [ ] | I.4 | 6B | exact | Construct an equilateral triangle on a 6 cm line. |
-| [ ] | I.4 | 1F | exact | Construct an equilateral triangle on a 4 cm line. Measure its sides to check. |
-| [ ] | I.5 | 6B | exact | Draw a circle with centre $A$ through $C$. Draw the circle with centre $C$ through $A$; let them meet at $D$. |
-| [ ] | I.7 | 6B | exact | Mark a point $A$ and a segment $BC$. Follow I.2 to place a length equal to $BC$ at $A$. |
-| [ ] | I.8 | 6B | exact | Draw a 10 cm line and a 3 cm line. Cut the shorter from the longer twice. |
-| [ ] | I.9 | 6B | exact | Construct a regular hexagon in a circle of radius 4 cm. |
-| [ ] | I.9 | 7B | exact | Draw a circle of radius 2 cm and step its radius around it. About each of the six points draw a circle of radius 2 cm, t |
-| [ ] | I.10 | 6B | exact | Plan both beds to scale |
-| [ ] | II.1 | 6B | exact | Draw two triangles with sides 4 cm and 6 cm and 45\ between. Cut one out and lay it on the other. |
-| [ ] | II.2 | 6B | sample | Draw a triangle with two sides of 7 cm. Measure the base angles. |
-| [ ] | II.3 | 6B | exact | Draw a 6 cm base with 50\ at each end. Measure the two sides. |
-| [ ] | II.4 | 6B | exact | Construct a triangle with sides 5, 6, and 7 cm, using circles. Construct a second the same way. Compare. |
-| [ ] | II.5 | 6B | sample | Draw an angle. Bisect it by I.9. Then bisect one half. |
-| [ ] | II.5 | 9B | exact | Bisect the angles of an equilateral triangle. Where do the bisectors meet? |
-| [ ] | II.6 | 6B | exact | Draw a line 10 cm long. Bisect it by I.10, then bisect each half. |
-| [ ] | II.7 | 6B | exact | Draw a line and mark $C$ on it. Raise a perpendicular at $C$ by I.11. |
-| [ ] | II.8 | 6B | exact | Draw a line and a point above it. Drop the perpendicular by I.12. |
-| [ ] | II.9 | 6B | exact | Draw a 6 cm base with 40\ and 70\ at its ends. Draw a second. Compare. |
-| [ ] | II.10 | 6B | exact | Plan of road, corner, gate and well |
-| [ ] | III.1 | 6B | exact | Draw two lines crossed by a third, with inside angles of 80\ and 75\ on the right. Extend them until they meet. |
-| [ ] | III.1 | 7B | exact | Draw two lines crossed by a third with inside angles of 90\ and 90. Extend them across the box. |
-| [ ] | III.2 | 6B | sample | Draw a triangle, extend one side, and carry out Euclid's construction. |
-| [ ] | III.3 | 6B | exact | Draw a line crossing two lines so that the alternate angles are equal. Extend both lines across the box. |
-| [ ] | III.4 | 6B | exact | Draw two parallels and a crossing line. Mark all eight angles, given one of 70. |
-| [ ] | III.5 | 6B | exact | Draw a line and a point off it. Construct the parallel through the point. |
-| [ ] | III.5 | 1F | exact | Draw a parallel to a line through a point 3 cm above it. |
-| [ ] | III.6 | 6B | sample | Draw a triangle, extend one side, and draw the parallel through the far corner. |
-| [ ] | III.7 | 6B | sample | Draw a parallelogram by two pairs of parallels. Draw both diagonals and measure them. |
-| [ ] | III.8 | 6B | exact | Draw axes. Draw $y =1/3x$ and the line through $(0, 0)$ perpendicular to it. |
-| [ ] | III.9 | 6B | exact | Draw axes. Plot $(1, 1)$, $(5, 2)$, $(6, 5)$, $(2, 4)$, and join them in order. |
-| [ ] | III.10 | 6B | exact | Draw the bed frame leaning, then square, one square to a foot. |
-| [ ] | IV.1 | 6B | exact | Draw two parallels 4 squares apart. On a base of 5 squares draw three parallelograms. Count each area. |
-| [ ] | IV.2 | 6B | sample | On one base between two parallels, draw three triangles of different shapes. Count their areas. |
-| [ ] | IV.3 | 6B | sample | Draw a triangle. Bisect its base (I.10) and split it in two equal parts. Then split it in four. |
-| [ ] | IV.4 | 6B | exact | Construct a square on a 6 cm line, using only Euclid's steps. |
-| [ ] | IV.4 | 1F | exact | Construct a square on a 5 cm line. |
-| [ ] | IV.5 | 6B | exact | Draw a right triangle with legs 3 and 4 squares. Draw the three squares outward and the line from $A$. |
-| [ ] | IV.7 | 6B | exact | Construct a triangle with sides 6, 8, and 10 cm. Check the largest angle with Euclid's square corner. |
-| [ ] | IV.8 | 6B | exact | Draw Garfield's trapezoid with $a = 3$ and $b = 4$ squares. Count its area. |
-| [ ] | IV.9 | 6B | sample | Draw a five-sided field on the grid. Cut it into triangles from one corner and find its area. |
-| [ ] | IV.10 | 6B | exact | Draw the pasture to scale, one square to 25 ft. |
-| [ ] | V.1 | 6B | exact | Draw a rectangle 5 by $(2 + 4 + 3)$ squares. Show the three pieces and count. |
-| [ ] | V.1 | 1F | exact | Draw and find $4(x + 6)$. |
-| [ ] | V.2 | 6B | exact | Draw the square on $7 + 3$ squares. Show its four pieces and count each. |
-| [ ] | V.3 | 6B | exact | Draw $(x + 3)(x + 4)$ as a rectangle, with $x$ as 5 squares. Label the four pieces. |
-| [ ] | V.4 | 6B | exact | Draw a square 9 squares on a side. Shade the square on $9 - 2$. Count what is left over. |
-| [ ] | V.5 | 6B | exact | Draw a square 8 by 8 and take off a 3 by 3 corner. Cut the L and rearrange it into a rectangle. |
-| [ ] | V.6 | 6B | exact | Arrange x^2, 6x and 8 into a rectangle |
-| [ ] | V.9 | 6B | exact | Draw the 24 sq ft bed: width $w$, length $w + 2$. Mark the answer. |
-| [ ] | V.10 | 6B | exact | Draw the 12 ft garden and its 3 ft path, one square to 2 ft. Count the path. |
-| [ ] | VI.1 | 6B | exact | Draw $x^2 + 6x$ with $x$ as 5 squares and two strips 3 wide. Shade the missing corner. |
-| [ ] | VI.2 | 6B | exact | Draw his figure for $x^2 + 8x = 33$, with $x$ as 3 squares and strips 2 wide. Count the whole. |
-| [ ] | VI.5 | 6B | exact | Construct the square equal to a 9 by 4 rectangle: a line 13 squares, its semicircle, the upright at 9. |
-| [ ] | VI.6 | 6B | exact | Golden cut on a line of 10 |
-| [ ] | VI.9 | 6B | exact | Draw every rectangle of perimeter 20 squares with whole sides. Write each area. |
-| [ ] | VI.10 | 6B | exact | Draw the 15 by 30 garden against the wall, one square to 3 ft. Mark the fence. |
-| [ ] | VII.1 | 6B | exact | 1 + 3 + 5 + 7 as gnomons |
-| [ ] | VII.2 | 6B | exact | Graph $f(x) = x^2$ for $x$ from $-3$ to 3, one square a unit. Mark the vertex. |
-| [ ] | VII.4 | 6B | exact | Graph $y = (x - 3)^2 + 2$ for $x$ from 1 to 5. Draw its axis. |
-| [ ] | VII.5 | 6B | exact | Graph $y = x^2 - 6x + 5$ for $x$ from 0 to 6. Mark vertex and crossings. |
-| [ ] | VII.6 | 6B | exact | Graph $y = x^2 - 2x - 8$ for $x$ from $-2$ to 4. Mark the zeros and the axis. |
-| [ ] | VII.8 | 6B | exact | Plot (forward, drop) for the table ball at $t = 0,1/8,1/4,3/8,1/2$, two squares to a foot. |
-| [ ] | VII.10 | 6B | exact | Plot the stream at $x = 0, 4, 8, 12, 16$, one square to 2 ft across and 1 ft up. |
-| [ ] | VIII.1 | 6B | sample | Mark three points not in a line. Find the centre of the circle through them, and draw it. |
-| [ ] | VIII.2 | 6B | exact | Draw a circle of radius 5 squares and a chord 8 long. Measure its distance from the centre. |
-| [ ] | VIII.3 | 6B | exact | Draw a circle of radius 3 squares and a point 5 from its centre. Draw a tangent; measure it. |
-| [ ] | VIII.4 | 6B | exact | Draw a semicircle on a diameter of 10 squares. Pick three points on it; draw and measure their angles. |
-| [ ] | VIII.5 | 6B | exact | Draw a circle, two points $A$ and $B$, the centre angle, and three rim angles. Measure all four. |
-| [ ] | VIII.7 | 6B | exact | Draw a circle of radius 5 squares and a chord 8 long, square to a diameter. Multiply the pieces of each. |
-| [ ] | VIII.10 | 6B | exact | Draw the string and arc, one square to 2 ft. Find the centre and finish the circle. |
-| [ ] | IX.2 | 6B | exact | Draw two triangles with one apex and bases of 4 and 8 squares on one line. Find both areas. |
-| [ ] | IX.3 | 6B | sample | Draw a triangle and a line parallel to its base. Measure the four pieces of the sides. |
-| [ ] | IX.4 | 6B | exact | Draw triangles with legs 3, 4 and 6, 8. Measure their angles and hypotenuses. |
-| [ ] | IX.6 | 6B | exact | Draw a right triangle with legs 6 and 8 squares. Drop the height; measure it and the pieces. |
-| [ ] | IX.7 | 6B | exact | Draw a semicircle on $4 + 9 = 13$ squares. Measure the upright at the join and the radius. |
-| [ ] | IX.8 | 6B | exact | Draw a rectangle 8 by 13 squares. Cut off a square 8 by 8. What shape is left? |
-| [ ] | IX.9 | 6B | exact | Draw the creek figure, one square to 5 ft. Measure $AT$ on your drawing. |
-| [ ] | IX.10 | 6B | exact | Draw the plan, one square to 10 ft: fir and shop 8 squares apart. Circle where the fir can reach. |
-| [ ] | X.1 | 6B | sample | Draw a six-sided figure and cut it from one corner into triangles. Count them and their angles. |
-| [ ] | X.2 | 6B | exact | Draw a circle of radius 5 squares. Step the radius around; draw the hexagon, then the triangle. |
-| [ ] | X.3 | 6B | sample | Draw a triangle. Find the circle around it with two square lines, and draw it. |
-| [ ] | X.4 | 6B | exact | Draw a square 8 by 8, cut it from its centre into four triangles. Find its area both ways. |
-| [ ] | X.5 | 6B | exact | With a protractor, draw a triangle 72, 72, 36. Halve a base angle and measure the pieces. |
-| [ ] | X.7 | 6B | exact | Draw a net of six squares that folds into a cube. Cut and fold it. |
-| [ ] | X.9 | 6B | exact | Draw a box 3 by 4 by 12, as it looks. Draw its floor diagonal and its long diagonal. |
-| [ ] | X.10 | 6B | exact | Draw the bed, one square to 1 ft, as six triangles about a centre. |
+| [x] | I.2 | 6B | exact | Mark two points. Draw the line through them, and the circle about each through the other. |
+| [x] | I.2 | 7B | exact | Draw a segment $AB$. Extend it to twice its length, with only these tools. |
+| [x] | I.4 | 6B | exact | Construct an equilateral triangle on a 6 cm line. |
+| [x] | I.4 | 1F | exact | Construct an equilateral triangle on a 4 cm line. Measure its sides to check. |
+| [x] | I.5 | 6B | exact | Draw a circle with centre $A$ through $C$. Draw the circle with centre $C$ through $A$; let them meet at $D$. |
+| [x] | I.7 | 6B | exact | Mark a point $A$ and a segment $BC$. Follow I.2 to place a length equal to $BC$ at $A$. |
+| [x] | I.8 | 6B | exact | Draw a 10 cm line and a 3 cm line. Cut the shorter from the longer twice. |
+| [x] | I.9 | 6B | exact | Construct a regular hexagon in a circle of radius 4 cm. |
+| [x] | I.9 | 7B | exact | Draw a circle of radius 2 cm and step its radius around it. About each of the six points draw a circle of radius 2 cm, t |
+| [x] | I.10 | 6B | exact | Plan both beds to scale |
+| [x] | II.1 | 6B | exact | Draw two triangles with sides 4 cm and 6 cm and 45\ between. Cut one out and lay it on the other. |
+| [x] | II.2 | 6B | sample | Draw a triangle with two sides of 7 cm. Measure the base angles. |
+| [x] | II.3 | 6B | exact | Draw a 6 cm base with 50\ at each end. Measure the two sides. |
+| [x] | II.4 | 6B | exact | Construct a triangle with sides 5, 6, and 7 cm, using circles. Construct a second the same way. Compare. |
+| [x] | II.5 | 6B | sample | Draw an angle. Bisect it by I.9. Then bisect one half. |
+| [x] | II.5 | 9B | exact | Bisect the angles of an equilateral triangle. Where do the bisectors meet? |
+| [x] | II.6 | 6B | exact | Draw a line 10 cm long. Bisect it by I.10, then bisect each half. |
+| [x] | II.7 | 6B | exact | Draw a line and mark $C$ on it. Raise a perpendicular at $C$ by I.11. |
+| [x] | II.8 | 6B | exact | Draw a line and a point above it. Drop the perpendicular by I.12. |
+| [x] | II.9 | 6B | exact | Draw a 6 cm base with 40\ and 70\ at its ends. Draw a second. Compare. |
+| [x] | II.10 | 6B | exact | Plan of road, corner, gate and well |
+| [x] | III.1 | 6B | exact | Draw two lines crossed by a third, with inside angles of 80\ and 75\ on the right. Extend them until they meet. |
+| [x] | III.1 | 7B | exact | Draw two lines crossed by a third with inside angles of 90\ and 90. Extend them across the box. |
+| [x] | III.2 | 6B | sample | Draw a triangle, extend one side, and carry out Euclid's construction. |
+| [x] | III.3 | 6B | exact | Draw a line crossing two lines so that the alternate angles are equal. Extend both lines across the box. |
+| [x] | III.4 | 6B | exact | Draw two parallels and a crossing line. Mark all eight angles, given one of 70. |
+| [x] | III.5 | 6B | exact | Draw a line and a point off it. Construct the parallel through the point. |
+| [x] | III.5 | 1F | exact | Draw a parallel to a line through a point 3 cm above it. |
+| [x] | III.6 | 6B | sample | Draw a triangle, extend one side, and draw the parallel through the far corner. |
+| [x] | III.7 | 6B | sample | Draw a parallelogram by two pairs of parallels. Draw both diagonals and measure them. |
+| [x] | III.8 | 6B | exact | Draw axes. Draw $y =1/3x$ and the line through $(0, 0)$ perpendicular to it. |
+| [x] | III.9 | 6B | exact | Draw axes. Plot $(1, 1)$, $(5, 2)$, $(6, 5)$, $(2, 4)$, and join them in order. |
+| [x] | III.10 | 6B | exact | Draw the bed frame leaning, then square, one square to a foot. |
+| [x] | IV.1 | 6B | exact | Draw two parallels 4 squares apart. On a base of 5 squares draw three parallelograms. Count each area. |
+| [x] | IV.2 | 6B | sample | On one base between two parallels, draw three triangles of different shapes. Count their areas. |
+| [x] | IV.3 | 6B | sample | Draw a triangle. Bisect its base (I.10) and split it in two equal parts. Then split it in four. |
+| [x] | IV.4 | 6B | exact | Construct a square on a 6 cm line, using only Euclid's steps. |
+| [x] | IV.4 | 1F | exact | Construct a square on a 5 cm line. |
+| [x] | IV.5 | 6B | exact | Draw a right triangle with legs 3 and 4 squares. Draw the three squares outward and the line from $A$. |
+| [x] | IV.7 | 6B | exact | Construct a triangle with sides 6, 8, and 10 cm. Check the largest angle with Euclid's square corner. |
+| [x] | IV.8 | 6B | exact | Draw Garfield's trapezoid with $a = 3$ and $b = 4$ squares. Count its area. |
+| [x] | IV.9 | 6B | sample | Draw a five-sided field on the grid. Cut it into triangles from one corner and find its area. |
+| [x] | IV.10 | 6B | exact | Draw the pasture to scale, one square to 25 ft. |
+| [x] | V.1 | 6B | exact | Draw a rectangle 5 by $(2 + 4 + 3)$ squares. Show the three pieces and count. |
+| [x] | V.1 | 1F | exact | Draw and find $4(x + 6)$. |
+| [x] | V.2 | 6B | exact | Draw the square on $7 + 3$ squares. Show its four pieces and count each. |
+| [x] | V.3 | 6B | exact | Draw $(x + 3)(x + 4)$ as a rectangle, with $x$ as 5 squares. Label the four pieces. |
+| [x] | V.4 | 6B | exact | Draw a square 9 squares on a side. Shade the square on $9 - 2$. Count what is left over. |
+| [x] | V.5 | 6B | exact | Draw a square 8 by 8 and take off a 3 by 3 corner. Cut the L and rearrange it into a rectangle. |
+| [x] | V.6 | 6B | exact | Arrange x^2, 6x and 8 into a rectangle |
+| [x] | V.9 | 6B | exact | Draw the 24 sq ft bed: width $w$, length $w + 2$. Mark the answer. |
+| [x] | V.10 | 6B | exact | Draw the 12 ft garden and its 3 ft path, one square to 2 ft. Count the path. |
+| [x] | VI.1 | 6B | exact | Draw $x^2 + 6x$ with $x$ as 5 squares and two strips 3 wide. Shade the missing corner. |
+| [x] | VI.2 | 6B | exact | Draw his figure for $x^2 + 8x = 33$, with $x$ as 3 squares and strips 2 wide. Count the whole. |
+| [x] | VI.5 | 6B | exact | Construct the square equal to a 9 by 4 rectangle: a line 13 squares, its semicircle, the upright at 9. |
+| [x] | VI.6 | 6B | exact | Golden cut on a line of 10 |
+| [x] | VI.9 | 6B | exact | Draw every rectangle of perimeter 20 squares with whole sides. Write each area. |
+| [x] | VI.10 | 6B | exact | Draw the 15 by 30 garden against the wall, one square to 3 ft. Mark the fence. |
+| [x] | VII.1 | 6B | exact | 1 + 3 + 5 + 7 as gnomons |
+| [x] | VII.2 | 6B | exact | Graph $f(x) = x^2$ for $x$ from $-3$ to 3, one square a unit. Mark the vertex. |
+| [x] | VII.4 | 6B | exact | Graph $y = (x - 3)^2 + 2$ for $x$ from 1 to 5. Draw its axis. |
+| [x] | VII.5 | 6B | exact | Graph $y = x^2 - 6x + 5$ for $x$ from 0 to 6. Mark vertex and crossings. |
+| [x] | VII.6 | 6B | exact | Graph $y = x^2 - 2x - 8$ for $x$ from $-2$ to 4. Mark the zeros and the axis. |
+| [x] | VII.8 | 6B | exact | Plot (forward, drop) for the table ball at $t = 0,1/8,1/4,3/8,1/2$, two squares to a foot. |
+| [x] | VII.10 | 6B | exact | Plot the stream at $x = 0, 4, 8, 12, 16$, one square to 2 ft across and 1 ft up. |
+| [x] | VIII.1 | 6B | sample | Mark three points not in a line. Find the centre of the circle through them, and draw it. |
+| [x] | VIII.2 | 6B | exact | Draw a circle of radius 5 squares and a chord 8 long. Measure its distance from the centre. |
+| [x] | VIII.3 | 6B | exact | Draw a circle of radius 3 squares and a point 5 from its centre. Draw a tangent; measure it. |
+| [x] | VIII.4 | 6B | exact | Draw a semicircle on a diameter of 10 squares. Pick three points on it; draw and measure their angles. |
+| [x] | VIII.5 | 6B | exact | Draw a circle, two points $A$ and $B$, the centre angle, and three rim angles. Measure all four. |
+| [x] | VIII.7 | 6B | exact | Draw a circle of radius 5 squares and a chord 8 long, square to a diameter. Multiply the pieces of each. |
+| [x] | VIII.10 | 6B | exact | Draw the string and arc, one square to 2 ft. Find the centre and finish the circle. |
+| [x] | IX.2 | 6B | exact | Draw two triangles with one apex and bases of 4 and 8 squares on one line. Find both areas. |
+| [x] | IX.3 | 6B | sample | Draw a triangle and a line parallel to its base. Measure the four pieces of the sides. |
+| [x] | IX.4 | 6B | exact | Draw triangles with legs 3, 4 and 6, 8. Measure their angles and hypotenuses. |
+| [x] | IX.6 | 6B | exact | Draw a right triangle with legs 6 and 8 squares. Drop the height; measure it and the pieces. |
+| [x] | IX.7 | 6B | exact | Draw a semicircle on $4 + 9 = 13$ squares. Measure the upright at the join and the radius. |
+| [x] | IX.8 | 6B | exact | Draw a rectangle 8 by 13 squares. Cut off a square 8 by 8. What shape is left? |
+| [x] | IX.9 | 6B | exact | Draw the creek figure, one square to 5 ft. Measure $AT$ on your drawing. |
+| [x] | IX.10 | 6B | exact | Draw the plan, one square to 10 ft: fir and shop 8 squares apart. Circle where the fir can reach. |
+| [x] | X.1 | 6B | sample | Draw a six-sided figure and cut it from one corner into triangles. Count them and their angles. |
+| [x] | X.2 | 6B | exact | Draw a circle of radius 5 squares. Step the radius around; draw the hexagon, then the triangle. |
+| [x] | X.3 | 6B | sample | Draw a triangle. Find the circle around it with two square lines, and draw it. |
+| [x] | X.4 | 6B | exact | Draw a square 8 by 8, cut it from its centre into four triangles. Find its area both ways. |
+| [x] | X.5 | 6B | exact | With a protractor, draw a triangle 72, 72, 36. Halve a base angle and measure the pieces. |
+| [x] | X.7 | 6B | exact | Draw a net of six squares that folds into a cube. Cut and fold it. |
+| [x] | X.9 | 6B | exact | Draw a box 3 by 4 by 12, as it looks. Draw its floor diagonal and its long diagonal. |
+| [x] | X.10 | 6B | exact | Draw the bed, one square to 1 ft, as six triangles about a centre. |
 
 ### Grade 10
 
@@ -312,5 +313,5 @@ Every plate's notes should end with a labeled "To think about." paragraph. These
 - **Grade 6 (67), done December 22:** I 1–10; III 1–10; IV 2, 3, 4, 5, 6, 7, 8, 9; V 1, 2; VI 1–10; VII 1, 2, 4, 5, 7, 8, 10; VIII 1, 2, 3, 5, 6, 7, 8, 9, 10; IX 1; X 1–10
 - **Grade 7 (69), done December 22:** I 2, 3, 4, 5, 6, 7, 9, 10; II 1, 2, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 6, 8, 9; V 1–10; VI 1, 2, 3, 4, 6, 7, 8, 9; VII 1, 2, 3, 4, 5, 6, 7, 8, 10; VIII 1, 2, 3, 4, 5, 7, 8; X 1–10
 - **Grade 8 (57), done December 22:** I 1–10; III 1, 2, 3, 4, 5, 6, 7, 9, 10; V 1, 2, 3, 4, 5, 7, 9, 10; VI 1, 2; VII 1–10; VIII 6, 7, 9; IX 1, 2, 4, 5, 6; X 1–10
-- **Grade 9 (84):** I 1, 2, 3, 5, 6, 7, 8, 9, 10; II 1, 2, 3, 4, 6, 7, 8, 9, 10; III 1, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 7, 8, 9, 10; V 2, 3, 4, 5, 6, 8, 9, 10; VI 1, 2, 7, 10; VII 1–10; VIII 1, 2, 3, 4, 5, 6, 7, 8, 10; IX 2, 3, 4, 6, 7, 8, 9, 10; X 1–10
+- **Grade 9 (84), done December 22:** I 1, 2, 3, 5, 6, 7, 8, 9, 10; II 1, 2, 3, 4, 6, 7, 8, 9, 10; III 1, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 7, 8, 9, 10; V 2, 3, 4, 5, 6, 8, 9, 10; VI 1, 2, 7, 10; VII 1–10; VIII 1, 2, 3, 4, 5, 6, 7, 8, 10; IX 2, 3, 4, 6, 7, 8, 9, 10; X 1–10
 - **Grade 10 (90):** I 1–10; II 1; III 1–10; IV 1–10; V 1–10; VI 1–10; VII 1–10; VIII 1–10; IX 1–10; X 1, 2, 3, 5, 6, 7, 8, 9, 10
