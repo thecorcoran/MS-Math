@@ -29,11 +29,13 @@ How much would you trust a table you made with a ruler?
 \end{minipage}
 \backhead{10}{6}{A table of sines.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a quarter circle of radius 10 squares. Mark every 10\textdegree\ and measure each height.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a quarter circle of radius 10 squares. Mark every 10\textdegree\ and measure each height.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the height at angle $A$ is $10 \sin A$.}{{a point $P$ on the circle, at angle $A$ from the base}/{the figure},{drop $P$ square to the base at $Q$}/{I.12},{triangle $OQP$ is right, hypotenuse 10}/{a radius},{$PQ = 10 \sin A$}/{the definition}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{From the table, the angle whose sine is 0.5?}{30\textdegree.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Estimate $\sin 75\text{\textdegree}$.}{About 0.963 (true 0.966).}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why can one quarter circle give a whole table?}{Each height, over the radius 10, is the sine of its angle.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: make your table and compare it with this one.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[kd] (11,1)--(1,1)--(1,11);\draw[kd] (11,1) arc (0:90:10);\draw[kh] (10.848,1)--(10.848,2.736);\fill[river] (10.848,2.736) circle (2.5pt);\node[kl,anchor=west] at (11.193,2.797) {10\textdegree: 1.7};\draw[kh] (10.397,1)--(10.397,4.42);\fill[river] (10.397,4.42) circle (2.5pt);\node[kl,anchor=west] at (10.726,4.54) {3.4};\draw[kh] (9.66,1)--(9.66,6);\fill[river] (9.66,6) circle (2.5pt);\node[kl,anchor=west] at (9.963,6.175) {5.0};\draw[kh] (8.66,1)--(8.66,7.428);\fill[river] (8.66,7.428) circle (2.5pt);\node[kl,anchor=west] at (8.929,7.653) {6.4};\draw[kh] (7.428,1)--(7.428,8.66);\fill[river] (7.428,8.66) circle (2.5pt);\node[kl,anchor=west] at (7.653,8.929) {7.7};\draw[kh] (6,1)--(6,9.66);\fill[river] (6,9.66) circle (2.5pt);\node[kl,anchor=west] at (6.175,9.963) {8.7};\draw[kh] (4.42,1)--(4.42,10.397);\fill[river] (4.42,10.397) circle (2.5pt);\node[kl,anchor=south] at (4.54,10.726) {9.4};\draw[kh] (2.736,1)--(2.736,10.848);\fill[river] (2.736,10.848) circle (2.5pt);\node[kl,anchor=south] at (2.797,11.193) {9.8};\draw[kh] (1,1)--(1,11);\fill[river] (1,11) circle (2.5pt);\node[kl,anchor=south] at (1,11.35) {10};\end{scope}}
 \end{backpic}
 \end{document}

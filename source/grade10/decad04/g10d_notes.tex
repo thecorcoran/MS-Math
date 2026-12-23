@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -35,6 +36,9 @@ Read the front with your student before plate 1. The order matters: first Ptolem
 
 \subsection*{Pacing}
 About twenty days. Plates 2, 3 and 5 may each take three: plate 2 is Ptolemy's proof, the longest in the decad; plate 3 is the first time the theorem is put to work, with four chords to keep straight; plate 5 is the sum rule, whose figure takes care to draw. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -73,6 +77,7 @@ About twenty days. Plates 2, 3 and 5 may each take three: plate 2 is Ptolemy's p
 \item \emph{Why?} A rectangle's diagonals are equal, and each is the hypotenuse of a right triangle with legs $a$ and $b$; its opposite sides are equal in pairs, $a$ with $a$ and $b$ with $b$. So the theorem reads $d \cdot d = a \cdot a + b \cdot b$, which is I.47. To count, the answer must say both things: the diagonals are equal (so their product is a square) and the opposite sides are equal (so each product is a square). A weaker answer says ``it has right angles'' without showing the squares appear.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Circle of radius 5 cm. $AB = 6.1$, $BC = 7.4$, $CD = 7.9$, $DA = 6.8$, $AC = 10.0$, $BD = 9.8$. $AC \times BD = 98.0$; $AB \times CD + AD \times BC = 48.2 + 50.3 = 98.5$.'' Look for six measurements, the right pairs, and the two sides of the theorem agreeing within about 1\%.
 \end{enumerate}
+\textit{To think about.} Because the circle ties the angles together. All the angles that stand on one arc are equal (III.21), so the two diagonals cut the figure into triangles that match in pairs, and matching triangles turn into equal rectangles. Move one corner off the circle and the angles no longer match, and the two sides of the rule no longer agree. It is the round shape that does the binding, not the lengths themselves.
 
 %==================================================
 \plate{2}{Why is Ptolemy's theorem true?}
@@ -87,6 +92,7 @@ About twenty days. Plates 2, 3 and 5 may each take three: plate 2 is Ptolemy's p
 \item $E$ was marked on $AC$, between $A$ and $C$, so the two pieces make the whole.
 \item \emph{Look back to Grade 9, Decad VIII, plate 5: the rim angle is half the centre angle on the same arc (III.20).} $110 \div 2 = 55\dg$.
 \item \emph{Drawing.} Any four-sided figure with its corners on a circle, for example on a circle of radius 4 cm. A typical set: sides 5.7, 5.7, 6.6, 4.6 cm, diagonals 8.0 and 7.9 cm; $8.0 \times 7.9 = 63.2$ and $5.7 \times 6.6 + 4.6 \times 5.7 = 37.6 + 26.2 = 63.8$. Agreement within about 1\% is good measuring.
+\gfig{0.48}{\draw[river,thick] (6,4.5) circle (4);\draw[kd] (2.241,3.132)--(7.368,0.741)--(9.759,5.868)--(3.429,7.564)--cycle;\draw[kh] (2.241,3.132)--(9.759,5.868);\draw[kh] (7.368,0.741)--(3.429,7.564);\fill[river] (2.241,3.132) circle (2.5pt);\fill[river] (7.368,0.741) circle (2.5pt);\fill[river] (9.759,5.868) circle (2.5pt);\fill[river] (3.429,7.564) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(200:0.4cm)}]2.241,3.132) {$A$};\node[river,inner sep=1pt] at ([shift={(290:0.4cm)}]7.368,0.741) {$B$};\node[river,inner sep=1pt] at ([shift={(20:0.4cm)}]9.759,5.868) {$C$};\node[river,inner sep=1pt] at ([shift={(130:0.4cm)}]3.429,7.564) {$D$};\node[kl,anchor=center] at (4.3,1.6) {5.7};\node[kl,anchor=center] at (8.9,3.1) {5.7};\node[kl,anchor=center] at (6.7,7) {6.6};\node[kl,anchor=center] at (2.45,5.5) {4.6};\node[kl,anchor=center] at (7.8,5.6) {8.0};\node[kl,anchor=center] at (6.1,2.8) {7.9};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: Ptolemy's theorem.}
 \begin{itemize}
 \item Mark $E$ on $AC$ with $\angle ABE = \angle DBC$. Reason: an angle can be copied (I.23).
@@ -101,6 +107,7 @@ To count, the student's wording must give the reason for each pair of equal angl
 \item \emph{Why?} The proof's equal angles come from III.21, which is true only of angles standing on one arc of a circle. If the corners are off the circle, $\angle BAE$ and $\angle BDC$ need not be equal, and the triangles need not be similar. A good answer names the step that fails.
 \item \emph{Your own.} Look for: the figure drawn on a circle; $E$ placed on $AC$ by copying the angle at $B$; the two pairs of triangles pointed out (perhaps shaded in two colours); and the final adding of $AE$ and $EC$. An explanation that shows only one pair has done half the work.
 \end{enumerate}
+\textit{To think about.} Probably by working backward. He wanted a rectangle on part of $AC$, so he needed a triangle on that part similar to one already in the figure. The circle offers equal angles at $B$ and along the arcs, and copying one of them picks out the point. We are not told how he found it. Proofs are written forward, but they are often found by asking what the last step would need.
 
 %==================================================
 \plate{3}{How do you find the chord of a difference?}
@@ -115,6 +122,7 @@ To count, the student's wording must give the reason for each pair of equal angl
 \item $\alpha = 60\dg$, $\beta = 36\dg$. $60 \times 114.13 = 6847.8$; $37.08 \times 103.92 \approx 3853.4$. Difference $2994.4$; $\div 120 \approx 24.95$.
 \item \emph{Look back to Grade 9, Decad VIII, plate 7: crossing chords, $AE \times EB = CE \times ED$.} $3 \times 8 = 4 \times ED$, so $ED = 6$.
 \item \emph{Drawing.} A semicircle on a diameter of 12 squares (radius 6). Arcs of $60\dg$ and $72\dg$ from one end, marked with a protractor at the centre. The chord from the $60\dg$ mark to the $72\dg$ mark should measure about $1.25$ squares ($12\sin 6\dg$). It is small, so readings from $1.1$ to $1.4$ show the idea; scaled by 10 it is crd $12\dg \approx 12.5$ on a diameter of 120.
+\gfig{0.48}{\draw[kd] (12,1) arc (0:180:6);\draw[kd] (0,1)--(12,1);\draw[kh] (6,1)--(9,6.196);\draw[kh] (6,1)--(7.854,6.706);\draw[river,ultra thick] (9,6.196)--(7.854,6.706);\fill[river] (6,1) circle (2.5pt);\fill[river] (9,6.196) circle (2.5pt);\fill[river] (7.854,6.706) circle (2.5pt);\node[kl,anchor=center] at (8.9,7.2) {1.25};\node[kl,anchor=west] at (9.6,6) {60\textdegree};\node[kl,anchor=center] at (7.2,7.25) {72\textdegree};\node[kl,anchor=center] at (7.7,2.2) {60\textdegree};}
 \item \emph{Proof panel: the chord of a difference.}
 \begin{itemize}
 \item $AD$ is a diameter; $B$ and $C$ on one half, arc $AB = \beta$, arc $AC = \alpha$. Reason: the figure.
@@ -128,6 +136,7 @@ To count, the student's wording must say why each of $BC$, $BD$, $CD$ is the cho
 \item \emph{Why?} $B$ and $C$ are on the same half of the circle, on the same side of $A$, so the arc from $B$ to $C$ is what is left of arc $AC$ when arc $AB$ is taken away: $\alpha - \beta$. A good answer says ``same side'': if $B$ and $C$ were on opposite sides of $A$, arc $BC$ would be the sum.
 \item \emph{Your own.} Sample: ``crd $36\dg$ from crd $96\dg \approx 89.18$ and crd $60\dg$. Partners: crd $120\dg \approx 103.92$, crd $84\dg \approx 80.30$. $(89.18 \times 103.92 - 60 \times 80.30) \div 120 \approx 37.08$. By sines: $120\sin 18\dg \approx 37.08$.'' Look for the right partners, the division by 120, and a check by $120\sin\tfrac{\theta}{2}$.
 \end{enumerate}
+\textit{To think about.} Because $12\dg$ is the difference of two arcs he already had from Euclid: $72\dg$ from the pentagon and $60\dg$ from the hexagon. Halving then gives $6\dg$, $3\dg$, $1\tfrac12\dg$ and $\tfrac34\dg$, small enough to trap $1\dg$. So one subtraction opens the way to the whole table.
 
 %==================================================
 \plate{4}{What is the sine of a difference?}
@@ -142,6 +151,7 @@ To count, the student's wording must say why each of $BC$, $BD$, $CD$ is the cho
 \item $\cos(90\dg - A) = \cos 90\dg\cos A + \sin 90\dg\sin A = 0 \cdot \cos A + 1 \cdot \sin A = \sin A$. The cosine of the complement is the sine, as it should be.
 \item \emph{Look back to Grade 9, Decad IX, plate 2: triangles of the same height have areas as their bases (VI.1).} Smaller $= 50 \times \tfrac{6}{15} = 20$.
 \item \emph{Drawing.} A circle of radius 10 squares, with arms at $45\dg$ and $30\dg$ and a third at $15\dg$. The height of the tip at $15\dg$ should be about $2.6$ squares ($10\sin 15\dg = 2.59$). Heights at $45\dg$ and $30\dg$: about $7.1$ and $5$. The point is that the small height is fixed by the two larger ones, without measuring.
+\gfig{0.192}{\draw[river,thick] (12,11.5) circle (10);\draw[kh] (2,11.5)--(22,11.5);\fill[river] (12,11.5) circle (2.5pt);\draw[kd] (12,11.5)--(19.071,18.571);\draw[kh] (19.071,18.571)--(19.071,11.5);\fill[river] (19.071,18.571) circle (2.5pt);\node[kl,anchor=west] at (19.566,19.066) {45\textdegree: 7.1 up};\draw[kd] (12,11.5)--(20.66,16.5);\draw[kh] (20.66,16.5)--(20.66,11.5);\fill[river] (20.66,16.5) circle (2.5pt);\node[kl,anchor=west] at (21.266,16.85) {30\textdegree: 5 up};\draw[kd] (12,11.5)--(21.659,14.088);\draw[kh] (21.659,14.088)--(21.659,11.5);\fill[river] (21.659,14.088) circle (2.5pt);\node[kl,anchor=west] at (22.335,14.269) {15\textdegree: 2.6 up};}
 \item \emph{Proof panel: the chord rule becomes the sine rule.}
 \begin{itemize}
 \item $\crd\theta \div 120 = \sin\tfrac{\theta}{2}$. Reason: Decad III, plate 2: the half chord over the radius 60.
@@ -155,6 +165,7 @@ To count, the student's wording must show where each of the four chords goes (tw
 \item \emph{Why?} The partner chord stands on $180\dg - \theta$; over 120 it is the sine of half that, $90\dg - \tfrac{\theta}{2}$, and the sine of a complement is the cosine. A good answer names the complement; a weaker one says only ``it's the other side of the triangle.''
 \item \emph{Your own.} Sample: ``$\sin 20\dg = \sin(50\dg - 30\dg) \approx 0.7660 \times 0.8660 - 0.6428 \times 0.5 \approx 0.6634 - 0.3214 = 0.3420$. Calculator: $0.3420$.'' Look for an angle written as a difference of two whose sines and cosines are known, the minus sign, and a check.
 \end{enumerate}
+\textit{To think about.} Both answers have something in them. The fact is Ptolemy's: divide his rule by $120 \times 120$ and there it is. But to write it for half chords, with the sine and cosine of one angle named side by side, made it far easier to use and to see. A good answer says what stayed the same (the relation) and what changed (the way of writing it).
 
 %==================================================
 \plate{5}{What is the sine of a sum?}
@@ -169,6 +180,7 @@ To count, the student's wording must show where each of the four chords goes (tw
 \item $\sin 90\dg = \sin 30\dg\cos 60\dg + \cos 30\dg\sin 60\dg = \tfrac12\cdot\tfrac12 + \tfrac{\sqrt3}{2}\cdot\tfrac{\sqrt3}{2} = \tfrac14 + \tfrac34 = 1$. Right.
 \item \emph{Look back to Grade 9, Decad IX, plate 4: shadows at one time are proportional.} $\tfrac45 = \tfrac{h}{40}$, $h = 32$ ft.
 \item \emph{Drawing.} Diameter $PR$ of 10 squares; $\angle RPQ = 30\dg$ above, $\angle RPS = 45\dg$ below, with $Q$ and $S$ on the circle. $QS$ should measure about $9.7$ squares ($10\sin 75\dg = 9.66$). Other lengths: $PQ \approx 8.7$, $QR = 5$, $PS = RS \approx 7.1$. Check: $10 \times 9.66 \approx 8.66 \times 7.07 + 7.07 \times 5 \approx 61.2 + 35.4 = 96.6$.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kd] (3,6)--(10.5,10.33)--(13,6)--(8,1)--cycle;\draw[kd] (3,6)--(13,6);\draw[river,ultra thick] (10.5,10.33)--(8,1);\fill[river] (3,6) circle (2.5pt);\fill[river] (10.5,10.33) circle (2.5pt);\fill[river] (13,6) circle (2.5pt);\fill[river] (8,1) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]3,6) {$P$};\node[river,inner sep=1pt] at ([shift={(0:0.4cm)}]13,6) {$R$};\node[river,inner sep=1pt] at ([shift={(60:0.4cm)}]10.5,10.33) {$Q$};\node[river,inner sep=1pt] at ([shift={(-90:0.4cm)}]8,1) {$S$};\node[kl,anchor=center] at (5,6.55) {30\textdegree};\node[kl,anchor=center] at (4.7,5.3) {45\textdegree};\node[kl,anchor=center] at (6.3,8.7) {8.7};\node[kl,anchor=center] at (12.4,8.4) {5};\node[kl,anchor=center] at (5,3.2) {7.1};\node[kl,anchor=center] at (11,3.2) {7.1};\node[kl,anchor=center] at (9.9,7.8) {9.7};}
 \item \emph{Proof panel: the sine of a sum.}
 \begin{itemize}
 \item In a circle of diameter 1, a chord is the sine of a rim angle standing on it. Reason: the chord is the diameter times the sine of half its centre angle (Decad III, plate 2), and the rim angle is half the centre angle (III.20).
@@ -183,6 +195,7 @@ To count, the student's wording must say why each chord is a sine (diameter 1, a
 \item \emph{Why?} A chord equals the diameter times the sine of half the centre angle on it; half the centre angle is the rim angle (III.20); with the diameter 1, the chord is just that sine. A good answer has all three links.
 \item \emph{Your own.} Sample: ``$\sin 80\dg = \sin(50\dg + 30\dg) \approx 0.7660 \times 0.8660 + 0.6428 \times 0.5 \approx 0.6634 + 0.3214 = 0.9848$. Calculator: $0.9848$.'' Look for a plus sign and a check.
 \end{enumerate}
+\textit{To think about.} Turn an arm up from level by equal steps, and the first steps lift the tip much more than the later ones; near the top it moves mostly sideways. So the second angle does not add the height it would have added by itself. The rule shows it: each sine is cut down by the other angle's cosine, which is less than 1. The figure shows it too: two sides of a triangle are together greater than the third (I.20).
 
 %==================================================
 \plate{6}{What is the sine of a double angle?}
@@ -197,6 +210,7 @@ To count, the student's wording must say why each chord is a sine (diameter 1, a
 \item $2\sin 45\dg\cos 45\dg = 2 \times 0.7071 \times 0.7071 = 1$. ($\sin 90\dg = 1$.)
 \item \emph{Look back to Grade 9, Decad IX, plate 6: the height to the hypotenuse is the mean proportional, $h^2 = pq$.} $h = \sqrt{3 \times 12} = \sqrt{36} = 6$.
 \item \emph{Drawing.} Two 3-4-5 triangles, back to back along the leg 4, so the bases of 3 make one base of 6 and the hypotenuses of 5 meet at the top. Each half of the top angle is $A$ with $\sin A = \tfrac35$, about $36.9\dg$; the whole top angle should measure about $74\dg$ ($73.7\dg$). Its sine by the rule: $2 \times 0.6 \times 0.8 = 0.96$, and $\sin 73.7\dg \approx 0.96$.
+\gfig{0.48}{\draw[kd] (3,1)--(9,1)--(6,5)--cycle;\fill[river] (3,1) circle (2.5pt);\fill[river] (9,1) circle (2.5pt);\fill[river] (6,5) circle (2.5pt);\node[kl,anchor=center] at (4.5,0.6) {3};\node[kl,anchor=center] at (7.5,0.6) {3};\node[kl,anchor=center] at (3.9,3.2) {5};\node[kl,anchor=center] at (8.1,3.2) {5};\node[kl,anchor=west] at (6.2,2.4) {4};\node[kl,anchor=center] at (6,5.6) {the whole top angle: 74\textdegree};\node[kl,anchor=center] at (6.7,3.05) {37\textdegree};\draw[kh] (6,5)--(6,1);\draw[river,thin] (6.35,1)--(6.35,1.35)--(6,1.35);}
 \item \emph{Proof panel: the double-angle rules.}
 \begin{itemize}
 \item $\sin(A + B) = \sin A\cos B + \cos A\sin B$. Reason: plate 5.
@@ -210,6 +224,7 @@ To count, the student's wording must say why $B = A$ is allowed (the rule is for
 \item \emph{Why?} $\sin 2A = 2\sin A \times \cos A$, and $\cos A$ is less than 1 for any acute $A$ above $0\dg$; multiplying by something less than 1 makes it smaller. A good answer names the factor $\cos A$.
 \item \emph{Your own.} Sample: ``Our shed roof is pitched 6 in 12 on both sides. At the peak each rafter makes angle $A$ with the upright, $\tan A = \tfrac{12}{6} = 2$, so $\sin A \approx 0.894$, $\cos A \approx 0.447$. The peak angle is $2A$: $\sin 2A \approx 0.80$, $\cos 2A \approx 0.20 - 0.80 = -0.60$. The cosine is negative, so the peak is obtuse: about $126.9\dg$.'' Look for a real double angle, the rule used, and (in a strong answer) the sign of $\cos 2A$ used to tell acute from obtuse.
 \end{enumerate}
+\textit{To think about.} For the same reason as plate 5: the second turn starts from an arm already raised, and lifts it less. The rule says $\sin 2A$ is twice $\sin A$ \emph{times} $\cos A$, and the cosine is less than 1. For a very small angle the cosine is nearly 1, so doubling very nearly works. At $90\dg$ it fails altogether: twice $90\dg$ is $180\dg$, whose sine is 0.
 
 %==================================================
 \plate{7}{What is the sine of half an angle?}
@@ -224,6 +239,7 @@ To count, the student's wording must say why $B = A$ is allowed (the rule is for
 \item Each halving gives the cosine of the new half angle too (by the plus rule), and that cosine is all the next halving needs. So the step can be taken again as often as one likes.
 \item \emph{Look back to Grade 9, Decad X, plate 3: the circle around a right triangle has the hypotenuse as diameter.} Hypotenuse from $(16, 0)$ to $(0, 12)$: midpoint $(8, 6)$, length $\sqrt{256 + 144} = 20$, radius 10.
 \item \emph{Drawing.} A circle of radius 10 squares with arms at $60\dg$ and $30\dg$. Heights about $8.7$ and $5$. Check by the rule: $\sin 30\dg = \sqrt{\tfrac{1 - \cos 60\dg}{2}} = \sqrt{0.25} = 0.5$, so a height of 5 on radius 10. The run at $60\dg$ is 5, so $\cos 60\dg = 0.5$, and the rule gives the half.
+\gfig{0.192}{\draw[river,thick] (12,11.5) circle (10);\draw[kh] (2,11.5)--(22,11.5);\fill[river] (12,11.5) circle (2.5pt);\draw[kd] (12,11.5)--(17,20.16);\draw[kh] (17,20.16)--(17,11.5);\fill[river] (17,20.16) circle (2.5pt);\node[kl,anchor=west] at (17.35,20.766) {60\textdegree: 8.7 up};\draw[kd] (12,11.5)--(20.66,16.5);\draw[kh] (20.66,16.5)--(20.66,11.5);\fill[river] (20.66,16.5) circle (2.5pt);\node[kl,anchor=west] at (21.266,16.85) {30\textdegree: 5 up};}
 \item \emph{Proof panel: the half-angle rule.}
 \begin{itemize}
 \item $\cos 2A = \cos^2 A - \sin^2 A$. Reason: plate 6.
@@ -238,6 +254,7 @@ To count, the student's wording must show the step from $\cos^2 A - \sin^2 A$ to
 \item \emph{Why?} The rule gives only the square, and both roots square to it. For an angle under $180\dg$, half is under $90\dg$, and the sine of an acute angle is positive. A good answer says why the half is acute.
 \item \emph{Your own.} Sample: ``From $60\dg$ ($\cos 0.5$): $\sin 30\dg = 0.5$, $\cos 30\dg \approx 0.8660$. Then $\sin 15\dg \approx 0.2588$, $\cos 15\dg \approx 0.9659$. Then $\sin 7.5\dg \approx 0.1306$.'' Look for the cosine found at each step (not only the sine) so the next halving can be done.
 \end{enumerate}
+\textit{To think about.} Because they are one fact in two notations. A chord is twice a half chord, and the half chord over the radius is the sine, so any true rule for chords must become a true rule for sines. If they did not agree, one of them would have a mistake in it. That makes the older rule a good check on the newer.
 
 %==================================================
 \plate{8}{How did Ptolemy fill his table?}
@@ -258,6 +275,7 @@ To count, the student's wording must show the step from $\cos^2 A - \sin^2 A$ to
 \item \emph{Why?} Halving only goes down: $12\dg$, $6\dg$, $3\dg$, \ldots. It never reaches $4\tfrac12\dg$ or $19\tfrac12\dg$. Sums of the small arcs with known ones fill in the steps between.
 \item \emph{Your own.} Sample: ``Start from $\sin 4.5\dg \approx 0.07846$ (the calculator's; the worked example gets 0.07847 from rounded values), $\sin 1.5\dg \approx 0.02618$, $\cos 1.5\dg \approx 0.99966$. $\cos 4.5\dg \approx 0.99692$ by I.47. $\sin 6\dg \approx 0.07846 \times 0.99966 + 0.99692 \times 0.02618 \approx 0.10453$; then $\sin 7.5\dg \approx 0.13053$; then $\sin 9\dg \approx 0.15644$.'' Look for each new cosine found (by I.47) before the next sum, and a check against the calculator.
 \end{enumerate}
+\textit{To think about.} Let your student work out an estimate: time one entry, then multiply. Ptolemy's table has 360 entries, one for every half degree up to $180\dg$. At ten minutes each, that is 60 hours, before any checking. The rules here do most of the work, and each entry leans on others, so one mistake would spread. That is why tables were copied, checked and trusted for centuries.
 
 %==================================================
 \plate{9}{At what angle do two lines cross?}
@@ -272,6 +290,7 @@ To count, the student's wording must show the step from $\cos^2 A - \sin^2 A$ to
 \item $\tan 15\dg = \tfrac{1 - 0.5774}{1 + 0.5774} = \tfrac{0.4226}{1.5774} \approx 0.2679$.
 \item \emph{Look back to Grade 10, Decad I, plate 3: the adjacent side is the hypotenuse times the cosine.} $16 \times \cos 60\dg = 16 \times 0.5 = 8$ ft.
 \item \emph{Drawing.} Two lines through one point, one rising 2 squares for each 1 across, the other 1 for each 2. The angle between should measure about $37\dg$ ($36.9\dg$). The lines are mirror images across the line of slope 1.
+\gfig{0.48}{\draw[kd] (1,1)--(5,9);\draw[kd] (1,1)--(11,6);\draw[kh] (1,1)--(9,9);\draw[kh] (1,1)--(12,1);\fill[river] (1,1) circle (2.5pt);\draw[river,thin] (3.326,2.163) arc (26.565:63.435:2.6);\node[kl,anchor=center] at (3.5,2.9) {37\textdegree};\node[kl,anchor=center] at (5.35,8.6) {2};\node[kl,anchor=center] at (11,5.4) {$\tfrac{1}{2}$};\node[kl,anchor=center] at (9.4,8.6) {1};}
 \item \emph{Proof panel: the tangent rule.}
 \begin{itemize}
 \item $\tan A = \sin A \div \cos A$. Reason: opposite and adjacent, each over the hypotenuse; the hypotenuses cancel.
@@ -285,6 +304,7 @@ To count, the student's wording must name the divisor $\cos A\cos B$ and show ea
 \item \emph{Why?} If $m_1 m_2 = -1$, the bottom $1 + m_1 m_2$ is 0, and a fraction with bottom 0 has no value. The tangent grows without end as the angle nears $90\dg$, so ``no value'' means the angle is $90\dg$. A good answer ties the zero to the right angle, not just to ``you can't divide by zero.''
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The house roof is 8 in 12 and the porch roof below it is 3 in 12. Slopes $0.667$ and $0.25$: $\tan\theta = \tfrac{0.417}{1.167} \approx 0.357$, $\theta \approx 19.7\dg$.'' Look for slopes taken as rise over run, the rule used, and the angle given in degrees.
 \end{enumerate}
+\textit{To think about.} Because a line's steepness \emph{is} a tangent: rise over run. A straight line rises by the same amount for every step across, so this one number holds all along it, and you can read it off squared paper without a protractor. The angle says the same thing, but to calculate with a line you need its rise and run.
 
 %==================================================
 \plate{10}{Seeing the hayloft door}
@@ -299,6 +319,7 @@ To count, the student's wording must name the divisor $\cos A\cos B$ and show ea
 \item Heights 9 and 16: best $d = \sqrt{9 \times 16} = 12$ ft. Angle: $\tan = \tfrac{7 \times 12}{144 + 144} = \tfrac{84}{288} \approx 0.2917$, about $16.3\dg$.
 \item \emph{Look back to Grade 10, Decad I, plate 7: the angle of a pitch.} $\tan^{-1}\tfrac{6}{12} = \tan^{-1} 0.5 \approx 26.6\dg$.
 \item \emph{Drawing.} Wall upright, eye-level line across, one square to 2 ft. The door from 4 to 9 squares up the wall. Eyes at 3, 6 and 12 squares from the wall. Measured angles should come out about $18\dg$, $23\dg$, $18\dg$: the middle one largest, the near and far ones equal.
+\gfig{0.48}{\draw[kd] (0,0)--(0,9);\draw[kd] (0,0)--(12,0);\draw[river,line width=3pt] (0,4)--(0,9);\draw[kh] (0,4)--(3,0)--(0,9);\draw[kd] (0,4)--(6,0)--(0,9);\draw[kh] (0,4)--(12,0)--(0,9);\fill[river] (3,0) circle (2.5pt);\fill[river] (6,0) circle (2.5pt);\fill[river] (12,0) circle (2.5pt);\node[kl,anchor=center] at (2.55,1.55) {18\textdegree};\node[kl,anchor=center] at (4.7,1.65) {23\textdegree};\node[kl,anchor=center] at (9.5,1.45) {18\textdegree};\node[kl,anchor=center] at (8.7,6) {largest from 6 squares, 12 ft};\node[kl,anchor=west] at (0.25,6.2) {door};}
 \item \emph{Proof panel: 12 ft is best.}
 \begin{itemize}
 \item $\tan(B - A) = \dfrac{10}{d + 144/d}$. Reason: divide top and bottom of $\tfrac{10d}{d^2 + 144}$ by $d$.
@@ -345,5 +366,6 @@ To count, the student's wording must explain why the product $d \times \tfrac{14
 \item Slopes $\tfrac{4}{12} = \tfrac13$ and $\tfrac{9}{12} = 0.75$: $\tfrac{0.75 - 0.3333}{1 + 0.25} = \tfrac{0.4167}{1.25} = \tfrac13$; $\theta \approx 18.4\dg$.
 \item $d = \sqrt{6 \times 24} = \sqrt{144} = 12$ ft. (There the angle is $\tan^{-1}\tfrac{18}{24} \approx 36.9\dg$.)
 \end{enumerate}
+\textit{To think about.} At the distance that makes the picture's angle at the eye greatest, which this plate shows how to find: the root of the product of the two heights above the eye. Too near, and you look up at it steeply; too far, and it is small. In a real gallery there are other reasons to stand elsewhere, such as the light, the brushwork, and the other people looking.
 
 \end{document}

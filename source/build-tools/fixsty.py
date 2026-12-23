@@ -1,5 +1,6 @@
 """Apply the shared print-ready layout to one decad's river.sty and riverx.sty. Safe to run twice."""
-import sys,re
+import sys,re,os
+FS=[f for f in ('river.sty','riverx.sty') if os.path.exists(f'{sys.argv[1]}/{f}')]
 MARK='% ---- print-ready layout (Dec 2026)'
 ADD=MARK+r'''
 % fractions: more room between a tall line and its neighbours; small fractions set like the tall ones, clear of their bar
@@ -9,7 +10,7 @@ ADD=MARK+r'''
 \tikzset{kd/.style={river,very thick},kh/.style={river,thick,dashed},kl/.style={river,font=\itshape,fill=white,inner sep=1.5pt}}
 \newcommand{\keygrid}[3]{\ifkey\pgfmathsetmacro{\kgx}{#1*13.55+0.55}\pgfmathsetmacro{\kgy}{#2>0 ? -22.75 : -11.35}\begin{scope}[shift={(\kgx,\kgy)}]#3\end{scope}\fi}
 '''
-for f in ('river.sty','riverx.sty'):
+for f in FS:
     p=f'{sys.argv[1]}/{f}';s=open(p).read()
     if MARK in s: continue
     s,n1=re.subn(r'(\\newcommand\{\\masthead\}\[4\]\{)',r'\1\\gdef\\riverdecad{#2}',s)
@@ -27,7 +28,7 @@ Q=r'''\providecommand{\qlabforce}{0}
  \end{scope}}
 \providecommand{\qpt}{}\renewcommand{\qpt}[7]{\node[above right=0.5pt,river,fill=white,inner sep=1pt,xshift=2pt] at ({#1+#3*#4+#3*#5},{-#2-#3*#4+#3*#6}) {#7};\fill[river] ({#1+#3*#4+#3*#5},{-#2-#3*#4+#3*#6}) circle (3pt);}
 '''
-for f in ('river.sty','riverx.sty'):
+for f in FS:
     p=f'{sys.argv[1]}/{f}';s=open(p).read()
     if r'\newcommand{\qplane}' in s and 'planes: number every second' not in s: open(p,'w').write(s+Q)
 GB=r'''% squared-paper box: the paper goes down first, so a long answer in the key covers it instead of running through it
@@ -35,13 +36,13 @@ GB=r'''% squared-paper box: the paper goes down first, so a long answer in the k
  \pgfmathsetmacro{\gbx}{#1*13.55}\pgfmathsetmacro{\gby}{#2*12.35}\pgfmathsetmacro{\pbot}{min(\gby+11.9,\backfloor)}\draw[soft!60,rounded corners=3pt] (\gbx,-\gby) rectangle ({\gbx+13.1},-\pbot);
  \ifkey\node[anchor=north west,text width=12.4cm,fill=white,inner ysep=1pt] at ({\gbx+0.3},{-\gby-0.2}) {\vspace*{2pt}#3};\else\node[anchor=north west,text width=12.4cm] at ({\gbx+0.3},{-\gby-0.2}) {#3};\fi}
 '''
-for f in ('river.sty','riverx.sty'):
+for f in FS:
     p=f'{sys.argv[1]}/{f}';s=open(p).read()
     if r'\newcommand{\gbox}' in s and 'squared-paper box: the paper' not in s: open(p,'w').write(s+GB)
 KP=r'''% a key drawing set inside an answer: optional cm per unit, code
 \providecommand{\kpic}[2][1]{\par\vspace{7pt}{\upshape\begin{tikzpicture}[x=#1cm,y=#1cm,anchor=center,text width={},align=center,inner sep=.3333em,step=1]#2\end{tikzpicture}}}
 '''
-for f in ('river.sty','riverx.sty'):
+for f in FS:
     p=f'{sys.argv[1]}/{f}';s=open(p).read()
     if 'providecommand{\\kpic}' not in s: open(p,'w').write(s+KP)
 
@@ -52,12 +53,12 @@ AX=r'''% number lines: a tick for every one, or for every five when ones would r
  \foreach \k in {#3,\dpa,...,#4}{\draw ({#1+(\k-#3)*#5},{-#2-0.1}) -- ({#1+(\k-#3)*#5},{-#2+0.1});}
  \pgfmathtruncatemacro{\dpa}{#3+#6}\foreach \k in {#3,\dpa,...,#4}{\node[below] at ({#1+(\k-#3)*#5},{-#2-0.1}) {$\k$};}}
 '''
-for f in ('river.sty','riverx.sty'):
+for f in FS:
     p=f'{sys.argv[1]}/{f}';s=open(p).read()
     if r'\newcommand{\axisline}' in s and 'axmin' not in s: open(p,'w').write(s+AX)
 
 # riverfig.sty: the drawing macros alone, for the letter-size notes
-s=open(f'{sys.argv[1]}/riverx.sty').read()
+s=open(f'{sys.argv[1]}/{FS[-1]}').read()
 i=s.index(r'% a fraction bar:');body=s[i:]
 drop=[r'\newcommand{\turn}',r'\newcommand{\backhead}',r'\newcommand{\openmast}',r'\newcommand{\drillmast}',r'\newcommand{\backplain}']
 body=re.sub(r'\\setlength\{\\normallineskip\}.*\n','',body);body=re.sub(r'\\renewcommand\{\\tfrac\}.*\n','',body)

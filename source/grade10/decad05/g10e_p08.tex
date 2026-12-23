@@ -29,11 +29,13 @@ Why would a land measurer want this rule?
 \end{minipage}
 \backhead{10}{8}{Heron's rule.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a triangle 13, 14, 15 (one square to 1). Measure the height to 14; find the area.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a triangle 13, 14, 15 (one square to 1). Measure the height to 14; find the area.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Sketch why Heron's rule holds.}{{$\text{area}^2 = \tfrac{1}{4}a^2b^2\sin^2 C$}/{plate 1},{$\sin^2 C = 1 - \cos^2 C$; \ $\cos C$ from three sides}/{I.47; plate 6},{$16 \cdot \text{area}^2 = (2ab)^2 - (a^2 + b^2 - c^2)^2$}/{the two lines above},{that factors}/{difference of squares, twice},{it is $(a + b + c)(b + c - a)(a + c - b)(a + b - c)$}/{the factors regrouped},{$\text{area}^2 = s(s - a)(s - b)(s - c)$}/{divide by 16}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{Sides 20, 21, 29?}{210.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{A lot 150, 200, 250 ft?}{15{,}000 sq ft.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why must $s$ exceed each side?}{Each side is less than the other two together (I.20), so less than half the perimeter.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: tape the three sides of a triangle at home and find its area.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[kd] (1,0)--(15,0)--(6,12)--cycle;\fill[river] (1,0) circle (2.5pt);\fill[river] (15,0) circle (2.5pt);\fill[river] (6,12) circle (2.5pt);\node[kl,anchor=center] at (3,0.55) {5};\node[kl,anchor=center] at (10,0.55) {9};\node[kl,anchor=center] at (2.9,6.6) {13};\node[kl,anchor=center] at (11.2,6.6) {15};\node[kl,anchor=west] at (6.25,5) {12};\node[kl,anchor=center] at (12.6,10.5) {$\frac{1}{2} \times 14 \times 12 = 84$};\draw[kh] (6,12)--(6,0);\draw[river,thin] (6.45,0)--(6.45,0.45)--(6,0.45);\end{scope}}
 \end{backpic}
 \end{document}

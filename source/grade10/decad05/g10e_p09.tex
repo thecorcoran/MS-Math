@@ -29,11 +29,13 @@ Why do surveyors keep their angles away from very small?
 \end{minipage}
 \backhead{10}{9}{Across, by any triangle.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw the worked example to scale, $AB$ as 10 squares. Measure across.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw the worked example to scale, $AB$ as 10 squares. Measure across.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove across $= \tfrac{AB \sin B \sin A}{\sin T}$.}{{$T = 180\text{\textdegree} - A - B$}/{I.32},{$AT = \tfrac{AB \sin B}{\sin T}$}/{the law of sines},{the distance across is the height from $T$ to $AB$}/{the line square to $AB$ (I.12)},{that height $= AT \sin A$}/{it faces $A$ in a right triangle}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{$AB = 100$ ft, $A = B = 80$\textdegree. $AT$?}{About 287.9 ft.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{And across?}{About 283.6 ft.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why is across $AT \sin A$?}{It is the height from $T$; in the right triangle with hypotenuse $AT$, it faces $A$.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure a distance across with a baseline and two angles.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[kd] (3,1)--(13,1)--(6.867,11.623)--cycle;\fill[river] (3,1) circle (2.5pt);\fill[river] (13,1) circle (2.5pt);\fill[river] (6.867,11.623) circle (2.5pt);\node[kl,anchor=center] at (8,0.5) {10: 200 ft};\node[kl,anchor=center] at (4.3,1.6) {70\textdegree};\node[kl,anchor=center] at (11.7,1.55) {60\textdegree};\node[kl,anchor=west] at (7.15,6) {10.6: 212 ft};\draw[kh] (6.867,11.623)--(6.867,1);\draw[river,thin] (7.317,1)--(7.317,1.45)--(6.867,1.45);\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]3,1) {$A$};\node[river,inner sep=1pt] at ([shift={(0:0.4cm)}]13,1) {$B$};\node[river,inner sep=1pt] at ([shift={(0:0.4cm)}]6.867,11.623) {$T$};\end{scope}}
 \end{backpic}
 \end{document}

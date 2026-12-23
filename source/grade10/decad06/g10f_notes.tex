@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -12,6 +13,7 @@
 \setlength{\parskip}{5pt}
 \newcommand{\dg}{^\circ}
 \newcommand{\watch}{\par\textbf{Watch for.}\enspace}
+\newcommand{\hist}{\par\textbf{History.}\enspace}
 \newcommand{\point}{\par\textbf{The point.}\enspace}
 \setlist[enumerate]{leftmargin=2.2em,itemsep=3pt,topsep=3pt}
 \setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=1pt}
@@ -30,6 +32,9 @@ From there the decad builds, one plate at a time: the signs in each quarter of t
 
 \subsection*{Pacing}
 About twenty days. Plates 3, 5 and 7 may each take three. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -51,6 +56,7 @@ About twenty days. Plates 3, 5 and 7 may each take three. The 28 practice proble
 %==================================================
 \plate{1}{What is a sine past 90$\dg$?}
 \point On a circle of radius 1, the arm at angle $\theta$ ends at $(\cos\theta, \sin\theta)$; this is now the definition of sine and cosine for every angle.
+\hist Before Euler a sine was a length: the half chord in a circle of some chosen radius, 60 for Ptolemy, much larger numbers for later table makers. Everyone had to say which circle was meant. In 1748, in his \emph{Introduction to the Analysis of the Infinite}, Euler set the radius at 1 once for all and treated the sine and cosine as numbers belonging to the turn itself.
 \watch Writing the point as (sine, cosine) instead of (cosine, sine): the run across comes first. Forgetting that left of centre makes the cosine negative.
 
 \begin{enumerate}
@@ -60,6 +66,7 @@ About twenty days. Plates 3, 5 and 7 may each take three. The 28 practice proble
 \item At $270\dg$ the arm points straight down: $(0, -1)$.
 \item \emph{Look back to Grade 9, Decad X, plate 1: the angles of a regular polygon.} A pentagon's angles add to $(5-2) \times 180\dg = 540\dg$. Each is $540 \div 5 = 108\dg$.
 \item \emph{Drawing.} A circle of radius 5 squares, centre marked, with arms from the centre at $30\dg$, $150\dg$, $210\dg$, $330\dg$, measured from the east line with a protractor. The tips should read about $(4.3, 2.5)$, $(-4.3, 2.5)$, $(-4.3, -2.5)$, $(4.3, -2.5)$ in squares. Divided by 5: $(0.866, 0.5)$, $(-0.866, 0.5)$, $(-0.866, -0.5)$, $(0.866, -0.5)$. Readings within about $0.05$ are fine. The four tips should make a rectangle, the same size in every quarter, only the signs changing.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kh] (2,6)--(14,6);\draw[kh] (8,0.5)--(8,11.5);\draw[kd] (8,6)--(12.33,8.5);\draw[kd] (8,6)--(3.67,8.5);\draw[kd] (8,6)--(3.67,3.5);\draw[kd] (8,6)--(12.33,3.5);\draw[river,thin,dashed] (12.33,8.5)--(3.67,8.5)--(3.67,3.5)--(12.33,3.5)--cycle;\fill[river] (8,6) circle (2.5pt);\fill[river] (12.33,8.5) circle (2.5pt);\fill[river] (3.67,8.5) circle (2.5pt);\fill[river] (3.67,3.5) circle (2.5pt);\fill[river] (12.33,3.5) circle (2.5pt);\node[kl,anchor=west] at (12.633,8.675) {($4.3$, $2.5$)};\node[kl,anchor=center] at (10.189,7.903) {30\textdegree};\node[kl,anchor=east] at (3.367,8.675) {($-4.3$, $2.5$)};\node[kl,anchor=center] at (5.811,7.903) {150\textdegree};\node[kl,anchor=east] at (3.367,3.325) {($-4.3$, $-2.5$)};\node[kl,anchor=center] at (5.811,4.097) {210\textdegree};\node[kl,anchor=west] at (12.633,3.325) {($4.3$, $-2.5$)};\node[kl,anchor=center] at (10.189,4.097) {330\textdegree};}
 \item \emph{Proof panel: the new definition agrees with the old for acute $\theta$.}
 \begin{itemize}
 \item Draw an arm of length 1 at an acute angle and drop a line from its tip square (at right angles) to the east line. Reason: Euclid I.12, dropping a perpendicular.
@@ -73,10 +80,12 @@ To count, the student's wording must say that the hypotenuse is 1 (because it is
 \item \emph{Why must it be true?} With a hypotenuse of 1, opposite over hypotenuse is just the height, and adjacent over hypotenuse is just the run. A weaker answer says ``because it is the same triangle'' without saying why dividing changes nothing: the point is that the divisor is 1.
 \item \emph{Your own.} Sample: ``I marked a spoke on my bike wheel at the valve. Starting at the right, it went up to the top, left to the far side, down to the bottom, and back. Its height went from 0 up to the radius, back to 0, down to minus the radius, and back.'' Look for the idea that the height and the run each go positive and negative as the spoke goes round.
 \end{enumerate}
+\textit{To think about.} For the angles of a triangle it is both, and the two agree: draw the triangle inside the circle of radius 1 and its height is the place's height. But only the place on the circle goes on having a meaning past $90\dg$, where no right triangle can follow. When an idea grows, the new meaning must keep the old one inside it, and this one does.
 
 %==================================================
 \plate{2}{Which signs, in which quarter?}
 \point Every arm has a mirror in the first quarter (its reference angle) with the same height and run; the quarter decides only the signs, so one table of acute angles serves the whole circle.
+\hist The old tables stopped at one quarter. \=Aryabha\d{t}a, writing in India in 499, gave the half chords in a single verse to be learned by heart: twenty-four numbers, one for each step of $3\tfrac34\dg$ from the level to $90\dg$. An astronomer following the sun through the whole year used the same twenty-four in every quarter.
 \watch Getting the reference angle wrong (for $240\dg$ it is $60\dg$, not $40\dg$). Using the right size but the wrong sign.
 
 \begin{enumerate}
@@ -86,6 +95,7 @@ To count, the student's wording must say that the hypotenuse is 1 (because it is
 \item Both negative: the tip is left of centre and below it. That is the third quarter.
 \item \emph{Look back to Grade 9, Decad X, plate 4: the area of a regular polygon is half the border times the apothem.} Border $= 4 \times 6 = 24$. Area $= \tfrac12 \times 24 \times 3 = 36$. (Check: $6 \times 6 = 36$.)
 \item \emph{Drawing.} A circle of radius 5 with arms at $40\dg$, $140\dg$, $220\dg$, $320\dg$. The tips are at about $(3.8, 3.2)$, $(-3.8, 3.2)$, $(-3.8, -3.2)$, $(3.8, -3.2)$. The arms at $40\dg$ and $140\dg$ share a height (about $3.2$ squares up); the arms at $220\dg$ and $320\dg$ share a height (about $3.2$ down). The drawing should show the four tips as corners of a rectangle.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kh] (2,6)--(14,6);\draw[kh] (8,0.5)--(8,11.5);\draw[kd] (8,6)--(11.83,9.214);\draw[kd] (8,6)--(4.17,9.214);\draw[kd] (8,6)--(4.17,2.786);\draw[kd] (8,6)--(11.83,2.786);\draw[river,thin,dashed] (11.83,9.214)--(4.17,9.214)--(4.17,2.786)--(11.83,2.786)--cycle;\fill[river] (8,6) circle (2.5pt);\fill[river] (11.83,9.214) circle (2.5pt);\fill[river] (4.17,9.214) circle (2.5pt);\fill[river] (4.17,2.786) circle (2.5pt);\fill[river] (11.83,2.786) circle (2.5pt);\node[kl,anchor=west] at (12.098,9.439) {($3.8$, $3.2$)};\node[kl,anchor=center] at (9.825,8.254) {40\textdegree};\node[kl,anchor=east] at (3.902,9.439) {($-3.8$, $3.2$)};\node[kl,anchor=center] at (6.175,8.254) {140\textdegree};\node[kl,anchor=east] at (3.902,2.561) {($-3.8$, $-3.2$)};\node[kl,anchor=center] at (6.175,3.746) {220\textdegree};\node[kl,anchor=west] at (12.098,2.561) {($3.8$, $-3.2$)};\node[kl,anchor=center] at (9.825,3.746) {320\textdegree};}
 \item \emph{Proof panel: $\sin(180\dg - \theta) = \sin\theta$.}
 \begin{itemize}
 \item The arm at $\theta$ makes angle $\theta$ with the east line; the arm at $180\dg - \theta$ makes angle $\theta$ with the west line. Reason: angles on a straight line add to $180\dg$.
@@ -100,10 +110,12 @@ To count, the student's wording must name two equal right triangles (and say why
 \item \emph{Why must it be true?} Every arm has a mirror in the first quarter with the same height and run; only the signs change. A weaker answer says ``the pattern repeats'' without naming the mirror, or forgets that the signs must be supplied.
 \item \emph{Your own.} Sample: ``At 4 o'clock and 8 o'clock the hand is the same distance below the centre. At 10 o'clock it is above.'' (In the plate's terms, 4 o'clock is $-30\dg$ or $330\dg$, 8 o'clock is $210\dg$, 10 o'clock is $150\dg$; the heights are $-0.5$, $-0.5$, $0.5$.) Look for 4 and 8 paired, and a reason: they mirror each other across the upright line.
 \end{enumerate}
+\textit{To think about.} Because the circle is its own mirror, left to right and top to bottom. Fold it along both lines and all four quarters lie on the first. The sizes of the heights and runs are therefore all in one quarter, and the other three only change the signs. That is why every old table of sines stops at $90\dg$.
 
 %==================================================
 \plate{3}{What do sine and cosine always share?}
 \point The tip is always 1 from the centre, so by I.47 $\sin^2\theta + \cos^2\theta = 1$ for every angle; knowing one gives the other, all but its sign.
+\hist Ptolemy had the fact in chords: a chord and its partner, squared and added, make the square of the diameter (Decad III, plate 5). Euler, with the radius at 1, could write it in one short line, and gives it among the first facts about the sine and cosine in his book of 1748.
 \watch Taking the square root and forgetting the sign from the quarter. Writing $\sin^2\theta$ as $\sin(\theta^2)$: it means $(\sin\theta)^2$.
 
 \begin{enumerate}
@@ -113,6 +125,7 @@ To count, the student's wording must name two equal right triangles (and say why
 \item $0.8^2 + 0.8^2 = 0.64 + 0.64 = 1.28$, which is not 1. So no.
 \item \emph{Look back to Grade 9, Decad X, plate 6: which regular polygons can be built with compass and straightedge.} Yes: build the 12-sided figure, then bisect each of its arcs to double it to 24 sides.
 \item \emph{Drawing.} A circle of radius 5, arms at $25\dg$ and $205\dg$ (the second points exactly opposite the first). Runs about $4.5$ and $-4.5$; heights about $2.1$ and $-2.1$. Squares: $4.5^2 + 2.1^2 = 20.25 + 4.41 = 24.66$, close to $25 = 5^2$. Exact values give $4.53^2 + 2.11^2 = 25$. Anything from about 24 to 26 shows the idea. Divided by 25 (because the radius is 5, not 1), it comes to about 1. Both arms give the same sum.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kh] (2,6)--(14,6);\draw[kh] (8,0.5)--(8,11.5);\draw[kd] (8,6)--(12.532,8.113);\draw[kd] (8,6)--(3.468,3.887);\draw[river,thick] (12.532,8.113)--(12.532,6);\draw[river,thick] (3.468,3.887)--(3.468,6);\fill[river] (8,6) circle (2.5pt);\fill[river] (12.532,8.113) circle (2.5pt);\fill[river] (3.468,3.887) circle (2.5pt);\node[kl,anchor=center] at (10.3,5.5) {4.5};\node[kl,anchor=east] at (12.35,6.6) {2.1};\node[kl,anchor=center] at (5.7,6.5) {$-4.5$};\node[kl,anchor=west] at (3.7,5.4) {$-2.1$};\node[kl,anchor=west] at (13.3,8.4) {25\textdegree};\node[kl,anchor=east] at (2.7,3.6) {205\textdegree};\node[kl,anchor=east] at (15.8,1.2) {$4.5^2 + 2.1^2 \approx 25$};}
 \item \emph{Proof panel: $\sin^2\theta + \cos^2\theta = 1$.}
 \begin{itemize}
 \item The tip $(\cos\theta, \sin\theta)$ is 1 from the centre. Reason: the radius is 1.
@@ -126,10 +139,12 @@ To count, the student's wording must name I.47 (or Pythagoras) on the triangle w
 \item \emph{Why must it be true?} A negative number squared is positive, so each square is the same as for the mirror angle. A weaker answer says ``squares are always positive'' without connecting it to the mirror angle in the first quarter, where the rule was already proved.
 \item \emph{Your own.} Sample: $\theta = 70\dg$. $\sin 70\dg \approx 0.940$, $\cos 70\dg \approx 0.342$. $0.940^2 + 0.342^2 \approx 0.884 + 0.117 = 1.001$. Look for a correct calculator check, and an honest remark that rounding makes it come out a hair off 1.
 \end{enumerate}
+\textit{To think about.} Because the tip never leaves the circle. Drop a line from it to the level, and wherever it is there stands a right triangle with the arm, always 1, as hypotenuse. In other quarters the run or the height points the other way, but a square built on a line is the same whichever way the line points.
 
 %==================================================
 \plate{4}{What is the tangent all the way round?}
 \point The tangent is the slope of the arm, $\sin\theta \div \cos\theta$, for every angle; it has no value where the arm is upright.
+\hist The tangent began with shadows, not with circles: it is what a sundial maker needs. Astronomers writing in Arabic were the first we know of to make tables of shadow lengths, about 860. The word came much later. Thomas Fincke, a Dane, brought in ``tangent'', from the Latin for touching, in a textbook of 1583, after the line drawn in problem 6.
 \watch Getting the sign wrong: the tangent is positive in the first and third quarters (signs agree) and negative in the second and fourth. Trying to divide by zero at $90\dg$ and $270\dg$ instead of saying there is no value.
 
 \begin{enumerate}
@@ -139,6 +154,7 @@ To count, the student's wording must name I.47 (or Pythagoras) on the triangle w
 \item $\tan\theta = 1$ where sine and cosine are equal, same sign: $45\dg$ (both $0.707$) and $180 + 45 = 225\dg$ (both $-0.707$).
 \item \emph{Look back to Grade 9, Decad X, plate 9: the long diagonal of a box, by I.47 twice.} Floor diagonal: $\sqrt{3^2 + 4^2} = \sqrt{25} = 5$. Long diagonal: $\sqrt{5^2 + 12^2} = \sqrt{169} = 13$.
 \item \emph{Drawing.} A circle of radius 5 with an upright line touching it at its east point, $(5, 0)$. Arms at $30\dg$ and $60\dg$ carried on past the circle until they meet that line. The $30\dg$ arm meets it about $2.9$ squares up; the $60\dg$ arm about $8.7$ squares up (the page must be tall enough). Divided by 5: $0.577$ and $1.732$, which are $\tan 30\dg$ and $\tan 60\dg$. This is where the name \emph{tangent} comes from: the touching line.
+\gfig{0.24}{\draw[river,thick] (6,7) circle (5);\draw[kh] (0.3,7)--(13,7);\draw[kd] (11,1)--(11,17.5);\draw[kd] (6,7)--(11,9.887);\draw[kd] (6,7)--(11,15.66);\fill[river] (6,7) circle (2.5pt);\fill[river] (11,7) circle (2.5pt);\fill[river] (11,9.887) circle (2.5pt);\fill[river] (11,15.66) circle (2.5pt);\node[kl,anchor=west] at (11.4,9.887) {2.9 up: $2.9 \div 5 \approx 0.58$};\node[kl,anchor=west] at (11.4,15.66) {8.7 up: $8.7 \div 5 \approx 1.73$};\node[kl,anchor=center] at (8.6,7.7) {30\textdegree};\node[kl,anchor=center] at (6.1,9.3) {60\textdegree};}
 \item \emph{Proof panel: $\tan\theta = \sin\theta \div \cos\theta$.}
 \begin{itemize}
 \item The slope of a line is its rise over its run. Reason: Grade 8.
@@ -152,10 +168,12 @@ To count, the student's wording must say the tangent is the arm's slope, that ri
 \item \emph{Why must it be true?} At $90\dg$ the arm is upright: its run is 0, and an upright line has no slope. A weaker answer says only ``you can't divide by zero'' without saying what the zero is (the run) or what it means for the arm.
 \item \emph{Your own.} Sample: at 2 o'clock the hand points $30\dg$ above east, slope $\tan 30\dg \approx 0.577$. At 5 o'clock it points $60\dg$ below east ($300\dg$), slope about $-1.732$. At 7 o'clock it points $60\dg$ below west ($240\dg$), slope about $1.732$. Look for the change from clock positions to angles from the east line, and the right signs.
 \end{enumerate}
+\textit{To think about.} Because together they make one straight line through the centre, and a line has one slope. Turning half round changes the sign of both the height and the run, and dividing one negative by another gives the same number as before. So the tangent repeats every $180\dg$, though the sine and cosine need $360\dg$. It knows the line but not which way the arm points along it.
 
 %==================================================
 \plate{5}{How does a wheel measure its own turning?}
 \point A radian is the angle whose arc equals the radius; with $\theta$ in radians, arc $= r\theta$ and sector $= \tfrac12 r^2\theta$, and $180\dg = \pi$ radians.
+\hist Roger Cotes usually has the credit for the idea, in 1714. The word is much younger. ``Radian'' was first printed in June 1873, in examination questions set at Queen's College, Belfast, by James Thomson, the elder brother of the physicist Lord Kelvin.
 \watch Multiplying by the wrong fraction when converting (degrees to radians is times $\tfrac{\pi}{180}$; radians to degrees is times $\tfrac{180}{\pi}$). Using degrees in arc $= r\theta$.
 
 \begin{enumerate}
@@ -165,6 +183,7 @@ To count, the student's wording must say the tangent is the arm's slope, that ri
 \item One turn is $360\dg = 2\pi \approx 6.283$ radians.
 \item \emph{Look back to Grade 10, Decad I, plate 2: the sine as opposite over hypotenuse.} Height $= 200 \times \sin 35\dg \approx 200 \times 0.574 = 114.8$ ft.
 \item \emph{Drawing.} A circle of radius 5 squares, and a string cut to 5 squares. Laid round the rim, 6 lengths fit, with a small piece left over (about $0.28$ of a length). So a whole turn is a little more than 6 radians: $2\pi \approx 6.28$. Each piece makes an angle of about $57\dg$ at the centre.
+\gfig{0.36}{\draw[river,thick] (8,6) circle (5);\draw[kh] (8,6)--(13,6);\fill[river] (13,6) circle (2.5pt);\draw[kh] (8,6)--(10.702,10.207);\fill[river] (10.702,10.207) circle (2.5pt);\draw[kh] (8,6)--(5.919,10.546);\fill[river] (5.919,10.546) circle (2.5pt);\draw[kh] (8,6)--(3.05,6.706);\fill[river] (3.05,6.706) circle (2.5pt);\draw[kh] (8,6)--(4.732,2.216);\fill[river] (4.732,2.216) circle (2.5pt);\draw[kh] (8,6)--(9.418,1.205);\fill[river] (9.418,1.205) circle (2.5pt);\draw[kh] (8,6)--(12.801,4.603);\fill[river] (12.801,4.603) circle (2.5pt);\fill[river] (8,6) circle (2.5pt);\node[kl,anchor=center] at (12.914,8.685) {1};\node[kl,anchor=center] at (8.396,11.586) {2};\node[kl,anchor=center] at (3.514,9.351) {3};\node[kl,anchor=center] at (2.756,4.036) {4};\node[kl,anchor=center] at (6.82,0.526) {5};\node[kl,anchor=center] at (11.969,2.049) {6};\node[kl,anchor=west] at (13.4,5.3) {0.28 left over};\node[kl,anchor=center] at (9.9,6.95) {57\textdegree};}
 \item \emph{Proof panel: arc $= r\theta$ and sector $= \tfrac12 r^2\theta$.}
 \begin{itemize}
 \item A whole turn has arc $2\pi r$ and angle $2\pi$. Reason: the circumference, and the definition of a radian.
@@ -178,10 +197,12 @@ To count, the student's wording must use the share $\dfrac{\theta}{2\pi}$ of the
 \item \emph{Why must it be true?} The ground rolled is the radius times the angle, with no 360 or $\pi$ in between. A weaker answer says ``radians are more natural'' without saying why: the distance comes straight from one multiplication.
 \item \emph{Your own.} Sample: ``Our bike wheel is 26 in across, so the radius is 13 in. In one radian it rolls 13 in.'' Look for the radius (half the measured width) as the answer: one radian rolls one radius.
 \end{enumerate}
+\textit{To think about.} The number 360 is ours: handy, because so many numbers divide it, but we could have chosen another. The radian belongs to the circle itself: it is the turn whose arc is as long as the radius, and it would be found by anyone, anywhere, who thought about circles. For cutting a pie or reading a compass, degrees are better. A good answer says truer \emph{for what}.
 
 %==================================================
 \plate{6}{What curve does a turning wheel make?}
 \point Plot the height of a turning arm against the angle and you get the sine wave, which repeats every $360\dg$ and stays between $-1$ and 1.
+\hist Gilles de Roberval drew the curve in the 1630s without setting out to. He was studying the cycloid, the path of a point on a rolling wheel, and used a second curve beside it, which he called its companion. We now know it for a sine wave.
 \watch Confusing where the wave crosses zero with where it peaks. Thinking $\sin 390\dg$ is undefined or needs a new table.
 
 \begin{enumerate}
@@ -191,6 +212,7 @@ To count, the student's wording must use the share $\dfrac{\theta}{2\pi}$ of the
 \item $390\dg = 360\dg + 30\dg$, so the arm is back where $30\dg$ is: $\sin 390\dg = \sin 30\dg = 0.5$.
 \item \emph{Look back to Grade 10, Decad I, plate 6: reading between two table entries.} The two values are $\sin 40\dg$ and $\sin 50\dg$. Halfway: $(0.643 + 0.766) \div 2 = 1.409 \div 2 = 0.7045$, about $0.705$. The true value is $0.707$.
 \item \emph{Drawing.} Across: 12 squares from $0\dg$ to $360\dg$. Up: 4 squares for 1. The points, in squares: $0\dg$: 0; $30\dg$: 2; $60\dg$: 3.5; $90\dg$: 4; $120\dg$: 3.5; $150\dg$: 2; $180\dg$: 0; $210\dg$: $-2$; $240\dg$: $-3.5$; $270\dg$: $-4$; $300\dg$: $-3.5$; $330\dg$: $-2$; $360\dg$: 0. A correct drawing joins them with a smooth curve, rounded at the top and bottom (not pointed), crossing zero at 0, 6 and 12 squares across.
+\gfig{0.48}{\draw[river,thick,->] (0,4.5)--(12.3,4.5);\draw[river,thick,->] (0,0.2)--(0,9.1);\draw[kd] plot[smooth] coordinates {(0,4.5) (0.2,4.918) (0.4,5.332) (0.6,5.736) (0.8,6.127) (1,6.5) (1.2,6.851) (1.4,7.177) (1.6,7.473) (1.8,7.736) (2,7.964) (2.2,8.154) (2.4,8.304) (2.6,8.413) (2.8,8.478) (3,8.5) (3.2,8.478) (3.4,8.413) (3.6,8.304) (3.8,8.154) (4,7.964) (4.2,7.736) (4.4,7.473) (4.6,7.177) (4.8,6.851) (5,6.5) (5.2,6.127) (5.4,5.736) (5.6,5.332) (5.8,4.918) (6,4.5) (6.2,4.082) (6.4,3.668) (6.6,3.264) (6.8,2.873) (7,2.5) (7.2,2.149) (7.4,1.823) (7.6,1.527) (7.8,1.264) (8,1.036) (8.2,0.846) (8.4,0.696) (8.6,0.587) (8.8,0.522) (9,0.5) (9.2,0.522) (9.4,0.587) (9.6,0.696) (9.8,0.846) (10,1.036) (10.2,1.264) (10.4,1.527) (10.6,1.823) (10.8,2.149) (11,2.5) (11.2,2.873) (11.4,3.264) (11.6,3.668) (11.8,4.082) (12,4.5)};\fill[river] (0,4.5) circle (2.5pt);\fill[river] (1,6.5) circle (2.5pt);\fill[river] (2,7.964) circle (2.5pt);\fill[river] (3,8.5) circle (2.5pt);\fill[river] (4,7.964) circle (2.5pt);\fill[river] (5,6.5) circle (2.5pt);\fill[river] (6,4.5) circle (2.5pt);\fill[river] (7,2.5) circle (2.5pt);\fill[river] (8,1.036) circle (2.5pt);\fill[river] (9,0.5) circle (2.5pt);\fill[river] (10,1.036) circle (2.5pt);\fill[river] (11,2.5) circle (2.5pt);\fill[river] (12,4.5) circle (2.5pt);\node[kl,anchor=center] at (3,4.1) {90\textdegree};\node[kl,anchor=center] at (6,4.1) {180\textdegree};\node[kl,anchor=center] at (9,4.1) {270\textdegree};\node[kl,anchor=center] at (11.9,4.1) {360\textdegree};\node[kl,anchor=west] at (0.2,8.5) {1};\node[kl,anchor=west] at (0.2,0.5) {$-1$};}
 \item \emph{Proof panel: the wave repeats every $360\dg$.}
 \begin{itemize}
 \item A turn of $360\dg$ brings the arm back where it was. Reason: that is a full turn.
@@ -204,10 +226,12 @@ To count, the student's wording must say that adding a full turn puts the arm in
 \item \emph{Why must it be true?} The tip is never more than 1 from the centre, so its height can never pass 1. A weaker answer says ``because $\sin 90\dg = 1$'', which names the top but does not say why nothing goes higher.
 \item \emph{Your own.} Sample: ``A pedal on a bike, turning steadily. Its height rises and falls in a smooth wave, once for each turn of the crank.'' Look for a smooth, repeating curve and a sense of what one full wave stands for (one turn).
 \end{enumerate}
+\textit{To think about.} The arm turns evenly, but its height does not rise evenly. Near the level the tip is climbing almost straight up, so the height changes fast; near the top it is moving sideways, so the height hardly changes. Spread those heights along a line, turn by turn, and they round over smoothly and come down the same way. The wave is a record of the wheel, with the sideways part left out.
 
 %==================================================
 \plate{7}{How do you fit a wave to a real wheel?}
 \point A real wheel gives $y = C + A\sin(Bt)$: $C$ the axle's height (midline), $A$ the radius (amplitude), and $360 \div B$ the time for one turn (period).
+\hist Vitruvius, writing for the Romans about 25 BC, describes just such a wheel (Book X, chapter 5). Boards fixed round the rim are pushed by the river, and boxes on the wheel lift the water to the top, ``without any treading on the part of workmen.'' In the same chapter he adds toothed drums to the axle, and the wheel grinds grain.
 \watch Using $B$ as the period instead of $360 \div B$. Adding $A$ and $C$ the wrong way round, or forgetting $C$ entirely.
 
 \begin{enumerate}
@@ -217,6 +241,7 @@ To count, the student's wording must say that adding a full turn puts the arm in
 \item Radius 4 is $A$; axle 6 is $C$; a turn every 20 s means $B = 360 \div 20 = 18$ degrees a second. So $h = 6 + 4\sin(18t)$.
 \item \emph{Look back to Grade 10, Decad II, plate 3: a height from two sightings.} Let $x$ be the distance from the nearer point to the foot. Then height $= x\tan 60\dg = (x + 50)\tan 30\dg$. So $1.732x = 0.577x + 28.87$, $1.155x = 28.87$, $x = 25$. Height $= 25 \times 1.732 \approx 43.3$ ft.
 \item \emph{Drawing.} Across: 12 squares, one per second. Up: one square to 2 ft, so 9 squares to reach 18 ft. The values: $t = 0$: 10 ft; 1: 14; 2: 16.9; 3: 18; 4: 16.9; 5: 14; 6: 10; 7: 6; 8: 3.1; 9: 2; 10: 3.1; 11: 6; 12: 10. A correct drawing is a smooth wave with its middle at 10 ft (5 squares up), top 18 ft at $t = 3$, bottom 2 ft at $t = 9$, and one full wave in 12 seconds.
+\gfig{0.48}{\draw[river,thick,->] (0,0)--(12.3,0);\draw[river,thick,->] (0,0)--(0,9.1);\draw[kh] (0,5)--(12,5);\draw[kd] plot[smooth] coordinates {(0,5) (0.2,5.418) (0.4,5.832) (0.6,6.236) (0.8,6.627) (1,7) (1.2,7.351) (1.4,7.677) (1.6,7.973) (1.8,8.236) (2,8.464) (2.2,8.654) (2.4,8.804) (2.6,8.913) (2.8,8.978) (3,9) (3.2,8.978) (3.4,8.913) (3.6,8.804) (3.8,8.654) (4,8.464) (4.2,8.236) (4.4,7.973) (4.6,7.677) (4.8,7.351) (5,7) (5.2,6.627) (5.4,6.236) (5.6,5.832) (5.8,5.418) (6,5) (6.2,4.582) (6.4,4.168) (6.6,3.764) (6.8,3.373) (7,3) (7.2,2.649) (7.4,2.323) (7.6,2.027) (7.8,1.764) (8,1.536) (8.2,1.346) (8.4,1.196) (8.6,1.087) (8.8,1.022) (9,1) (9.2,1.022) (9.4,1.087) (9.6,1.196) (9.8,1.346) (10,1.536) (10.2,1.764) (10.4,2.027) (10.6,2.323) (10.8,2.649) (11,3) (11.2,3.373) (11.4,3.764) (11.6,4.168) (11.8,4.582) (12,5)};\fill[river] (0,5) circle (2.5pt);\fill[river] (1,7) circle (2.5pt);\fill[river] (2,8.464) circle (2.5pt);\fill[river] (3,9) circle (2.5pt);\fill[river] (4,8.464) circle (2.5pt);\fill[river] (5,7) circle (2.5pt);\fill[river] (6,5) circle (2.5pt);\fill[river] (7,3) circle (2.5pt);\fill[river] (8,1.536) circle (2.5pt);\fill[river] (9,1) circle (2.5pt);\fill[river] (10,1.536) circle (2.5pt);\fill[river] (11,3) circle (2.5pt);\fill[river] (12,5) circle (2.5pt);\node[kl,anchor=center] at (5.1,8.75) {18 ft at 3 s};\node[kl,anchor=east] at (8.1,0.5) {2 ft at 9 s};\node[kl,anchor=center] at (9.5,5.4) {middle: 10 ft};\node[kl,anchor=center] at (11.9,0.4) {12 s};}
 \item \emph{Proof panel: derive the bucket's rule.}
 \begin{itemize}
 \item After $t$ seconds the wheel has turned $30t$ degrees. Reason: $360\dg$ every 12 s is $30\dg$ a second.
@@ -230,10 +255,12 @@ To count, the student's wording must explain where 30 comes from ($360 \div 12$)
 \item \emph{Why must it be true?} The bucket rises and falls at most one radius from the axle. A weaker answer says ``$A$ is the number in front of the sine'', which is how to find it, not why.
 \item \emph{Your own.} Sample: ``A ceiling fan blade tip, radius 2 ft, centre 8 ft up, one turn a second: $h = 8 + 2\sin(360t)$.'' Look for $A$ = radius, $C$ = height of the centre, and $B = 360 \div$ (seconds per turn).
 \end{enumerate}
+\textit{To think about.} It would turn the angle's sign about: $A\sin(-Bt) = -A\sin(Bt)$. A bucket that started level with the axle and rising would now start by falling, so the wave is flipped over its middle line. The axle's height, the radius and the time for one turn are the same as before. It is good to test it at $t = 1$.
 
 %==================================================
 \plate{8}{How does daylight change through the year?}
 \point Daylight through the year is a wave: $D = 12.2 + 3.8\sin(0.986(d - 80))$ hours near $47\dg$ north (example numbers), with $d$ the day of the year.
+\hist Ptolemy gives the second book of the \emph{Almagest} to questions of this kind. He lists places by the length of their longest day, going north by quarter hours from 12 hours at the equator. His line for 16 hours falls at about $48\tfrac12\dg$ north, a little beyond Olympia.
 \watch Forgetting to subtract 80 before multiplying by $0.986$. Multiplying $3.8$ by the angle instead of by its sine. On this plate, problems 6 and 7 are short problems, not a drawing and a proof.
 
 \begin{enumerate}
@@ -249,10 +276,12 @@ To count, the student's wording must explain where 30 comes from ($360 \div 12$)
 \item \emph{Why must it be true?} Daylight follows the sun's yearly turning, and anything that turns, measured one way, gives a sine. A weaker answer says ``it goes up and down'', which many things do without being a sine; the reason is the turning.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``For Olympia: March 21 about 12 h 10 min, June 21 about 16 h, Sept 21 about 12 h 10 min, Dec 21 about 8 h 25 min. The rule gives 12.2, 16.0, 12.2, 8.4.'' Look for four dates about three months apart, daylight worked out as sunset minus sunrise, and a comparison with the rule. Close agreement (within a quarter hour or so) is a good result.
 \end{enumerate}
+\textit{To think about.} At the equator the days are always about twelve hours. The farther from it you go, the longer the summer day and the shorter the winter one. So if you know the date, the length of the day answers to one distance from the equator. It tells how far north or south, but nothing about how far east or west; for that a sailor needs a clock.
 
 %==================================================
 \plate{9}{How do the tides rise and fall?}
 \point The tide is a wave too: $h = 6 + 5\sin(29t)$ ft (example numbers), with a period of $360 \div 29 \approx 12.4$ hours.
+\hist Bede, a monk of Northumbria, wrote in 725 that the highest tides come with the new and the full moon, and he knew that the hour differs from harbour to harbour. To foretell a real tide takes many waves added together. William Thomson, Lord Kelvin, had a machine of wheels and pulleys built to add them in the early 1870s.
 \watch Solving $\sin(29t) = $ something and finding only one angle in a turn. Forgetting to divide by 29 at the end. On this plate, problems 6 and 7 are short problems.
 
 \begin{enumerate}
@@ -268,10 +297,12 @@ To count, the student's wording must explain where 30 comes from ($360 \div 12$)
 \item \emph{Why must it be true?} The angle counts the tide's turning; past a full turn the wave simply starts over, as on plate 6. A weaker answer says ``angles can be any size'' without tying it to the repeat.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Budd Inlet, one day: high 14.2 ft at 3:10 am, low 2.1 ft at 9:40 am, high 12.8 ft at 3:30 pm. Range about 12 ft; high to high about 12 h 20 min.'' Look for a range taken from high minus low, and a period taken from one high to the next (about 12.4 hours). Real tides are uneven; noticing that is a good sign.
 \end{enumerate}
+\textit{To think about.} The tide follows the moon more than the sun, and the moon moves. While the earth turns once, the moon goes on about $12\dg$ or $13\dg$ in her own path, and the earth needs about 50 minutes more to catch up with her. Two of the plate's tides, $2 \times 12.4$ hours, make about 24 hours 50 minutes, which agrees.
 
 %==================================================
 \plate{10}{The noon sun and the garden}
 \point The decad's tools together: a yearly wave for the noon sun, $S = 43 + 23.4\sin(0.986(d - 80))$, and shadow $= 20 \div \tan S$, decide when the barn's noon shadow reaches the bed 30 ft away.
+\hist Xenophon reports that Socrates praised a house built to face south: the winter sun, being low, shines in under the porch, and the summer sun passes over the roof and leaves shade (\emph{Memorabilia} III.8). This plate asks the same thing of a barn and puts numbers to it.
 \watch Dividing by $\tan S$ wrongly (shadow $= \text{height} \div \tan S$, not height $\times \tan S$). Finding only one of the two days when solving for a sine.
 
 \begin{enumerate}
@@ -281,6 +312,7 @@ To count, the student's wording must explain where 30 comes from ($360 \div 12$)
 \item The shadow reaches the bed when it is 30 ft or more, which is when the sun is lower than $33.7\dg$. From problem 2, that is from about $d = 286$ (Oct 13) through winter to $d = 56$ (Feb 25).
 \item \emph{Look back to Grade 10, Decad IV, plate 9: the angle between two lines from their slopes.} $\tan^{-1}(1) = 45\dg$; $\tan^{-1}(0.5) \approx 26.6\dg$. Difference: $45 - 26.6 \approx 18.4\dg$.
 \item \emph{Drawing.} Across: 12 squares, one per month. Up: one square per $5\dg$. Using day numbers 21, 52, 80, 111, 141, 172, 202, 233, 264, 294, 325, 355, the values are about: Jan $23.1\dg$, Feb $32.2\dg$, Mar $43.0\dg$, Apr $54.9\dg$, May $63.3\dg$, Jun $66.4\dg$, Jul $63.2\dg$, Aug $54.4\dg$, Sep $42.4\dg$, Oct $30.9\dg$, Nov $22.4\dg$, Dec $19.6\dg$. A correct graph is a smooth hump, highest in June (about 13 squares up), lowest in December (about 4 squares), crossing $43\dg$ in March and September. A good drawing also marks the line at $33.7\dg$; the months below it are the shaded ones.
+\gfig{0.24}{\draw[river,thick,->] (3,1)--(17,1);\draw[river,thick,->] (3,1)--(3,16);\draw[kd] plot[smooth] coordinates {(4,5.624) (5,7.431) (6,9.6) (7,11.98) (8,13.659) (9,14.28) (10,13.641) (11,11.879) (12,9.484) (13,7.189) (14,5.484) (15,4.921)};\fill[river] (4,5.624) circle (2.5pt);\fill[river] (5,7.431) circle (2.5pt);\fill[river] (6,9.6) circle (2.5pt);\fill[river] (7,11.98) circle (2.5pt);\fill[river] (8,13.659) circle (2.5pt);\fill[river] (9,14.28) circle (2.5pt);\fill[river] (10,13.641) circle (2.5pt);\fill[river] (11,11.879) circle (2.5pt);\fill[river] (12,9.484) circle (2.5pt);\fill[river] (13,7.189) circle (2.5pt);\fill[river] (14,5.484) circle (2.5pt);\fill[river] (15,4.921) circle (2.5pt);\draw[kh] (3,9.6)--(16,9.6);\node[kl,anchor=center] at (4,0.2) {Jan};\node[kl,anchor=center] at (7,0.2) {Apr};\node[kl,anchor=center] at (10,0.2) {Jul};\node[kl,anchor=center] at (13,0.2) {Oct};\node[kl,anchor=east] at (2.7,5) {20\textdegree};\node[kl,anchor=east] at (2.7,9) {40\textdegree};\node[kl,anchor=east] at (2.7,13) {60\textdegree};\node[kl,anchor=center] at (9,15.3) {66.4\textdegree{} in June};\node[kl,anchor=west] at (15.7,5.9) {19.6\textdegree};\node[kl,anchor=west] at (16.3,9.6) {43\textdegree};}
 \item \emph{Proof panel: find the days the shadow is 30 ft.}
 \begin{itemize}
 \item Shadow $= 20 \div \tan S$. Reason: in the right triangle of barn, shadow and sunbeam, $\tan S$ is opposite (20) over adjacent (the shadow).
@@ -328,5 +360,6 @@ To count, the student's wording must show the tangent step giving $S$, the sine 
 \item $200 = 180 + 20$, so $\cos 200\dg = -\cos 20\dg \approx -0.940$.
 \item The tangent is $-1$ where sine and cosine have the same size but opposite signs. In the second quarter that is $180 - 45 = 135\dg$.
 \end{enumerate}
+\textit{To think about.} Things that do most of their growing while the sun is high, or that can bear shade: the shadow reaches that strip only in the darker part of the year. Rhubarb, or a late sowing of lettuce, would do; so would a path or a compost heap. Garlic and overwintering greens, which need what winter light there is, belong in the part the shadow never reaches. A good answer uses the dates the plate found.
 
 \end{document}

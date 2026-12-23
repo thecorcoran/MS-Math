@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -40,6 +41,9 @@ Read the front together before plate 1. ``Who was stuck'' names two kinds of tro
 \subsection*{Pacing}
 About twenty days. Plates 4, 5 and 8 may each take three: plate 4 because ``two, one, or none'' needs drawing to be believed; plate 5 because its proof uses squaring a difference and the rule $\sin^2 + \cos^2 = 1$; plate 8 because the proof sketch of Heron's rule is the longest piece of algebra in the decad. The 28 practice problems can be spread across the decad or saved for review.
 
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
+
 \subsection*{What to have on hand}
 \begin{itemize}
 \item Protractor, compass, ruler and squared paper for the back drawings.
@@ -71,6 +75,7 @@ About twenty days. Plates 4, 5 and 8 may each take three: plate 4 because ``two,
 \item $90\dg$. The sine is largest (it is 1) when the angle is right; then one side stands straight up from the other and is itself the height. Any other angle tips it over and lowers the height.
 \item \emph{Look back to Grade 9, Decad IX, plate 3: a line parallel to one side cuts the other two in the same ratio.} $\tfrac{AD}{DB} = \tfrac{AE}{EC}$: $\tfrac69 = \tfrac{4}{EC}$, so $EC = \tfrac{36}{6} = 6$.
 \item \emph{Drawing.} Side of 8 squares along the bottom, side of 11 squares at $40\dg$ from it. The height from the tip of the 11 side down to the 8 side should measure about 7.1 squares ($11\sin 40\dg \approx 7.07$). Area $\approx \tfrac12 \times 8 \times 7.1 \approx 28.4$, against the rule's 28.3. Readings within about 1 are fine. (If your student drops the height onto the 11 side instead, it is about 5.1 squares, and $\tfrac12 \times 11 \times 5.1 \approx 28.1$.)
+\gfig{0.48}{\draw[kd] (1,1)--(9,1)--(9.426,8.071)--cycle;\fill[river] (1,1) circle (2.5pt);\fill[river] (9,1) circle (2.5pt);\fill[river] (9.426,8.071) circle (2.5pt);\node[kl,anchor=center] at (5,0.6) {8};\node[kl,anchor=center] at (4.6,4.8) {11};\node[kl,anchor=center] at (2.4,1.45) {40\textdegree};\node[kl,anchor=west] at (9.65,4) {7.1};\node[kl,anchor=center] at (4.2,8.2) {$\frac{1}{2} \times 8 \times 7.1 \approx 28.4$};\draw[kh] (9,1)--(9.426,1);\draw[kh] (9.426,8.071)--(9.426,1);\draw[river,thin] (9.426,1.3)--(9.126,1.3)--(9.126,1);}
 \item \emph{Proof panel: area $= \tfrac12 ab\sin C$.}
 \begin{itemize}
 \item Drop the height $h$ from $B$ to side $b$. Reason: I.12, a perpendicular from a point to a line.
@@ -84,6 +89,7 @@ To count, the student's wording must name the right triangle in which $h$ is opp
 \item \emph{Why must it be true?} Every triangle has a height from $B$, and that height is always $a$ times the sine of $C$: directly when $C$ is acute; when $C$ is obtuse the height falls outside, and it is $a\sin(180\dg - C)$, which is $a\sin C$ (Decad VI shows why). A weaker answer says ``it works for the examples''; the point is that the height can always be found from $a$ and $C$.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``Our back lot is a triangle. Two fences meet at the corner post: 40 ft and 55 ft, and the angle between them reads about $70\dg$ on a protractor laid on a drawing. Area $= \tfrac12 \times 40 \times 55 \times \sin 70\dg \approx 1100 \times 0.940 \approx 1034$ sq ft.'' Look for two measured sides, the angle \emph{between} them, and the rule worked with units.
 \end{enumerate}
+\textit{To think about.} Lay two sticks of fixed length end to end and swing one. With the sticks almost closed there is hardly any area; at a right angle there is the most; opened out flat there is none again. The sides never changed. The angle decides how high one side stands above the other, and area is base times height.
 
 %==================================================
 \plate{2}{What do sides and their opposite angles share?}
@@ -98,6 +104,7 @@ To count, the student's wording must name the right triangle in which $h$ is opp
 \item They are equal. Euclid I.6: if two angles of a triangle are equal, the sides facing them are equal. By the law of sines, $\sin A = \sin B$ gives $a = b$.
 \item \emph{Look back to Grade 9, Decad IX, plate 5: lengths, areas and volumes of similar solids.} Lengths times 3, volume times $3^3 = 27$.
 \item \emph{Drawing.} A side of 10 squares with angles $40\dg$ and $65\dg$ at its ends; the third angle is $75\dg$, across from the 10 side. The side across from $40\dg$ should measure about 6.7 squares ($\tfrac{10\sin 40\dg}{\sin 75\dg} \approx 6.65$), and the side across from $65\dg$ about 9.4 squares ($\tfrac{10\sin 65\dg}{\sin 75\dg} \approx 9.38$). Note that this drawing puts the 10 \emph{between} the given angles, unlike the worked example, where 10 faces $40\dg$. Either way, each side over the sine of its angle should come to about 10.35.
+\gfig{0.48}{\draw[kd] (1,1)--(11,1)--(8.188,7.031)--cycle;\fill[river] (1,1) circle (2.5pt);\fill[river] (11,1) circle (2.5pt);\fill[river] (8.188,7.031) circle (2.5pt);\node[kl,anchor=center] at (6,0.6) {10};\node[kl,anchor=center] at (4,4.4) {9.4};\node[kl,anchor=center] at (10.1,4.4) {6.7};\node[kl,anchor=center] at (2.4,1.45) {40\textdegree};\node[kl,anchor=center] at (10,1.45) {65\textdegree};\node[kl,anchor=center] at (8.1,6.2) {75\textdegree};}
 \item \emph{Proof panel: $\tfrac{a}{\sin A} = \tfrac{b}{\sin B}$.}
 \begin{itemize}
 \item Drop the height $h$ from $C$ to side $c$. Reason: I.12.
@@ -112,6 +119,7 @@ To count, the student's wording must find the \emph{same} height two ways, from 
 \item \emph{Why must it be true?} The proof joins $a$ and $b$ through the height from $C$; the height from $A$ joins $b$ and $c$ in the same way. Two equal pairs that share $b$ make all three equal. A weaker answer says ``by symmetry'' without naming the second height.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``I measured the triangle made by the kitchen counter's corner cut: sides 7.7, 8.7 and 9.4 in, angles about $50\dg$, $60\dg$, $70\dg$. $7.7 \div 0.766 \approx 10.1$; $8.7 \div 0.866 \approx 10.0$; $9.4 \div 0.940 = 10.0$.'' Look for each side paired with its opposite angle and three ratios that agree to within measuring error.
 \end{enumerate}
+\textit{To think about.} Open an angle wider and the side across from it must grow; that much is easy to see, and Euclid proves that the greater angle faces the greater side (I.18, I.19). The law of sines says by exactly how much: the side grows as the sine, not as the angle. Plate 3 shows why. Both belong to one circle, and the side is a chord of it.
 
 %==================================================
 \plate{3}{What is the common ratio?}
@@ -125,7 +133,8 @@ To count, the student's wording must find the \emph{same} height two ways, from 
 \item $2R = \dfrac{6}{\sin 60\dg} = \dfrac{6}{0.866} \approx 6.93$, so $R \approx 3.46$.
 \item $2R = \dfrac{13}{\sin 90\dg} = 13$, so $R = 6.5$. The hypotenuse is a diameter (III.31 read backwards).
 \item \emph{Look back to Grade 9, Decad IX, plate 7: the arithmetic and geometric means.} Arithmetic: $\tfrac{4 + 25}{2} = 14.5$. Geometric: $\sqrt{4 \times 25} = \sqrt{100} = 10$.
-\item \emph{Drawing.} Any triangle; the circle through its corners is found by bisecting two sides at right angles (the bisectors meet at the centre). Sample check: if a side measures 8 squares and the angle across from it $50\dg$, the diameter should be about $8 \div 0.766 \approx 10.4$ squares. Agreement within half a square is good.
+\item \emph{Drawing.} Any triangle; the circle through its corners is found by bisecting two sides at right angles (the bisectors meet at the centre). Sample check: if a side measures $6.6$ squares and the angle across from it $55\dg$, the diameter should be about $6.6 \div 0.819 \approx 8$ squares. Agreement within half a square is good.
+\gfig{0.48}{\draw[river,thick] (6,4.5) circle (4);\draw[kd] (2.723,2.206)--(9.277,2.206)--(7.035,8.364)--cycle;\draw[kh] (6,1.406)--(6,4.5);\draw[river,thin] (6,2.506)--(5.7,2.506)--(5.7,2.206);\draw[kh] (8.908,5.558)--(6,4.5);\draw[river,thin] (7.874,5.182)--(7.977,4.9)--(8.259,5.003);\fill[river] (2.723,2.206) circle (2.5pt);\fill[river] (9.277,2.206) circle (2.5pt);\fill[river] (7.035,8.364) circle (2.5pt);\fill[river] (6,4.5) circle (2.5pt);\node[kl,anchor=center] at (4.5,1.8) {6.6};\node[kl,anchor=center] at (6.75,7.2) {55\textdegree};\draw[kh] (6,4.5)--(2.241,5.868);\node[kl,anchor=center] at (4,5.65) {4};\node[kl,anchor=east] at (11.95,0.35) {$6.6 \div 0.819 \approx 8$};\node[kl,anchor=west] at (0.05,8.55) {Sample.};}
 \item \emph{Proof panel: $\tfrac{a}{\sin A} = 2R$.}
 \begin{itemize}
 \item Draw the diameter $BD$ through $B$. Reason: postulates 1 and 2, a line through the centre, extended to the circle.
@@ -139,6 +148,7 @@ To count, the student's wording must make the right triangle from the diameter a
 \item \emph{Why must it be true?} Decad III, plate 2 found that a chord is the diameter times the sine of half the arc it cuts off. A rim angle standing on that chord is half the arc (III.20). So the chord is the diameter times the sine of the rim angle, and in the triangle the rim angle across from side $a$ is $A$. A weaker answer says ``they are both about circles'' without naming the rim angle.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The pump house, the big maple and the gate post: from the maple to the gate post is 60 ft, and at the pump house the angle between them is about $40\dg$. $2R = 60 \div 0.643 \approx 93.3$ ft, so the circle through all three has a radius of about 47 ft.'' Look for a side, the angle \emph{across} from it (at the third point), and the radius as half of side over sine.
 \end{enumerate}
+\textit{To think about.} Because three points not in a line lie on one circle and only one (IV.5). The circle has no choice in the matter once the corners are set. Each side is then a chord, each angle stands on the rim facing that chord, and the diameter joins the two. All three sides must give the same diameter because there is only one circle.
 
 %==================================================
 \plate{4}{When do two triangles fit the same parts?}
@@ -159,6 +169,8 @@ To count, the student's wording must make the right triangle from the diameter a
 \item \emph{Why must it be true?} Fix $b$ and the angle $A$; the far line runs from $A$. Side $a$ swings about $C$. If $a$ is shorter than the height $b\sin A$, it misses the line; if equal, it touches once; if longer than the height but shorter than $b$, it crosses the line twice on the far side of $A$, and the two crossings give the two triangles; if longer than $b$, it crosses once on that side. A good answer names the height $b\sin A$ as the dividing length. A weaker answer says only ``the sine has two angles'', which is true but does not say when both serve.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``I laid a yardstick on the floor and taped a 10 in string from one end at $30\dg$ to it. With a 7 in string tied at the far end of the 10 in string, I could reach the yardstick in two places, about 9.8 in apart. By the law of sines $\sin B = 10 \times 0.5 \div 7 \approx 0.714$, so $B \approx 45.6\dg$ or $134.4\dg$.'' Look for two triangles physically made from the same three parts, and the two angles named.
 \end{enumerate}
+\textit{To think about.} Because they do not settle the triangle. Euclid's rules say when two triangles \emph{must} be the same, and here two different ones can fit the same parts: the swinging side may meet the base in two places. So there was no such rule to give. It is worth remarking that he does not call attention to the gap; the reader finds it by trying.
+
 (For the sample: the two meeting points are $10\cos 30\dg \pm \sqrt{49 - 25} \approx 8.66 \pm 4.90$ in from the corner, about 3.8 and 13.6 in; they are about 9.8 in apart. A student's figures should be checked against their own measurements, not these.)
 
 %==================================================
@@ -174,6 +186,7 @@ To count, the student's wording must make the right triangle from the diameter a
 \item $c^2 = 9 + 25 - 30\cos 35\dg = 34 - 30 \times 0.819 \approx 34 - 24.57 = 9.43$. $c \approx 3.07$ miles.
 \item \emph{Look back to Grade 9, Decad X, plate 2: the square in a circle.} Its diagonal is the diameter, 10. Side $= 10 \div \sqrt2 \approx 7.07$.
 \item \emph{Drawing.} Sides of 5 and 8 squares at $60\dg$. The third side should measure 7 squares, the worked example's answer. Within a quarter square is good.
+\gfig{0.48}{\draw[kd] (1,1)--(9,1)--(3.5,5.33)--cycle;\fill[river] (1,1) circle (2.5pt);\fill[river] (9,1) circle (2.5pt);\fill[river] (3.5,5.33) circle (2.5pt);\node[kl,anchor=center] at (5,0.6) {8};\node[kl,anchor=center] at (1.9,3.5) {5};\node[kl,anchor=center] at (6.6,3.7) {7};\node[kl,anchor=center] at (2.1,1.45) {60\textdegree};}
 \item \emph{Proof panel: the law of cosines for an acute $C$.}
 \begin{itemize}
 \item Drop the height from $B$ to side $b$, meeting it at $D$. Reason: I.12.
@@ -188,6 +201,7 @@ To count, the student's wording must use I.47 twice (once in the triangle $BDA$,
 \item \emph{Why must it be true?} The height's foot $D$ cuts $b$ at distance $a\cos C$ from $C$. II.13 says the square on $c$ falls short of the squares on $a$ and $b$ by twice the rectangle on $b$ and $CD$; that rectangle is $b \times a\cos C$. A good answer names $CD = a\cos C$ and the rectangle. A weaker answer just repeats the formula.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``From the back step, the path to the shed is 30 ft and the path to the garden gate is 45 ft, about $55\dg$ apart. $c^2 = 900 + 2025 - 2700\cos 55\dg \approx 2925 - 1549 = 1376$; $c \approx 37.1$ ft. I taped it: 37 ft.'' Look for two lengths, the angle between them at the shared point, and ideally a check with the tape.
 \end{enumerate}
+\textit{To think about.} Either can be defended. It is a special case: put $C = 90\dg$ in the law of cosines and the correction vanishes. Yet the law is proved by dropping a height and using I.47 twice, so the special case holds up the general one. A good answer sees both: the wider rule contains the narrower, and is built out of it.
 
 %==================================================
 \plate{6}{How do three sides give the angles?}
@@ -208,6 +222,7 @@ To count, the student's wording must use I.47 twice (once in the triangle $BDA$,
 \item \emph{Why must it be true?} By I.8 three sides allow only one triangle, so its angles are fixed. The law of cosines holds for every triangle, and with all three sides known its only unknown is $\cos C$, which it then gives. A good answer has both parts: the triangle is fixed, and the rule can be solved for the cosine.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The herb bed by the porch is a triangle 9, 12 and 14 ft. Across from 9: $\cos = \tfrac{144 + 196 - 81}{336} \approx 0.771$, about $39.6\dg$. Across from 12: $\cos = \tfrac{81 + 196 - 144}{252} \approx 0.528$, about $58.1\dg$. Across from 14: $\cos = \tfrac{81 + 144 - 196}{216} \approx 0.134$, about $82.3\dg$. They add to $180\dg$.'' Look for three angles that add to $180\dg$, each with the right side last.
 \end{enumerate}
+\textit{To think about.} A side needs only a tape and two people. An angle needs an instrument set level over the very corner, a clear sight along both lines, and a careful reading, and a small slip in it grows with distance. Brush and slope get in the way of a tape too, so on open ground sides are easy, and across a creek angles are better.
 
 %==================================================
 \plate{7}{What if the angle is obtuse?}
@@ -222,6 +237,7 @@ To count, the student's wording must use I.47 twice (once in the triangle $BDA$,
 \item $\cos = \dfrac{100 + 100 - 256}{200} = -0.28$. The acute angle with cosine 0.28 is about $73.7\dg$; the peak is $180 - 73.7 = 106.3\dg$.
 \item \emph{Look back to Grade 9, Decad X, plate 8: counting a solid's parts.} A cube has 8 corners, 12 edges, 6 faces. (Check: $8 - 12 + 6 = 2$.)
 \item \emph{Drawing.} Sides of 5 and 3 squares at $120\dg$. The third side should measure 7 squares, as in the worked example.
+\gfig{0.48}{\draw[kd] (4,1)--(9,1)--(2.5,3.598)--cycle;\fill[river] (4,1) circle (2.5pt);\fill[river] (9,1) circle (2.5pt);\fill[river] (2.5,3.598) circle (2.5pt);\node[kl,anchor=center] at (6.5,0.6) {5};\node[kl,anchor=center] at (2.8,2.1) {3};\node[kl,anchor=center] at (6.2,2.9) {7};\node[kl,anchor=center] at (4.65,1.45) {120\textdegree};}
 \item \emph{Proof panel: II.12 for an obtuse $C$.}
 \begin{itemize}
 \item The height from $B$ falls outside the triangle, beyond $C$, at $D$. Reason: $C$ is obtuse, so the line from $B$ square to $AC$ meets $AC$ extended past $C$.
@@ -236,6 +252,7 @@ To count, the student's wording must place the foot $D$ outside, beyond $C$, and
 \item \emph{Why must it be true?} When $C$ is obtuse the foot of the height lands outside, past $C$, so the base of the right triangle on $c$ is $b$ \emph{plus} $CD$, not minus. A longer base makes a larger square. A weaker answer says ``obtuse angles are bigger''; it must say where the foot falls.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The cutting board: 12 by 16 in, diagonal 20 in; $400 = 144 + 256$, right. A shelf bracket 4, 5, 6 in: $36 < 41$, acute. The ironing board's legs and floor make 2, 3, 4 ft: $16 > 13$, obtuse.'' Look for the longest side squared against the sum of the other two squares, and the right word for each.
 \end{enumerate}
+\textit{To think about.} Because past $90\dg$ the foot of the height falls outside the triangle, on the other side of the corner. The run now points the opposite way, and the minus sign records that. It is what the sum needs too: the third side is longer than for a right angle, so the correction must be added, and taking away a negative amount adds it. Decad VI shows it again on the circle.
 
 %==================================================
 \plate{8}{How large is a triangle from its sides alone?}
@@ -250,6 +267,7 @@ To count, the student's wording must place the foot $D$ outside, beyond $C$, and
 \item $s = 15$. Area $= \sqrt{15 \times 5 \times 5 \times 5} = \sqrt{1875} \approx 43.30$. (Check: $\tfrac{\sqrt3}{4} \times 100 \approx 43.30$.)
 \item \emph{Look back to Grade 10, Decad I, plate 5: the tangent of $30\dg$.} In the half-square triangle with sides 1, $\sqrt3$, 2, $\tan 30\dg = \tfrac{1}{\sqrt3} \approx 0.577$.
 \item \emph{Drawing.} Sides 13, 14, 15 squares. The height onto the 14 side should measure 12 squares. Area $= \tfrac12 \times 14 \times 12 = 84$, as in the worked example. (The foot of that height divides the 14 side into 5 and 9.)
+\gfig{0.36}{\draw[kd] (1,0)--(15,0)--(6,12)--cycle;\fill[river] (1,0) circle (2.5pt);\fill[river] (15,0) circle (2.5pt);\fill[river] (6,12) circle (2.5pt);\node[kl,anchor=center] at (3,0.55) {5};\node[kl,anchor=center] at (10,0.55) {9};\node[kl,anchor=center] at (2.9,6.6) {13};\node[kl,anchor=center] at (11.2,6.6) {15};\node[kl,anchor=west] at (6.25,5) {12};\node[kl,anchor=center] at (12.6,10.5) {$\frac{1}{2} \times 14 \times 12 = 84$};\draw[kh] (6,12)--(6,0);\draw[river,thin] (6.45,0)--(6.45,0.45)--(6,0.45);}
 \item \emph{Proof panel: a sketch of why Heron's rule holds.}
 \begin{itemize}
 \item $\text{area}^2 = \tfrac14 a^2b^2\sin^2 C$. Reason: square plate 1's rule.
@@ -265,6 +283,7 @@ To count, the student's wording must show where the difference of squares is use
 \item \emph{Why must it be true?} By I.20 each side is less than the other two together. Add that side to both: twice the side is less than the perimeter, so the side is less than $s$. A good answer names I.20 and shows the step. (If any $s - a$ were zero or negative, the rule would give no area or the root of a negative: no triangle.)
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``The triangle of lawn between the drive, the walk and the hedge: 9, 12 and 14 yd. $s = 17.5$; $s - a$, $s - b$, $s - c$: 8.5, 5.5, 3.5. Area $= \sqrt{17.5 \times 8.5 \times 5.5 \times 3.5} \approx \sqrt{2863.4} \approx 53.5$ sq yd.'' Look for $s$ found first, the three differences, and units of area.
 \end{enumerate}
+\textit{To think about.} Because the three sides are what he can measure. The height of a triangle runs through the middle of the field, perhaps through standing grain or a pond, and he would first have to find where it is square to the base. Heron's rule needs only a rope along the edges and some arithmetic at the table.
 
 %==================================================
 \plate{9}{How do you measure across without a right angle?}
@@ -279,6 +298,7 @@ To count, the student's wording must show where the difference of squares is use
 \item Then $T$ is tiny. Its sine is close to 0, and dividing by it magnifies every error: a slip of a fraction of a degree at $A$ or $B$ changes $T$ by a large share of itself, and the distances swing widely.
 \item \emph{Look back to Grade 10, Decad I, plate 9: a height from an angle of elevation.} $100\tan 30\dg \approx 100 \times 0.577 = 57.7$ ft above the eye; add the 5 ft eye height: about 62.7 ft.
 \item \emph{Drawing.} $AB$ as 10 squares (one square to 20 ft); angle $70\dg$ at $A$ and $60\dg$ at $B$. The lines meet at $T$. The height from $T$ to $AB$ should measure about 10.6 squares, or $10.6 \times 20 \approx 212$ ft, against the worked example's 212.5 ft.
+\gfig{0.36}{\draw[kd] (3,1)--(13,1)--(6.867,11.623)--cycle;\fill[river] (3,1) circle (2.5pt);\fill[river] (13,1) circle (2.5pt);\fill[river] (6.867,11.623) circle (2.5pt);\node[kl,anchor=center] at (8,0.5) {10: 200 ft};\node[kl,anchor=center] at (4.3,1.6) {70\textdegree};\node[kl,anchor=center] at (11.7,1.55) {60\textdegree};\node[kl,anchor=west] at (7.15,6) {10.6: 212 ft};\draw[kh] (6.867,11.623)--(6.867,1);\draw[river,thin] (7.317,1)--(7.317,1.45)--(6.867,1.45);\node[river,inner sep=1pt] at ([shift={(180:0.4cm)}]3,1) {$A$};\node[river,inner sep=1pt] at ([shift={(0:0.4cm)}]13,1) {$B$};\node[river,inner sep=1pt] at ([shift={(0:0.4cm)}]6.867,11.623) {$T$};}
 \item \emph{Proof panel: across $= \dfrac{AB\sin B\sin A}{\sin T}$.}
 \begin{itemize}
 \item $T = 180\dg - A - B$. Reason: I.32.
@@ -292,6 +312,7 @@ To count, the student's wording must pair $AT$ with $\sin B$ and $AB$ with $\sin
 \item \emph{Why must it be true?} Drop the height from $T$ to $AB$; the right triangle it makes has hypotenuse $AT$ and the angle $A$ at the bank, and the height is the side across from $A$. Opposite over hypotenuse is $\sin A$. A weaker answer just says ``SOH''; it should name the right triangle.
 \item \emph{Your own.} Sample (made-up figures to show the shape of an answer): ``Along the near side of the creek I paced a 50 ft baseline. With a protractor on a board, the alder across made $80\dg$ at one end and $75\dg$ at the other. $T = 25\dg$; $AT = 50 \times 0.966 \div 0.423 \approx 114.3$ ft; across $\approx 114.3 \times 0.985 \approx 112.5$ ft.'' Look for the baseline, both angles, $T$ by I.32, and the height at the end. (A student should also notice that $25\dg$ at $T$ is small enough to make the answer touchy, as in problem 4.)
 \end{enumerate}
+\textit{To think about.} When two sight lines are nearly parallel, or lie nearly along the baseline, a tiny change of direction moves their crossing a long way. The numbers show it: near $0\dg$ the sine is small, and dividing by a small number that is a little wrong gives an answer that is very wrong. Angles between about $30\dg$ and $120\dg$ keep the crossing sharp.
 
 %==================================================
 \plate{10}{The odd-shaped pasture}
@@ -307,6 +328,7 @@ Area $= \sqrt{405 \times 55 \times 145 \times 205}$. The product is $662{,}124{,
 \item The four sides: $300 + 240 + 260 + 200 = 1000$ ft (not the diagonal). At \$3 a foot: \$3000.
 \item \emph{Look back to Grade 10, Decad II, plate 5: a bearing split into north and east.} North $= 400\cos 30\dg \approx 346.4$ ft. East $= 400\sin 30\dg = 200$ ft.
 \item \emph{Drawing.} One square to 25 ft: $AB = 12$, $BC = 9.6$, $CD = 10.4$, $DA = 8$, $AC = 14$ squares. Draw $AC$; swing arcs of 12 from $A$ and 9.6 from $C$ to find $B$ on one side, arcs of 8 from $A$ and 10.4 from $C$ to find $D$ on the other. Check: the angle at $B$ should measure about $80\dg$. The corner at $A$ comes out about $89.8\dg$ ($42.5\dg + 47.3\dg$), which a protractor reads as square; it was not laid out so, and the plate does not assume it.
+\gfig{0.36}{\draw[kd] (2,1)--(14,1)--(12.322,10.458)--(2.028,9)--cycle;\draw[kh] (2,1)--(12.322,10.458);\fill[river] (2,1) circle (2.5pt);\fill[river] (14,1) circle (2.5pt);\fill[river] (12.322,10.458) circle (2.5pt);\fill[river] (2.028,9) circle (2.5pt);\node[river,inner sep=1pt] at ([shift={(215:0.4cm)}]2,1) {$A$};\node[river,inner sep=1pt] at ([shift={(-40:0.4cm)}]14,1) {$B$};\node[river,inner sep=1pt] at ([shift={(60:0.4cm)}]12.322,10.458) {$C$};\node[river,inner sep=1pt] at ([shift={(120:0.4cm)}]2.028,9) {$D$};\node[kl,anchor=center] at (8,0.5) {12};\node[kl,anchor=west] at (13.75,5.5) {9.6};\node[kl,anchor=center] at (7,10.3) {10.4};\node[kl,anchor=east] at (1.75,5) {8};\node[kl,anchor=center] at (7.8,5.3) {14};}
 \item \emph{Proof panel: the area of $ABC$ with reasons.}
 \begin{itemize}
 \item Three sides settle the triangle. Reason: I.8.
@@ -353,5 +375,6 @@ To count, the student's wording must find $s$ before the differences and name He
 \item $c^2 = 64 + 64 - 128 \times 0.5 = 64$; $c = 8$. The triangle is equilateral.
 \item $30 = \tfrac12 \times 5 \times 12 \times \sin C = 30\sin C$, so $\sin C = 1$ and $C = 90\dg$. (Indeed 5, 12, 13.)
 \end{enumerate}
+\textit{To think about.} Nail four boards together at the corners and push: the frame leans, and every side keeps its length. Three boards will not do that (I.8). One more measure, a diagonal or an angle, holds the shape still, as a brace holds a gate. So a deed that gives only the four sides of a field has not said which field it is.
 
 \end{document}

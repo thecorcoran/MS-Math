@@ -29,7 +29,7 @@ Every decad has four parts:
 - **An opening sheet** (two sides): who was stuck, what they had, what had to be built, where it led, the pacing (about twenty days), the ten plates, and the question to keep; on the back, *The river so far*, a timeline of the people met so far, each with the problem that brought them in.
 - **The ten plates**, each with its answer key.
 - **A practice sheet**: 28 short problems on the skills that need repetition, with a key.
-- **Teacher's notes** (US letter), the one book a parent needs: the point of each plate, its history, what to watch for, worked steps for every problem, the drawings, and an answer to talk over for each *To think about*. (Drawings and discussion answers are complete for Grades 6 to 9; the other grades are being brought to the same standard.)
+- **Teacher's notes** (US letter), the one book a parent needs: the point of each plate, its history, what to watch for, worked steps for every problem, the drawings, and an answer to talk over for each *To think about*. (Drawings and discussion answers are complete for Grades 6 to 10.)
 
 Every decad is checked by an independent reviewer who recomputes every answer and checks the history and the look-backs.
 

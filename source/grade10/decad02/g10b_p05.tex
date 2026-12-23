@@ -29,11 +29,13 @@ Why do surveyors measure from north and not from east?
 \end{minipage}
 \backhead{10}{5}{Bearings.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Plot 300 ft at N 30\textdegree\ E, one square to 25 ft. Measure the north and east legs.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Plot 300 ft at N 30\textdegree\ E, one square to 25 ft. Measure the north and east legs.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove north $= d \cos A$, east $= d \sin A$.}{{the walk is the hypotenuse}/{its legs run north and east},{the legs meet square}/{north is square to east},{the angle at the start, from north, is $A$}/{the bearing},{north $= d \cos A$}/{the leg next to $A$},{east $= d \sin A$}/{the leg opposite $A$}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{250 ft at N 20\textdegree\ W?}{About 234.9 ft north, 85.5 ft west.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{After 160 ft east and 120 ft north, straight back?}{200 ft at S 53.1\textdegree\ W.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the north leg take the cosine?}{It lies next to the angle, which is measured from north.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: with a compass, walk a bearing at your place and work out its legs.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[kh] (4,1)--(4,12);\draw[kd] (4,1)--(10,11.392);\draw[kd] (4,1)--(4,11.392);\draw[kd] (4,11.392)--(10,11.392);\draw[river,thin] (4,10.992)--(4.4,10.992)--(4.4,11.392);\fill[river] (4,1) circle (2.5pt);\fill[river] (10,11.392) circle (2.5pt);\node[kl,anchor=center] at (4.7,3.6) {30\textdegree};\node[kl,anchor=east] at (3.8,6) {10.4: 260 ft};\node[kl,anchor=center] at (7,11.892) {6: 150 ft};\node[kl,anchor=west] at (7.6,5.8) {12: 300 ft};\node[kl,anchor=east] at (3.6,11.7) {N};\end{scope}}
 \end{backpic}
 \end{document}

@@ -29,11 +29,13 @@ How can one fixed piece and one growing piece make a curve?
 \end{minipage}
 \backhead{10}{4}{Apollonius's proof, in short.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Plot $y^2 = 6x$ for $x = 0$, 1.5, 6, 13.5, both signs of $y$, one square to 1.5. Join the points.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Plot $y^2 = 6x$ for $x = 0$, 1.5, 6, 13.5, both signs of $y$, one square to 1.5. Join the points.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show $y^2$ grows in step with $x$.}{{a level circle through the point; the cut meets it in a chord}/{a level plane cuts the cone in a circle},{half chord$^2$ $=$ product of the diameter's pieces}/{III.35; Grade 9, IX.6},{one piece is the same at every level}/{the plane is parallel to a side},{the other piece grows in step with $x$}/{similar triangles in the cone (VI.4)},{$y^2 = Lx$ for a fixed $L$}/{a fixed piece times one in step with $x$}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{$y^2 = 10x$ at $x = 10$?}{$y = 10$.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{Is $y = x^2$ the same kind of curve as $y^2 = Lx$?}{Yes: turned on its side, $x^2 = y$ with $L = 1$.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does one piece of the diameter stay the same?}{The cutting plane runs parallel to a side, keeping a fixed distance from it at every level.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: measure a curve you think is a parabola (a cable, a bowl's edge) and test $y^2 = Lx$.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[river,thick,->] (1,6)--(15,6);\draw[river,thick,->] (2,0.1)--(2,11.9);\draw[kd] plot[smooth] coordinates {(11,0) (10.41,0.2) (9.84,0.4) (9.29,0.6) (8.76,0.8) (8.25,1) (7.76,1.2) (7.29,1.4) (6.84,1.6) (6.41,1.8) (6,2) (5.61,2.2) (5.24,2.4) (4.89,2.6) (4.56,2.8) (4.25,3) (3.96,3.2) (3.69,3.4) (3.44,3.6) (3.21,3.8) (3,4) (2.81,4.2) (2.64,4.4) (2.49,4.6) (2.36,4.8) (2.25,5) (2.16,5.2) (2.09,5.4) (2.04,5.6) (2.01,5.8) (2,6) (2.01,6.2) (2.04,6.4) (2.09,6.6) (2.16,6.8) (2.25,7) (2.36,7.2) (2.49,7.4) (2.64,7.6) (2.81,7.8) (3,8) (3.21,8.2) (3.44,8.4) (3.69,8.6) (3.96,8.8) (4.25,9) (4.56,9.2) (4.89,9.4) (5.24,9.6) (5.61,9.8) (6,10) (6.41,10.2) (6.84,10.4) (7.29,10.6) (7.76,10.8) (8.25,11) (8.76,11.2) (9.29,11.4) (9.84,11.6) (10.41,11.8) (11,12)};\fill[river] (2,6) circle (2.5pt);\fill[river] (3,8) circle (2.5pt);\fill[river] (3,4) circle (2.5pt);\fill[river] (6,10) circle (2.5pt);\fill[river] (6,2) circle (2.5pt);\fill[river] (11,12) circle (2.5pt);\fill[river] (11,0) circle (2.5pt);\node[kl,anchor=west] at (3.5,8.1) {(1.5, 3)};\node[kl,anchor=west] at (6.4,9.7) {(6, 6)};\node[kl,anchor=west] at (11.4,11.4) {(13.5, 9)};\node[kl,anchor=west] at (11.4,0.6) {(13.5, $-9$)};\node[kl,anchor=center] at (8.5,6.6) {$y^2 = 6x$};\end{scope}}
 \end{backpic}
 \end{document}

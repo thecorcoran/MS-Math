@@ -13,13 +13,16 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 - [x] G7 III.4 box 7: the graph's axis runs into the question
 - [x] G7 VIII.4 key: box 6 says "about 46 to 50", box 9 says 46 to 54; the true area is 50.24
 - [x] G9 II.4: labels C and E overlap
-- [ ] G10 III.7: the 1/2 touches the line below
-- [ ] G10 IX notes, plates 4-9: titles differ from the plates
-- [ ] G10 VI-VIII notes: no history on any of the 30 plates
+- [x] G10 III.7: the 1/2 touches the line below
+- [x] G10 IX notes, plates 4-9: titles differ from the plates
+- [x] G10 VI-VIII notes: no history on any of the 30 plates
 - [x] G8 VII.10 box 6: asked for a block 12 squares wide on paper only 9 squares high; the paper is now 16 by 12
 - [x] G9, 15 plates: box 6 asked for a drawing larger than its squared paper (12 by 9): II 10; IV 5; V 2, 5; VI 5, 6, 9; VIII 2, 7, 10; IX 7, 8, 9, 10; X 2. The squares are now smaller, so each drawing fits
+- [x] G10, 33 plates: the same, squares now smaller: I 6, 10; II 5; III 1, 2, 3, 6, 10; IV 4, 5, 7; V 8, 9, 10; VI 1, 2, 3, 4, 5, 10; VII 1, 3, 4, 7, 10; VIII 2, 4, 9; IX 3, 5, 7, 8; X 7
+- [x] G10 V.3 notes: the sample circle was wider than the paper; the sample is now radius 4
+- [x] G10 VII.8 key: stacked fractions ran into the ruled lines of the proof panel
 - [x] G6 X.10: "To think about" is a statement, not a question
-- [ ] All plate backs: decad missing from the header (Grades 6 to 9 done)
+- [x] All plate backs: decad missing from the header
 
 ## Drawn answers missing from the key (255 problems on 198 plates)
 
@@ -233,78 +236,78 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 
 | Done | Plate | Problem | Kind | Asks for |
 | --- | --- | --- | --- | --- |
-| [ ] | I.1 | 6B | exact | Draw right triangles with legs 2 by 4, 3 by 6, 4 by 8. Measure each hypotenuse and the small angle. |
-| [ ] | I.3 | 6B | exact | Draw a right triangle with hypotenuse 10 squares and a 40\ angle. Measure both legs. |
-| [ ] | I.4 | 6B | exact | From one point, draw lines of slope $1/2$, 1, and 2. Measure each angle with the level. |
-| [ ] | I.5 | 6B | exact | Draw an equilateral triangle of side 8 squares and halve it. Measure the height. |
-| [ ] | I.6 | 6B | exact | Draw a quarter circle of radius 10 squares. Mark every 10\ and measure each height. |
-| [ ] | I.8 | 6B | exact | Draw a right angle at the moon and 80\ at the earth. How many times farther is the sun? |
-| [ ] | I.9 | 6B | exact | Draw the fir problem to scale, one square to 10 ft. Measure the height on your drawing. |
-| [ ] | I.10 | 6B | exact | Draw the gable end, one square to 1 ft, with overhangs. Measure the angle. |
-| [ ] | II.1 | 6B | exact | Draw a right triangle with hypotenuse 10 squares and a 35\ angle. Measure the legs. |
-| [ ] | II.2 | 6B | exact | Draw legs of 6 and 8 squares. Measure both acute angles and the hypotenuse. |
-| [ ] | II.3 | 6B | exact | Draw the worked example to scale, one square to 20 ft. Measure the height. |
-| [ ] | II.4 | 6B | exact | Draw a baseline of 10 squares and a 40\ sighting. Measure the width across. |
-| [ ] | II.5 | 6B | exact | Plot 300 ft at N 30\ E, one square to 25 ft. Measure the north and east legs. |
-| [ ] | II.8 | 6B | exact | Draw a circle, two radii 30\ apart, and parallel rays. Mark the equal angles. |
-| [ ] | II.10 | 6B | exact | Plot the field, one square to 25 ft. Measure $CA$ on your drawing. |
-| [ ] | III.1 | 6B | exact | Draw a circle of radius 6 squares. Draw chords of 60, 90, and 120; measure them. |
-| [ ] | III.2 | 6B | exact | Draw a circle of radius 10 and a chord on 80. Halve it; measure the half. |
-| [ ] | III.3 | 6B | exact | Draw a circle of radius 10 and step off arcs of 36. Measure the decagon's side. |
-| [ ] | III.5 | 6B | exact | Draw a semicircle on 12 squares and a chord from one end. Measure it and its partner. |
-| [ ] | III.6 | 6B | exact | Draw a circle of radius 6 squares, a chord on 60, and the chord of half its arc. Measure both. |
-| [ ] | III.10 | 6B | exact | Draw the pen, one square to 5 ft, with 12 posts. Measure a rail. |
-| [ ] | IV.2 | 6B | sample | Draw a four-sided figure in a circle. Measure its diagonals and sides, and check the theorem. |
-| [ ] | IV.3 | 6B | exact | Draw a semicircle on 12 squares. Mark arcs of 60\ and 72\ from one end; measure the chord between. |
-| [ ] | IV.4 | 6B | exact | Draw a circle of radius 10. Mark 45\ and 30; measure the height at 15. |
-| [ ] | IV.5 | 6B | exact | Draw a circle of diameter 10 squares, a diameter $PR$, and angles of 30\ and 45\ on either side. Measure $QS$. |
-| [ ] | IV.6 | 6B | exact | Draw two 3-4-5 triangles back to back along the leg 4. Measure the angle at the top. |
-| [ ] | IV.7 | 6B | exact | Draw a circle of radius 10. Mark 60\ and 30; measure both heights. |
-| [ ] | IV.10 | 6B | exact | Draw the wall and eye level, one square to 2 ft. Draw sight lines to the door from 6, 12, and 24 ft. |
-| [ ] | V.1 | 6B | exact | Draw sides of 8 and 11 squares at 40. Drop the height; measure it and find the area. |
-| [ ] | V.2 | 6B | exact | Draw a triangle with angles 40\ and 65\ at the ends of a side of 10 squares. Measure the others. |
-| [ ] | V.3 | 6B | sample | Draw a triangle and the circle around it. Measure a side, its opposite angle, and the diameter. |
-| [ ] | V.5 | 6B | exact | Draw sides of 5 and 8 squares at 60. Measure the third side. |
-| [ ] | V.7 | 6B | exact | Draw sides of 5 and 3 squares at 120. Measure the third side. |
-| [ ] | V.8 | 6B | exact | Draw a triangle 13, 14, 15 (one square to 1). Measure the height to 14; find the area. |
-| [ ] | V.9 | 6B | exact | Draw the worked example to scale, $AB$ as 10 squares. Measure across. |
-| [ ] | V.10 | 6B | exact | Draw the pasture to scale, one square to 25 ft, from its sides and diagonal. |
-| [ ] | VI.1 | 6B | exact | Draw a circle of radius 5 squares. Draw arms at 30, 150, 210, 330; read each tip, divided by 5. |
-| [ ] | VI.2 | 6B | exact | Draw a circle of radius 5. Mark arms at 40, 140, 220, 320. Which share a height? |
-| [ ] | VI.3 | 6B | exact | On a circle of radius 5, draw arms at 25\ and 205. Measure runs and heights; square and add. |
-| [ ] | VI.4 | 6B | exact | Draw a circle of radius 5 and the upright line touching it on the east. Carry arms at 30\ and 60\ to that line; measure. |
-| [ ] | VI.5 | 6B | exact | Draw a circle of radius 5. With a string as long as the radius, mark off arcs round the rim. How many fit? |
-| [ ] | VI.6 | 6B | exact | Graph $y = \sin\theta$ from 0\ to 360, one square to 30\ across, 4 squares to 1 up. |
-| [ ] | VI.7 | 6B | exact | Graph $h = 10 + 8\sin(30t)$ for $t$ from 0 to 12, one square to 1 s and to 2 ft. |
-| [ ] | VI.10 | 6B | exact | Graph $S$ on the 21st of each month, one square to a month and to 5. |
-| [ ] | VII.1 | 6B | exact | Draw a deferent of radius 5 squares and an epicycle of radius 2 at $a = 30$. Mark the planet at $b = 90$. |
-| [ ] | VII.3 | 6B | exact | Draw circles of radius 4 and 6 squares about one point. Mark earth and Mars at $t = 0$, 0.1, 0.2, 0.3; draw each line of |
-| [ ] | VII.4 | 6B | exact | Draw the sun, the earth 10 squares away, and a line from the earth at 46. Draw Venus's circle just touching it. |
-| [ ] | VII.5 | 6B | exact | Draw a clock face. After 12 o'clock, when do the hour and minute hands next line up? Mark it. |
-| [ ] | VII.7 | 6B | exact | Draw the sun, the earth's circle of radius 5 squares, and Mars at quadrature with the angle at the sun 49. |
-| [ ] | VII.8 | 6B | exact | Plot $P^2$ against $a^3$ for Mercury, Venus, Earth, and Mars, two squares to 1. What line do they lie on? |
-| [ ] | VII.10 | 6B | exact | Draw the plan, one square to 4 ft: the sun post and the circles of the earth, Mars, and Jupiter. |
-| [ ] | VIII.1 | 6B | exact | Draw squares of side 4 and of side about 5.04 squares. What do cubes on these sides compare as? |
-| [ ] | VIII.2 | 6B | exact | Plot $y = x^2$ and $y^2 = 2x$ from 0 to 2, four squares to 1. Mark where they cross. |
-| [ ] | VIII.4 | 6B | exact | Plot $y^2 = 6x$ for $x = 0$, 1.5, 6, 13.5, both signs of $y$, one square to 1.5. Join the points. |
-| [ ] | VIII.5 | 6B | exact | Mark a focus 2 squares above a line. With a compass, mark six points as far from each. Join them. |
-| [ ] | VIII.7 | 6B | exact | Draw $x^2 = 8y$ and its focus. Draw three rays straight down; with a protractor, reflect each off the curve. |
-| [ ] | VIII.9 | 6B | exact | Graph $y =1/8x^2$ from $-8$ to 8. Mark the focus and the chord through it. |
-| [ ] | VIII.10 | 6B | exact | Draw the dish's cross-section, one square to 3 in. Mark the focus and two rays. |
-| [ ] | IX.1 | 6B | exact | Mark foci 8 squares apart. Find six points whose distances to them add to 10, and draw the curve. |
-| [ ] | IX.2 | 6B | exact | Plot x²/25 + y²/9 = 1 at x = 0, ±3, ±4, ±5, one square to 1. |
-| [ ] | IX.3 | 6B | exact | Draw a circle of radius 5 squares. Mark points at $3/5$ of each height and join them. |
-| [ ] | IX.5 | 6B | exact | Draw an ellipse with $a = 6$, $e = 0.5$. Mark the sun at a focus, and perihelion and aphelion. |
-| [ ] | IX.7 | 6B | exact | Mark foci 8 squares apart. Find six points whose distances differ by 4; draw both branches. |
-| [ ] | IX.8 | 6B | exact | Plot $xy = 12$ for $x$ from 1 to 12, one square to 1. Shade two of its equal rectangles. |
-| [ ] | IX.9 | 6B | sample | Draw a large circle and six points on it. Draw the hexagon, extend opposite sides, and mark the three meetings. A line? |
-| [ ] | IX.10 | 6B | exact | Draw the bed, one square to 2 ft, with both foci. Check two points by the string rule. |
-| [ ] | X.1 | 6B | exact | Draw Vitruvius's figure for Rome: a gnomon of 9 squares, its shadow of 8, and the ray. Measure the angle at the tip. |
-| [ ] | X.2 | 6B | exact | Draw a gnomon of 4 squares and the three noon rays at 47: June, the equinox, December. Mark the three shadow tips. |
-| [ ] | X.4 | 6B | exact | Draw a circle and mark its hour lines from 6 am to 6 pm, 15\ apart. |
-| [ ] | X.5 | 6B | exact | Draw the style's triangle for 47, with a base of 8 squares. Measure its height. |
-| [ ] | X.7 | 6B | exact | Fold a card: a level face, a style at 47, and a disk square to it at $N$. Mark $O$, $E$, $N$, $M$. |
-| [ ] | X.10 | 6B | exact | Draw the dial face, one square to 1 in, with the noon line and the hour lines from 6 am to 6 pm. |
+| [x] | I.1 | 6B | exact | Draw right triangles with legs 2 by 4, 3 by 6, 4 by 8. Measure each hypotenuse and the small angle. |
+| [x] | I.3 | 6B | exact | Draw a right triangle with hypotenuse 10 squares and a 40\ angle. Measure both legs. |
+| [x] | I.4 | 6B | exact | From one point, draw lines of slope $1/2$, 1, and 2. Measure each angle with the level. |
+| [x] | I.5 | 6B | exact | Draw an equilateral triangle of side 8 squares and halve it. Measure the height. |
+| [x] | I.6 | 6B | exact | Draw a quarter circle of radius 10 squares. Mark every 10\ and measure each height. |
+| [x] | I.8 | 6B | exact | Draw a right angle at the moon and 80\ at the earth. How many times farther is the sun? |
+| [x] | I.9 | 6B | exact | Draw the fir problem to scale, one square to 10 ft. Measure the height on your drawing. |
+| [x] | I.10 | 6B | exact | Draw the gable end, one square to 1 ft, with overhangs. Measure the angle. |
+| [x] | II.1 | 6B | exact | Draw a right triangle with hypotenuse 10 squares and a 35\ angle. Measure the legs. |
+| [x] | II.2 | 6B | exact | Draw legs of 6 and 8 squares. Measure both acute angles and the hypotenuse. |
+| [x] | II.3 | 6B | exact | Draw the worked example to scale, one square to 20 ft. Measure the height. |
+| [x] | II.4 | 6B | exact | Draw a baseline of 10 squares and a 40\ sighting. Measure the width across. |
+| [x] | II.5 | 6B | exact | Plot 300 ft at N 30\ E, one square to 25 ft. Measure the north and east legs. |
+| [x] | II.8 | 6B | exact | Draw a circle, two radii 30\ apart, and parallel rays. Mark the equal angles. |
+| [x] | II.10 | 6B | exact | Plot the field, one square to 25 ft. Measure $CA$ on your drawing. |
+| [x] | III.1 | 6B | exact | Draw a circle of radius 6 squares. Draw chords of 60, 90, and 120; measure them. |
+| [x] | III.2 | 6B | exact | Draw a circle of radius 10 and a chord on 80. Halve it; measure the half. |
+| [x] | III.3 | 6B | exact | Draw a circle of radius 10 and step off arcs of 36. Measure the decagon's side. |
+| [x] | III.5 | 6B | exact | Draw a semicircle on 12 squares and a chord from one end. Measure it and its partner. |
+| [x] | III.6 | 6B | exact | Draw a circle of radius 6 squares, a chord on 60, and the chord of half its arc. Measure both. |
+| [x] | III.10 | 6B | exact | Draw the pen, one square to 5 ft, with 12 posts. Measure a rail. |
+| [x] | IV.2 | 6B | sample | Draw a four-sided figure in a circle. Measure its diagonals and sides, and check the theorem. |
+| [x] | IV.3 | 6B | exact | Draw a semicircle on 12 squares. Mark arcs of 60\ and 72\ from one end; measure the chord between. |
+| [x] | IV.4 | 6B | exact | Draw a circle of radius 10. Mark 45\ and 30; measure the height at 15. |
+| [x] | IV.5 | 6B | exact | Draw a circle of diameter 10 squares, a diameter $PR$, and angles of 30\ and 45\ on either side. Measure $QS$. |
+| [x] | IV.6 | 6B | exact | Draw two 3-4-5 triangles back to back along the leg 4. Measure the angle at the top. |
+| [x] | IV.7 | 6B | exact | Draw a circle of radius 10. Mark 60\ and 30; measure both heights. |
+| [x] | IV.10 | 6B | exact | Draw the wall and eye level, one square to 2 ft. Draw sight lines to the door from 6, 12, and 24 ft. |
+| [x] | V.1 | 6B | exact | Draw sides of 8 and 11 squares at 40. Drop the height; measure it and find the area. |
+| [x] | V.2 | 6B | exact | Draw a triangle with angles 40\ and 65\ at the ends of a side of 10 squares. Measure the others. |
+| [x] | V.3 | 6B | sample | Draw a triangle and the circle around it. Measure a side, its opposite angle, and the diameter. |
+| [x] | V.5 | 6B | exact | Draw sides of 5 and 8 squares at 60. Measure the third side. |
+| [x] | V.7 | 6B | exact | Draw sides of 5 and 3 squares at 120. Measure the third side. |
+| [x] | V.8 | 6B | exact | Draw a triangle 13, 14, 15 (one square to 1). Measure the height to 14; find the area. |
+| [x] | V.9 | 6B | exact | Draw the worked example to scale, $AB$ as 10 squares. Measure across. |
+| [x] | V.10 | 6B | exact | Draw the pasture to scale, one square to 25 ft, from its sides and diagonal. |
+| [x] | VI.1 | 6B | exact | Draw a circle of radius 5 squares. Draw arms at 30, 150, 210, 330; read each tip, divided by 5. |
+| [x] | VI.2 | 6B | exact | Draw a circle of radius 5. Mark arms at 40, 140, 220, 320. Which share a height? |
+| [x] | VI.3 | 6B | exact | On a circle of radius 5, draw arms at 25\ and 205. Measure runs and heights; square and add. |
+| [x] | VI.4 | 6B | exact | Draw a circle of radius 5 and the upright line touching it on the east. Carry arms at 30\ and 60\ to that line; measure. |
+| [x] | VI.5 | 6B | exact | Draw a circle of radius 5. With a string as long as the radius, mark off arcs round the rim. How many fit? |
+| [x] | VI.6 | 6B | exact | Graph $y = \sin\theta$ from 0\ to 360, one square to 30\ across, 4 squares to 1 up. |
+| [x] | VI.7 | 6B | exact | Graph $h = 10 + 8\sin(30t)$ for $t$ from 0 to 12, one square to 1 s and to 2 ft. |
+| [x] | VI.10 | 6B | exact | Graph $S$ on the 21st of each month, one square to a month and to 5. |
+| [x] | VII.1 | 6B | exact | Draw a deferent of radius 5 squares and an epicycle of radius 2 at $a = 30$. Mark the planet at $b = 90$. |
+| [x] | VII.3 | 6B | exact | Draw circles of radius 4 and 6 squares about one point. Mark earth and Mars at $t = 0$, 0.1, 0.2, 0.3; draw each line of |
+| [x] | VII.4 | 6B | exact | Draw the sun, the earth 10 squares away, and a line from the earth at 46. Draw Venus's circle just touching it. |
+| [x] | VII.5 | 6B | exact | Draw a clock face. After 12 o'clock, when do the hour and minute hands next line up? Mark it. |
+| [x] | VII.7 | 6B | exact | Draw the sun, the earth's circle of radius 5 squares, and Mars at quadrature with the angle at the sun 49. |
+| [x] | VII.8 | 6B | exact | Plot $P^2$ against $a^3$ for Mercury, Venus, Earth, and Mars, two squares to 1. What line do they lie on? |
+| [x] | VII.10 | 6B | exact | Draw the plan, one square to 4 ft: the sun post and the circles of the earth, Mars, and Jupiter. |
+| [x] | VIII.1 | 6B | exact | Draw squares of side 4 and of side about 5.04 squares. What do cubes on these sides compare as? |
+| [x] | VIII.2 | 6B | exact | Plot $y = x^2$ and $y^2 = 2x$ from 0 to 2, four squares to 1. Mark where they cross. |
+| [x] | VIII.4 | 6B | exact | Plot $y^2 = 6x$ for $x = 0$, 1.5, 6, 13.5, both signs of $y$, one square to 1.5. Join the points. |
+| [x] | VIII.5 | 6B | exact | Mark a focus 2 squares above a line. With a compass, mark six points as far from each. Join them. |
+| [x] | VIII.7 | 6B | exact | Draw $x^2 = 8y$ and its focus. Draw three rays straight down; with a protractor, reflect each off the curve. |
+| [x] | VIII.9 | 6B | exact | Graph $y =1/8x^2$ from $-8$ to 8. Mark the focus and the chord through it. |
+| [x] | VIII.10 | 6B | exact | Draw the dish's cross-section, one square to 3 in. Mark the focus and two rays. |
+| [x] | IX.1 | 6B | exact | Mark foci 8 squares apart. Find six points whose distances to them add to 10, and draw the curve. |
+| [x] | IX.2 | 6B | exact | Plot x²/25 + y²/9 = 1 at x = 0, ±3, ±4, ±5, one square to 1. |
+| [x] | IX.3 | 6B | exact | Draw a circle of radius 5 squares. Mark points at $3/5$ of each height and join them. |
+| [x] | IX.5 | 6B | exact | Draw an ellipse with $a = 6$, $e = 0.5$. Mark the sun at a focus, and perihelion and aphelion. |
+| [x] | IX.7 | 6B | exact | Mark foci 8 squares apart. Find six points whose distances differ by 4; draw both branches. |
+| [x] | IX.8 | 6B | exact | Plot $xy = 12$ for $x$ from 1 to 12, one square to 1. Shade two of its equal rectangles. |
+| [x] | IX.9 | 6B | sample | Draw a large circle and six points on it. Draw the hexagon, extend opposite sides, and mark the three meetings. A line? |
+| [x] | IX.10 | 6B | exact | Draw the bed, one square to 2 ft, with both foci. Check two points by the string rule. |
+| [x] | X.1 | 6B | exact | Draw Vitruvius's figure for Rome: a gnomon of 9 squares, its shadow of 8, and the ray. Measure the angle at the tip. |
+| [x] | X.2 | 6B | exact | Draw a gnomon of 4 squares and the three noon rays at 47: June, the equinox, December. Mark the three shadow tips. |
+| [x] | X.4 | 6B | exact | Draw a circle and mark its hour lines from 6 am to 6 pm, 15\ apart. |
+| [x] | X.5 | 6B | exact | Draw the style's triangle for 47, with a base of 8 squares. Measure its height. |
+| [x] | X.7 | 6B | exact | Fold a card: a level face, a style at 47, and a disk square to it at $N$. Mark $O$, $E$, $N$, $M$. |
+| [x] | X.10 | 6B | exact | Draw the dial face, one square to 1 in, with the noon line and the hour lines from 6 am to 6 pm. |
 
 ## Notes that do not answer "To think about" (367 plates)
 
@@ -314,4 +317,4 @@ Every plate's notes should end with a labeled "To think about." paragraph. These
 - **Grade 7 (69), done December 22:** I 2, 3, 4, 5, 6, 7, 9, 10; II 1, 2, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 6, 8, 9; V 1–10; VI 1, 2, 3, 4, 6, 7, 8, 9; VII 1, 2, 3, 4, 5, 6, 7, 8, 10; VIII 1, 2, 3, 4, 5, 7, 8; X 1–10
 - **Grade 8 (57), done December 22:** I 1–10; III 1, 2, 3, 4, 5, 6, 7, 9, 10; V 1, 2, 3, 4, 5, 7, 9, 10; VI 1, 2; VII 1–10; VIII 6, 7, 9; IX 1, 2, 4, 5, 6; X 1–10
 - **Grade 9 (84), done December 22:** I 1, 2, 3, 5, 6, 7, 8, 9, 10; II 1, 2, 3, 4, 6, 7, 8, 9, 10; III 1, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 7, 8, 9, 10; V 2, 3, 4, 5, 6, 8, 9, 10; VI 1, 2, 7, 10; VII 1–10; VIII 1, 2, 3, 4, 5, 6, 7, 8, 10; IX 2, 3, 4, 6, 7, 8, 9, 10; X 1–10
-- **Grade 10 (90):** I 1–10; II 1; III 1–10; IV 1–10; V 1–10; VI 1–10; VII 1–10; VIII 1–10; IX 1–10; X 1, 2, 3, 5, 6, 7, 8, 9, 10
+- **Grade 10 (80; Decad III already had its ten), done December 22:** I 1–10; II 1; IV 1–10; V 1–10; VI 1–10; VII 1–10; VIII 1–10; IX 1–10; X 1, 2, 3, 5, 6, 7, 8, 9, 10

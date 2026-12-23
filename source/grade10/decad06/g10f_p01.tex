@@ -29,11 +29,13 @@ Is a sine a side of a triangle, or a place on a circle?
 \end{minipage}
 \backhead{10}{1}{The circle of radius 1.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 5 squares. Draw arms at 30\textdegree, 150\textdegree, 210\textdegree, 330\textdegree; read each tip, divided by 5.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a circle of radius 5 squares. Draw arms at 30\textdegree, 150\textdegree, 210\textdegree, 330\textdegree; read each tip, divided by 5.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Show the new definition agrees with the old for acute $\theta$.}{{an arm of length 1 at acute $\theta$; drop its tip square to the east line}/{I.12},{a right triangle with hypotenuse 1}/{the arm is the radius},{height $= \sin\theta$, run $= \cos\theta$}/{opposite and adjacent over 1},{the tip is $(\cos\theta, \sin\theta)$}/{run across, height up}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{The tip at 135\textdegree?}{About $(-0.707, 0.707)$.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{The tip at 210\textdegree?}{About $(-0.866, -0.5)$.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the new definition agree with the old for acute angles?}{With hypotenuse 1, opposite over hypotenuse is just the height, and adjacent over hypotenuse just the run.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: mark a spoke on a wheel at home and follow its tip round.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[river,thick] (8,6) circle (5);\draw[kh] (2,6)--(14,6);\draw[kh] (8,0.5)--(8,11.5);\draw[kd] (8,6)--(12.33,8.5);\draw[kd] (8,6)--(3.67,8.5);\draw[kd] (8,6)--(3.67,3.5);\draw[kd] (8,6)--(12.33,3.5);\draw[river,thin,dashed] (12.33,8.5)--(3.67,8.5)--(3.67,3.5)--(12.33,3.5)--cycle;\fill[river] (8,6) circle (2.5pt);\fill[river] (12.33,8.5) circle (2.5pt);\fill[river] (3.67,8.5) circle (2.5pt);\fill[river] (3.67,3.5) circle (2.5pt);\fill[river] (12.33,3.5) circle (2.5pt);\node[kl,anchor=west] at (12.633,8.675) {($4.3$, $2.5$)};\node[kl,anchor=center] at (10.189,7.903) {30\textdegree};\node[kl,anchor=east] at (3.367,8.675) {($-4.3$, $2.5$)};\node[kl,anchor=center] at (5.811,7.903) {150\textdegree};\node[kl,anchor=east] at (3.367,3.325) {($-4.3$, $-2.5$)};\node[kl,anchor=center] at (5.811,4.097) {210\textdegree};\node[kl,anchor=west] at (12.633,3.325) {($4.3$, $-2.5$)};\node[kl,anchor=center] at (10.189,4.097) {330\textdegree};\end{scope}}
 \end{backpic}
 \end{document}

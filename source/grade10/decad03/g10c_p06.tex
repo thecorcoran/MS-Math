@@ -29,11 +29,13 @@ How many halvings until a chord looks straight as its arc?
 \end{minipage}
 \backhead{10}{6}{Half the arc.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 6 squares, a chord on 60\textdegree, and the chord of half its arc. Measure both.}
+\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a circle of radius 6 squares, a chord on 60\textdegree, and the chord of half its arc. Measure both.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the half-arc rule.}{{the radius through the arc's middle $M$ halves the chord at $N$, square}/{equal centre angles; I.4},{$AN = \tfrac{1}{2}$crd $\theta$; \ $ON = d = \sqrt{60^2 - AN^2}$}/{I.47},{$NM = 60 - d$}/{the radius less $ON$},{$AM^2 = AN^2 + NM^2$}/{I.47},{$AM = $ crd $\tfrac{\theta}{2}$}/{$M$ halves the arc}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{From crd 30\textdegree\ $\approx 31.06$, find crd 15\textdegree.}{About 15.66.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{From crd 72\textdegree\ $\approx 70.53$, find crd 36\textdegree.}{About 37.08.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why does the radius through $M$ meet the chord square?}{It halves the arc, so it halves the centre angle; such a radius is square to the chord (I.4).}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: halve an arc with a compass and check its chord.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=0.75]\draw[river,thick] (8,6) circle (6);\draw[kd] (11,11.196)--(5,11.196);\draw[kd] (5,11.196)--(8,12);\draw[kh] (8,6)--(11,11.196);\draw[kh] (8,6)--(5,11.196);\draw[kh] (8,6)--(8,12);\fill[river] (8,6) circle (2.5pt);\fill[river] (11,11.196) circle (2.5pt);\fill[river] (5,11.196) circle (2.5pt);\fill[river] (8,12) circle (2.5pt);\node[kl,anchor=center] at (9.4,10.5) {6};\node[kl,anchor=east] at (3.9,11.6) {3.1};\draw[river,thin] (4.1,11.6)--(6.5,11.598);\node[kl,anchor=center] at (8.95,9.4) {30\textdegree};\node[kl,anchor=center] at (7.05,9.4) {30\textdegree};\end{scope}}
 \end{backpic}
 \end{document}

@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -34,6 +35,9 @@ Read the front together on the first day. It tells the decad as a need and an an
 
 \subsection*{Pacing}
 About twenty days. Plates 5, 6 and 10 may each take three. Plate 5 has two figures to build and a proof with five steps, and its exact values are worth learning by heart. Plate 6 asks for a hand-made table of sines, measured from a drawing, and estimating between entries takes practice. Plate 10 has many steps on one roof, and the drawing with overhangs is slow. Plates 3 and 4 are lighter once plate 2 is understood. The 28 practice problems can be spread across the decad or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -68,6 +72,7 @@ About twenty days. Plates 5, 6 and 10 may each take three. Plate 5 has two figur
 \item No. Same angle, same shape, same ratio. Only the sides grow.
 \item \emph{Look back to Grade 9, Decad VI, plate 9: which rectangle holds the most.} 80 ft of fence makes a half-perimeter of 40 ft. The area $x(40 - x)$ is greatest when $x = 20$: a 20 by 20 square, 400 sq ft.
 \item \emph{Drawing.} Right triangles with legs 2 by 4, 3 by 6 and 4 by 8 squares. The hypotenuses should measure about $4.47$, $6.71$ and $8.94$ squares ($\sqrt{20}$, $\sqrt{45}$, $\sqrt{80}$). The small angle in each is about $26.6\dg$ (readings of $26\dg$ to $27\dg$ are fine). The point the drawing must show: the same small angle in all three, and short leg $\div$ hypotenuse about $0.45$ in each.
+\gfig{0.48}{\draw[kd] (0,0.7)--(8,0.7)--(8,4.7)--cycle;\draw[river,thin] (8,1.05)--(7.65,1.05)--(7.65,0.7);\node[kl,anchor=center] at (4,0.3) {8};\node[kl,anchor=west] at (8.2,2.7) {4};\node[kl,anchor=center] at (3.65,3.05) {8.9};\node[kl,anchor=center] at (1.35,1) {26.6\textdegree};\draw[kd] (0,5.4)--(6,5.4)--(6,8.4)--cycle;\draw[river,thin] (6,5.75)--(5.65,5.75)--(5.65,5.4);\node[kl,anchor=center] at (3,5) {6};\node[kl,anchor=west] at (6.2,6.9) {3};\node[kl,anchor=center] at (2.65,7.25) {6.7};\node[kl,anchor=center] at (1.35,5.7) {26.6\textdegree};\draw[kd] (7,6)--(11,6)--(11,8)--cycle;\draw[river,thin] (11,6.35)--(10.65,6.35)--(10.65,6);\node[kl,anchor=center] at (9,5.6) {4};\node[kl,anchor=west] at (11.2,7) {2};\node[kl,anchor=center] at (8.65,7.35) {4.5};\node[kl,anchor=center] at (8.35,6.3) {26.6\textdegree};}
 \item \emph{Proof panel: the ratio depends only on the angle.}
 \begin{itemize}
 \item Both triangles have a right angle and an equal angle $A$. Reason: given.
@@ -82,6 +87,7 @@ To count, the student's wording must reach ``all three angles equal'' through I.
 \item \emph{Why must it be true?} The two triangles have all three angles equal (the right angle, the given angle, and the third by I.32), so they are similar and their sides are proportional (VI.4). A weaker answer says ``they look the same'' without naming the third angle or the proportional sides.
 \item \emph{Your own.} Sample: ``The small set square in the drawer and the big triangle of the shed's corner brace both have a right angle and a $45\dg$ angle. The small one has legs 4 in, the brace 18 in.'' Look for a right angle in each, one more angle matched, and a ratio checked (here legs equal in both).
 \end{enumerate}
+\textit{To think about.} Because making a triangle larger changes every side by the same factor, and a factor shared by two sides drops out when one is divided by the other. What is left depends only on the shape, and one acute angle fixes the shape of a right triangle. So the ratio can be written down once in a table and used for a tree, a roof or a mountain.
 
 %==================================================
 \plate{2}{What is a sine?}
@@ -102,6 +108,7 @@ To count, the student's wording must reach ``all three angles equal'' through I.
 \item \emph{Why must it be true?} The right angle is the largest angle of the triangle, so the side facing it, the hypotenuse, is the longest side (I.19). A side divided by a longer side is less than 1. A weaker answer says only ``the hypotenuse is biggest'' without saying why.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our stepladder leg is 6 ft long and its top is 5.6 ft up. $\sin A = 5.6 \div 6 \approx 0.93$.'' Look for a length along the slope (the hypotenuse), a height (opposite), and the division the right way round. A calculator check: $\sin^{-1} 0.93 \approx 68\dg$, which can wait for plate 7.
 \end{enumerate}
+\textit{To think about.} It is part of how we came by the idea, though not part of the proof. ``Sine'' does not tell you what a sine is; the triangle does. But the story shows that people in several lands and tongues found the same thing worth keeping, and that even a mistaken translation did not spoil it, because what it named stayed the same. A student may fairly say no, if he gives the reason.
 
 %==================================================
 \plate{3}{What is a cosine?}
@@ -116,6 +123,7 @@ To count, the student's wording must reach ``all three angles equal'' through I.
 \item It shrinks, from 1 at $0\dg$ (the adjacent side is nearly the whole hypotenuse) to 0 at $90\dg$.
 \item \emph{Look back to Grade 9, Decad VII, plate 4: moving the vertex.} $y = (x - 2)^2 + 7$ has its vertex at $(2, 7)$.
 \item \emph{Drawing.} Hypotenuse 10 squares at $40\dg$ to the base. The base (adjacent) should measure about $7.7$ squares and the upright leg about $6.4$. Divided by 10: $\cos 40\dg \approx 0.766$ and $\sin 40\dg \approx 0.643$. Readings within about $0.1$ square are fine. The other acute angle is $50\dg$, and the base is opposite it: $\sin 50\dg \approx 0.766$ too.
+\gfig{0.48}{\draw[kd] (1,1)--(8.66,1)--(8.66,7.428)--cycle;\draw[river,thin] (8.66,1.35)--(8.31,1.35)--(8.31,1);\node[kl,anchor=center] at (4.83,0.6) {7.7};\node[kl,anchor=west] at (8.86,4.214) {6.4};\node[kl,anchor=center] at (4.48,4.564) {10};\node[kl,anchor=center] at (2.35,1.3) {40\textdegree};\node[kl,anchor=center] at (8.25,6.4) {50\textdegree};}
 \item \emph{Proof panel: $\cos A = \sin(90\dg - A)$.}
 \begin{itemize}
 \item The acute angles $A$ and $B$ make $90\dg$. Reason: I.32; with the right angle they make $180\dg$.
@@ -129,6 +137,7 @@ To count, the student's wording must say both that the acute angles add to $90\d
 \item \emph{Why must it be true?} The two acute angles make $90\dg$, and the side next to $A$ is the side opposite $B = 90\dg - A$, so the same fraction is the cosine of one and the sine of the other. A weaker answer quotes the rule without naming the shared side.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A 6 ft board leaned on the shed, its foot 2.5 ft out. $\cos A = 2.5 \div 6 \approx 0.42$.'' Look for the foot as the adjacent side, the board as hypotenuse, and the division the right way round.
 \end{enumerate}
+\textit{To think about.} Because we often need both legs of the same triangle, and it is simpler to stay with one angle than to turn to the other each time. The name tells its own story: the sine of the \emph{complement}. The second name adds no new fact, but it saves a step, and later, when angles pass $90\dg$, the two come to stand for height and run.
 
 %==================================================
 \plate{4}{What is a tangent?}
@@ -143,6 +152,7 @@ To count, the student's wording must say both that the acute angles add to $90\d
 \item Yes. Past $45\dg$ the rise is longer than the run, so the ratio passes 1, and it grows without limit as the angle nears $90\dg$.
 \item \emph{Look back to Grade 9, Decad VII, plate 6: where the curve crosses the line.} $x^2 - 5x + 6 = (x - 2)(x - 3)$, so the zeros are 2 and 3.
 \item \emph{Drawing.} From one point, a line going 2 across and 1 up (slope $\tfrac12$), one going 1 and 1 (slope 1), one going 1 across and 2 up (slope 2). The angles with the level should read about $26.6\dg$, $45\dg$ and $63.4\dg$. Doubling the slope does not double the angle: that is worth remarking.
+\gfig{0.48}{\draw[kh] (1,1)--(12,1);\draw[kd] (1,1)--(11,6);\draw[kd] (1,1)--(9,9);\draw[kd] (1,1)--(5,9);\fill[river] (1,1) circle (2.5pt);\draw[river,thin] (3.6,1) arc (0:26.565:2.6);\draw[river,thin] (5,1) arc (0:45:4);\draw[river,thin] (6.4,1) arc (0:63.435:5.4);\node[kl,anchor=center] at (4.2,1.55) {26.6\textdegree};\node[kl,anchor=center] at (4.6,3.5) {45\textdegree};\node[kl,anchor=center] at (4.6,6) {63.4\textdegree};\node[kl,anchor=center] at (11,5.4) {$\tfrac{1}{2}$};\node[kl,anchor=center] at (9.3,8.6) {1};\node[kl,anchor=center] at (5.3,8.6) {2};}
 \item \emph{Proof panel: the slope of the arm is $\tan A$.}
 \begin{itemize}
 \item From the corner, go 1 across and up to the arm. Reason: this makes a right triangle.
@@ -156,6 +166,7 @@ To count, the student's wording must name the rise as the opposite side and the 
 \item \emph{Why must it be true?} In a right triangle with a $45\dg$ angle the other acute angle is also $45\dg$; equal angles face equal sides (I.6), so rise equals run and the ratio is 1. A weaker answer says ``because it is half of $90\dg$'' without the equal sides.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The ramp to the shop door rises 8 in over 6 ft (72 in) of run. Slope $= 8 \div 72 \approx 0.11$.'' Look for rise and run in the same units and the rise on top.
 \end{enumerate}
+\textit{To think about.} The sine and cosine compare a leg with the hypotenuse, which is always the longest side, so they never reach past 1. The tangent compares one leg with the other. As the arm steepens, the leg below shrinks toward nothing while the rise does not, so the ratio passes any number you name. At $90\dg$ there is no run left to divide by.
 
 %==================================================
 \plate{5}{Which angles have exact ratios?}
@@ -170,6 +181,7 @@ To count, the student's wording must name the rise as the opposite side and the 
 \item The diagonal is $\sqrt2$ times the side, so the side is $10 \div \sqrt2 = 5\sqrt2 \approx 7.07$.
 \item \emph{Look back to Grade 9, Decad VIII, plate 2: how far a chord is from the centre.} Half the chord is 6; with the radius 10 as hypotenuse, the distance is $\sqrt{100 - 36} = 8$.
 \item \emph{Drawing.} An equilateral triangle of side 8 squares, halved by a line from the top to the middle of the base. The height should measure about $6.9$ squares (exactly $4\sqrt3 \approx 6.93$). Each half has hypotenuse 8, short leg 4: $\sin 30\dg = \tfrac48 = \tfrac12$, and $\sin 60\dg \approx 6.9 \div 8 \approx 0.87$.
+\gfig{0.48}{\draw[kd] (2,1)--(10,1)--(6,7.928)--cycle;\draw[kh] (6,7.928)--(6,1);\draw[river,thin] (6.35,1)--(6.35,1.35)--(6,1.35);\node[kl,anchor=center] at (4,0.6) {4};\node[kl,anchor=center] at (8,0.6) {4};\node[kl,anchor=center] at (3.5,4.8) {8};\node[kl,anchor=center] at (8.5,4.8) {8};\node[kl,anchor=west] at (6.15,3.6) {6.9};\node[kl,anchor=center] at (3,1.35) {60\textdegree};\node[kl,anchor=center] at (5.55,6) {30\textdegree};}
 \item \emph{Proof panel: $\sin 30\dg = \tfrac12$ and $\sin 60\dg = \tfrac{\sqrt3}{2}$.}
 \begin{itemize}
 \item An equilateral triangle of side 2 has angles of $60\dg$. Reason: I.5 makes its angles equal, and I.32 makes them add to $180\dg$.
@@ -184,6 +196,7 @@ To count, the student's wording must show why the halving line is square to the 
 \item \emph{Why must it be true?} The side opposite $30\dg$ is half the base of the equilateral triangle, and the hypotenuse is a whole side of it; the sides are equal, so the ratio is exactly one half. A weaker answer says ``because $30$ is half of $60$'', which is not the reason (and $\sin 60\dg$ is not $2 \times \sin 30\dg$).
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A floor tile cut corner to corner: side 12 in, diagonal $17$ in. $12 \div 17 \approx 0.706$, close to $\sin 45\dg \approx 0.707$.'' Look for a real $45\dg$ or $30\dg$ angle, two measured sides, and a comparison with the exact value.
 \end{enumerate}
+\textit{To think about.} An exact ratio needs a figure whose sides we can find by proof, and only a few figures give them: the square, the equilateral triangle, and, with more work, the regular pentagon. Halving an angle and combining angles (Decads III and IV) give more, but the ratios soon become roots within roots. For most angles a decimal, as close as we please, is all that can usefully be written.
 
 %==================================================
 \plate{6}{How is a table of ratios made?}
@@ -198,6 +211,7 @@ To count, the student's wording must show why the halving line is square to the 
 \item The sine's steps get smaller as the angle grows (from $0.174$ for the first $10\dg$ to $0.015$ for the last). The curve bends downward, so the straight line between two entries runs just below it, and a halfway estimate falls a little short.
 \item \emph{Look back to Grade 9, Decad VIII, plate 4: the angle in a half circle is right.} The arms meet at a right angle, so $\sqrt{17^2 - 8^2} = \sqrt{225} = 15$.
 \item \emph{Drawing.} A quarter circle of radius 10 squares, with points every $10\dg$. The heights should read about $1.7$, $3.4$, $5.0$, $6.4$, $7.7$, $8.7$, $9.4$, $9.8$, $10$ for $10\dg$ to $90\dg$. Divided by 10 these are the table on the plate. Readings within $0.1$ or $0.2$ square are good for a ruler.
+\gfig{0.36}{\draw[kd] (11,1)--(1,1)--(1,11);\draw[kd] (11,1) arc (0:90:10);\draw[kh] (10.848,1)--(10.848,2.736);\fill[river] (10.848,2.736) circle (2.5pt);\node[kl,anchor=west] at (11.193,2.797) {10\textdegree: 1.7};\draw[kh] (10.397,1)--(10.397,4.42);\fill[river] (10.397,4.42) circle (2.5pt);\node[kl,anchor=west] at (10.726,4.54) {3.4};\draw[kh] (9.66,1)--(9.66,6);\fill[river] (9.66,6) circle (2.5pt);\node[kl,anchor=west] at (9.963,6.175) {5.0};\draw[kh] (8.66,1)--(8.66,7.428);\fill[river] (8.66,7.428) circle (2.5pt);\node[kl,anchor=west] at (8.929,7.653) {6.4};\draw[kh] (7.428,1)--(7.428,8.66);\fill[river] (7.428,8.66) circle (2.5pt);\node[kl,anchor=west] at (7.653,8.929) {7.7};\draw[kh] (6,1)--(6,9.66);\fill[river] (6,9.66) circle (2.5pt);\node[kl,anchor=west] at (6.175,9.963) {8.7};\draw[kh] (4.42,1)--(4.42,10.397);\fill[river] (4.42,10.397) circle (2.5pt);\node[kl,anchor=south] at (4.54,10.726) {9.4};\draw[kh] (2.736,1)--(2.736,10.848);\fill[river] (2.736,10.848) circle (2.5pt);\node[kl,anchor=south] at (2.797,11.193) {9.8};\draw[kh] (1,1)--(1,11);\fill[river] (1,11) circle (2.5pt);\node[kl,anchor=south] at (1,11.35) {10};}
 \item \emph{Proof panel: the height at angle $A$ is $10 \sin A$.}
 \begin{itemize}
 \item A point $P$ on the circle, at angle $A$ from the base. Reason: the figure.
@@ -211,6 +225,7 @@ To count, the student's wording must name $OP$ as a radius (so the hypotenuse is
 \item \emph{Why must it be true?} On a circle of radius 10, every point's height over the radius is the sine of its angle, so one drawing gives every angle at once. A weaker answer says ``you measure all the heights'' without saying why a height divided by 10 is a sine.
 \item \emph{Your own.} The table compared with the plate's: a good answer lists both, notes the largest difference (often $0.01$ or $0.02$), and says where it was worst (often the steep end near $80\dg$, where the heights are hard to read).
 \end{enumerate}
+\textit{To think about.} As far as your ruler: about one part in a hundred. That is good enough to check a sum or to set a fence post, and not good enough for the moon. The honest thing is to say how far it can be trusted. Ptolemy did not measure his table; he worked it out from Euclid's figures, which is why it could be trusted much farther than any drawing (Decad III).
 
 %==================================================
 \plate{7}{How do you find the angle from the sides?}
@@ -231,6 +246,7 @@ To count, the student's wording must name $OP$ as a radius (so the hypotenuse is
 \item \emph{Why must it be true?} From $0\dg$ to $90\dg$ the sine only grows (plate 6's table rises at every step), so no two acute angles have the same sine. A weaker answer says ``the calculator gives one answer'', which describes the machine, not the reason.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our basement stairs rise 7.5 in per step and run 10 in. $\tan A = 0.75$, $A \approx 36.9\dg$.'' Look for rise and run in the same units, the tangent chosen, and an angle that makes sense (stairs are usually between $30\dg$ and $40\dg$).
 \end{enumerate}
+\textit{To think about.} Because they lay it out with a framing square, not a protractor. ``5 in 12'' tells the hand what to do: 12 along one arm, 5 up the other, and draw the line. It also gives the rise at once from the run. The degrees would have to be turned back into those two numbers before a board could be cut.
 
 %==================================================
 \plate{8}{How far is the sun?}
@@ -245,6 +261,7 @@ To count, the student's wording must name $OP$ as a radius (so the hypotenuse is
 \item $239{,}000 \div 0.0523 \approx 4{,}570{,}000$: about $4.6$ million miles. (The true figure is about 93 million.)
 \item \emph{Look back to Grade 9, Decad IX, plate 4: how tall is the tree.} The shadows are in the same ratio as the heights: $6 : 9 = h : 36$, so $h = 36 \times 6 \div 9 = 24$ ft.
 \item \emph{Drawing.} A right angle at the moon, $80\dg$ at the earth. With earth to moon drawn as 2 squares, earth to sun should measure about $11.5$ squares: the sun about $5.8$ times as far. ($1 \div \cos 80\dg \approx 5.76$.) A long sheet or a short moon line helps; the point is how fast the sun runs away as the angle grows.
+\gfig{0.48}{\draw[kd] (0.4,3)--(0.4,5)--(11.743,3)--cycle;\draw[river,thin] (0.7,3)--(0.7,3.3)--(0.4,3.3);\fill[river] (0.4,3) circle (2.5pt);\fill[river] (0.4,5) circle (2.5pt);\fill[river] (11.743,3) circle (2.5pt);\node[kl,anchor=west] at (0.4,2.55) {moon};\node[kl,anchor=west] at (0.4,5.45) {earth};\node[kl,anchor=east] at (11.7,2.55) {sun};\node[kl,anchor=west] at (0.55,4) {2};\node[kl,anchor=west] at (1.1,4.45) {80\textdegree};\node[kl,anchor=center] at (6.5,4.4) {11.5};\node[kl,anchor=center] at (6,2.55) {11.3};\node[kl,anchor=center] at (6,6.6) {$11.5 \div 2 \approx 5.8$ times as far};}
 \item \emph{Proof panel: sun $\div$ moon $= 1 \div \cos E$.}
 \begin{itemize}
 \item Sunlight meets the half moon square to our sight. Reason: the edge between light and dark lies along our line of sight.
@@ -259,6 +276,7 @@ To count, the student's wording must say why the angle at the moon is right, and
 \item \emph{Why must it be true?} We see the line between light and dark as straight, edge-on, so our line of sight lies in the plane that divides the lit half from the dark; the sunlight falls square to that plane, so it meets our line of sight at a right angle. A weaker answer says ``half moon means a right angle'' without the edge-on reason.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``At 4 pm on the first-quarter day, the moon was high in the south-east and the sun low in the south-west. Arms spread, I guessed the angle between them at about $90\dg$.'' Look for an honest estimate and a remark that a hand-held estimate cannot tell $87\dg$ from $89.85\dg$. Never look at the sun directly; point at it with an arm only.
 \end{enumerate}
+\textit{To think about.} The reasoning was right and the measurement was not. He took the angle as $87\dg$; it is about $89.85\dg$. So close to a right angle a small slip makes a very large difference, and he got about 19 times where the truth is near 390. He was right that the sun is much farther than the moon, and so much larger. A good answer keeps the two apart: a sound argument can carry a poor number to a poor result.
 
 %==================================================
 \plate{9}{How do you measure without a shadow?}
@@ -273,6 +291,7 @@ To count, the student's wording must say why the angle at the moon is right, and
 \item $30 \tan 45\dg + 5 = 30 + 5 = 35$ ft.
 \item \emph{Look back to Grade 9, Decad IX, plate 6: the height to the hypotenuse.} $h^2 = pq = 2 \times 18 = 36$, so $h = 6$.
 \item \emph{Drawing.} One square to 10 ft: the eye 5 squares from the fir and half a square up; a line at $58\dg$ from the eye's level meets the tree about 8 squares above the eye, so the top is about $8.5$ squares up: 85 ft. Within half a square (5 ft) is good.
+\gfig{0.48}{\draw[kd] (0,0)--(12,0);\draw[kd] (8,0)--(8,8.502);\draw[kh] (3,0.5)--(8,8.502);\draw[kh] (3,0.5)--(8,0.5);\draw[kd] (3,0)--(3,0.5);\fill[river] (3,0.5) circle (2.5pt);\fill[river] (8,8.502) circle (2.5pt);\node[kl,anchor=center] at (4,0.95) {58\textdegree};\node[kl,anchor=east] at (2.8,0.55) {eye};\node[kl,anchor=west] at (8.2,4.4) {8.5 squares: 85 ft};\node[kl,anchor=center] at (6,0.95) {50 ft};}
 \item \emph{Proof panel: height $= d \tan E + e$.}
 \begin{itemize}
 \item The level line from the eye meets the tree square. Reason: the tree stands upright.
@@ -286,6 +305,7 @@ To count, the student's wording must place the right angle at the level of the e
 \item \emph{Why must it be true?} The right triangle has its corner at the eye's level, so the tangent gives only the part of the height above the eye; the part below, from the ground to the eye, must be added. A weaker answer says ``because you are standing'' without the triangle.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Paced 66 ft from the flagpole, sighted the top at $35\dg$, eye 5 ft up. $66 \times 0.700 + 5 \approx 51$ ft.'' Look for a measured distance, an angle read from level, the eye height added, and if possible a second sighting from another distance as a check.
 \end{enumerate}
+\textit{To think about.} Either is good on the right day. A shadow needs a clear sun and level ground, but there is no eye height to forget and no angle to misread. A sighting works under cloud and across a creek, but a slip of one degree on a steep sight moves the answer by several feet. Do both, and trust the height more if they agree.
 
 %==================================================
 \plate{10}{Pitching the woodshed roof}
@@ -300,6 +320,7 @@ To count, the student's wording must place the right angle at the level of the e
 \item Half span 6 ft at 8 in 12: rise $= 6 \times \tfrac{8}{12} = 4$ ft. $\tan A = \tfrac{8}{12}$, $A \approx 33.7\dg$.
 \item \emph{Look back to Grade 9, Decad IX, plate 9: how wide is the creek.} The two triangles are similar, so across $: 50 = 7 : 10$, and across $= 50 \times 7 \div 10 = 35$ ft.
 \item \emph{Drawing.} One square to 1 ft. The walls 12 squares apart; the ridge $2.5$ squares above the wall tops at the middle; each rafter carried 1 square past the wall, level, which drops it about $0.4$ square ($1 \times \tfrac{5}{12}$) below the wall top. The angle at the eave should read about $22\dg$ to $23\dg$ ($22.6\dg$).
+\gfig{0.36}{\draw[kd] (2,2)--(2,6);\draw[kd] (14,2)--(14,6);\draw[kh] (1,2)--(15,2);\draw[kd] (1,5.583)--(8,8.5)--(15,5.583);\draw[kd] (2,6)--(14,6);\draw[kh] (8,8.5)--(8,6);\draw[river,thin] (8.35,6)--(8.35,6.35)--(8,6.35);\fill[river] (2,6) circle (2.5pt);\fill[river] (14,6) circle (2.5pt);\fill[river] (8,8.5) circle (2.5pt);\node[kl,anchor=center] at (5.2,6.5) {22.6\textdegree};\node[kl,anchor=west] at (8.2,7.1) {2.5};\node[kl,anchor=center] at (5,5.5) {6};\node[kl,anchor=center] at (11,5.5) {6};\node[kl,anchor=center] at (1.1,4.9) {1};\node[kl,anchor=center] at (14.9,4.9) {1};\node[kl,anchor=center] at (4.4,7.9) {6.5};\node[kl,anchor=center] at (8,1.4) {12 ft};}
 \item \emph{Proof panel: the rafter to the ridge is 6.5 ft, two ways.}
 \begin{itemize}
 \item Rise 2.5, run 6. Reason: 5 in 12 over half the span, $6 \times \tfrac{5}{12} = 2.5$.
@@ -346,5 +367,6 @@ To count, the student's wording must give both ways and show they agree; the cos
 \item Rafter $= \sqrt{5^2 + 2.5^2} = \sqrt{31.25} \approx 5.59$ ft.
 \item Sun over moon $= 1 \div \cos 85\dg \approx 1 \div 0.0872 \approx 11.5$.
 \end{enumerate}
+\textit{To think about.} A whole-number pitch can be set on a framing square, remembered, and called up to someone on a ladder. Every rafter is then cut from the same two numbers, and they match. The angle that comes out, such as $22.6\dg$, is an awkward number, but no one on the roof needs it.
 
 \end{document}

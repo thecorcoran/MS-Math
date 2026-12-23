@@ -28,11 +28,13 @@ Why do the old chord rule and the new sine rule agree?
 \end{minipage}
 \backhead{10}{7}{Half angles.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw a circle of radius 10. Mark 60\textdegree\ and 30\textdegree; measure both heights.}
+\gridin[0.4]{0.4}{2.2}{12.3}{9.3}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw a circle of radius 10. Mark 60\textdegree\ and 30\textdegree; measure both heights.}
 \proofpanel{13.55}{0}{26.65}{11.9}{\textbf{7.}\enspace Prove the half-angle rule.}{{$\cos 2A = \cos^2 A - \sin^2 A$}/{plate 6},{$\cos^2 A = 1 - \sin^2 A$}/{I.47, divided by the square on the hypotenuse},{$\cos 2A = 1 - 2\sin^2 A$}/{put in},{$\sin^2 A = \tfrac{1 - \cos 2A}{2}$}/{equals from equals, then halved},{$\sin^2\tfrac{A}{2} = \tfrac{1 - \cos A}{2}$}/{write $\tfrac{A}{2}$ for $A$}}
 \panel{0}{12.35}{9.7}{11.9}{\bx{8}{$\sin 30\text{\textdegree}$ from $\cos 60\text{\textdegree}$?}{$\sqrt{0.25} = 0.5$.}}
 \panel{10.15}{12.35}{9.7}{11.9}{\bx{9}{$\cos 22.5\text{\textdegree}$ from $\cos 45\text{\textdegree}$?}{About 0.9239.}}
 \panel{20.3}{12.35}{9.7}{11.9}{\bx{10}{Why take the positive root?}{Half of an angle less than 180\textdegree\ is acute, and its sine is positive.}}
 \panel{30.45}{12.35}{9.75}{11.9}{\bx{11}{Your own: halve an angle three times and find each sine.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[shift={(0,-0.1)},scale=0.4]\draw[river,thick] (12,11.5) circle (10);\draw[kh] (2,11.5)--(22,11.5);\fill[river] (12,11.5) circle (2.5pt);\draw[kd] (12,11.5)--(17,20.16);\draw[kh] (17,20.16)--(17,11.5);\fill[river] (17,20.16) circle (2.5pt);\node[kl,anchor=west] at (17.35,20.766) {60\textdegree: 8.7 up};\draw[kd] (12,11.5)--(20.66,16.5);\draw[kh] (20.66,16.5)--(20.66,11.5);\fill[river] (20.66,16.5) circle (2.5pt);\node[kl,anchor=west] at (21.266,16.85) {30\textdegree: 5 up};\end{scope}}
 \end{backpic}
 \end{document}

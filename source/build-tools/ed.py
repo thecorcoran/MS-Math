@@ -37,7 +37,7 @@ class Dec:
     def key(s,k,col,row,code,n=None,scale=.48,notes=True,cell=1):
         if cell!=1:
             s.paper(k,cell,col);t=open(s.path(k)).read()
-            open(s.path(k),'w').write(t.replace('\\end{backpic}',f'\\keygrid{{{col}}}{{{row}}}{{\\begin{{scope}}[scale={cell}]{code.strip()}\\end{{scope}}}}\n\\end{{backpic}}'))
+            open(s.path(k),'w').write(t.replace('\\end{backpic}',f'\\keygrid{{{col}}}{{{row}}}{{\\begin{{scope}}[{"shift={(0,-0.1)}," if cell==.4 else ""}scale={cell}]{code.strip()}\\end{{scope}}}}\n\\end{{backpic}}'))
             if notes: s.fig(k,n or 6+col+3*row,f'\\gfig{{{round(scale*cell,3)}}}{{{code.strip()}}}')
             return
         return s.key1(k,col,row,code,n,scale,notes)
@@ -75,3 +75,12 @@ class Dec:
         t=t.replace(r'\emph{To think about} (why 12): a',r'\emph{To think about.} Why 12: a')
         t,n=re.subn(r'(?m)^(?:\\emph\{To think about[.:]\}|\\textit\{To think about:\}|\\textbf\{To think about\.\}|To think about:) ?(.)',lambda m:r'\textit{To think about.} '+m[1].upper(),t)
         open(p,'w').write(t);return n
+
+    def hist(s,H):
+        """a History paragraph after The point, in notes that had none"""
+        p=s.path('notes');t=open(p).read();assert '\\newcommand{\\hist}' not in t,p
+        t=t.replace(r'\newcommand{\point}',r'\newcommand{\hist}{\par\textbf{History.}\enspace}'+'\n'+r'\newcommand{\point}',1)
+        for k,x in H.items():
+            i=t.index(f'\\plate{{{k}}}');j=t.index('\\watch',i);assert '\\plate' not in t[i+5:j],k
+            t=t[:j]+'\\hist '+x.strip()+'\n'+t[j:]
+        open(p,'w').write(t)
