@@ -2,11 +2,13 @@
 
 Settled December 22, 2026 against commit 913ea38. Tick an item only after its page has been rebuilt, looked at, and second-checked.
 
+Decided December 22: the letter-size teacher's notes are the one book a parent needs, with every drawing beside its answer. The 11 x 17 key is an optional extra. Drawings already in a key are copied into the notes as each decad is done.
+
 ## Single fixes
 
 - [ ] G9 IV notes: "48,000 ÷ 60 = 400" should be "24,000 ÷ 60 = 400"
-- [ ] G6 VIII.5: place names cover axis numbers and dots
-- [ ] G6 VIII.7, VIII.8 and IX.5: axis numbers covered by the figure or by each other
+- [x] G6 VIII.5: place names cover axis numbers and dots
+- [x] G6 VIII.7, VIII.8 and IX.5: axis numbers covered by the figure or by each other
 - [ ] G7 I.2 box 8, I.3 box 7, II.1 box 8: number-line ticks too close together to use
 - [ ] G7 III.4 box 7: the graph's axis runs into the question
 - [ ] G7 VIII.4 key: box 6 says "about 46 to 50", box 9 says 46 to 54; the true area is 50.24
@@ -14,8 +16,8 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 - [ ] G10 III.7: the 1/2 touches the line below
 - [ ] G10 IX notes, plates 4-9: titles differ from the plates
 - [ ] G10 VI-VIII notes: no history on any of the 30 plates
-- [ ] G6 X.10: "To think about" is a statement, not a question
-- [ ] All plate backs: decad missing from the header
+- [x] G6 X.10: "To think about" is a statement, not a question
+- [ ] All plate backs: decad missing from the header (Grade 6 done)
 
 ## Drawn answers missing from the key (255 problems on 198 plates)
 
@@ -26,27 +28,27 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 
 | Done | Plate | Problem | Kind | Asks for |
 | --- | --- | --- | --- | --- |
-| [ ] | I.2 | 10B | exact | Why must a ÷ 1/n equal a × n? Draw it for one case, then say why it always works. |
-| [ ] | II.1 | 6B | exact | Find every rectangle for each number from 1 to 20. Draw them on the grid. Circle the primes. |
-| [ ] | II.5 | 6B | exact | Marks on the printed number line |
-| [ ] | II.5 | 7B | exact | Marks on the printed number line |
-| [ ] | II.5 | 8B | exact | Marks on the printed number line |
-| [ ] | III.1 | 2F | exact | Which is longer, 0.7 m or 0.65 m? Draw both on a meter stick. |
-| [ ] | III.5 | 1F | exact | $0.5 \times 0.6$. Shade it on a hundred-square. |
-| [ ] | IV.1 | 7B | exact | Draw a mix of 3 parts sand to 1 part cement. What fraction is cement? |
-| [ ] | IV.1 | 8B | exact | Is a mix of 4 to 6 the same as 2 to 3? Draw both. |
-| [ ] | IV.3 | 6B | exact | Marks on the printed double number line |
-| [ ] | IV.3 | 7B | exact | Marks on the printed double number line |
-| [ ] | IV.3 | 8B | exact | Marks on the printed double number line |
-| [ ] | IV.5 | 1F | exact | A walker goes 3 miles an hour. Plot 0 to 4 hours. How far in $2 1/2$ hours? |
-| [ ] | IV.5 | 2F | exact | Plot (2, 5), (4, 10), (6, 15). Is (8, 20) on the same line? Is (5, 13)? |
-| [ ] | IV.8 | 8B | exact | Draw 2 : 3 and 3 : 5 with squares, and shade the concentrate. |
-| [ ] | IV.10 | 7B | exact | Draw a double number line for flour and salt. How much salt for 1250 g of flour? |
-| [ ] | VI.5 | 10B | exact | Why must the 3 in $3(x + 4)$ multiply both the $x$ and the 4? Draw the rectangle. |
-| [ ] | VIII.1 | 1F | exact | Draw a thermometer line from $-5$ to 5. Mark 3, $-4$, 0, and $-1.5$. |
-| [ ] | VIII.2 | 8B | exact | Mark $-3.5$ and its opposite. |
-| [ ] | VIII.2 | 2F | exact | Mark 4 and its opposite on a number line. How far apart are they? |
-| [ ] | VIII.5 | 1F | exact | Draw axes from $-5$ to 5 and plot $(2, -3)$, $(-4, 4)$, $(0, -2)$, and $(-1, 0)$. |
+| [x] | I.2 | 10B | exact | Why must a ÷ 1/n equal a × n? Draw it for one case, then say why it always works. |
+| [x] | II.1 | 6B | exact | Find every rectangle for each number from 1 to 20. Draw them on the grid. Circle the primes. |
+| [x] | II.5 | 6B | exact | Marks on the printed number line |
+| [x] | II.5 | 7B | exact | Marks on the printed number line |
+| [x] | II.5 | 8B | exact | Marks on the printed number line |
+| [x] | III.1 | 2F | exact | Which is longer, 0.7 m or 0.65 m? Draw both on a meter stick. |
+| [x] | III.5 | 1F | exact | $0.5 \times 0.6$. Shade it on a hundred-square. |
+| [x] | IV.1 | 7B | exact | Draw a mix of 3 parts sand to 1 part cement. What fraction is cement? |
+| [x] | IV.1 | 8B | exact | Is a mix of 4 to 6 the same as 2 to 3? Draw both. |
+| [x] | IV.3 | 6B | exact | Marks on the printed double number line |
+| [x] | IV.3 | 7B | exact | Marks on the printed double number line |
+| [x] | IV.3 | 8B | exact | Marks on the printed double number line |
+| [x] | IV.5 | 1F | exact | A walker goes 3 miles an hour. Plot 0 to 4 hours. How far in $2 1/2$ hours? |
+| [x] | IV.5 | 2F | exact | Plot (2, 5), (4, 10), (6, 15). Is (8, 20) on the same line? Is (5, 13)? |
+| [x] | IV.8 | 8B | exact | Draw 2 : 3 and 3 : 5 with squares, and shade the concentrate. |
+| [x] | IV.10 | 7B | exact | Draw a double number line for flour and salt. How much salt for 1250 g of flour? |
+| [x] | VI.5 | 10B | exact | Why must the 3 in $3(x + 4)$ multiply both the $x$ and the 4? Draw the rectangle. |
+| [x] | VIII.1 | 1F | exact | Draw a thermometer line from $-5$ to 5. Mark 3, $-4$, 0, and $-1.5$. |
+| [x] | VIII.2 | 8B | exact | Mark $-3.5$ and its opposite. |
+| [x] | VIII.2 | 2F | exact | Mark 4 and its opposite on a number line. How far apart are they? |
+| [x] | VIII.5 | 1F | exact | Draw axes from $-5$ to 5 and plot $(2, -3)$, $(-4, 4)$, $(0, -2)$, and $(-1, 0)$. |
 | [x] | IX.1 | 6B | exact | Draw a parallelogram with base 7 and height 3. Find its area. |
 | [x] | IX.1 | 7B | exact | Draw one with base 9 and height $2 1/2$. Find its area. |
 | [x] | IX.1 | 8B | exact | A parallelogram has area 48 and base 8. Draw it. What is its height? |
@@ -65,10 +67,10 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 | [x] | IX.8 | 6B | exact | Draw the net of a pyramid with base 3 and slant height 3. Surface area? |
 | [x] | IX.10 | 6B | exact | Draw the floor plan to scale, one square for each foot. |
 | [x] | IX.10 | 7B | exact | Draw one end wall, gable and all, to scale. |
-| [ ] | X.4 | 8B | exact | Draw problem 7 as weights on a board. Why does one 10 balance three 2s? |
-| [ ] | X.7 | 6B | exact | Histogram on the printed grid |
-| [ ] | X.7 | 7B | exact | Histogram on the printed grid |
-| [ ] | X.7 | 8B | exact | Histogram on the printed grid |
+| [x] | X.4 | 8B | exact | Draw problem 7 as weights on a board. Why does one 10 balance three 2s? |
+| [x] | X.7 | 6B | exact | Histogram on the printed grid |
+| [x] | X.7 | 7B | exact | Histogram on the printed grid |
+| [x] | X.7 | 8B | exact | Histogram on the printed grid |
 
 ### Grade 7
 
@@ -306,7 +308,7 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 
 Every plate's notes should end with a labeled "To think about." paragraph. These have none, or only point at the question.
 
-- **Grade 6 (67):** I 1–10; III 1–10; IV 2, 3, 4, 5, 6, 7, 8, 9; V 1, 2; VI 1–10; VII 1, 2, 4, 5, 7, 8, 10; VIII 1, 2, 3, 5, 6, 7, 8, 9, 10; IX 1; X 1–10
+- **Grade 6 (67), done December 22:** I 1–10; III 1–10; IV 2, 3, 4, 5, 6, 7, 8, 9; V 1, 2; VI 1–10; VII 1, 2, 4, 5, 7, 8, 10; VIII 1, 2, 3, 5, 6, 7, 8, 9, 10; IX 1; X 1–10
 - **Grade 7 (69):** I 2, 3, 4, 5, 6, 7, 9, 10; II 1, 2, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 6, 8, 9; V 1–10; VI 1, 2, 3, 4, 6, 7, 8, 9; VII 1, 2, 3, 4, 5, 6, 7, 8, 10; VIII 1, 2, 3, 4, 5, 7, 8; X 1–10
 - **Grade 8 (57):** I 1–10; III 1, 2, 3, 4, 5, 6, 7, 9, 10; V 1, 2, 3, 4, 5, 7, 9, 10; VI 1, 2; VII 1–10; VIII 6, 7, 9; IX 1, 2, 4, 5, 6; X 1–10
 - **Grade 9 (84):** I 1, 2, 3, 5, 6, 7, 8, 9, 10; II 1, 2, 3, 4, 6, 7, 8, 9, 10; III 1, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 7, 8, 9, 10; V 2, 3, 4, 5, 6, 8, 9, 10; VI 1, 2, 7, 10; VII 1–10; VIII 1, 2, 3, 4, 5, 6, 7, 8, 10; IX 2, 3, 4, 6, 7, 8, 9, 10; X 1–10

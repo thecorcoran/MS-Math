@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -38,6 +39,9 @@ The question to keep comes back on plate 2 (``To think about''), plate 5 (box 10
 \subsection*{Pacing}
 About twenty days. Plates 3, 8 and 9 may each take three. Plate 3 is long division as sharing; a child who learned the steps by rote has to slow down and say each trade aloud, and that is the work of the plate. Plate 8 asks for long divisions that run on until a remainder comes back, and its box 10 is the hardest why-question of the decad. Plate 9 brings the guessing of each digit, which takes practice before it is quick. Plates 1, 2 and 6 are lighter. The 28 practice problems can be spread across the decad (1--4 after plate 1, 5--8 after plate 2, 9--11 after plate 3, 12--14 after plate 4, 15--18 after plate 5, 19--20 after plate 6, 21--22 after plate 7, 23--25 after plate 8, 26--28 after plate 9) or saved for review.
 
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
+
 \subsection*{What to have on hand}
 \begin{itemize}
 \item A meter stick or a tape measure marked in centimeters (plates 1 and 2).
@@ -71,6 +75,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \begin{enumerate}
 \item \$2.05: 2 ones, 0 tenths (no dimes), 5 hundredths (5 pennies). The zero holds the tenths place empty. A good answer says what goes wrong without it: \$2.5 puts the 5 in the tenths place, 5 dimes, which is \$2.50.
 \item 0.7 m. Write it as 0.70: 70 hundredths against 65 hundredths. On the meter stick 0.7 m is at the 70 cm mark and 0.65 m at the 65 cm mark, 5 cm shorter. The drawing should show the 0.65 mark to the left of the 0.7 mark.
+\pfig{0.75}{\draw[thick,river] (0,0)--(12,0);\foreach \k in {0,...,10}{\draw[river] (1.2*\k,-0.15)--(1.2*\k,0.15);}\foreach \k/\t in {0/0,2/0.2,4/0.4,6/0.6,8/0.8,10/1 m}{\node[river,below] at (1.2*\k,-0.15) {\t};}\draw[river,->,thick] (7.8,1)--(7.8,0.1);\draw[river,->,thick] (8.4,1)--(8.4,0.1);\node[river,above left] at (7.95,0.95) {0.65};\node[river,above right] at (8.25,0.95) {0.7};}
 \item A tenth of a meter is 10 cm. $1.4$ m is 1 m and 4 tenths: $100 + 40 = 140$ cm.
 \item Write all with three places: 0.500, 0.450, 0.405, 0.540. As thousandths: 500, 450, 405, 540. Order: 0.405, 0.45, 0.5, 0.54.
 \item \emph{Look back, Decad I, plate 1.} Each whole holds 10 tenths, so 2 wholes hold 20: $2 \div \tfrac{1}{10} = 20$. Check: $20 \times \tfrac{1}{10} = 2$.
@@ -81,6 +86,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why does multiplying by 10 move every digit one place to the left?} The answer must use the fact that each place is worth ten of the place to its right. Ten tenths make one, ten ones make a ten, ten tens a hundred. So ten of each digit's worth is exactly one of the next place up, and every digit moves up one place. A good answer shows it with one number: $10 \times 3.47$: 3 ones become 3 tens, 4 tenths become 4 ones, 7 hundredths become 7 tenths: 34.7. ``You move the point'' is a description, not a reason.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A can of beans weighs 0.425 kg: 0 ones, 4 tenths of a kilogram, 2 hundredths, 5 thousandths. Gas costs \$3.89: 3 dollars, 8 dimes, 9 pennies. The window is 1.25 m wide: 1 meter, 2 tenths (2 decimeters), 5 hundredths (5 cm).'' Look for three real numbers and each digit named by its place.
 \end{enumerate}
+\textit{To think about.} They are the same number. 5 tenths and 50 hundredths are equal, as 5 dimes and 50 pennies are. They look different because one is counted in tenths and the other in hundredths; the zero names smaller parts, but no more of them in all.
 
 %==================================================
 \plate{2}{Why do the decimal points have to line up?}
@@ -101,6 +107,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why does writing 2.5 as 2.50 change nothing?} The answer must say that one tenth is ten hundredths, so 5 tenths and 50 hundredths are the same amount; the zero adds no hundredths. Money shows it: 5 dimes and 50 pennies are the same. Writing 2.5 as 2.05 would change it, and a strong answer may say why: there the zero sits in the tenths place.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Grocery receipt: \$4.29, \$2.50, \$0.99, \$11.75. Hundredths $9 + 0 + 9 + 5 = 23$; tenths $2 + 5 + 9 + 7 + 2 = 25$; ones $4 + 2 + 0 + 1 + 2 = 9$; tens 1. \$19.53, and the receipt says \$19.53.'' Look for the points lined up and the store's total checked. If the receipt has tax, the items will not add to the total; that is worth noticing too.
 \end{enumerate}
+\textit{To think about.} For the same reason 3 dimes and 4 pennies are not 7 of anything. Only parts of one size can be counted together. Lining up the points puts tenths under tenths, or your student may trade the tenths for hundredths first.
 
 %==================================================
 \plate{3}{How does long division work, one digit at a time?}
@@ -121,6 +128,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why must the remainder always be smaller than the number you divide by?} The answer must say that a leftover as big as the divisor is enough to give everyone one more, so the sharing at that step was not finished: the digit was too small. A good answer gives an example: sharing 14 among 4, giving 2 each leaves 6, and 6 is enough for one more each; the right step is 3 each, 2 left.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A bakery has 2{,}736 rolls to put in 8 equal crates. 27 hundreds: 3 each, 3 left. 33 tens: 4 each, 1 left. 16 ones: 2 each. 342 rolls a crate. Check: $8 \times 342 = 2{,}736$.'' Look for a four-digit number, the trades named, and a check.
 \end{enumerate}
+\textit{To think about.} Because what is left at a big place can always be traded for ten of the next smaller one, and carried on. Starting at the ones, you might share them all out and then find a leftover ten or hundred, trade it down, and have to share the ones again. It is not wrong to start there, only longer; let a doubtful student try one both ways.
 
 %==================================================
 \plate{4}{What do you do with what's left over?}
@@ -141,6 +149,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item $2 \div 3$: 20 tenths: 6 each, 2 left; 20 hundredths: 6 each, 2 left; 20 thousandths: 6 each, 2 left. 0.666\dots\ \emph{Why must the 6s go on forever?} The answer must notice that the remainder 2 comes back, and that the step after it is then the same as the step before, so the digits repeat without end. ``Because it doesn't come out even'' only restates the question.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Rounded up: 30 jars of jam go in boxes of 4; $30 \div 4 = 7$ r 2, so 8 boxes. As a decimal: \$30 for 4 jars of honey; $30 \div 4 = 7.50$, \$7.50 a jar.'' Look for one division where the leftover must be rounded up because the thing is whole, and one where it is money or a measure.
 \end{enumerate}
+\textit{To think about.} The thing being divided. People and jars cannot be cut, so their leftover stays whole, and sometimes one more is needed. Rope and flour can be cut, so a fraction makes sense. Money stops at cents. The arithmetic is the same each time; what the answer must \emph{do} is not.
 
 %==================================================
 \plate{5}{Why does multiplying decimals give more decimal places?}
@@ -150,6 +159,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 
 \begin{enumerate}
 \item $0.5 \times 0.6$: shade 5 tenths across and 6 tenths down; the shaded block is $5 \times 6 = 30$ small squares, each a hundredth: 0.30, which is 0.3. It is smaller than both because it is half of 0.6, and half of anything is less than the thing; and 0.6 of 0.5 is less than 0.5 too.
+\pfig{0.3}{\fill[groupfill] (0,4) rectangle (5,10);\draw[river!60,step=1] (0,0) grid (10,10);\draw[river,very thick] (0,0) rectangle (10,10);\draw[river,very thick] (0,4) rectangle (5,10);\node[river,above] at (2.5,10) {0.5};\node[river,left] at (0,7) {0.6};}
 \item $2.5 \times 1.4$: $25 \times 14 = 350$, and tenths times tenths are hundredths: 350 hundredths, 3.50. Estimate: $2\tfrac12 \times 1\tfrac12 = 3\tfrac34$, a little more than 3.5, since 1.4 is a little less than $1\tfrac12$.
 \item $2.4 \times 1.5$: $24 \times 15 = 360$ hundredths, 3.6 square meters. Estimate: $2\tfrac12 \times 1\tfrac12 \approx 3\tfrac34$.
 \item $6 \times 1.25$: $6 \times 125 = 750$ hundredths, \$7.50. Or: 6 dollars and 6 quarters.
@@ -161,6 +171,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why does $0.3 \times 0.04$ have three decimal places?} The answer must turn both into fractions: $\tfrac{3}{10} \times \tfrac{4}{100} = \tfrac{12}{1000} = 0.012$. Then say why: the bottoms multiply, $10 \times 100 = 1000$, so tenths times hundredths are thousandths; one place and two places make three. The answer is 0.012, with a 0 in the tenths place.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The kitchen table is 1.8 m by 0.9 m. $18 \times 9 = 162$ hundredths: 1.62 square meters. Estimate: $2 \times 1 = 2$, a bit less.'' Look for two decimal measures, the product named in the right parts, and an estimate.
 \end{enumerate}
+\textit{To think about.} Because the parts multiply. A tenth of a tenth is a hundredth, so tenths times tenths are hundredths: one place and one place make two. Each decimal place is one more dividing by 10, and doing one after the other puts them together.
 
 %==================================================
 \plate{6}{How do you divide a decimal by a whole number?}
@@ -181,6 +192,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why does the point in the answer sit straight above the one in the number shared?} The answer must say that each place is shared in its own column, so what is shared from the tenths is tenths, and what is shared from the hundredths is hundredths. Counting it all in hundredths shows it: 6.48 is 648 hundredths; 648 hundredths shared among 3 is 216 hundredths, which is 2.16. The point marks the same place, the end of the ones, in both numbers.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A 6-pack of seed potatoes costs \$8.70. One costs $8.70 \div 6$: 8 dollars, 1 each, 2 left; 27 dimes, 4 each, 3 left; 30 pennies, 5 each. \$1.45. Check: $6 \times 1.45 = 8.70$.'' Look for a real price for several and a check.
 \end{enumerate}
+\textit{To think about.} They are the same sharing. One comes out as \$2.40 and the other as 240 pennies, and those are one amount in two units. What differs is only how the answer is read, in dollars or in cents.
 
 %==================================================
 \plate{7}{How do you divide by a decimal?}
@@ -201,6 +213,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why can you multiply both numbers by 10 without changing the answer?} The answer must say that multiplying both by 10 is counting both in tenths instead of ones: the amounts have not changed, only the unit they are counted in. And how many of one amount fit in another does not depend on the unit, as long as it is the same for both: 48 tenths hold 6 tenths as many times as 48 apples hold 6 apples. This is the reason given on Decad I's plate 3, and a strong answer says so.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our water jug holds 1.5 liters and a glass holds 0.25 liter. In hundredths: $150 \div 25 = 6$ glasses. I poured it and got 6.'' Look for two real measures and both counted in the same parts.
 \end{enumerate}
+\textit{To think about.} Bigger: 8. The piece, 0.6, is smaller than 1, so more than one of it fits in each whole. This is Decad I's first question again, now with tenths, and your student should be able to say so.
 
 %==================================================
 \plate{8}{Which fractions end as decimals, and which repeat?}
@@ -221,6 +234,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why does a fraction end when its bottom has only 2s and 5s, and repeat when it has any other prime?} A full answer has two halves. First: an ending decimal is a fraction over 10, 100, 1000 or another 1 followed by zeros, and these are made only of 2s and 5s ($100 = 2 \times 2 \times 5 \times 5$). If the bottom has only 2s and 5s, multiply top and bottom by enough 2s or 5s to even them up: $\tfrac18 = \tfrac{125}{1000}$. Second: if the bottom (in simplest form) has another prime, such as 3, no multiple of it is 10, 100 or 1000, because those have no 3 in them, and a number breaks into primes only one way (Decad II, plate 2). So it never ends, and since the remainders cannot all be different forever, one comes back and the digits repeat. The plate's key gives the first half and why no other prime can be cleared; accept that, and praise the point about remainders coming back if your student reaches it.
 \item \emph{Your own.} $\tfrac{1}{11} = 0.0909\dots$, $\tfrac{2}{11} = 0.1818\dots$, $\tfrac{1}{33} = 0.0303\dots$, $\tfrac{1}{99} = 0.0101\dots$ all repeat two digits. Look for a division carried far enough to see the two remainders alternate. A fraction like $\tfrac16 = 0.1666\dots$ repeats only one digit; ask your student to look again.
 \end{enumerate}
+\textit{To think about.} No. The calculator ran out of room and rounded the last place up to 7. In the division $2 \div 3$ the remainder is 2 every time, so every digit is a 6 and it never stops. The remainder is how you know; no screen can show it.
 
 %==================================================
 \plate{9}{How do you divide by a two-digit number?}
@@ -241,6 +255,7 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item \emph{Why can a digit in the answer never be more than 9?} The answer must say that 10 of anything at one place is 1 at the next place up. If 10 or more of the divisor fit at some place, then at least one could have been given out at the place before, and that step left a remainder as big as the divisor (plate 3, box 10). So a 10 in any place means an earlier step was not finished.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The farm has 1{,}440 eggs to pack by the dozen. Multiples of 12: \dots, 108, 120. 14 hundreds: 1 each, 2 left. 24 tens: 2 each. 0 ones: 0 each. 120 cartons. Check: $12 \times 120 = 1{,}440$.'' Look for a two-digit divisor from real life, the multiples listed, and a check.
 \end{enumerate}
+\textit{To think about.} Use a friendlier divisor (for 23, think 20), or write a short list of the divisor's multiples. If the guess is too big you cannot take that much away, so go down one. If what is left is as big as the divisor, the guess was too small, so go up one. A wrong guess is part of the method, not a mistake in it.
 
 %==================================================
 \plate{10}{One job, start to finish}
@@ -294,5 +309,6 @@ Decad I divided fractions by asking how many pieces fit; plate 7 here asks the s
 \item Multiples of 15: 15, 30, 45, 60, 75, 90. 21 hundreds: 1 each, 6 left. 67 tens: 4 each (60), 7 left. 75 ones: 5 each. 145.
 \item 32 hundreds: 2 each (24), 8 left. 87 tens: 7 each (84), 3 left. 36 ones: 3 each. \$273 a month. Check: $12 \times 273 = 3{,}276$.
 \end{enumerate}
+\textit{To think about.} Answers will vary. Look for a \emph{different} way of checking, not the same steps repeated: an estimate before starting, multiplying back, or asking whether the size makes sense. The commonest things to catch are a point in the wrong place and the cost of one used for the cost of all.
 
 \end{document}

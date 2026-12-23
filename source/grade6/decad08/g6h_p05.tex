@@ -11,16 +11,16 @@ The grid is often called \emph{Cartesian}, after Ren\'e Descartes, who wanted to
 \head{Worked example}
 \begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
 \qplane{0}{0}{0.75}{5}
-\qpt{0}{0}{0.75}{5}{3}{2}{barn}
-\qpt{0}{0}{0.75}{5}{-2}{1}{woodshed}
-\qpt{0}{0}{0.75}{5}{-3}{-4}{garden}
-\qpt{0}{0}{0.75}{5}{4}{-1}{well}
+\fill[river] (6,-2.25) circle (3pt);\node[river,above right=3pt,fill=white,inner sep=1pt] at (6,-2.25) {barn};
+\fill[river] (2.25,-3) circle (3pt);\node[river,above left=3pt,fill=white,inner sep=1pt] at (2.25,-3) {woodshed};
+\fill[river] (1.5,-6.75) circle (3pt);\node[river,right=4pt,fill=white,inner sep=1pt] at (1.5,-6.75) {garden};
+\fill[river] (6.75,-4.5) circle (3pt);\node[river,below=5pt,fill=white,inner sep=1pt] at (6.75,-4.5) {well};
 \end{tikzpicture}\end{center}
 Barn $(3, 2)$: 3 east, 2 north. \quad Woodshed $(-2, 1)$. \quad Garden $(-3, -4)$. \quad Well $(4, -1)$. The first number is always east--west.
 \end{minipage}\sep
 \col{5.6in}
 \head{Your turn}
-\turn{1}{Draw axes from $-5$ to 5 and plot $(2, -3)$, $(-4, 4)$, $(0, -2)$, and $(-1, 0)$.}{3.3in}{$(0, -2)$ is on the up-down axis; $(-1, 0)$ on the left-right axis.}{Did you go across first, then up or down?}
+\turn{1}{Draw axes from $-5$ to 5 and plot $(2, -3)$, $(-4, 4)$, $(0, -2)$, and $(-1, 0)$.}{3.3in}{$(0, -2)$ is on the up-down axis; $(-1, 0)$ on the left-right axis.\kpic{\qplane{0}{0}{0.52}{5}\fill[river] (3.64,-4.16) circle (3pt);\node[river,right=4pt,fill=white,inner sep=1pt] at (3.64,-4.16) {$(2, -3)$};\fill[river] (0.52,-0.52) circle (3pt);\node[river,above=4pt,fill=white,inner sep=1pt] at (0.52,-0.52) {$(-4, 4)$};\fill[river] (2.6,-3.64) circle (3pt);\node[river,right=4pt,fill=white,inner sep=1pt] at (2.6,-3.64) {$(0, -2)$};\fill[river] (2.08,-2.6) circle (3pt);\node[river,above=4pt,fill=white,inner sep=1pt] at (2.08,-2.6) {$(-1, 0)$};}}{Did you go across first, then up or down?}
 \turn{2}{Which quadrant is each in: $(-3, 5)$, $(4, -2)$, $(-1, -1)$? (Quadrant I is top right; II, III, and IV go around counterclockwise.)}{2.9in}{II, IV, III.}{Did you go across first, then up or down?}
 \end{minipage}\sep
 \col{4.6in}

@@ -58,3 +58,13 @@ Settled with Jon on Plate 76 (Grade 7), December 1, 2026.
 **Pacing.** About twenty days a decad; heavier plates are named on the opening sheet. A family may take Grade 10 over a year and a half.
 
 **Review.** Each decad's plates, practice sheet, opening sheet and notes are checked by a separate reviewer before release.
+
+## Print-ready standard (December 22, 2026)
+
+**The parent's book.** The letter-size teacher's notes hold every answer, worked, with its drawing where the problem asks for one, and end each plate with a labeled *To think about.* The 11 x 17 answer key is optional: for the screen, or for laying a true-size drawing over a student's own.
+
+**One drawing, two places.** A key drawing on a `\gbox` goes in `\keygrid{column}{row}{code}`, one unit a square, origin at the grid's lower left. One inside an answer goes in `\kpic[cm per unit]{code}`. The same code goes in the notes in `\gfig{scale}{code}` (squared paper) or `\pfig{scale}{code}` (plain). The notes load `riverfig.sty`, which is made from `riverx.sty`.
+
+**Drawings are computed** from the numbers in the problem, never placed by eye. An open-ended problem gets one sample.
+
+**Layout.** Fractions keep 3.5 pt clear of the lines above and below; grid lines are dark enough for an ordinary printer; plate backs name the decad; planes with small squares number every second line.

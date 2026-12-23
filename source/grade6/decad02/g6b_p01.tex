@@ -29,8 +29,8 @@ Three rectangles, so 12 is composite. ($4 \times 3$ is the same rectangle turned
 \col{5.6in}
 \head{Your turn}
 Draw every rectangle you can make. Then say whether the number is prime or composite.
-\turn{1}{18 tiles}{3.2in}{$1 \times 18$, $2 \times 9$, $3 \times 6$. Composite.}{Prime or composite?}
-\turn{2}{13 tiles}{3.2in}{Only $1 \times 13$. Prime.}{Prime or composite?}
+\turn{1}{18 tiles}{3.12in}{$1 \times 18$, $2 \times 9$, $3 \times 6$. Composite.}{Prime or composite?}
+\turn{2}{13 tiles}{3.12in}{Only $1 \times 13$. Prime.}{Prime or composite?}
 \end{minipage}\sep
 \col{4.6in}
 \head{In the garden}
@@ -54,11 +54,75 @@ Draw every rectangle you can make. Then say whether the number is prime or compo
 \panel{27.1}{13.95}{13.1}{4.45}{\bx{10}{Why does a prime make only one rectangle, while a composite number makes more?}{The sides of a rectangle are two factors. A prime's only factors are 1 and itself, so only the single row works.}}
 \panel{27.1}{18.6}{13.1}{4.45}{\textbf{11.}\enspace Your own: find a number between 30 and 50 that makes many rectangles. Draw them.}
 \ifkey
-\node[anchor=north west,text width=24cm,river,font=\itshape,fill=white,inner sep=4pt] at (0.8,-2) {One rectangle (prime): 2, 3, 5, 7, 11, 13, 17, 19. \quad 1 makes one rectangle but is not counted as prime.\\[4pt]
-Two rectangles: 4, 6, 8, 9, 10, 14, 15. \quad Three rectangles: 12, 16, 18, 20.};
 \node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-1.5) {2, 3, 5, 7, 11, 13, 17, 19.};
 \node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-6.35) {12, 16, 18, and 20, with three each.};
 \node[anchor=north west,text width=12cm,river,font=\itshape] at (27.4,-20.4) {For example 36: $1 \times 36$, $2 \times 18$, $3 \times 12$, $4 \times 9$, $6 \times 6$. Or 48: $1 \times 48$, $2 \times 24$, $3 \times 16$, $4 \times 12$, $6 \times 8$.};
 \fi
+\ifkey \fill[white] (0.45,-1.45) rectangle (26.2,-22.95);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-3.85) {20};
+\draw[river,step=0.5,shift={(1.70,-4.40)}] (0,0) grid (10,0.5);
+\draw[river,step=0.5,shift={(12.05,-4.90)}] (0,0) grid (5,1);
+\draw[river,step=0.5,shift={(17.40,-5.90)}] (0,0) grid (2.5,2);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (21.30,-3.85) {4};
+\draw[river,step=0.5,shift={(21.50,-4.40)}] (0,0) grid (2,0.5);
+\draw[river,step=0.5,shift={(23.85,-4.90)}] (0,0) grid (1,1);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-6.35) {16};
+\draw[river,step=0.5,shift={(1.70,-6.90)}] (0,0) grid (8,0.5);
+\draw[river,step=0.5,shift={(10.05,-7.40)}] (0,0) grid (4,1);
+\draw[river,step=0.5,shift={(14.40,-8.40)}] (0,0) grid (2,2);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (17.80,-6.35) {9};
+\draw[river,step=0.5,shift={(18.00,-6.90)}] (0,0) grid (4.5,0.5);
+\draw[river,step=0.5,shift={(22.85,-7.90)}] (0,0) grid (1.5,1.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-8.85) {18};
+\draw[river,step=0.5,shift={(1.70,-9.40)}] (0,0) grid (9,0.5);
+\draw[river,step=0.5,shift={(11.05,-9.90)}] (0,0) grid (4.5,1);
+\draw[river,step=0.5,shift={(15.90,-10.40)}] (0,0) grid (3,1.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (20.30,-8.85) {6};
+\draw[river,step=0.5,shift={(20.50,-9.40)}] (0,0) grid (3,0.5);
+\draw[river,step=0.5,shift={(23.85,-9.90)}] (0,0) grid (1.5,1);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-10.85) {12};
+\draw[river,step=0.5,shift={(1.70,-11.40)}] (0,0) grid (6,0.5);
+\draw[river,step=0.5,shift={(8.05,-11.90)}] (0,0) grid (3,1);
+\draw[river,step=0.5,shift={(11.40,-12.40)}] (0,0) grid (2,1.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (14.80,-10.85) {15};
+\draw[river,step=0.5,shift={(15.00,-11.40)}] (0,0) grid (7.5,0.5);
+\draw[river,step=0.5,shift={(22.85,-12.40)}] (0,0) grid (2.5,1.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-12.85) {14};
+\draw[river,step=0.5,shift={(1.70,-13.40)}] (0,0) grid (7,0.5);
+\draw[river,step=0.5,shift={(9.05,-13.90)}] (0,0) grid (3.5,1);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (13.95,-12.85) {10};
+\draw[river,step=0.5,shift={(14.15,-13.40)}] (0,0) grid (5,0.5);
+\draw[river,step=0.5,shift={(19.50,-13.90)}] (0,0) grid (2.5,1);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (23.40,-12.85) {3};
+\draw[river] (23.18,-13.03) circle (0.3);
+\draw[river,step=0.5,shift={(23.60,-13.40)}] (0,0) grid (1.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-14.35) {8};
+\draw[river,step=0.5,shift={(1.70,-14.90)}] (0,0) grid (4,0.5);
+\draw[river,step=0.5,shift={(6.05,-15.40)}] (0,0) grid (2,1);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (9.45,-14.35) {19};
+\draw[river] (9.23,-14.53) circle (0.3);
+\draw[river,step=0.5,shift={(9.65,-14.90)}] (0,0) grid (9.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (20.55,-14.35) {7};
+\draw[river] (20.33,-14.53) circle (0.3);
+\draw[river,step=0.5,shift={(20.75,-14.90)}] (0,0) grid (3.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-15.85) {17};
+\draw[river] (1.28,-16.03) circle (0.3);
+\draw[river,step=0.5,shift={(1.70,-16.40)}] (0,0) grid (8.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (11.60,-15.85) {13};
+\draw[river] (11.38,-16.03) circle (0.3);
+\draw[river,step=0.5,shift={(11.80,-16.40)}] (0,0) grid (6.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (19.70,-15.85) {11};
+\draw[river] (19.48,-16.03) circle (0.3);
+\draw[river,step=0.5,shift={(19.90,-16.40)}] (0,0) grid (5.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (1.50,-16.85) {5};
+\draw[river] (1.28,-17.03) circle (0.3);
+\draw[river,step=0.5,shift={(1.70,-17.40)}] (0,0) grid (2.5,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (5.60,-16.85) {2};
+\draw[river] (5.38,-17.03) circle (0.3);
+\draw[river,step=0.5,shift={(5.80,-17.40)}] (0,0) grid (1,0.5);
+\node[river,anchor=north east,font=\itshape,inner sep=1pt] at (8.20,-16.85) {1};
+\draw[river,step=0.5,shift={(8.40,-17.40)}] (0,0) grid (0.5,0.5);
+\node[anchor=north west,text width=24.5cm,river,font=\itshape] at (0.6,-1.5) {One rectangle (prime): 2, 3, 5, 7, 11, 13, 17, 19. \quad 1 makes one rectangle but is not counted as prime.\\[4pt]
+Two rectangles: 4, 6, 8, 9, 10, 14, 15. \quad Three rectangles: 12, 16, 18, 20. \quad Drawn here at half size.};\fi
 \end{backpic}
 \end{document}

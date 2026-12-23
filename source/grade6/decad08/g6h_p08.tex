@@ -9,8 +9,8 @@ Corner points on a grid outline a shape. When the sides run along the grid lines
 \head{Worked example}
 A garden has corners $(-3, 2)$, $(4, 2)$, $(4, -1)$, $(-3, -1)$.
 \begin{center}\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[river,line width=2.6pt,fill=groupfill] ({2.75-0.55*3},{-2.75+0.55*2}) rectangle ({2.75+0.55*4},{-2.75-0.55*1});
 \qplane{0}{0}{0.55}{5}
-\draw[river,thick,fill=groupfill,fill opacity=0.6] ({2.75-0.55*3},{-2.75+0.55*2}) rectangle ({2.75+0.55*4},{-2.75-0.55*1});
 \end{tikzpicture}\end{center}
 Width: $3 + 4 = 7$. Height: $2 + 1 = 3$.\\
 Perimeter: $7 + 3 + 7 + 3 = 20$ units. Area: $7 \times 3 = 21$ square units.

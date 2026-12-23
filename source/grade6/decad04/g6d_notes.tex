@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -37,6 +38,9 @@ The question to keep (``Why does multiplying both parts keep a mix the same, whe
 
 \subsection*{Pacing}
 About twenty days. Plates 5, 6 and 8 may each take three. Plate 5 is the first time your student plots points on two axes; the plotting itself takes time, and the back asks for two lines on one grid. Plate 6 is the method the decad has been building toward; let your student solve each problem two ways, and do not hand over cross-multiplying as a trick before the worked example explains it. Plate 8 is where the commonest confusion of the decad lives (``B has more concentrate, so B is stronger''). Plates 1, 4 and 9 are lighter. The 28 practice problems can be spread across the decad (1--4 after plate 1, 5--8 after plate 2, 13--16 after plate 3, 9--12 after plate 4, 17--20 after plate 6, 21--23 after plate 7, 24--25 after plate 8, 26--28 after plate 9) or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -78,7 +82,9 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Look back, Decad II, plate 1.} $51 = 3 \times 17$, so 51 is not prime (its digits add to 6, so 3 divides it). As a rectangle: 3 rows of 17.
 \item Boys : girls $= 9 : 11$. Girls : whole $= 11 : 20$ ($9 + 11 = 20$).
 \item 3 squares of sand and 1 of cement: 4 parts in all. Cement is $\tfrac14$.
+\pfig{0.675}{\draw[river,thick,fill=groupfill] (0,0) rectangle +(1,1);\draw[river,thick,fill=white] (1,0) rectangle +(1,1);\draw[river,thick,fill=white] (2,0) rectangle +(1,1);\draw[river,thick,fill=white] (3,0) rectangle +(1,1);\node[river] at (0.5,-0.4) {cement};\node[river] at (2.5,-0.4) {sand};}
 \item Yes. A drawing of 4 : 6 split into two rows, each row 2 : 3. Every 2 of compost still goes with 3 of soil; 4 : 6 is two batches of 2 : 3.
+\pfig{0.6}{\draw[river,thick,fill=groupfill] (0,2.2) rectangle +(1,1);\draw[river,thick,fill=groupfill] (1,2.2) rectangle +(1,1);\draw[river,thick,fill=white] (2,2.2) rectangle +(1,1);\draw[river,thick,fill=white] (3,2.2) rectangle +(1,1);\draw[river,thick,fill=white] (4,2.2) rectangle +(1,1);\draw[river,thick,fill=groupfill] (0,0.6) rectangle +(1,1);\draw[river,thick,fill=groupfill] (1,0.6) rectangle +(1,1);\draw[river,thick,fill=white] (2,0.6) rectangle +(1,1);\draw[river,thick,fill=white] (3,0.6) rectangle +(1,1);\draw[river,thick,fill=white] (4,0.6) rectangle +(1,1);\draw[river,thick,fill=groupfill] (0,-0.4) rectangle +(1,1);\draw[river,thick,fill=groupfill] (1,-0.4) rectangle +(1,1);\draw[river,thick,fill=white] (2,-0.4) rectangle +(1,1);\draw[river,thick,fill=white] (3,-0.4) rectangle +(1,1);\draw[river,thick,fill=white] (4,-0.4) rectangle +(1,1);\node[river,right] at (5.2,2.7) {$2 : 3$};\node[river,right] at (5.2,0.6) {$4 : 6$};}
 \item If compost is 2 parts out of 5, the rest is $5 - 2 = 3$ parts. Compost : everything else $= 2 : 3$.
 \item \emph{Why is a 2 : 3 mix the same in buckets or in cups?} A good answer says that the ratio counts scoops: 2 of one for every 3 of the other. A bigger scoop makes a bigger batch, but each part is still 2 or 3 of the same scoop, so compost is still $\tfrac25$ of the whole. A drawing of the same five squares, small and large, is enough.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our bookshelf has 12 storybooks and 8 books of poems. Storybooks : poems $12 : 8$; poems : storybooks $8 : 12$; storybooks : all $12 : 20$; poems : all $8 : 20$.'' Look for all four ratios, in the right order, and the whole found by adding.
@@ -104,6 +110,7 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Why does multiplying keep the mix, while adding does not?} A good answer says that multiplying by 3 is three whole batches poured together, and three batches taste like one. Adding 1 to each part pours in one extra cup of each, a 1 : 1 mix, which is not the same as the batch. The worked example's numbers make it concrete: $2 : 5$ plus 1 and 1 is $3 : 6 = 1 : 2$, stronger.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our biscuits: 2 cups of flour to $\tfrac34$ cup of milk. Table: flour 2, 4, 6, 1; milk $\tfrac34$, $1\tfrac12$, $2\tfrac14$, $\tfrac38$.'' Look for a real recipe, at least three columns, and the same multiplier on both rows.
 \end{enumerate}
+\textit{To think about.} Multiplying repeats the whole batch, so the mix tastes the same. Adding the same amount to both parts pours in some of a different mix, one to one, and pulls the taste toward that. Have your student add 10 to both parts of $2 : 5$ and see: $12 : 15$ is nearly half and half.
 
 %==================================================
 \plate{3}{How do two measures move together?}
@@ -118,12 +125,16 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item $30 \div 2.54 \approx 11.81$, about 11.8 inches. A quick check: a 12-inch ruler is 30.48 cm, a little longer than 30 cm.
 \item \emph{Look back, Decad II, plate 3.} $51 = 3 \times 17$ and $57 = 3 \times 19$ are not prime; 53 and 59 are.
 \item Pounds 0, 2, 4, 6, 8, 10; dollars 0, 3, 6, 9, 12, 15. 10 lb cost \$15. (Or \$1.50 a pound, times 10.)
+\pfig{.42}{\dline{2}{3.0}{36}{10}{1.0}\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (2.0,-3.0) {0};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (5.6,-3.0) {1 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (9.2,-3.0) {2 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (12.8,-3.0) {3 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (16.4,-3.0) {4 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (20.0,-3.0) {5 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (23.6,-3.0) {6 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (27.2,-3.0) {7 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (30.8,-3.0) {8 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (34.4,-3.0) {9 lb};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (38.0,-3.0) {10 lb};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (2.0,-4.0) {0};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (5.6,-4.0) {\$1.50};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (9.2,-4.0) {\$3.00};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (12.8,-4.0) {\$4.50};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (16.4,-4.0) {\$6.00};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (20.0,-4.0) {\$7.50};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (23.6,-4.0) {\$9.00};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (27.2,-4.0) {\$10.50};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (30.8,-4.0) {\$12.00};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (34.4,-4.0) {\$13.50};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (38.0,-4.0) {\$15.00};\draw[river,very thick] (38.0,-4.18)--(38.0,-2.82);}
 \item Cups 0, 3, 6, 9; loaves 0, 2, 4, 6. 9 cups make 6 loaves.
+\pfig{.42}{\dline{2}{6.5}{36}{10}{1.0}\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (2.0,-6.5) {0};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (12.8,-6.5) {3 cups};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (23.6,-6.5) {6 cups};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (34.4,-6.5) {9 cups};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (2.0,-7.5) {0};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (12.8,-7.5) {2 loaves};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (23.6,-7.5) {4 loaves};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (34.4,-7.5) {6 loaves};\draw[river,very thick] (34.4,-7.68)--(34.4,-6.32);}
 \item Kilometers 0, 5, 10, 15, 20; miles 0, 3.1, 6.2, 9.3, 12.4. About 12.4 miles.
+\pfig{.42}{\dline{2}{10.0}{36}{10}{1.0}\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (2.0,-10.0) {0};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (5.6,-10.0) {5 km};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (9.2,-10.0) {10 km};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (12.8,-10.0) {15 km};\node[river,above=2pt,text height=1.6ex,text depth=.3ex] at (16.4,-10.0) {20 km};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (2.0,-11.0) {0};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (5.6,-11.0) {3.1 miles};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (9.2,-11.0) {6.2 miles};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (12.8,-11.0) {9.3 miles};\node[river,below=2pt,text height=1.6ex,text depth=.3ex] at (16.4,-11.0) {12.4 miles};\draw[river,very thick] (16.4,-11.18)--(16.4,-9.82);}
 \item $100 \times 0.9144 = 91.44$ m. A football field of 100 yards is a little over 91 meters.
 \item \emph{Why must the marks stay evenly spaced on both lines?} A good answer says each extra hour adds the same 3 miles, every time, so each equal step on the hour line must match an equal step on the mile line. If the marks bunched up, the walker would be going faster in some hours than others, and that is not a single rate. A strong answer adds that the lines meet at 0 because no time means no distance.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our faucet fills a 2-gallon bucket in 30 seconds. Seconds 0, 30, 60, 90; gallons 0, 2, 4, 6.'' Look for two measures that really move together, both lines starting at 0, and even steps.
 \end{enumerate}
+\textit{To think about.} Because none of one goes with none of the other: no time, no distance; no flour, no bread. If the lines started at different places, equal steps would no longer mean equal ratios. A taxi with a starting charge is a case where they do \emph{not} start together, and that is not a plain ratio. Decad VII meets it.
 
 %==================================================
 \plate{4}{What does one of something cost?}
@@ -144,6 +155,7 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Why compare only after finding the price of one pound?} A good answer says the bags hold different amounts, so the bigger bag can cost more and still be cheaper for each pound. The price of one pound asks the same question of both. A strong answer adds the plate's caution: a better price is only a better buy if you will use it all.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Peanut butter: 16 oz for \$2.88, or 40 oz for \$6.40. $2.88 \div 16 = 0.18$; $6.40 \div 40 = 0.16$. The big jar, at \$0.16 an ounce.'' Look for two real sizes, both divided the same way, units written, and a decision.
 \end{enumerate}
+\textit{To think about.} The bags are different sizes, so the whole prices answer two different questions. The price of one asks the same question of both. A student may add that the cheaper price is no bargain if half the bag spoils.
 
 %==================================================
 \plate{5}{What does a ratio look like on a graph?}
@@ -153,17 +165,21 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 
 \begin{enumerate}
 \item Table: hours 0, 1, 2, 3, 4; miles 0, 3, 6, 9, 12. Points (0, 0), (1, 3), (2, 6), (3, 9), (4, 12) on a straight line. At $2\tfrac12$ hours the line is at 7.5 miles ($2\tfrac12 \times 3$).
+\pfig{0.75}{\draw[soft!45] (0,0)--(0,4.56);\node[river,below] at (0,0) {0};\draw[soft!45] (1.7,0)--(1.7,4.56);\node[river,below] at (1.7,0) {1};\draw[soft!45] (3.4,0)--(3.4,4.56);\node[river,below] at (3.4,0) {2};\draw[soft!45] (5.1,0)--(5.1,4.56);\node[river,below] at (5.1,0) {3};\draw[soft!45] (6.8,0)--(6.8,4.56);\node[river,below] at (6.8,0) {4};\draw[soft!45] (0,1.14)--(6.8,1.14);\node[river,left] at (0,1.14) {3};\draw[soft!45] (0,2.28)--(6.8,2.28);\node[river,left] at (0,2.28) {6};\draw[soft!45] (0,3.42)--(6.8,3.42);\node[river,left] at (0,3.42) {9};\draw[soft!45] (0,4.56)--(6.8,4.56);\node[river,left] at (0,4.56) {12};\draw[river,thick,->] (0,0)--(7.1,0);\draw[river,thick,->] (0,0)--(0,4.86);\draw[river,very thick] (0,0)--(6.8,4.56);\fill[river] (0,0) circle (2.6pt);\fill[river] (1.7,1.14) circle (2.6pt);\fill[river] (3.4,2.28) circle (2.6pt);\fill[river] (5.1,3.42) circle (2.6pt);\fill[river] (6.8,4.56) circle (2.6pt);\draw[river,dashed] (4.25,0)--(4.25,2.85)--(0,2.85);}
 \item $5 \div 2 = 10 \div 4 = 15 \div 6 = 2.5$. (8, 20): $20 \div 8 = 2.5$, on the line. (5, 13): the line at 5 is $5 \times 2.5 = 12.5$, so 13 is above it; not on the line.
+\pfig{0.75}{\draw[soft!45] (2,0)--(2,4.4);\node[river,below] at (2,0) {2};\draw[soft!45] (4,0)--(4,4.4);\node[river,below] at (4,0) {4};\draw[soft!45] (6,0)--(6,4.4);\node[river,below] at (6,0) {6};\draw[soft!45] (8,0)--(8,4.4);\node[river,below] at (8,0) {8};\draw[soft!45] (0,1.1)--(8,1.1);\node[river,left] at (0,1.1) {5};\draw[soft!45] (0,2.2)--(8,2.2);\node[river,left] at (0,2.2) {10};\draw[soft!45] (0,3.3)--(8,3.3);\node[river,left] at (0,3.3) {15};\draw[soft!45] (0,4.4)--(8,4.4);\node[river,left] at (0,4.4) {20};\draw[river,thick,->] (0,0)--(8.3,0);\draw[river,thick,->] (0,0)--(0,4.7);\draw[river,very thick] (0,0)--(8,4.4);\fill[river] (2,1.1) circle (2.6pt);\fill[river] (4,2.2) circle (2.6pt);\fill[river] (6,3.3) circle (2.6pt);\fill[river] (8,4.4) circle (2.6pt);\draw[river,thick,fill=white] (5,2.86) circle (2.6pt);\node[river,above left] at (5,2.86) {$(5, 13)$};}
 \item No rice takes no water. The start of every batch.
 \item The steeper line has more of the second amount (up) for each one of the first (across): a bigger unit rate.
 \item \emph{Look back, Decad II, plate 5.} Multiples of 12: 12, 24, 36; 36 is the first that 9 divides. LCM $= 36$.
 \item Points (0, 0), (1, 2), (2, 4), (3, 6), (4, 8), (5, 10), and the line through them from (0, 0) to (5, 10).
 \item Points (0, 0), (1, 3), (2, 6), (3, 9); the line through them reaches the top of the grid (10) at $x = 3\tfrac13$, which is why the plate asks only for 0 to 3: (4, 12) and (5, 15) would be off this grid. (The key draws it dashed.)
+\pfig{.42}{\axesgrid{2.2}{2.0}{1.9}{10}\draw[river,thick] (2.2,-21)--({2.2+1.9*5},{-21+1.9*10}); \draw[river,thick,dashed] (2.2,-21)--({2.2+1.9*3.333},{-21+1.9*10});}
 \item The 1 : 3 line: three up for every one across, against two.
 \item $7 \div 2 = 3.5$ for each 1 (check $14 \div 4$, $21 \div 6$). With 10: $10 \times 3.5 = 35$.
 \item \emph{Why must every point of a ratio lie on one straight line through 0?} A good answer has two parts. Through 0: none of one goes with none of the other. Straight: every step of 1 across goes the same distance up (the unit rate), so the points climb like even stairs and a ruler lies along them. A weaker answer says only ``because they do''; ask what would make a point fall off the line.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our dog eats 2 cups of food a day. Days 0, 1, 2, 3, 4; cups 0, 2, 4, 6, 8, plotted and joined by a line through (0, 0).'' Look for a table, labelled axes with even steps, and a straight line through 0.
 \end{enumerate}
+\textit{To think about.} Because 0 times any rate is 0: none of the first thing goes with none of the second. A line that crosses the axis higher up starts with something already there, a fixed fee or a head start, and its two amounts are not in a constant ratio.
 
 %==================================================
 \plate{6}{How do you find the missing number?}
@@ -184,6 +200,7 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Why is adding 5 to the top and bottom wrong?} The answer must say that $\tfrac87$ is not the same ratio as $\tfrac32$: $\tfrac32 = 1.5$ but $\tfrac87 \approx 1.14$. 7 loaves are $3\tfrac12$ times 2 loaves, so the flour must be $3\tfrac12$ times 3 cups. Adding keeps the \emph{difference} (1 cup more than the loaves) but not the \emph{ratio}. A strong answer finishes with the right number, 10.5.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our map says 1 inch is 3 miles. The lake is 4.5 inches away. $\tfrac13 = \tfrac{4.5}{?}$: $1 \times {?} = 3 \times 4.5$, so 13.5 miles. Unit rate: 3 miles an inch, $4.5 \times 3 = 13.5$.'' Look for a real setting, two equal fractions with labelled tops and bottoms, and a second way that agrees.
 \end{enumerate}
+\textit{To think about.} It comes from writing two equal fractions and multiplying both by both bottoms. In $\tfrac{a}{b} = \tfrac{c}{d}$, multiplying each side by $b \times d$ leaves $a \times d$ on one side and $b \times c$ on the other. The shortcut skips the reason. A student who can say it owns the method; one who cannot should go back to the ratio table.
 
 %==================================================
 \plate{7}{What about three parts?}
@@ -204,6 +221,7 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Why is 2 : 4 : 6 the same mix as 1 : 2 : 3, but 2 : 3 : 4 is not?} A good answer says 2 : 4 : 6 doubles every part, two batches of 1 : 2 : 3. 2 : 3 : 4 adds 1 to every part, and the shares change: cement was $\tfrac16$ of the whole and is now $\tfrac29$; gravel was $\tfrac12$ and is now $\tfrac49$. This is the question to keep, with three parts.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our pancakes: 6 cups flour, 4 cups milk, 1 cup melted butter, so flour : milk : butter $= 6 : 4 : 1$. Half a batch: 3 cups, 2 cups, $\tfrac12$ cup.'' Look for three named parts, a ratio, every part halved, and nothing added.
 \end{enumerate}
+\textit{To think about.} The whole is all the parts added, however many there are. With two parts, knowing one share tells you the other at once. With three, one share leaves two still to be found, so it is safer to find the size of a single part first.
 
 %==================================================
 \plate{8}{Which mix is stronger?}
@@ -220,10 +238,12 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item $4 : 6 = 2 : 3$ (divide by 2) and $6 : 9 = 2 : 3$ (divide by 3). The same mix.
 \item \emph{Part of the whole:} $\tfrac15 = 0.2$; $\tfrac{3}{13} \approx 0.23$. \emph{Same water:} 20 cans: $5 : 20$ against $6 : 20$. 3 to 10 is stronger.
 \item 2 shaded squares and 3 plain; 3 shaded and 5 plain. Shaded share: $\tfrac25$ against $\tfrac38$. A good drawing lines the squares up so the eye can compare, or redraws both with 15 water squares (10 and 9 shaded).
+\pfig{.7}{\draw[river,thick,fill=groupfill] (0,1.6) rectangle +(1,1);\draw[river,thick,fill=groupfill] (1,1.6) rectangle +(1,1);\draw[river,thick,fill=white] (2,1.6) rectangle +(1,1);\draw[river,thick,fill=white] (3,1.6) rectangle +(1,1);\draw[river,thick,fill=white] (4,1.6) rectangle +(1,1);\draw[river,thick,fill=groupfill] (0,0) rectangle +(1,1);\draw[river,thick,fill=groupfill] (1,0) rectangle +(1,1);\draw[river,thick,fill=groupfill] (2,0) rectangle +(1,1);\draw[river,thick,fill=white] (3,0) rectangle +(1,1);\draw[river,thick,fill=white] (4,0) rectangle +(1,1);\draw[river,thick,fill=white] (5,0) rectangle +(1,1);\draw[river,thick,fill=white] (6,0) rectangle +(1,1);\draw[river,thick,fill=white] (7,0) rectangle +(1,1);\node[river,right] at (5.2,2.1) {$2 : 3$};\node[river,right] at (8.2,0.5) {$3 : 5$};}
 \item $\tfrac57 \approx 0.714$; $\tfrac{7}{10} = 0.7$. \emph{Same white:} 6 parts: $15 : 6$ against $14 : 6$. The first is darker, just barely.
 \item \emph{Why can't you compare the cans of concentrate alone?} A good answer says strength is concentrate \emph{for the amount of drink}, and B has more water as well as more concentrate. One must ask ``how much concentrate in each can of the whole?'', or grow both to the same water. A strong answer gives a case: 3 cans of concentrate in 100 cans of water is far weaker than 2 in 3.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Cocoa: 1 spoon in 4 spoons of milk, or 2 spoons in 9. Prediction: $\tfrac15 = 0.2$ against $\tfrac{2}{11} \approx 0.18$, so the first is stronger. Tasted: the first was stronger.'' Look for a prediction worked out before tasting, and the tasting reported honestly.
 \end{enumerate}
+\textit{To think about.} No. $3 : 5$ has more concentrate but also more water. Compared fairly, $2 : 3$ is 2 of every 5 cans, or 0.4, and $3 : 5$ is 3 of every 8, or 0.375, so $2 : 3$ is a little stronger. A bigger first number says nothing until the second is known.
 
 %==================================================
 \plate{9}{Which way around do you say a rate?}
@@ -244,6 +264,7 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Why are 4 miles per hour and $\tfrac14$ hour per mile the same rate?} A good answer says both describe the same pairing, 4 miles with 1 hour. Dividing both by 4 keeps the pairing (plate 2) and gives 1 mile with $\tfrac14$ hour. A double number line with 0, 1 mile, 2, 3, 4 above 0, 15, 30, 45, 60 minutes shows both at once.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``The hose fills the trough at 4 gallons a minute, which is 15 seconds a gallon. Gallons a minute tells how much in 5 minutes; seconds a gallon tells how long to fill a 3-gallon bucket: 45 seconds.'' Look for both ways written, and a question each one answers.
 \end{enumerate}
+\textit{To think about.} Because different questions want different ones. A driver with 3 hours wants miles for each hour; a driver with 90 miles to go wants hours for each mile. Both come from one pairing, turned over. Choosing the one whose ``each'' matches what you already know saves a division.
 
 %==================================================
 \plate{10}{One recipe, every tool}
@@ -259,6 +280,7 @@ Decad V changes units (a double number line with a fixed pair, like plate 3's 2.
 \item \emph{Look back, Decad I, plate 3.} Cut both into tenths: $\tfrac45 = \tfrac{8}{10}$. $\tfrac{8}{10} \div \tfrac{3}{10} = 8 \div 3 = 2\tfrac23$. Two whole $\tfrac{3}{10}$s fit, and $\tfrac23$ of another. Check: $2\tfrac23 \times \tfrac{3}{10} = \tfrac83 \times \tfrac{3}{10} = \tfrac{8}{10}$.
 \item Loaves 1, 2, 4, 6. Flour 500, 1,000, 2,000, 3,000; water 350, 700, 1,400, 2,100; salt 10, 20, 40, 60; yeast 5, 10, 20, 30.
 \item Flour 0, 250, 500, 750, 1,000, 1,250; salt 0, 5, 10, 15, 20, 25. 25 g of salt. Or salt is 2 g for every 100 g of flour: $12.5 \times 2 = 25$.
+\pfig{0.75}{\draw[river,thick] (0,1)--(11.4,1);\draw[river,thick] (0,0)--(11.4,0);\draw[river] (0.0,0.85)--(0.0,1.15);\draw[river] (0.0,-0.15)--(0.0,0.15);\node[river,above] at (0.0,1.15) {0};\node[river,below] at (0.0,-0.15) {0};\draw[river] (2.2,0.85)--(2.2,1.15);\draw[river] (2.2,-0.15)--(2.2,0.15);\node[river,above] at (2.2,1.15) {250};\node[river,below] at (2.2,-0.15) {5};\draw[river] (4.4,0.85)--(4.4,1.15);\draw[river] (4.4,-0.15)--(4.4,0.15);\node[river,above] at (4.4,1.15) {500};\node[river,below] at (4.4,-0.15) {10};\draw[river] (6.6,0.85)--(6.6,1.15);\draw[river] (6.6,-0.15)--(6.6,0.15);\node[river,above] at (6.6,1.15) {750};\node[river,below] at (6.6,-0.15) {15};\draw[river] (8.8,0.85)--(8.8,1.15);\draw[river] (8.8,-0.15)--(8.8,0.15);\node[river,above] at (8.8,1.15) {1{,}000};\node[river,below] at (8.8,-0.15) {20};\draw[river] (11.0,0.85)--(11.0,1.15);\draw[river] (11.0,-0.15)--(11.0,0.15);\node[river,above] at (11.0,1.15) {1{,}250};\node[river,below] at (11.0,-0.15) {25};\node[river] at (5.5,2.1) {flour, g};\node[river] at (5.5,-1.1) {salt, g};}
 \item $4.54 \div 2.27 = \$2$ a kilogram. A loaf uses 500 g $= 0.5$ kg: \$1.00.
 \item 75 for every 100: $500 \div 100 = 5$; $5 \times 75 = 375$ g. Or $0.75 \times 500$.
 \item \emph{Why must the baker's ratios stay the same for every size?} A good answer says a bigger batch multiplies every ingredient by the same number (plate 2), so water stays 7 for every 10 of flour, salt 2 for every 100, at any size. If the ratios changed, the bread would change: wetter, saltier, or slower to rise. A strong answer names the question to keep: multiply, never add.
