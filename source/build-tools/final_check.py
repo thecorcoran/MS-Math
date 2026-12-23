@@ -1,5 +1,5 @@
 """Last check on the saved PDFs: every page of every plate, key and notes file. usage: final_check.py"""
-import glob,os,sys,pypdf,pypdfium2 as P,numpy as np
+import glob,os,re,sys,pypdf,pypdfium2 as P,numpy as np
 from multiprocessing import Pool
 R=os.path.abspath(os.path.dirname(__file__)+'/../..')
 def job(f):
@@ -12,6 +12,11 @@ def job(f):
         if len(y)==0: b.append(f'p{i+1} blank');continue
         if x.min()<30 or W-x.max()<30: b.append(f'p{i+1} side {x.min()} {W-x.max()}')
         if y.min()<30 or y.max()>(760 if notes else 732.5): b.append(f'p{i+1} top/bottom {y.min()} {y.max()}')
+    if want in(24,240):   # opening sheet, plates 1 to 10, practice sheet, in that order
+        for b0 in range(0,len(d),24):
+            for i in(0,2,4,20,22):
+                h=d[b0+i].get_textpage().get_text_range()[:400].split('\n');h=' '.join(h[:4])
+                if not re.search('Opening' if i==0 else 'Practice' if i==22 else rf'Plate\s+{i//2}\b',h): b.append(f'p{b0+i+1} out of order')
     fonts=set()
     for pg in pypdf.PdfReader(f).pages:
         for k,v in (pg['/Resources'].get('/Font') or {}).items():

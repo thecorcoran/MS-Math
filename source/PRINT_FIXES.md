@@ -23,6 +23,7 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 - [x] G10 VII.8 key: stacked fractions ran into the ruled lines of the proof panel
 - [x] 34 notes files, Grades 6 to 10: plate 10's discussion answer had been put after the practice answers; now at the end of plate 10
 - [x] G6 V.1 and V.2 notes: ticked, but the discussion answers were missing; written
+- [x] All Plates and AnswerKey files: the practice sheet had been put first; now last, after plate 10
 - [x] G6 X.10: "To think about" is a statement, not a question
 - [x] All plate backs: decad missing from the header
 
