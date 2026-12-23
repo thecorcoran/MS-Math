@@ -47,24 +47,24 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 | [ ] | VIII.2 | 8B | exact | Mark $-3.5$ and its opposite. |
 | [ ] | VIII.2 | 2F | exact | Mark 4 and its opposite on a number line. How far apart are they? |
 | [ ] | VIII.5 | 1F | exact | Draw axes from $-5$ to 5 and plot $(2, -3)$, $(-4, 4)$, $(0, -2)$, and $(-1, 0)$. |
-| [ ] | IX.1 | 6B | exact | Draw a parallelogram with base 7 and height 3. Find its area. |
-| [ ] | IX.1 | 7B | exact | Draw one with base 9 and height $2 1/2$. Find its area. |
-| [ ] | IX.1 | 8B | exact | A parallelogram has area 48 and base 8. Draw it. What is its height? |
-| [ ] | IX.2 | 6B | exact | Draw a triangle with base 12 and height 5. Find its area. |
-| [ ] | IX.2 | 7B | exact | Draw one with base 9 and height 3. |
-| [ ] | IX.2 | 8B | exact | Draw a tall thin triangle, base 4 and height 8, and a short wide one, base 8 and height 4. Compare. |
-| [ ] | IX.3 | 6B | exact | Draw a trapezoid with parallel sides 4 and 10, height 5. Area? |
-| [ ] | IX.3 | 7B | exact | Trapezoid on the printed grid |
-| [ ] | IX.3 | 8B | exact | A trapezoid has area 45 and parallel sides 7 and 8. Draw it. What is its height? |
-| [ ] | IX.4 | 6B | exact | Composite shape on the printed grid |
-| [ ] | IX.4 | 7B | exact | Composite shape on the printed grid |
-| [ ] | IX.4 | 8B | exact | Composite shape on the printed grid |
-| [ ] | IX.6 | 6B | exact | Draw a net for a box 6 by 4 by 1, one square for each unit. |
-| [ ] | IX.6 | 7B | sample | Draw two different nets of a cube. |
-| [ ] | IX.6 | 8B | exact | Draw a net for a tent shape: a triangular prism. |
-| [ ] | IX.8 | 6B | exact | Draw the net of a pyramid with base 3 and slant height 3. Surface area? |
-| [ ] | IX.10 | 6B | exact | Draw the floor plan to scale, one square for each foot. |
-| [ ] | IX.10 | 7B | exact | Draw one end wall, gable and all, to scale. |
+| [x] | IX.1 | 6B | exact | Draw a parallelogram with base 7 and height 3. Find its area. |
+| [x] | IX.1 | 7B | exact | Draw one with base 9 and height $2 1/2$. Find its area. |
+| [x] | IX.1 | 8B | exact | A parallelogram has area 48 and base 8. Draw it. What is its height? |
+| [x] | IX.2 | 6B | exact | Draw a triangle with base 12 and height 5. Find its area. |
+| [x] | IX.2 | 7B | exact | Draw one with base 9 and height 3. |
+| [x] | IX.2 | 8B | exact | Draw a tall thin triangle, base 4 and height 8, and a short wide one, base 8 and height 4. Compare. |
+| [x] | IX.3 | 6B | exact | Draw a trapezoid with parallel sides 4 and 10, height 5. Area? |
+| [x] | IX.3 | 7B | exact | Trapezoid on the printed grid |
+| [x] | IX.3 | 8B | exact | A trapezoid has area 45 and parallel sides 7 and 8. Draw it. What is its height? |
+| [x] | IX.4 | 6B | exact | Composite shape on the printed grid |
+| [x] | IX.4 | 7B | exact | Composite shape on the printed grid |
+| [x] | IX.4 | 8B | exact | Composite shape on the printed grid |
+| [x] | IX.6 | 6B | exact | Draw a net for a box 6 by 4 by 1, one square for each unit. |
+| [x] | IX.6 | 7B | sample | Draw two different nets of a cube. |
+| [x] | IX.6 | 8B | exact | Draw a net for a tent shape: a triangular prism. |
+| [x] | IX.8 | 6B | exact | Draw the net of a pyramid with base 3 and slant height 3. Surface area? |
+| [x] | IX.10 | 6B | exact | Draw the floor plan to scale, one square for each foot. |
+| [x] | IX.10 | 7B | exact | Draw one end wall, gable and all, to scale. |
 | [ ] | X.4 | 8B | exact | Draw problem 7 as weights on a board. Why does one 10 balance three 2s? |
 | [ ] | X.7 | 6B | exact | Histogram on the printed grid |
 | [ ] | X.7 | 7B | exact | Histogram on the printed grid |
