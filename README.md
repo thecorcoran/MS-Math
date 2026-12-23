@@ -52,8 +52,8 @@ The order is the order in which one thing follows from another, not a list of st
 - `index.html`: the showcase site.
 - `downloads/`: the Foundational Charter (revised December 2026) and Decad I of each grade, ten plates each.
 - `previews/`: images of the charter and of Plate 1, front and back, for each grade.
-- `plates/`: Grades 6–10. For each decad and each year: the plates (opening sheet, ten plates, practice sheet), the answer key, and the teacher's notes.
-- `source/`: the LaTeX for every sheet, the notes and the charter, with build notes (`source/STYLE.md`).
+- `plates/`: Grades 6–10. For each decad and each year: the plates (opening sheet, ten plates, practice sheet), the answer key, and the teacher's notes. For each year: a cover sheet for the plates (with the printing guide and copyright notice on its back), one for the answer key, and the teacher's notes as one book with contents and page numbers.
+- `source/`: the LaTeX for every sheet, the notes and the charter, with build notes (`source/STYLE.md`). `source/front/` makes the covers and the full-year notes; `source/build-tools/final_check.py` checks every page of every PDF.
 
 ## The full curriculum
 

@@ -21,6 +21,8 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 - [x] G10, 33 plates: the same, squares now smaller: I 6, 10; II 5; III 1, 2, 3, 6, 10; IV 4, 5, 7; V 8, 9, 10; VI 1, 2, 3, 4, 5, 10; VII 1, 3, 4, 7, 10; VIII 2, 4, 9; IX 3, 5, 7, 8; X 7
 - [x] G10 V.3 notes: the sample circle was wider than the paper; the sample is now radius 4
 - [x] G10 VII.8 key: stacked fractions ran into the ruled lines of the proof panel
+- [x] 34 notes files, Grades 6 to 10: plate 10's discussion answer had been put after the practice answers; now at the end of plate 10
+- [x] G6 V.1 and V.2 notes: ticked, but the discussion answers were missing; written
 - [x] G6 X.10: "To think about" is a statement, not a question
 - [x] All plate backs: decad missing from the header
 
@@ -308,6 +310,13 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 | [x] | X.5 | 6B | exact | Draw the style's triangle for 47, with a base of 8 squares. Measure its height. |
 | [x] | X.7 | 6B | exact | Fold a card: a level face, a style at 47, and a disk square to it at $N$. Mark $O$, $E$, $N$, $M$. |
 | [x] | X.10 | 6B | exact | Draw the dial face, one square to 1 in, with the noon line and the hour lines from 6 am to 6 pm. |
+
+## Front matter
+
+- [x] Cover sheet for each grade, plates and key, with a printing guide on the back
+- [x] Full-year notes as one book: contents, one run of page numbers
+- [ ] Copyright line and family-use terms: Jon decides (COPY and TERMS in `source/front/front.py`)
+- [ ] A test decad printed on 11 x 17 and marked up
 
 ## Notes that do not answer "To think about" (367 plates)
 
