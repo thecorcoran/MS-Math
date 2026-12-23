@@ -26,7 +26,7 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 
 | Done | Plate | Problem | Kind | Asks for |
 | --- | --- | --- | --- | --- |
-| [ ] | I.2 | 10B | exact | Why must $a \div \frac{1 |
+| [ ] | I.2 | 10B | exact | Why must a ÷ 1/n equal a × n? Draw it for one case, then say why it always works. |
 | [ ] | II.1 | 6B | exact | Find every rectangle for each number from 1 to 20. Draw them on the grid. Circle the primes. |
 | [ ] | II.5 | 6B | exact | Marks on the printed number line |
 | [ ] | II.5 | 7B | exact | Marks on the printed number line |
