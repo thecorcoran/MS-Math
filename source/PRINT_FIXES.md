@@ -288,7 +288,7 @@ Settled December 22, 2026 against commit 913ea38. Tick an item only after its pa
 | [ ] | VIII.9 | 6B | exact | Graph $y =1/8x^2$ from $-8$ to 8. Mark the focus and the chord through it. |
 | [ ] | VIII.10 | 6B | exact | Draw the dish's cross-section, one square to 3 in. Mark the focus and two rays. |
 | [ ] | IX.1 | 6B | exact | Mark foci 8 squares apart. Find six points whose distances to them add to 10, and draw the curve. |
-| [ ] | IX.2 | 6B | exact | Plot $\tfrac{x^2 |
+| [ ] | IX.2 | 6B | exact | Plot x²/25 + y²/9 = 1 at x = 0, ±3, ±4, ±5, one square to 1. |
 | [ ] | IX.3 | 6B | exact | Draw a circle of radius 5 squares. Mark points at $3/5$ of each height and join them. |
 | [ ] | IX.5 | 6B | exact | Draw an ellipse with $a = 6$, $e = 0.5$. Mark the sun at a focus, and perihelion and aphelion. |
 | [ ] | IX.7 | 6B | exact | Mark foci 8 squares apart. Find six points whose distances differ by 4; draw both branches. |
