@@ -35,5 +35,7 @@ Why do so many living things have symmetry?
 \panel{0}{12.35}{13.1}{11.9}{\bx{9}{A snowflake with six arms: lines? smallest turn?}{6 lines; 60\textdegree.}}
 \panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why does a shape with two mirror lines at right angles also have a half-turn symmetry?}{Take the two mirror lines as the axes. Flipping over one, then the other, sends $(x, y)$ to $(x, -y)$ and then to $(-x, -y)$: a half turn.}}
 \panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: find a flower or leaf. Describe its symmetry.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[shift={(6,4.5)}]\fill[groupfill] (4,0)--(0,4)--(-4,0)--(0,-4)--cycle;\draw[river,thick,fill=white] (-2,-2) rectangle (2,2);\draw[kd] (4,0)--(0,4)--(-4,0)--(0,-4)--cycle;\draw[kd] (-4,-4) rectangle (4,4);\draw[river,dashed] (-4.3,0)--(4.3,0);\draw[river,dashed] (0,-4.3)--(0,4.3);\draw[river,dashed] (-4.2,-4.2)--(4.2,4.2);\draw[river,dashed] (-4.2,4.2)--(4.2,-4.2);\end{scope}\node[kl,anchor=west] at (.1,8.6) {Sample.};}
+\keygrid{1}{0}{\begin{scope}[shift={(6,4.5)}]\foreach \a in {0,90,180,270}{\draw[river,thick,fill=groupfill] (0,0)--(\a:4)--({\a+45}:{4*sqrt(2)})--cycle;}\draw[kd] (-4,-4) rectangle (4,4);\end{scope}\node[kl,anchor=west] at (.1,8.6) {Sample.};}
 \end{backpic}
 \end{document}

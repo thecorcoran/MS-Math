@@ -27,11 +27,12 @@ Why does a pinwheel seem to spin?
 \end{minipage}
 \backhead{8}{10}{The block, by motions.}
 \begin{backpic}
-\gbox{0}{0}{\textbf{6.}\enspace Draw the block 12 squares wide. Draw $T$ and its three turns about the center.}
+\panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Draw the block 12 squares wide. Draw $T$ and its three turns about the center.}\gridin[0.75]{0.4}{2.2}{12.3}{9.3}
 \panel{13.55}{0}{13.1}{11.9}{\bx{7}{Your pinwheel: lines of symmetry? turns?}{No lines; turns of 90\textdegree, 180\textdegree, 270\textdegree.}}
 \panel{27.1}{0}{13.1}{11.9}{\bx{8}{A strip 4 in by 40 in. How many 4 in squares, and how many triangles?}{10 squares; 20 triangles.}}
 \panel{0}{12.35}{13.1}{11.9}{\bx{9}{Flip every triangle of the pinwheel over the $y$-axis. Which way does it seem to spin now?}{The other way.}}
 \panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why are the two triangles cut from one square congruent?}{Each has two 4 in sides with a right angle between, so by Euclid I.4 they coincide.}}
 \panel{27.1}{12.35}{13.1}{11.9}{\bx{11}{Your own: design a block of your own and name its symmetries.}{Answers will vary.}}
+\keygrid{0}{0}{\begin{scope}[scale=.75,shift={(8,6)}]\foreach \a in {0,90,180,270}{\draw[river,thick,fill=groupfill,rotate=\a] (2,2)--(6,2)--(6,6)--cycle;}\draw[kd] (-6,-6) rectangle (6,6);\fill[river] (0,0) circle (3pt);\node[kl] at (4.9,3.2) {$T$};\end{scope}}
 \end{backpic}
 \end{document}

@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -43,6 +44,9 @@ About twenty days. Plates 2, 7 and 9 may each take three. Plate 2 is a proof, an
 
 The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--7 after plate 3; 8--11 after plate 4; 12--15 after plate 5; 16--19 after plate 6; 20--22 after plate 7; 23--25 after plate 8; 26--27 after plate 9; 28 after plate 10) or saved for review.
 
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
+
 \subsection*{What to have on hand}
 \begin{itemize}
 \item Graph paper, a ruler, and a pencil (plates 1 and 6).
@@ -80,12 +84,15 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item The longest side, the one across from the right angle.
 \item \emph{Look back, Grade 8, Decad III, plate 3.} Both lines have slope 3 and different intercepts, so they are parallel and never meet: no solution.
 \item The squares on the legs hold 9 and 16 small squares. The tilted square on the hypotenuse holds 25: it has 5 units on a side, or count it as a 7 by 7 square (49) less four triangles of $\tfrac12 \times 3 \times 4 = 6$ each, $49 - 24 = 25$. $9 + 16 = 25$.
+\gfig{0.48}{\begin{scope}[scale=.75,shift={(6,4)}]\draw[kd] (0,0)--(3,0)--(0,4)--cycle;\draw[river,thick] (0,0) rectangle (3,-3);\draw[river,thick] (0,0) rectangle (-4,4);\draw[river,thick] (3,0)--(7,3)--(4,7)--(0,4);\node[kl] at (1.5,-1.5) {9};\node[kl] at (-2,2) {16};\node[kl] at (3.5,3.5) {25};\end{scope}}
 \item The square on the hypotenuse is made of four half-squares: area 2. (So the hypotenuse is $\sqrt{2}$, Decad V's number.) $1 + 1 = 2$.
+\gfig{0.48}{\draw[river,thick] (4,3) rectangle (5,2);\draw[river,thick] (4,3) rectangle (3,4);\draw[kd] (4,3)--(5,3)--(4,4)--cycle;\draw[river,thick] (5,3)--(6,4)--(5,5)--(4,4);\draw[river,dashed] (4,4)--(6,4);\draw[river,dashed] (5,3)--(5,5);\node[kl,anchor=west] at (6.4,4) {four half squares: area 2};}
 \item $7^2 + 24^2 = 49 + 576 = 625 = 25^2$. Yes.
 \item $5^2 + 5^2 = 25 + 25 = 50$; $8^2 = 64$. No.
 \item \emph{Why must the hypotenuse be the longest side?} The answer must say that $c^2$ is $a^2$ plus something more ($b^2$), so $c^2$ is larger than $a^2$, and likewise larger than $b^2$; a larger square has a larger side. A strong answer adds that the largest angle (the right angle) faces the longest side.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The corner of the kitchen table. I marked 30 cm along one edge and 40 cm along the other and measured across: 50.5 cm. $30^2 + 40^2 = 2500$; $50.5^2 \approx 2550$. Close: the corner is nearly square, a little wide.'' Look for three measurements, the squares worked out, and an honest comparison; real measurements rarely fit exactly.
 \end{enumerate}
+\textit{To think about.} It is strange, and it is worth letting it be strange. The lengths plainly do not add: 3 and 4 go around the corner and 5 goes straight, so 5 is less than 7. What the right angle settles is an area. Plate 2 shows why, by moving four triangles, and there the squares appear by themselves.
 
 %==================================================
 \plate{2}{Why must it be true?}
@@ -106,6 +113,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why are the two leftover spaces equal?} The answer must say that both big squares are the same size (side $a + b$), that the same four triangles are taken from each, and that equals taken from equals leave equals. A strong answer then says what the two leftovers are, $c^2$ and $a^2 + b^2$, and so the theorem.
 \item \emph{Your own.} Look for four equal triangles laid both ways in one square, and the student telling the proof back in their own words: ``Same square, same four triangles; here the space is one square on the long side, there it is the two squares on the legs.'' A photograph or tracing of both arrangements is a good record.
 \end{enumerate}
+\textit{To think about.} Yes, if the picture's reasons hold for every triangle and not only for the one drawn. Here nothing depends on the lengths: any right triangle can be copied four times and moved the same way. A picture can also mislead, when pieces only \emph{seem} to fit; so a good proof by picture says why the corners are square and the edges straight.
 
 %==================================================
 \plate{3}{How long is the slanted side?}
@@ -127,7 +135,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Our back door is 32 in by 80 in. $\sqrt{1024 + 6400} = \sqrt{7424} \approx 86.2$ in. I measured 86 in.'' Look for two measured legs, the work, and a measured check that is close.
 \end{enumerate}
 
-To think about: the straight way is shorter by $a + b - c$; for 3 and 4 blocks, by 2 blocks.
+\textit{To think about.} The straight way is shorter by $a + b - c$; for 3 and 4 blocks, by 2 blocks.
 
 %==================================================
 \plate{4}{How long is a missing leg?}
@@ -149,7 +157,7 @@ To think about: the straight way is shorter by $a + b - c$; for 3 and 4 blocks, 
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``An 8 ft board, foot 2 ft from the wall. $\sqrt{64 - 4} = \sqrt{60} \approx 7.75$ ft. Measured: 7 ft 9 in, about 7.75 ft.'' Look for the board as hypotenuse, subtraction, and a measured check.
 \end{enumerate}
 
-To think about: too near the wall and the ladder tips back; too far and the foot slides out. Builders use a rule of about one foot out for every four up, so the ladder is a little over 4 times the foot's distance ($\sqrt{17} \approx 4.1$).
+\textit{To think about.} Too near the wall and the ladder tips back; too far and the foot slides out. Builders use a rule of about one foot out for every four up, so the ladder is a little over 4 times the foot's distance ($\sqrt{17} \approx 4.1$).
 
 %==================================================
 \plate{5}{Is the corner square?}
@@ -171,7 +179,7 @@ To think about: too near the wall and the ladder tips back; too far and the foot
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The corner of our porch. 3 ft along one side, 4 ft along the other: 4 ft 11$\tfrac12$ in apart. A little pinched.'' Look for marks at 3 and 4 (or 6 and 8), a measured distance, and a verdict: square, wider, or tighter.
 \end{enumerate}
 
-To think about: the eye cannot tell $89\dg$ from $90\dg$, but over 4 ft that difference moves a mark nearly an inch; numbers catch what the eye misses, and anyone can check them.
+\textit{To think about.} The eye cannot tell $89\dg$ from $90\dg$, but over 4 ft that difference moves a mark nearly an inch; numbers catch what the eye misses, and anyone can check them.
 
 %==================================================
 \plate{6}{How far apart are two points?}
@@ -186,6 +194,7 @@ To think about: the eye cannot tell $89\dg$ from $90\dg$, but over 4 ft that dif
 \item $5 + 12 = 17$ miles. (The straight way saves 4.)
 \item \emph{Look back, Grade 8, Decad III, plate 9.} $x$ gallons of 4\% and $10 - x$ of skim: $0.04x = 0.02 \times 10 = 0.2$, $x = 5$. 5 gallons of each.
 \item Across 6, up 8: the triangle has legs 6 and 8, and $d = 10$.
+\gfig{0.48}{\draw[river,thick,->] (0,0)--(11.8,0);\draw[river,thick,->] (0,0)--(0,9);\node[river,above right,inner sep=2pt] at (4,0) {$4$};\node[river,above right,inner sep=2pt] at (6,0) {$6$};\node[river,above right,inner sep=2pt] at (8,0) {$8$};\node[river,above right,inner sep=2pt] at (10,0) {$10$};\node[river,right,inner sep=2pt] at (0,2) {$2$};\node[river,right,inner sep=2pt] at (0,4) {$4$};\node[river,right,inner sep=2pt] at (0,6) {$6$};\node[river,right,inner sep=2pt] at (0,8) {$8$};\draw[kd] (1,1)--(7,1)--(7,9)--cycle;\draw[river] (6.6,1)--(6.6,1.4)--(7,1.4);\fill[river] (1,1) circle (3pt);\fill[river] (7,9) circle (3pt);\node[kl,anchor=west] at (1.2,.5) {$(1, 1)$};\node[kl,anchor=west] at (7.25,8.6) {$(7, 9)$};\node[kl] at (4,1.5) {6};\node[kl] at (7.5,5) {8};\node[kl] at (3.5,5.4) {10};}
 \item Across $|-3 - 3| = 6$, up $7 - (-1) = 8$: 10.
 \item Across 3, up 3: $\sqrt{18} \approx 4.24$.
 \item $(3, 4)$, $(4, 3)$, $(-3, 4)$, $(3, -4)$, $(-4, -3)$ and the rest of the eight: $3^2 + 4^2 = 25$. Any one is right.
@@ -193,7 +202,7 @@ To think about: the eye cannot tell $89\dg$ from $90\dg$, but over 4 ft that dif
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``On the county map, 1 square = $\tfrac12$ mile. Home to the library: 6 squares east, 8 north. 10 squares, 5 miles straight; 7 miles by road.'' Look for a scale, an across and an up, and the work.
 \end{enumerate}
 
-To think about: no. The across and the up change sign, but their squares do not.
+\textit{To think about.} No. The across and the up change sign, but their squares do not.
 
 %==================================================
 \plate{7}{How long is the diagonal of a box?}
@@ -215,7 +224,7 @@ To think about: no. The across and the up change sign, but their squares do not.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``A shoebox 13 by 8 by 5 in. $\sqrt{169 + 64 + 25} = \sqrt{258} \approx 16.1$ in. String measured 16 in.'' Look for three edges, the work, and a string check.
 \end{enumerate}
 
-To think about: a face of a unit cube is a 1 by 1 square, with diagonal $\sqrt{2}$; the cube's own diagonal is $\sqrt{2 + 1} = \sqrt{3}$.
+\textit{To think about.} A face of a unit cube is a 1 by 1 square, with diagonal $\sqrt{2}$; the cube's own diagonal is $\sqrt{2 + 1} = \sqrt{3}$.
 
 %==================================================
 \plate{8}{Which right triangles have whole sides?}
@@ -237,7 +246,7 @@ To think about: a face of a unit cube is a 1 by 1 square, with diagonal $\sqrt{2
 \item \emph{Your own.} Any triple with a side over 50, checked. Samples: $m = 7$, $n = 2$: 45, 28, 53; $m = 8$, $n = 1$: 63, 16, 65; or 5, 12, 13 times 5: 25, 60, 65. Look for the check, $a^2 + b^2 = c^2$.
 \end{enumerate}
 
-To think about: no one knows for certain; a teacher setting problems with whole answers is a common guess.
+\textit{To think about.} No one knows for certain; a teacher setting problems with whole answers is a common guess.
 
 %==================================================
 \plate{9}{How far can you see?}
@@ -261,7 +270,7 @@ To think about: no one knows for certain; a teacher setting problems with whole 
 
 Worked example: $6 \div 5280 \approx 0.00114$ mile; $2 \times 3959 \times 0.00114 \approx 9.0$; $\sqrt{9.0} = 3$. The rule of thumb is the same work done once for all: $\sqrt{2 \times 3959 \div 5280} \approx 1.22$.
 
-To think about: the hull lies lower, so it drops below the curve of the sea first; the masthead is still above the line of sight.
+\textit{To think about.} The hull lies lower, so it drops below the curve of the sea first; the masthead is still above the line of sight.
 
 %==================================================
 \plate{10}{Building the lean-to}
@@ -283,7 +292,7 @@ To think about: the hull lies lower, so it drops below the curve of the sea firs
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``A chicken house 8 by 6 ft: diagonals $\sqrt{100} = 10$ ft. Roof runs 6 ft and drops 1.5 ft: rafters $\sqrt{38.25} \approx 6.2$ ft.'' Look for a floor, its diagonal, and a rafter, each worked by the rule.
 \end{enumerate}
 
-To think about: a square tool is short, and a small error at its end becomes a large one across a long wall; the diagonals measure the whole floor at once.
+\textit{To think about.} A square tool is short, and a small error at its end becomes a large one across a long wall; the diagonals measure the whole floor at once.
 
 %==================================================
 \section*{The 28 practice problems}

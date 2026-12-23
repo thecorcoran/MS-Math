@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -42,6 +43,9 @@ The question to keep is answered piece by piece: plate 2 (write it as a rule, la
 About twenty days. Plates 2, 7 and 8 may each take three. Plate 2 has two graphs to draw by hand on the back, and the drawing (scales on the axes, points placed exactly) takes time the first time through. Plate 7 asks for a rule from two points when neither is at input 0, which needs the student to work backward to the start; it is the hardest new step of the decad. Plate 8 has three functions shown three ways, three lines on one grid, and equations to find where they meet. Plates 3 and 6 are lighter, about a day each, though their sketches should not be rushed. Plates 1, 4, 5 and 9 take about two days each; plate 10 two.
 
 The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--6 after plate 2; 7--9 after plate 4; 10--12 after plate 5; 23--24 after plate 6; 13--20 after plate 7; 21--22 after plate 8; 25--27 after plate 9; 28 after plate 10) or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -86,6 +90,7 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item \emph{Why may two inputs share an output, while one input may never have two?} The answer must say that a function is meant to settle the output: given the input, you know \emph{the} output. If one input had two outputs, the output would not be settled. Two inputs with one output leaves each input with its one output; nothing is unsettled. The birthday example of the Today is a good answer.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Loaves of bread $\to$ cups of flour: 1 loaf, 3 cups; 2 loaves, 6 cups; 3 loaves, 9 cups. The loaves settle the flour.'' Look for two amounts, the direction (which settles which), and at least three pairs.
 \end{enumerate}
+\textit{To think about.} Look for one thing that leaves no choice in another: the day of the year settles the length of daylight at your place; the weight of flour settles its price at a store. A number that settles little: a person's age does not settle his height. Whether anything settles \emph{nothing at all} is worth arguing; most examples turn out to settle some things and not others.
 
 %==================================================
 \plate{2}{How can a function be shown?}
@@ -100,12 +105,15 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item $55 - 4 \times 10 = 15$ gallons.
 \item \emph{Look back, Grade 7, Decad VI, plate 2.} $-2 \times -1 = 2$ and $3 \times -1 = -3$. Multiplying by a negative turns the sign: $2 > -3$.
 \item Points $(0, 1)$, $(1, 3)$, $(2, 5)$, $(3, 7)$, $(4, 9)$, $(5, 11)$; they lie on one straight line, which may be drawn through them.
+\pfig{0.5}{\begin{scope}[shift={(-1.4,10.6)}]\ggrid{1.4}{1.6}{1.9}{0.75}{5}{12}{1}{1}\begin{scope}[shift={(1.4,-10.6)},x=0.9500cm,y=0.37500cm]\draw[river,thick] (0,1)--(5,11);\foreach \p in {0,...,5}{\fill[river] (\p,{2*\p+1}) circle (2.5pt);}\end{scope}\end{scope}}
 \item Plot $(0, 1)$, $(1, 4)$, $(2, 7)$, $(3, 10)$, $(4, 13)$; the grid counts by 2 up the side, so 7 and 13 fall halfway between lines. Starts at 1, rises 3 each step: $y = 3x + 1$.
+\pfig{0.5}{\begin{scope}[shift={(-15.0,10.5)}]\ggrid{15.0}{2.1}{2.3}{1.2}{4}{7}{1}{2}\begin{scope}[shift={(15.0,-10.5)},x=1.1500cm,y=0.30000cm]\foreach \p in {0,...,4}{\fill[river] (\p,{3*\p+1}) circle (2.5pt);}\node[river,right] at (0.2,12) {$y = 3x + 1$};\end{scope}\end{scope}}
 \item From $(0, 2)$ to $(3, 8)$ the line rises 6 in 3 steps, 2 a step, and at 0 it is 2: $y = 2x + 2$. Check: $2 \times 3 + 2 = 8$. (Plate 7 makes this a method; here a student can find it by filling in a table: 2, 4, 6, 8.)
 \item The rule: put in 2.5 and work out the output at once. A table seldom has 2.5 in it, and a graph gives it only roughly. A student who says ``the graph, if it is drawn carefully'' has a point; ask how exact it would be.
 \item \emph{Why do the rule, the table, and the graph all describe one function?} The answer must say that a function is its pairs of inputs and outputs, and that all three show the same pairs: the rule makes them, the table lists some, the graph draws them as points. Three pictures of one pairing.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Our hens lay about 5 eggs a day. Rule: $e = 5d$. Table: days 0, 1, 2, 3, 4; eggs 0, 5, 10, 15, 20. Graph: five points on a straight line from $(0, 0)$.'' Look for a rule, table and graph that agree with one another.
 \end{enumerate}
+\textit{To think about.} The graph, for most purposes: the eye takes in its whole shape at once. But a wall chart from which someone must read an exact price is better as a table, and the rule is best when you need a value no one has written down. Ask what the reader wants to know.
 
 %==================================================
 \plate{3}{What can you read from a graph?}
@@ -120,12 +128,15 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item No. The water passes the same height several times a day, rising and falling, so one height goes with several times.
 \item \emph{Look back, Grade 7, Decad VI, plate 5.} $2x + 7 \le 5x - 2$. Gather $x$ on the right, where its multiplier is greater: $9 \le 3x$, so $x \ge 3$. Check $x = 3$: $13 \le 13$.
 \item Any graph that some up-and-down line meets twice: a circle, an oval, a sideways U, a sideways S. A good answer marks the up-and-down line and the two points.
+\gfig{0.48}{\draw[kd] (6,4.5) circle (2.5);\draw[kh] (6,.8)--(6,8.2);\fill[river] (6,7) circle (3pt);\fill[river] (6,2) circle (3pt);\node[kl,anchor=west] at (6.3,7.6) {two outputs};\node[kl,anchor=west] at (6.3,1.3) {for one input};\node[kl,anchor=west] at (.1,8.4) {Sample.};}
 \item A graph that goes up, then runs level, then goes down, never doubling back on itself: a hike up a hill, a rest at the top, the walk down; or an oven heating, holding, and cooling.
+\gfig{0.48}{\draw[river,thick,->] (1,1)--(11.6,1);\draw[river,thick,->] (1,1)--(1,8.6);\draw[kd] (1,2)--(4,7)--(7,7)--(11,3);\node[kl] at (2.1,6) {rises};\node[kl] at (5.5,7.6) {holds flat};\node[kl] at (10.1,6) {falls};}
 \item No. Every point on the line has the same input, so that one input has every output.
 \item Yes. Every input has one output, the same one: $y = 5$, say. (Plate 1, box 7, as a graph.)
 \item \emph{Why does an up-and-down line meeting a graph twice show it is not a function?} The answer must say that every point on an up-and-down line has the same input; two points of the graph on it are one input with two different outputs, which a function forbids.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``7 a.m.\ $41\dg$, 10 a.m.\ $47\dg$, 1 p.m.\ $53\dg$, 4 p.m.\ $51\dg$, 7 p.m.\ $45\dg$.'' Look for time along the bottom and temperature up the side, scales marked, the points joined smoothly, and a sentence on when it was warmest.
 \end{enumerate}
+\textit{To think about.} The shape: where it rises and falls, where it turns, whether one stretch is steeper than another. All of that is in the table too, but you would have to subtract row by row to find it. The table keeps something in return, the exact numbers.
 
 %==================================================
 \plate{4}{How fast does the output change?}
@@ -146,6 +157,7 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item \emph{Why does a steady rate of change make a straight-line graph?} The answer must say that each equal step across brings the same rise (or fall), so each piece of the graph slants the same way as the last, and the pieces line up into one straight line. A changing rate would turn the direction, and the graph would bend.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Rain gauge: 0.3 in at 8 a.m., 1.1 in at noon. $\tfrac{0.8}{4} = 0.2$ in an hour.'' Look for two readings, change over change, and a unit with ``per'' or ``an.''
 \end{enumerate}
+\textit{To think about.} Yes: the change of distance for each unit of time. ``Forty miles an hour'' is forty more miles for one more hour. If the rate holds steady the graph of distance is a straight line, and its steepness is the speed.
 
 %==================================================
 \plate{5}{Is it a straight line or not?}
@@ -166,6 +178,7 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item \emph{Why must equal input steps give equal output changes for the graph to be a straight line?} The answer must say that a straight line climbs the same amount for each equal step across; if one step climbs more than the one before, the line turns upward there, and so bends. (Plate 4, box 10, from the other side.)
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Pea vine, each Saturday: 4, 9, 15, 20 cm. Changes 5, 6, 5: nearly linear, not exactly.'' Look for four or five readings at equal times, the changes written out, and a judgment. ``Nearly linear'' is a good answer; living things seldom grow exactly so.
 \end{enumerate}
+\textit{To think about.} Nearly straight, at least for a while: water from a steady drip, a candle's burning, a stalagmite, a fingernail. Not straight: a puppy's weight, a tree's trunk, a falling apple's distance, a colony of yeast. Most living growth is quick at some ages and slow at others. ``For a while'' is a good thing to hear from your student.
 
 %==================================================
 \plate{6}{What story does a graph tell?}
@@ -175,17 +188,22 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 
 \begin{enumerate}
 \item Up in a straight line, then flat for the two minutes, then down to 0 in a steeper straight line. The steeper part is the quicker walk.
+\pfig{0.6}{\draw[river,thick,->] (0,0)--(9.5,0);\draw[river,thick,->] (0,0)--(0,4.4);\draw[river,very thick] (0,0)--(4,3)--(6,3)--(8.4,0);\node[river,below] at (4.6,-.1) {time};\node[river,right] at (.1,4.2) {distance from home};\node[river,above] at (5,3) {stop};}
 \item Made-up story to show the shape: ``A gust lifted the kite fast; the wind held, and the kite hung at one height; then the wind died, and it sank slowly to the grass.'' Look for fast with the steep rise, steady with the flat, slow with the gentle fall.
 \item Running: more distance in the same time.
 \item Standing still: the distance from home is not changing.
 \item \emph{Look back, Grade 7, Decad VIII, plate 2.} $22 \div 7 = 3.142857\ldots$, which is 3.143 to three places.
 \item High at the start, falling quickly at first and then more slowly, flattening out at the room's temperature and never going below it. A straight line down, or a line to 0, is the common error.
+\gfig{0.48}{\draw[river,thick,->] (1,1)--(11.6,1);\draw[river,thick,->] (1,1)--(1,8.6);\draw[kh] (1,2.5)--(11,2.5);\draw[kd] plot[domain=0:10,samples=60] ({1+\x},{2.5+5*exp(-0.45*\x)});\node[kl] at (8,1.9) {room};\node[kl] at (10,.45) {time};\node[kl,anchor=west] at (1.2,8.4) {temperature};\node[kl,anchor=west] at (4.2,5.2) {fast, then slower};}
 \item Sharp rises during each storm; between them flat, or slowly falling if the water is used or evaporates. If the barrel fills, a flat top. A good sketch has two steep climbs and says what the flat parts mean.
+\gfig{0.48}{\draw[river,thick,->] (1,1)--(11.6,1);\draw[river,thick,->] (1,1)--(1,8.6);\draw[kd] (1,2.2)--(3,2)--(3.6,4.6)--(7,4.2)--(7.6,7.2)--(11,6.8);\node[kl] at (10,.45) {time};\node[kl,anchor=west] at (1.2,8.4) {water};\node[kl] at (4.6,3.4) {storm};\node[kl] at (8.7,5.8) {storm};}
 \item Up and down over and over, the same each time: low at the bottom of the swing, high at each end. A strong answer notes two highs in each full back-and-forth.
+\gfig{0.48}{\draw[river,thick,->] (1,1)--(11.6,1);\draw[river,thick,->] (1,1)--(1,8.6);\draw[kd] plot[domain=0:9.9,samples=120] ({1+\x},{4.5+2.5*cos(\x*120)});\node[kl] at (10,.45) {time};\node[kl,anchor=west] at (1.2,8.4) {height};}
 \item \emph{Why does the tea's graph flatten?} Hot tea in a cool room loses heat fast; as it nears the room's temperature, it loses heat more and more slowly, and it stops at the room's temperature.
 \item \emph{Why does a steeper graph mean a faster change?} The answer must say that steep means a large change in the output for one step of the input (more degrees, more feet, in each minute), and change for each step is how fast it changes.
 \item \emph{Your own.} Made-up sketch to show the shape of an answer: ``Distance from the house on Saturday: walk to the barn (up, steady), feed the goats (flat), run back for the bucket (steeply down), walk out again (up).'' Look for labelled axes, a shape that matches every sentence of the story, and no numbers needed.
 \end{enumerate}
+\textit{To think about.} Yes, in its own way. It can truly show what came first, what rose and fell, and what was faster. It cannot say how much. A sketch that made the walk home look slower than the walk out, when it was quicker, would be false even without a number on it.
 
 %==================================================
 \plate{7}{Where does it start, and how fast does it go?}
@@ -206,6 +224,7 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item \emph{Why is the start the output when the input is 0?} The answer must say that the rate is multiplied by the input, and rate $\times$ 0 is 0: nothing has been added yet, so only the start is left.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The rain barrel has 12 gallons; in steady rain the downspout adds 3 gallons an hour. $g = 3h + 12$. After 4 hours, 24 gallons.'' Look for a start and a rate with units, the rule, and one value checked.
 \end{enumerate}
+\textit{To think about.} Because a straight line never changes its mind. Once you know where it starts and how much it climbs at each step, every other point follows. Euclid would say it another way: two points settle a line.
 
 %==================================================
 \plate{8}{Which grows faster?}
@@ -220,12 +239,14 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item 8 hours: A \$84, B \$96, C \$90. A is cheapest.
 \item \emph{Look back, Grade 7, Decad VIII, plate 8.} $3.14 \times 16 - 3.14 \times 4 = 50.24 - 12.56 = 37.68$.
 \item Three straight lines: A from $(0, 20)$ to $(8, 84)$; B from $(0, 0)$, leaving the top of the grid at 7.5 hours; C from $(0, 10)$ to $(8, 90)$. All cross at $(5, 60)$. Left of 5 hours B is lowest; right of 5, A is lowest.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.45)}]\ggrid{2.0}{1.9}{2.8}{0.95}{8}{9}{1}{10}\begin{scope}[shift={(2.0,-10.45)},x=1.4000cm,y=0.04750cm]\draw[river,thick] (0,20)--(8,84);\draw[river,thick] (0,0)--(7.5,90);\draw[river,thick,dashed] (0,10)--(8,90);\fill[river] (5,60) circle (3pt);\node[river,right] at (5.1,57) {all meet at $(5, 60)$};\end{scope}\end{scope}}
 \item Faster: rate 9 against A's 8.
 \item $9x + 5 = 12x$; $5 = 3x$; $x = \tfrac{5}{3} = 1\tfrac{2}{3}$ hours (1 hour 40 minutes), at \$20.
 \item Of A, B and C: at 3 hours A \$44, B \$36, C \$40, so B; at 10 hours A \$100, B \$120, C \$110, so A. (Plan D would be cheaper still, \$32 and \$95; a student who notices it has read the whole plate.)
 \item \emph{Why does the function with the larger rate always pass the other in the end?} The answer must say that each step the faster one gains the difference of the rates, while the head start is a fixed amount; after enough steps the gains add up past the head start. A vs B: B gains $12 - 8 = 4$ an hour on a \$20 head start, so it catches up in $20 \div 4 = 5$ hours.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Seed packets: \$3.50 each at the store, or a club at \$12 a year plus \$1.50 a packet. $3.5n = 12 + 1.5n$ gives $n = 6$. Under 6 packets, the store; over 6, the club.'' Look for two rules, where they meet, and which wins on each side.
 \end{enumerate}
+\textit{To think about.} No. It is best if you will use little, because then there is no time for the other plan's lower rate to make up its higher start. The question to ask is ``how much will I use?'', and the answer is at the crossing.
 
 %==================================================
 \plate{9}{Which shapes make straight-line functions?}
@@ -246,6 +267,7 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item \emph{Why is the way around linear in the diameter, the area not?} The answer must say that the circumference is the diameter times a fixed number, $\pi$, so each unit of diameter adds the same 3.14; the area is the radius times the radius (times $\pi$), so as the radius grows both factors grow, and each step adds more than the last (3.14, 9.42, 15.70).
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``A raised bed 4 ft wide that I make longer: border length $2L + 8$, linear; soil for a 1 ft depth, $4L$ cubic ft, linear. If I made it longer \emph{and} wider together, the soil would grow like a square.'' Look for named measures and a reason or a table for each.
 \end{enumerate}
+\textit{To think about.} A length grows in one direction. An area grows in two at once and a volume in three, so each new step adds more than the one before: the bigger the square, the longer the new strip along its edges. Look back at the hen of Grade 7: twice as tall, but eight times the hen.
 
 %==================================================
 \plate{10}{The woodpile through winter}
@@ -260,6 +282,7 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item Yours: $4 \div 0.25 = 16$ weeks against $3 \div 0.2 = 15$. Hers starts smaller and burns slower, but not slowly enough to make up the difference.
 \item \emph{Look back, Grade 7, Decad IX, plate 2.} Triangle $\tfrac{1}{2} \times 4 \times 3 = 6$; $6 \times 10 = 60$ cubic units.
 \item A straight line from $(0, 4)$ to $(16, 0)$. The cold-spell winter follows it to $(6, 2.5)$, falls more steeply to $(10, 0.9)$, then falls at the ordinary rate (parallel to the first line) to $(13.6, 0)$.
+\pfig{0.5}{\begin{scope}[shift={(-1.8,10.1)}]\ggrid{1.8}{2.1}{1.45}{2.0}{16}{4}{1}{1}\begin{scope}[shift={(1.8,-10.1)},x=0.7250cm,y=1.00000cm]\draw[river,thick] (0,4)--(16,0);\draw[river,thick,dashed] (6,2.5)--(10,0.9)--(13.6,0);\end{scope}\end{scope}}
 \item No. It is three straight pieces, bending at weeks 6 and 10 where the rate changes.
 \item $26 \times 0.25 = 6.5$ cords.
 \item The 4 cords stacked fall $6.5 - 4 = 2.5$ cords short of the season; $2.5 \times 275 = \$687.50$.
@@ -299,5 +322,6 @@ The year is built on this decad. Decad II names the rate (slope) and the start (
 \item $V = 5 \times 6 \times h = 30h$: linear.
 \item $5 - 0.3 \times 10 = 2$ cords. $5 \div 0.3 = 16\tfrac{2}{3}$: gone during week 17.
 \end{enumerate}
+\textit{To think about.} No, not exactly. A cold snap burns more in a week and a thaw burns less, so the true graph would bend a little each week. The straight line is a fair picture if the weeks are much alike, and a good plan for a woodshed. A strong answer says which way it bends in January.
 
 \end{document}

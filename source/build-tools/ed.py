@@ -56,3 +56,10 @@ class Dec:
         seg=t[a:b];assert '{To think about.}' not in seg and '\\think' not in seg,(k,'already labeled')
         e=seg.rfind('\\end{enumerate}');assert e>0;e+=len('\\end{enumerate}')
         open(s.path('notes'),'w').write(t[:a]+seg[:e]+'\n\\textit{To think about.} '+text.strip()+('' if seg[e:].startswith('\n\n') or not seg[e:].strip() else '\n')+seg[e:]+t[b:])
+
+    def labels(s):
+        """one form for the discussion answers' label"""
+        p=s.path('notes');t=open(p).read()
+        t=t.replace(r'\emph{To think about} (why 12): a',r'\emph{To think about.} Why 12: a')
+        t,n=re.subn(r'(?m)^(?:\\emph\{To think about[.:]\}|\\textit\{To think about:\}|\\textbf\{To think about\.\}|To think about:) ?(.)',lambda m:r'\textit{To think about.} '+m[1].upper(),t)
+        open(p,'w').write(t);return n

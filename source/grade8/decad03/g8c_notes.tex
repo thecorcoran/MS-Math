@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -42,6 +43,9 @@ The question to keep is answered piece by piece: plate 2 (the pair is where the 
 About twenty days. Plates 5, 7 and 9 may each take three. Plate 5 is the first plate where the student must write the two equations from words, and that is harder than solving them. Plate 7 asks the student to choose a method and brings negative answers and a decimal ($y = -1$, $y = 2.5$), and the current problems need speeds made from distances and times. Plate 9 carries percents and prices through two equations, so decimals pile up; a calculator helps. Plates 2, 8 and 10 have a graph to draw on the back, which takes time but is not hard. Plates 1 and 3 are lighter.
 
 The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--6 after plate 3; 7--10 after plate 4; 16--19 after plate 5; 11--15 after plate 6; 26 after plate 7; 20--22 after plate 8; 23--25 after plate 9; 27--28 after plate 10) or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -85,6 +89,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item \emph{Why must a solution be a point on both graphs?} The answer must say that a point lies on a graph exactly when its numbers make that graph's equation true; so a pair that makes both equations true lies on both graphs, and a point on both graphs makes both true. A strong answer says ``exactly when'' in both directions.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``My sister has read 30 pages and reads 10 a day. I start at 0 and read 15 a day. $30 + 10d = 15d$, so $d = 6$: day 6, 90 pages each.'' Look for two rules, each with a start and a rate, a table or an equation, and the pair.
 \end{enumerate}
+\textit{To think about.} No. If they save at the same rate, the gap between them never closes; and if the one ahead also saves faster, it widens. They meet only when the one behind saves more each week. Plate 3 will show the same thing in slopes.
 
 %==================================================
 \plate{2}{Where do two lines cross?}
@@ -99,12 +104,14 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item Put the pair into both equations. If both come out exactly true, the estimate is exact; if not, it is only close.
 \item \emph{Look back, Grade 7, Decad VII, plate 6.} The exterior angle equals the two far inside angles together: $45 + 75 = 120\dg$.
 \item $y = 2x + 1$ through $(0, 1)$, $(1, 3)$, $(2, 5)$, $(3, 7)$, $(4, 9)$; $y = -x + 10$ through $(0, 10)$, $(4, 6)$, $(8, 2)$. They cross at $(3, 7)$.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.4)}]\ggrid{2.0}{1.9}{2.8}{0.85}{8}{10}{1}{1}\begin{scope}[shift={(2.0,-10.4)},x=1.4000cm,y=0.42500cm]\draw[river,thick] (0,1)--(4.5,10);\draw[river,thick] (0,10)--(8,2);\fill[river] (3,7) circle (3pt);\node[river,right] at (3.15,7.2) {$(3, 7)$};\end{scope}\end{scope}}
 \item The lines cross a little past $x = 2$: about $(2.3, 2.3)$. Exactly: on $y = x$ the two numbers are equal, so $x = -2x + 7$, $3x = 7$, $x = \tfrac{7}{3} = 2\tfrac{1}{3}$. The crossing is $\left(\tfrac{7}{3}, \tfrac{7}{3}\right)$. (This is plate 1's way: set the two rules equal.)
 \item $2 \times 3 + 1 = 7$; $-3 + 10 = 7$. Both true.
 \item Yes. $y = 3$ is a level line, $x = -2$ an upright one; they cross at $(-2, 3)$. A level and an upright line always cross once.
 \item \emph{Why is the crossing the only point that makes both true?} The answer must say that the points making the first equation true are exactly the points of the first line, and likewise for the second; so a point making both true must be on both lines, and two lines that cross share only that one point.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``$y = x + 3$ and $y = -x + 5$. Check: $1 + 3 = 4$ and $-1 + 5 = 4$.'' Any two lines through $(1, 4)$ with different slopes; a quick way is $y = m(x - 1) + 4$ for two values of $m$. Look for the check.
 \end{enumerate}
+\textit{To think about.} The calculation, for the exact numbers: a drawn line has a thickness, and a crossing at 3.1 looks like 3. But a graph is hard to fool. It shows at once whether there should be one answer or none, and catches a slip that a page of figures would hide. The wise use both.
 
 %==================================================
 \plate{3}{Can two lines never cross, or always?}
@@ -125,6 +132,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item \emph{Why never exactly two points?} The answer must say that through two points there is only one straight line; so if two lines shared two points, they would be the same line. Two different lines share at most one point.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``None: $y = 2x + 1$ and $y = 2x + 4$. Every point: $y = x - 1$ and $3y = 3x - 3$.'' Look for equal slopes in both, different intercepts in the first and equal in the second.
 \end{enumerate}
+\textit{To think about.} Write both with $y$ alone on one side. If the slopes match and the intercepts match, it is one line. Often you can see it sooner: one equation is the other multiplied through by some number, as $2x + 2y = 10$ is twice $x + y = 5$.
 
 %==================================================
 \plate{4}{How can one equation go inside another?}
@@ -145,6 +153,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item \emph{Why may you put $3x$ in place of $y$?} The answer must say that $y = 3x$ means $y$ and $3x$ are the same number under two names, and an equation stays true when a number is called by another of its names. A strong answer cites Euclid's first common notion: things equal to the same thing are equal to one another.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``A 30 ft hose cut into two pieces, one 6 ft longer: $x + y = 30$, $y = x + 6$; $2x + 6 = 30$, so 12 ft and 18 ft.'' Look for two equations, one of them saying what a letter is, and both letters found.
 \end{enumerate}
+\textit{To think about.} With one letter there is one number to find and one statement about it, and al-jabr knows what to do. With two letters one statement allows endless pairs. Substitution uses up one of the statements to be rid of one of the letters.
 
 %==================================================
 \plate{5}{How many pheasants and how many rabbits?}
@@ -165,6 +174,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item \emph{Why does the trick count the rabbits?} The answer must say that halving the feet makes each pheasant count 1 and each rabbit 2; there is one ``1'' for every head, so taking away the heads takes away one from every animal, and each rabbit's extra 1 is all that is left. A drawing of beans (one per head, then the extra) is a full answer.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Ducks and lambs: 12 heads, 32 feet. Half of 32 is 16; $16 - 12 = 4$ lambs, 8 ducks. Check: $16 + 16 = 32$.'' Look for whole-number answers (if the puzzle gives a fraction of a lamb, the feet count was impossible) and a check.
 \end{enumerate}
+\textit{To think about.} No. Every animal has an even number of feet, so the total must be even, and 95 is odd. The trick would tell you too: half of 95 is $47\frac12$, which leaves $12\frac12$ rabbits. Numbers can be written down that no cage could hold.
 
 %==================================================
 \plate{6}{What if you add the equations?}
@@ -185,6 +195,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item \emph{Why may two true equations be added?} The answer must say that each equation says two things are the same number; adding the same numbers to both sides keeps them equal, because the left sides together and the right sides together are sums of the same numbers. Euclid's second common notion is a full reason if the student says what it means.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``3 lb of onions and 2 lb of carrots, \$7; 1 lb of onions and 2 lb of carrots, \$4. Subtract: 2 lb of onions are \$3, so onions \$1.50; then carrots \$1.25.'' Look for the same item with the same count in both trips, so it cancels.
 \end{enumerate}
+\textit{To think about.} Add when the letter you want to lose has opposite numbers in front, such as $+3y$ and $-3y$. Subtract when they are the same. The aim is always to make zero of one letter.
 
 %==================================================
 \plate{7}{Which way is quicker?}
@@ -205,6 +216,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item \emph{Why must both ways give the same answer?} The answer must say that each way only finds a pair that makes both equations true, and (when the lines cross) there is only one such pair, the crossing of plate 2. A careful answer adds: unless the lines are parallel or the same (plate 3), and then both ways show that too.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``I bike 24 miles with the wind in 2 hours and back against it in 3. $b + w = 12$, $b - w = 8$: $b = 10$, $w = 2$.'' Look for speeds made from distance and time, and a check.
 \end{enumerate}
+\textit{To think about.} The water moves at one speed, whichever way you are going. Downstream it carries you along with your own rowing; upstream the same water carries you back while you row. It is one number, added once and taken away once. The \emph{time} is another matter: you spend longer going against it, so a round trip in a current always takes longer than in still water.
 
 %==================================================
 \plate{8}{When does the work pay for itself?}
@@ -219,6 +231,7 @@ The decad joins two threads. Grade 7's one-letter equations (Decad V) are the la
 \item 3 hours: A $20 + 15 = \$35$, B \$30: B. 6 hours: A $20 + 30 = \$50$, B \$60: A.
 \item \emph{Look back, Grade 7, Decad VIII, plate 7.} $120\dg$ is $\tfrac{1}{3}$ of the circle. Arc $\tfrac{1}{3} \times 2 \times 3.14 \times 6 = 12.56$; area $\tfrac{1}{3} \times 3.14 \times 36 = 37.68$.
 \item Cost from $(0, 90)$ to $(20, 130)$; income from $(0, 0)$ to $(20, 160)$. They meet at $(15, 120)$.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,9.9)}]\ggrid{2.0}{1.9}{2.3}{1.0}{10}{8}{2}{20}\begin{scope}[shift={(2.0,-9.9)},x=0.5750cm,y=0.02500cm]\draw[river,thick] (0,90)--(20,130) node[below left] {cost};\draw[river,thick,dashed] (0,0)--(20,160) node[above left=4pt] {income};\fill[river] (15,120) circle (3pt);\end{scope}\end{scope}}
 \item The amount by which income is above cost is her profit; the part of the graph past 15 loaves shows where she earns.
 \item Income $10 \times 8 = 80$; cost $90 + 20 = 110$. She loses \$30.
 \item $10n = 90 + 2n$; $8n = 90$; $n = 11.25$. She must sell 12 (at 11: \$110 in, \$112 out; at 12: \$120 in, \$114 out).
@@ -247,6 +260,7 @@ The \emph{To think about} question is worth time: work can be worth doing for th
 \item \emph{Why must a mix lie between?} The answer must say that every part of the mix is at most as strong as the stronger and at least as strong as the weaker, so the whole is too; the mix's strength is a kind of average of the two. A good answer may use a picture of a balance or a see-saw.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``20 qt of potting soil at 30\% compost, from 50\% and 10\% mixes. $x + y = 20$, $0.5x + 0.1y = 6$: $0.4x = 4$, so 10 qt of each.'' Look for a target between the two strengths and both equations.
 \end{enumerate}
+\textit{To think about.} No. Everything in the mix is at most 20\%, so the whole cannot be more. If your student writes the equations anyway, one of the amounts comes out negative, which is how algebra says that it cannot be done.
 
 %==================================================
 \plate{10}{Choosing a woodstove}
@@ -261,6 +275,7 @@ The \emph{To think about} question is worth time: work can be worth doing for th
 \item $f + a = 7$; $300f + 250a = 1{,}950$. $50f + 1{,}750 = 1{,}950$; $f = 4$; $a = 3$.
 \item \emph{Look back, Grade 7, Decad VIII, plate 10.} $3.14 \times (4.5^2 - 2.5^2) = 3.14 \times (20.25 - 6.25) = 3.14 \times 14 = 43.96$ sq ft.
 \item A from $(0, 1{,}800)$ to $(10, 7{,}800)$; B from $(0, 3{,}000)$ to $(10, 6{,}600)$. They cross at $(5, 4{,}800)$.
+\pfig{0.5}{\begin{scope}[shift={(-2.4,9.9)}]\ggrid{2.4}{1.9}{2.25}{1.0}{10}{8}{1}{1000}\begin{scope}[shift={(2.4,-9.9)},x=1.1250cm,y=0.00050cm]\draw[river,thick] (0,1800)--(10,7800) node[above left=3pt] {A};\draw[river,thick,dashed] (0,3000)--(10,6600) node[below left=3pt] {B};\fill[river] (5,4800) circle (3pt);\end{scope}\end{scope}}
 \item A: its line is below B's until winter 5.
 \item $1{,}800 + 700w = 3{,}000 + 420w$; $280w = 1{,}200$; $w \approx 4.29$, about 4.3 winters.
 \item Elimination: triple the second, $9f + 3a = 3{,}450$; subtract the first: $7f = 2{,}100$; $f = 300$; $a = 1{,}150 - 900 = 250$. (Or substitute $a = 1{,}150 - 3f$.)
@@ -300,5 +315,6 @@ The \emph{To think about} question is worth time: work can be worth doing for th
 \item $6 + t = 1 + 3.5t$; $5 = 2.5t$; $t = 2$ years; each \$8 by then.
 \item $m + a = 5$; $320m + 260a = 1{,}420$. $60m + 1{,}300 = 1{,}420$; $m = 2$ maple; $a = 3$ alder.
 \end{enumerate}
+\textit{To think about.} How well it heats the room it must heat, how long it holds a fire overnight, its smoke, whether it can cook a pot of beans, how safe it is around small children, how long it will last, who can mend it. A good answer sees that some of these can be put in dollars and some cannot, and that the second kind still count.
 
 \end{document}

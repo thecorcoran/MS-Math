@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -43,6 +44,9 @@ About twenty days. Plates 3, 5 and 10 may each take three. Plate 3 asks the stud
 
 The 28 practice problems can be spread across the decad (1--3 after plate 2; 4 after plate 2; 5--8 after plate 3; 9--10 after plate 4; 11--14 after plate 5; 15--16 after plate 6; 17--20 after plate 7; 21--24 after plate 8; 25--27 after plate 9; 28 after plate 10) or saved for review.
 
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
+
 \subsection*{What to have on hand}
 \begin{itemize}
 \item Graph paper and a clear ruler (a clear one lets the student see points on both sides of the line while drawing it). A piece of uncooked spaghetti works well for trying lines before drawing one.
@@ -80,12 +84,14 @@ The year's tools come together here. Decad I's functions and graphs are the scat
 \item Birthday and height; the last digit of a phone number and shoe size. Any two with no reason to be linked.
 \item \emph{Look back, Grade 8, Decad VII, plate 4.} A half turn about the origin changes both signs: $(2, 5) \to (-2, -5)$.
 \item Seven points: $(1, 6)$, $(2, 6)$, $(3, 5)$, $(4, 4)$, $(5, 4)$, $(6, 3)$, $(7, 2)$. They fall from upper left to lower right.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.15)}]\ggrid{2.0}{2.1}{2.8}{1.15}{8}{7}{1}{1}\begin{scope}[shift={(2.0,-10.15)},x=1.4000cm,y=0.57500cm]\foreach \a/\b in {1/6,2/6,3/5,4/4,5/4,6/3,7/2}{\fill[river] (\a,\b) circle (3.5pt);}\end{scope}\end{scope}}
 \item The eggs a week fall as the hens age, from 6 at age 1 to 2 at age 7.
 \item No. The 3-year-old in the data lays 5; 7 a week is more than even the youngest hens. She stands apart from the pattern: an \emph{outlier} (named on plate 2). She may be a different breed, or better fed, or the count may be wrong.
 \item No. Two measures can go together because a third thing drives both, or by chance in a small set. Plate 2 gives examples. A good answer says ``no'' and gives a reason or example.
 \item \emph{Why one point?} The answer must say that the two numbers belong to the same thing, and that the point keeps them together; plotted apart (two lists, or two dot plots) we lose which $y$ goes with which $x$, and so cannot see whether they go together.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Height and arm span, in inches: Dad (70, 71), Mom (64, 63), me (58, 58), my brother (50, 49), my sister (43, 44). The points lie close to a line going up.'' Look for at least four people, each plotted as one point, with both axes labelled.
 \end{enumerate}
+\textit{To think about.} Soil, water, the seed itself, a snail, how close the neighbors stand, when it sprouted. Sun is one cause among many, so points with the same $x$ can have different $y$. That is why the points make a cloud and not a line.
 
 %==================================================
 \plate{2}{What patterns can a scatter plot show?}
@@ -106,6 +112,7 @@ The year's tools come together here. Decad I's functions and graphs are the scat
 \item \emph{Why not cause?} The answer must give at least one of two reasons: a third thing may drive both (summer drives ice cream and swimming); or the cause may run the other way (people who like vegetables may take up gardening, not the reverse). A strong answer gives both and adds that a test, changing one thing on purpose and watching the other, is what can show cause (plate 10, box 10).
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Positive: hours of daylight and eggs in the coop. Negative: hours on chores and hours of free time. None: my sister's shoe size and the price of milk.'' Look for one of each, each with a sensible reason.
 \end{enumerate}
+\textit{To think about.} No. Hot weather brings out both the ice cream and the swimmers. Taking away the ice cream would save no one. Ask your student for another pair that rise together because of a third thing.
 
 %==================================================
 \plate{3}{How do you draw a line of fit?}
@@ -120,12 +127,14 @@ The year's tools come together here. Decad I's functions and graphs are the scat
 \item The line predicts $2(8) - 2 = 14$ lb; the plant gave 15, so it is $15 - 14 = 1$ lb above. (Plate 5 calls this the residual.)
 \item \emph{Look back, Grade 8, Decad VII, plate 6.} Three equal pairs of sides: congruent by SSS.
 \item The seven points as on plate 1. The key's line runs from $(0, 7)$ to $(8, 1.4)$: slope $\frac{1.4 - 7}{8} = -0.7$, rule $y = 7 - 0.7x$. Any line through the middle is good, with about as many points above as below. (Legendre's least-squares line is $y \approx 7 - 0.68x$, almost the same.) A student's slope between about $-0.6$ and $-0.8$, and intercept between about 6.5 and 7.5, is fine; check the rule against two points on the student's own line.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.15)}]\ggrid{2.0}{2.1}{2.8}{1.15}{8}{7}{1}{1}\begin{scope}[shift={(2.0,-10.15)},x=1.4000cm,y=0.57500cm]\foreach \a/\b in {1/6,2/6,3/5,4/4,5/4,6/3,7/2}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (0,7)--(8,1.4);\node[river] at (6.2,5.5) {about $y = 7 - 0.7x$};\end{scope}\end{scope}}
 \item By the key's line: $7 - 0.7(5) = 3.5$ eggs a week. By the student's own line, whatever it gives.
 \item $7 - 0.7(11) = 7 - 7.7 = -0.7$. Not sensible: a hen cannot lay fewer than none. Age 11 is far beyond the data (ages 1 to 7); in fact laying slows and then stops, so the line must flatten to 0.
 \item Each year older, about 0.7 fewer eggs a week. A good answer gives the number, the unit (eggs a week), and ``each year.''
 \item \emph{Why balance above and below?} The answer must say that the line should show the middle of the data: if more points lie above than below, the line is too low and its predictions are too small, and the reverse. Balanced, the misses on one side offset those on the other.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Plate 1's family data: height and arm span. Line through $(40, 40)$ and $(70, 71)$: slope $\frac{31}{30} \approx 1$; rule about $y = x$.'' Look for a line through the middle of the student's own points and a rule read from two points on the line.
 \end{enumerate}
+\textit{To think about.} Yes, and both may be reasonable, since each is a judgment about where the middle lies. A line with most of the points on one side of it is not reasonable. To choose one line for everybody, people had to agree on a rule for the misses; that is what Legendre gave.
 
 %==================================================
 \plate{4}{Can a cricket tell the temperature?}
@@ -146,6 +155,7 @@ The year's tools come together here. Decad I's functions and graphs are the scat
 \item \emph{Why change in $y$ for one more $x$?} The answer must say that a line rises the same amount for every equal step across (Decad II), and the slope is that amount for a step of 1. A strong answer shows it with the rule: $y = mx + b$ at $x + 1$ is $m(x + 1) + b = (mx + b) + m$, exactly $m$ more.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``August 20, 9 pm. 29 chirps in 15 seconds: $29 + 40 = 69\dg$F. The porch thermometer read $67\dg$F.'' Look for the count, the sum, the thermometer reading, and a comparison. A few degrees off is ordinary.
 \end{enumerate}
+\textit{To think about.} More than two or three, and on evenings of different warmth, not all in one hot week. The more alike the results, the sooner you may trust it. There is no fixed number; ask what it would cost to be wrong. For a thermometer made of crickets, a dozen good evenings might do.
 
 %==================================================
 \plate{5}{How close is the fit?}
@@ -166,6 +176,7 @@ The year's tools come together here. Decad I's functions and graphs are the scat
 \item \emph{Why add to about 0?} The answer must say that a good line runs through the middle, so the points above (positive residuals) balance the points below (negative), and the sum comes near 0. ``About'': a line drawn by eye will not balance exactly.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``My line $y = x$ for arm span. Residuals: Dad $71 - 70 = 1$, Mom $-1$, me 0, brother $-1$, sister $1$. They add to 0.'' Look for a residual for each point, with signs, and a sum near 0.
 \end{enumerate}
+\textit{To think about.} No. A child grows quickly and then stops. A line drawn through the years from 2 to 10 would go on climbing and make a giant of her. Inside the data the line is a fair guide; beyond it something may change that the data never saw.
 
 %==================================================
 \plate{6}{How do you count two questions at once?}
@@ -191,6 +202,7 @@ total & 32 & 8 & 40
 \item \emph{Why the same whole?} The answer must say that each thing is counted exactly once in one row and exactly once in one column, so adding the rows and adding the columns each count every thing once: both give the whole.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: questions ``Do you drink coffee?'' and ``Are you up before 6?'' for 8 family members and cousins: coffee and early 3, coffee not early 1, no coffee early 1, neither 3. Look for two yes-or-no questions, four cells, totals on the edges, and the edges agreeing.
 \end{enumerate}
+\textit{To think about.} How often two \emph{kinds} go together: brown hens that are broody, seeds of one type that sprouted. Kinds have no numbers to plot along an axis; you can only count them. The scatter plot needs a measure for each thing, and the table needs only an answer to two questions.
 
 %==================================================
 \plate{7}{Is there a link in a two-way table?}
@@ -211,6 +223,7 @@ total & 32 & 8 & 40
 \item \emph{Why percents?} The answer must say that the rows may be different sizes, and a bigger row will have bigger counts of everything; percents of each row's own total put the rows on the same footing. A strong answer gives an example: 15 good sleepers of 20 and 15 of 30 are equal counts but 75\% and 50\%.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Coffee drinkers: 3 of 4 up before 6, 75\%. Others: 1 of 4, 25\%. Linked in our house, but 8 people is too few to be sure.'' Look for a percent in each row and a judgment that mentions the size of the groups.
 \end{enumerate}
+\textit{To think about.} No. One day may be cold, or a hen may be frightened, and a few hens of each breed may not be like the rest. Count for many days and in the same yard, so that the breeds have the same weather and feed, and compare the percents.
 
 %==================================================
 \plate{8}{What if the pattern curves?}
@@ -225,12 +238,14 @@ total & 32 & 8 & 40
 \item In the middle, where the line runs above the curve (30 ft too high at 30 and at 40 mph); and beyond the ends: below 10 mph it gives less than nothing (at 0 mph, $-30$ ft), and above 60 mph it falls short (at 80 mph it gives 250 ft, the rule 320).
 \item \emph{Look back, Grade 8, Decad VIII, plate 1.} Multiply each coordinate by $\frac12$: $(4, 6) \to (2, 3)$.
 \item Six points: $(10, 5)$, $(20, 20)$, $(30, 45)$, $(40, 80)$, $(50, 125)$, $(60, 180)$, joined by a smooth curve that bends upward. The grid counts by 10 across and by 25 up.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.1)}]\ggrid{2.0}{2.1}{3.2}{1.0}{7}{8}{10}{25}\begin{scope}[shift={(2.0,-10.1)},x=0.1600cm,y=0.02000cm]\foreach \a/\b in {10/5,20/20,30/45,40/80,50/125,60/180}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick,domain=0:63,samples=40] plot (\x,{\x*\x/20});\end{scope}\end{scope}}
 \item $d = \frac{25^2}{20} = \frac{625}{20} = 31.25$ ft.
 \item $\frac{s^2}{20} = 320$, so $s^2 = 6400$ and $s = 80$ mph.
 \item No. Proportional would mean twice the speed, twice the distance, and a straight line through $(0, 0)$. Here twice the speed is four times the distance.
 \item \emph{Why no straight line?} The answer must say that a line's changes are equal for equal steps (Decad I), but here the changes are 15, 25, 35, 45, 55, growing each time: any line will be too high in the middle or too low at the ends.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Ramp heights 2, 4, 6, 8 in; rolls 30, 58, 90, 117 in. Changes 28, 32, 27: about equal, so near a line.'' Either result can be correct; look for equal steps in height, the changes worked out, and a judgment from them.
 \end{enumerate}
+\textit{To think about.} The rule that braking distance goes as the square of the speed says: twice as fast, four times the distance. A moving car has to be brought to rest, and at twice the speed it covers twice the ground in each second while the brakes also need twice as many seconds. This is worth knowing before anyone in the family drives.
 
 %==================================================
 \plate{9}{How did Hooke find the law of a spring?}
@@ -245,12 +260,14 @@ total & 32 & 8 & 40
 \item $3 \div 2 = 1.5$ in a pound, against about 1 in a pound for the first spring: it stretches more for the same weight, so it is softer.
 \item \emph{Look back, Grade 8, Decad VIII, plate 2.} $\frac{6}{4} = 1.5$ and $\frac{9}{6} = 1.5$: every length scaled by 1.5, so similar.
 \item Six points $(0, 0)$, $(1, 1.1)$, $(2, 1.9)$, $(3, 3.0)$, $(4, 4.1)$, $(5, 4.9)$, and the line $y = x$ through $(0, 0)$. (The best line through $(0, 0)$ is $y \approx 0.996x$; $y = x$ is as good as can be drawn.)
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.1)}]\ggrid{2.0}{2.1}{3.6}{1.6}{6}{5}{1}{1}\begin{scope}[shift={(2.0,-10.1)},x=1.8000cm,y=0.80000cm]\foreach \a/\b in {0/0,1/1.1,2/1.9,3/3.0,4/4.1,5/4.9}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (0,0)--(5,5);\end{scope}\end{scope}}
 \item The residuals from $y = x$ are $0, 0.1, -0.1, 0, 0.1, -0.1$. Four points tie, each 0.1 off: $(1, 1.1)$, $(2, 1.9)$, $(4, 4.1)$, $(5, 4.9)$.
 \item Yes. The pointer moves the same distance for each pound, so equal marks on the scale mean equal pounds. That works only because stretch is proportional to force.
 \item The inches of stretch for each pound: here about 1. A larger $k$ is a softer spring.
 \item \emph{Why through $(0, 0)$?} The answer must say that a line through $(0, 0)$ has rule $y = kx$, with no added amount, so every $y$ is the same multiple of its $x$: double the $x$, double the $y$. That is what proportional means (Grade 7). A line not through $(0, 0)$, like $y = 2x + 1$, does not double.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Rubber band, cup of cans. 0 cans: 0 in; 1 can (14 oz): 1.2 in; 2: 2.6; 3: 4.3; 4: 6.4.'' Here the changes grow, and the points curve up. Either result can be correct: rubber bands often do not follow Hooke's law well, which is a fine discovery. Look for measured pairs, a plot, and an honest judgment, line or curve.
 \end{enumerate}
+\textit{To think about.} So that he could prove later that he had it first, without telling anyone what it was while he was still working. It was a custom of the time; Galileo and Huygens did it too. Ask whether it was fair to the others who were looking for the same thing.
 
 %==================================================
 \plate{10}{The egg ledger}
@@ -265,6 +282,7 @@ total & 32 & 8 & 40
 \item No. In December the cold, the molt, feed and the hens' age all differ from summer; the line was made from all of them changing together with the light. The lamp changes only the light.
 \item \emph{Look back, Grade 8, Decad VIII, plate 3.} Corresponding angles at parallel lines are equal: $72\dg$.
 \item Seven points, the across axis from 8 to 16 by 1, the up axis by 2. The key's line runs from $(7.5, 2)$ to $(16.4, 19.8)$, which is $y = 2x - 13$. With this line the residuals are $0, 0, 0, 1, 0, 0, -1$: one point above, one below, and they add to 0 (the least-squares line is about $y = 1.92x - 12.0$). Accept any line through the middle.
+\pfig{0.5}{\begin{scope}[shift={(-2.0,10.1)}]\ggrid{2.0}{2.1}{1.45}{0.8}{16}{10}{1}{2}\begin{scope}[shift={(2.0,-10.1)},x=0.7250cm,y=0.20000cm]\foreach \a/\b in {8.5/4,9/5,10.5/8,12/12,13.5/14,15/17,16/18}{\fill[river] (\a,\b) circle (3.5pt);}\draw[river,thick] (7.5,2)--(16.4,19.8);\end{scope}\end{scope}}
 \item $\frac{18}{20} = 0.9 = 90\%$.
 \item Leghorns $\frac{11}{12} \approx 92\%$; others $\frac{7}{8} = 87.5\%$, about 88\%. Nearly the same, and with only 12 and 8 hens one egg more or less would close the gap: hardly linked.
 \item $18 \times 7 = 126$ eggs; $126 \div 12 = 10.5$ dozen; $10.5 \times 6 = \$63$.
@@ -304,5 +322,6 @@ total & 32 & 8 & 40
 \item No. The changes are 4 for each step of 2, so the rule is $y = 2x + 1$; at $x = 0$ it gives 1, not 0. Also $\frac{5}{2} \ne \frac{9}{4}$.
 \item $2(13) - 13 = 13$ eggs a day; $\frac{13}{20} = 65\%$ of the hens.
 \end{enumerate}
+\textit{To think about.} The things that could explain the eggs besides daylight: how warm it was, how old each hen is, who is molting, what they were fed, whether anything frightened them. Then when the numbers change, there is something to look back at. Honest record-keeping includes the days that spoil the pattern.
 
 \end{document}

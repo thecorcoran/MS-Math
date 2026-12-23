@@ -16,8 +16,9 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 - [ ] G10 III.7: the 1/2 touches the line below
 - [ ] G10 IX notes, plates 4-9: titles differ from the plates
 - [ ] G10 VI-VIII notes: no history on any of the 30 plates
+- [x] G8 VII.10 box 6: asked for a block 12 squares wide on paper only 9 squares high; the paper is now 16 by 12
 - [x] G6 X.10: "To think about" is a statement, not a question
-- [ ] All plate backs: decad missing from the header (Grades 6 and 7 done)
+- [ ] All plate backs: decad missing from the header (Grades 6, 7 and 8 done)
 
 ## Drawn answers missing from the key (255 problems on 198 plates)
 
@@ -107,32 +108,32 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 
 | Done | Plate | Problem | Kind | Asks for |
 | --- | --- | --- | --- | --- |
-| [ ] | I.3 | 6B | sample | Draw a graph that is not a function. |
-| [ ] | I.3 | 7B | sample | Draw a function that rises, holds flat, then falls. |
-| [ ] | I.6 | 6B | sample | Sketch the graph of the story |
-| [ ] | I.6 | 7B | sample | Sketch the graph of the story |
-| [ ] | I.6 | 8B | sample | Sketch the graph of the story |
-| [ ] | I.6 | 1F | sample | Sketch distance from home: a steady walk to the mailbox, a two-minute stop, a quicker walk back. |
-| [ ] | II.3 | 6B | exact | Draw a line of slope $2/3$. Draw two slope triangles of different sizes under it. |
-| [ ] | II.3 | 7B | exact | Draw a line falling with slope $-1/2$. Draw two slope triangles. |
-| [ ] | II.5 | 6B | exact | Draw axes and graph $y = 2x - 3$. |
-| [ ] | II.5 | 7B | exact | Draw axes and graph $y = -1/2x + 4$. |
-| [ ] | V.9 | 6B | exact | Draw a square 4 squares on a side. Draw the square on its diagonal. Count its area. |
-| [ ] | V.9 | 7B | exact | Mark $\sqrt{2}$, 1.5, $7/5$, and $\pi$ on a number line from 0 to 4. |
-| [ ] | VI.1 | 6B | exact | Draw a right triangle with legs 3 and 4 squares. Draw a square on each side and count. |
-| [ ] | VI.1 | 7B | exact | Draw legs of 1 and 1. What is the area of the square on the hypotenuse? |
-| [ ] | VI.6 | 6B | exact | Plot $(1, 1)$ and $(7, 9)$. Draw the right triangle and find the distance. |
-| [ ] | VII.1 | 6B | sample | Draw a flag shape. Slide it 6 right and 2 up. |
-| [ ] | VII.1 | 7B | sample | Draw the flag again. Flip it over an upright line. |
-| [ ] | VII.2 | 6B | exact | Draw axes. Draw the triangle $(1, 1)$, $(4, 1)$, $(1, 4)$ and slide it 5 right and 2 up. |
-| [ ] | VII.3 | 6B | sample | Draw axes. Draw a flag in the first quarter and flip it over the $y$-axis. |
-| [ ] | VII.4 | 6B | exact | Draw axes in the middle. Draw $(1, 0)$, $(4, 0)$, $(1, 2)$ and turn it a quarter turn counterclockwise. |
-| [ ] | VII.5 | 6B | exact | Draw two triangles with sides 5 cm and 7 cm and 50\ between, facing different ways. Measure each third side. |
-| [ ] | VII.7 | 6B | sample | Quilt block with 4 lines of symmetry |
-| [ ] | VII.7 | 7B | sample | Draw a block with a quarter-turn symmetry but no lines of symmetry. |
-| [ ] | VII.9 | 6B | sample | Draw a shape and a copy moved by two motions. Name the motions. |
-| [ ] | VII.10 | 6B | exact | Draw the block 12 squares wide. Draw $T$ and its three turns about the center. |
-| [ ] | VIII.1 | 6B | exact | Draw axes. Dilate $(1, 1)$, $(3, 1)$, $(1, 2)$ by 3. Draw lines from the origin through each corner. |
+| [x] | I.3 | 6B | sample | Draw a graph that is not a function. |
+| [x] | I.3 | 7B | sample | Draw a function that rises, holds flat, then falls. |
+| [x] | I.6 | 6B | sample | Sketch the graph of the story |
+| [x] | I.6 | 7B | sample | Sketch the graph of the story |
+| [x] | I.6 | 8B | sample | Sketch the graph of the story |
+| [x] | I.6 | 1F | sample | Sketch distance from home: a steady walk to the mailbox, a two-minute stop, a quicker walk back. |
+| [x] | II.3 | 6B | exact | Draw a line of slope $2/3$. Draw two slope triangles of different sizes under it. |
+| [x] | II.3 | 7B | exact | Draw a line falling with slope $-1/2$. Draw two slope triangles. |
+| [x] | II.5 | 6B | exact | Draw axes and graph $y = 2x - 3$. |
+| [x] | II.5 | 7B | exact | Draw axes and graph $y = -1/2x + 4$. |
+| [x] | V.9 | 6B | exact | Draw a square 4 squares on a side. Draw the square on its diagonal. Count its area. |
+| [x] | V.9 | 7B | exact | Mark $\sqrt{2}$, 1.5, $7/5$, and $\pi$ on a number line from 0 to 4. |
+| [x] | VI.1 | 6B | exact | Draw a right triangle with legs 3 and 4 squares. Draw a square on each side and count. |
+| [x] | VI.1 | 7B | exact | Draw legs of 1 and 1. What is the area of the square on the hypotenuse? |
+| [x] | VI.6 | 6B | exact | Plot $(1, 1)$ and $(7, 9)$. Draw the right triangle and find the distance. |
+| [x] | VII.1 | 6B | sample | Draw a flag shape. Slide it 6 right and 2 up. |
+| [x] | VII.1 | 7B | sample | Draw the flag again. Flip it over an upright line. |
+| [x] | VII.2 | 6B | exact | Draw axes. Draw the triangle $(1, 1)$, $(4, 1)$, $(1, 4)$ and slide it 5 right and 2 up. |
+| [x] | VII.3 | 6B | sample | Draw axes. Draw a flag in the first quarter and flip it over the $y$-axis. |
+| [x] | VII.4 | 6B | exact | Draw axes in the middle. Draw $(1, 0)$, $(4, 0)$, $(1, 2)$ and turn it a quarter turn counterclockwise. |
+| [x] | VII.5 | 6B | exact | Draw two triangles with sides 5 cm and 7 cm and 50\ between, facing different ways. Measure each third side. |
+| [x] | VII.7 | 6B | sample | Quilt block with 4 lines of symmetry |
+| [x] | VII.7 | 7B | sample | Draw a block with a quarter-turn symmetry but no lines of symmetry. |
+| [x] | VII.9 | 6B | sample | Draw a shape and a copy moved by two motions. Name the motions. |
+| [x] | VII.10 | 6B | exact | Draw the block 12 squares wide. Draw $T$ and its three turns about the center. |
+| [x] | VIII.1 | 6B | exact | Draw axes. Dilate $(1, 1)$, $(3, 1)$, $(1, 2)$ by 3. Draw lines from the origin through each corner. |
 
 ### Grade 9
 
@@ -310,6 +311,6 @@ Every plate's notes should end with a labeled "To think about." paragraph. These
 
 - **Grade 6 (67), done December 22:** I 1–10; III 1–10; IV 2, 3, 4, 5, 6, 7, 8, 9; V 1, 2; VI 1–10; VII 1, 2, 4, 5, 7, 8, 10; VIII 1, 2, 3, 5, 6, 7, 8, 9, 10; IX 1; X 1–10
 - **Grade 7 (69), done December 22:** I 2, 3, 4, 5, 6, 7, 9, 10; II 1, 2, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 6, 8, 9; V 1–10; VI 1, 2, 3, 4, 6, 7, 8, 9; VII 1, 2, 3, 4, 5, 6, 7, 8, 10; VIII 1, 2, 3, 4, 5, 7, 8; X 1–10
-- **Grade 8 (57):** I 1–10; III 1, 2, 3, 4, 5, 6, 7, 9, 10; V 1, 2, 3, 4, 5, 7, 9, 10; VI 1, 2; VII 1–10; VIII 6, 7, 9; IX 1, 2, 4, 5, 6; X 1–10
+- **Grade 8 (57), done December 22:** I 1–10; III 1, 2, 3, 4, 5, 6, 7, 9, 10; V 1, 2, 3, 4, 5, 7, 9, 10; VI 1, 2; VII 1–10; VIII 6, 7, 9; IX 1, 2, 4, 5, 6; X 1–10
 - **Grade 9 (84):** I 1, 2, 3, 5, 6, 7, 8, 9, 10; II 1, 2, 3, 4, 6, 7, 8, 9, 10; III 1, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 7, 8, 9, 10; V 2, 3, 4, 5, 6, 8, 9, 10; VI 1, 2, 7, 10; VII 1–10; VIII 1, 2, 3, 4, 5, 6, 7, 8, 10; IX 2, 3, 4, 6, 7, 8, 9, 10; X 1–10
 - **Grade 10 (90):** I 1–10; II 1; III 1–10; IV 1–10; V 1–10; VI 1–10; VII 1–10; VIII 1–10; IX 1–10; X 1, 2, 3, 5, 6, 7, 8, 9, 10
