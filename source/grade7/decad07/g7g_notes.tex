@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -42,6 +43,9 @@ The question to keep is answered piece by piece: plate 1, box 10 (vertical angle
 About twenty days. Plates 4, 9 and 10 may each take three. Plate 4 asks for nine careful constructions with ruler, compass and protractor, and the student must look at each and decide; do not hurry it. Plate 9 asks for scale drawings on squared paper and careful measuring, and plate 10 draws the gate to scale and uses every tool. Plates 1, 2, 5 and 6 are lighter and can go faster if the equations from Decad V are secure.
 
 The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--7 after plate 2; 8--10 after plate 3; 11--15 after plate 5; 16--18 after plate 6; 19--22 after plate 7; 23--24 after plate 8; 25--28 after plate 9) or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -85,6 +89,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why must vertical angles be equal, without measuring?} The answer must name the shared neighbor: each of the two vertical angles, together with the same angle between them, makes a straight line, 180\dg. So each is 180\dg\ less that same neighbor, and the two are equal. A drawing with the three angles marked is a good answer.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The window muntins cross. I measured 90\dg, so all four are 90\dg.'' or ``The rafters on the shed cross at 58\dg; the others are 122\dg, 58\dg, 122\dg.'' Look for a real thing, one measured angle, and three found by reasoning.
 \end{enumerate}
+\textit{To think about.} No. Measuring tells you about the crossing in front of you, and only as nearly as your protractor reads. The reason, that each angle and its shared neighbor make a straight line, covers every crossing at once, even ones no one has drawn.
 
 %==================================================
 \plate{2}{What angles fit together?}
@@ -105,6 +110,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why is an angle's supplement always 90\dg\ more than its complement?} The answer must work for every angle, not one example: supplement $180 - a$, complement $90 - a$; the difference is $180 - 90 = 90$ whatever $a$ is. In words: the supplement fills to a straight angle, the complement only to a square corner, and a straight angle is a square corner and 90\dg\ more.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The shelf bracket's brace makes 40\dg\ with the wall, so 50\dg\ with the shelf.'' Look for one measured angle and a complement that adds to 90.
 \end{enumerate}
+\textit{To think about.} Fill the angle up to a square corner and you have used its complement. Go on to the straight line and you add one more square corner, always 90\dg, whatever angle you began with.
 
 %==================================================
 \plate{3}{Which three lengths make a triangle?}
@@ -120,11 +126,14 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Look back, Decad IV, plate 4.} $50 \times 1.09 = 54.50$: \$54.50.
 \item $5 + 9 = 14 < 15$. No triangle; the two short sticks fall 1 short.
 \item $12 - 5 < c < 12 + 5$: $7 < c < 17$. On the number line: open dots at 7 and 17, the stretch between shaded.
+\pfig{.6}{\axisline{0}{0}{0}{20}{0.5900}{2}\solseg{0}{0}{0}{0.5900}{7}{17}{0}{0}}
 \item Draw 6 cm; arcs of 4 cm and 5 cm from its ends; join where they cross. There is one triangle (and its mirror image below the line). Check each side with the ruler; the angles are near 41\dg, 56\dg, 83\dg, but the plate asks only for the drawing.
+\pfig{.6}{\draw[river,very thick] (0,0)--(6,0)--(3.75,3.31)--cycle;\node[river,below] at (3,0) {6};\node[river,above left] at (1.9,1.6) {5};\node[river,above right] at (4.85,1.6) {4};}
 \item The path and the two edges make a triangle, with the path as one side. Any two sides together are longer than the third, so the two edges are longer than the path. (If the corner is square, the path is the long side of a right triangle.)
 \item \emph{Why must any two sides together be longer than the third?} The answer must say that going along two sides is a bent path between the same two corners that the third side joins straight, and the straight way is the shortest. A strong answer adds what happens when the two are only equal: the bent path lies flat, and there is no triangle.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Sticks of 10, 12, 15 cm make a triangle ($10 + 12 = 22 > 15$). Sticks of 4, 6, 12 do not ($4 + 6 = 10 < 12$).'' Look for the check written for each set.
 \end{enumerate}
+\textit{To think about.} Because any other way goes off to the side and has to come back. A hen that sees the grain runs straight to it. It is good to notice that seeing \emph{that} it is so and saying \emph{why} are two things; Euclid thought it worth proving.
 
 %==================================================
 \plate{4}{When do three measurements fix a triangle?}
@@ -134,17 +143,38 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 
 \begin{enumerate}
 \item Draw 10 cm; arcs of 6 cm and 8 cm from its ends cross at one point above. It has a square corner between 6 and 8. A second try gives the same triangle (or its mirror image). \emph{One of a kind.}
+\pfig{.55}{\begin{scope}[thick,river]\draw (2,0)--(10,0)--(2,6)--cycle; \draw[thin](2,0.4)--(2.4,0.4)--(2.4,0);
+\node[below,font=\small]at(6,0){8}; \node[left,font=\small]at(2,3){6}; \node[above right,font=\small]at(6,3){10};
+\end{scope}}
 \item The arcs of 3 and 4 cm from the ends of 9 cm never meet: $3 + 4 = 7 < 9$. \emph{Impossible.} This is plate 3's rule seen in a drawing.
+\pfig{.55}{\begin{scope}[thick,river]\draw (1,0)--(10,0); \draw[thin] (4,0) arc (0:90:3); \draw[thin] (6,0) arc (180:90:4);
+\node[below,font=\small]at(5.5,0){9}; \end{scope}}
 \item Three sides fix one triangle, so its corners cannot change; push, and nothing has room to move. Four sides do not fix a four-sided shape: the same four strips make a square or any lean of diamond.
 \item Corner to corner, from one corner to the one across. It makes two triangles, each fixed by its three sides. (Which diagonal is best is plate 10's question.)
 \item \emph{Look back, Decad IV, plate 9.} $0.80 \times 0.75 = 0.60$: you pay 60\%, so the whole discount is 40\%, not 45\%.
 \item Any two triangles with angles 40\dg, 60\dg, 80\dg: the same shape, different sizes (one a scale copy of the other, Decad III). \emph{One of many.} (Sample: base 3 cm and base 6 cm.)
+\pfig{.55}{\begin{scope}[thick,river]\draw (0,0)--(3,0)--(40:2.638)--cycle;
+ \begin{scope}[shift={(4.2,0)}]\draw (0,0)--(6,0)--(40:5.276)--cycle;\end{scope}
+ \node[below,font=\small]at(1.5,0){3}; \node[below,font=\small]at(7.2,0){6};
+ \end{scope}}
 \item Draw 7 cm; a 50\dg\ angle at one end; mark 5 cm along the ray; join. The third side has one place to go (it is about 5.4 cm). \emph{One of a kind.}
+\pfig{.55}{\begin{scope}[thick,river]\draw (0,0)--(7,0)--(3.214,3.830)--cycle; \draw[thin] (1,0) arc (0:50:1); \node[font=\small] at (25:2.1){$50\text{\textdegree}$};
+ \node[below,font=\small]at(3.5,0){7}; \node[left,font=\small]at(1.6,2.1){5};
+ \end{scope}}
 \item Draw 6 cm; 40\dg\ at one end and 70\dg\ at the other; the rays cross at one point. (The third angle is 70\dg, so the side across from the 40\dg\ is about 4.1 cm and the other side 6 cm.) \emph{One of a kind.}
+\pfig{.55}{\begin{scope}[thick,river]\draw (0,0)--(6,0)--(4.596,3.857)--cycle; \draw[thin](1,0) arc(0:40:1); \draw[thin](5.2,0) arc(180:110:0.8);
+ \node[font=\small] at (20:2.2){$40\text{\textdegree}$}; \node[font=\small] at (4.45,0.7){$70\text{\textdegree}$}; \node[below,font=\small]at(3,0){6};
+ \end{scope}}
 \item Draw $AB = 8$; the 35\dg\ ray from $A$; a 5.5 cm arc from $B$. The arc crosses the ray twice, about 3.5 cm and 9.6 cm from $A$. \emph{Two triangles.} With a 4 cm arc it would miss the ray (the ray passes about 4.6 cm from $B$ at its nearest): none.
+\pfig{.55}{\begin{scope}[thick,river]\draw (0,0)--(8,0); \draw[thin] (0,0)--(35:10.2);
+ \draw (8,0)--(7.851,5.498); \draw[dashed] (8,0)--(2.884,2.020); \draw[thin] (8,0) ++(160:5.5) arc (160:90:5.5);
+ \node[below left,font=\small]at(0,0){$A$}; \node[below right,font=\small]at(8,0){$B$};
+ \node[left,font=\small]at(2.884,2.020){$C$}; \node[left,font=\small]at(7.75,5.9){$C$}; \node[below,font=\small]at(4,0){8};
+ \end{scope}}
 \item \emph{Why do three sides fix a triangle, while three angles do not?} The answer must have two parts. Sides: the two arcs from the ends of one side cross in only one place above it, so the third corner has one spot. Angles: they tell the shape but not the size; a triangle and its scale copy have the same angles (box 6).
 \item \emph{Your own.} Two sides and an angle not between them, with the side across from the angle shorter than the other side but long enough to reach the ray. Made-up figures to show the shape of an answer: ``$AB = 10$ cm, angle $A = 30\dg$, $BC = 6$ cm: two triangles.'' Check that the student drew both. Accept any set that really gives two.
 \end{enumerate}
+\textit{To think about.} Both answers are good if your student is honest about which happened. Drawing shows the arcs missing when two sides are too short. But one could reason it first: if the two short sticks together do not reach the ends of the long one, they can never meet above it. Drawing suggests; the reason settles it for every set of sticks.
 
 %==================================================
 \plate{5}{Why do a triangle's angles add to 180\dg?}
@@ -165,6 +195,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why must the three angles always add to 180\dg?} The answer must go beyond ``we measured'': through one corner draw a line beside (parallel to) the opposite side. At that corner the triangle's angle sits between two angles that match the other two corners of the triangle, and the three together fill the straight line, 180\dg. The tearing experiment is a good start; the line through the corner is what makes it true for every triangle. Accept ``the corners laid side by side fill a straight line'' with a drawing, and push gently for why it must.
 \item \emph{Your own.} A drawing of three torn corners point to point along a straight edge, filling a half-turn. Look for the three corners meeting at one point with no gap and no overlap.
 \end{enumerate}
+\textit{To think about.} By finding a reason that never uses anything special about the triangle you drew. The line through the corner can be drawn for any triangle, long or flat or tiny, and the same angles match each time. So the proof is about all of them.
 
 %==================================================
 \plate{6}{What is the angle outside a triangle?}
@@ -185,6 +216,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why must an exterior angle equal the two far inside angles added?} The answer must use both facts: the exterior angle and its neighbor make 180\dg; the neighbor and the two far angles also make 180\dg. Take the same neighbor away from both 180s, and what is left is equal. (Euclid's third common notion: equals taken from equals leave equals, Decad V.)
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Inside angles 50\dg\ and 65\dg; I measured the exterior at 114\dg; the rule says 115\dg.'' Accept a degree or two off, and ask which to trust.
 \end{enumerate}
+\textit{To think about.} Two things: the three angles of a triangle make 180\dg, and an angle with its neighbor on a straight line makes 180\dg. From these the new fact follows by taking the same angle from both. That is how Euclid builds: each thing proved becomes a tool for the next.
 
 %==================================================
 \plate{7}{What do the angles of a many-sided shape add to?}
@@ -205,6 +237,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why does a shape with $n$ sides split into $n - 2$ triangles from one corner?} The answer must count: from one corner you can draw to every other corner except itself and its two neighbors (already joined by sides), so $n - 3$ lines; $n - 3$ lines cut the shape into one more piece than there are lines, $n - 2$. Or: each triangle uses one side across from the corner, and every side is used except the two at the corner. Either count is a full answer. (This is for shapes with no dents.)
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``A stop sign has 8 sides: $6 \times 180 = 1{,}080\dg$, 135\dg\ each.'' Look for the count of sides, the number of triangles, and the sum.
 \end{enumerate}
+\textit{To think about.} Problem 3 finds the corner of a regular six-sided shape, 120\dg, and three of those make exactly 360\dg, so the cells meet with no gap and no wasted wax. Only triangles, squares and hexagons do this. Pappus adds that of the three, the hexagon holds the most for the same amount of wall.
 
 %==================================================
 \plate{8}{What does a slice show?}
@@ -225,6 +258,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item \emph{Why is a level slice of a pyramid a scaled copy of its base?} The answer must say that every edge from the top is cut at the same fraction of its length, so every side of the slice is the same fraction of the base side below it: the same shape, smaller, like a plan (Decad III). A strong answer gives the fraction: halfway up, every side is half.
 \item \emph{Your own.} Three drawings with names. Made-up figures to show the shape of an answer: ``A carrot: across, a circle with a ring; lengthwise, a long tapering strip; at a slant, an oval.''
 \end{enumerate}
+\textit{To think about.} How it is made: whether the wood is solid or hollow, the rings of a tree, the seeds in an apple, how thick the wall of a pipe is. From outside you see only the skin. A drawing of a slice is how a builder shows another what he cannot see.
 
 %==================================================
 \plate{9}{How do you square the corner of a shed?}
@@ -239,7 +273,11 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item On the grid, 12 squares across, the peak 6 squares in and about $3\tfrac12$ up. Measured rafter: about 6.9 ft (exactly $6.928\ldots$). Accept 6.8 to 7.0.
 \item \emph{Look back, Decad V, plate 5.} $-2x + 6 = 10$; $-2x = 4$; $x = -2$. (Or divide by $-2$ first: $x - 3 = -5$.)
 \item 3, 4, 5: the corner measures 90\dg. 3, 4, 6: about 117\dg.
+\gfig{0.45}{\begin{scope}[shift={(-0.55,11.35)}]\draw[river,very thick] (1.55,-10.35)--(5.55,-10.35)--(1.55,-7.35)--cycle;\draw[river,thin] (1.55,-9.95)--(1.95,-9.95)--(1.95,-10.35);
+\draw[river,very thick] (7.55,-10.35)--(11.55,-10.35)--(6.175,-7.684)--cycle;\node[river,fill=white,font=\itshape] at (3.6,-4.5) {90\textdegree};\node[river,fill=white,font=\itshape] at (9.2,-6.0) {about 117\textdegree};
+\end{scope}}
 \item The gable on the grid as in problem 4, with the 30\dg\ angles and 120\dg\ peak.
+\gfig{0.45}{\begin{scope}[shift={(-14.10,11.35)}]\draw[river,very thick] (14.1,-10.35)--(26.1,-10.35)--(20.1,-6.886)--cycle;\node[river,fill=white,font=\itshape] at (20.1,-4.5) {rafter about 6.9 ft};\end{scope}}
 \item Not square: a square floor has equal diagonals. The long diagonal means its two end corners are too far apart; push those two corners toward each other (the short diagonal's corners move apart) until both read 20 ft.
 \item Yes: $6 = 2 \times 3$, $8 = 2 \times 4$, $10 = 2 \times 5$, a scaled copy of 3, 4, 5.
 \item \emph{Why does 3, 4, 5 always give a square corner?} The answer must join two facts: three sides fix one triangle (plate 4), and one 3, 4, 5 triangle has been drawn and found square. Any other triangle with those sides is that same triangle, so its corner must be square too. Why the first one is square waits for Grade 8; say so if the student asks.
@@ -259,6 +297,7 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item It makes two triangles, and three sides fix a triangle: no corner can change, so the gate stays square.
 \item \emph{Look back, Decad V, plate 6.} $3x + 3 = x + 9$; take $x$: $2x + 3 = 9$; $2x = 6$; $x = 3$.
 \item At 1 square $=$ $\tfrac12$ ft the gate is 8 squares by 6, the brace 10 squares. Measured: about 37\dg\ with the bottom rail.
+\gfig{0.45}{\begin{scope}[shift={(-0.55,11.35)}]\draw[river,very thick] (2.55,-10.35) rectangle (10.55,-4.35);\draw[river,very thick] (2.55,-10.35)--(10.55,-4.35);\node[river,fill=white,font=\itshape] at (6.5,-3.4) {about 37\textdegree};\end{scope}}
 \item A square gate: the brace splits the square corner evenly, $90 \div 2 = 45\dg$.
 \item $6 = 1.5 \times 4$ and $4.5 = 1.5 \times 3$: 3, 4, 5 scaled by 1.5. The brace is $1.5 \times 5 = 7.5$ ft.
 \item Vertical angles and side-by-side angles: the neighbor of 74\dg\ is $180 - 74 = 106\dg$. The four: about 74\dg, 106\dg, 74\dg, 106\dg. (Each brace makes 37\dg\ with the rails, and $2 \times 37 = 74$.)
@@ -298,5 +337,6 @@ The 28 practice problems can be spread across the decad (1--3 after plate 1; 4--
 \item $8 = 2 \times 4$, $6 = 2 \times 3$, so the brace is $2 \times 5 = 10$ ft.
 \item A square floor has equal diagonals ($15, 20, 25$ is 3, 4, 5 times 5), so no. Push together the two corners at the ends of the 25 ft 3 in diagonal until both read 25 ft.
 \end{enumerate}
+\textit{To think about.} Send your student out to look: roof trusses, the brace under a shelf or a porch, a bicycle frame, a ladder with its spreader and the ground, the crossed cables on a barn wall. Ask of each what would lean if the slanted piece were taken away.
 
 \end{document}

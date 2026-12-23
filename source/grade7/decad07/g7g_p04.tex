@@ -25,7 +25,7 @@ Draw a triangle with sides 9 cm, 7 cm, and 5 cm.
 \item Open it to 5 cm. Point on $B$, draw an arc that crosses the first.
 \item Where the arcs cross is $C$. Join it to $A$ and $B$.
 \end{enumerate}
-\begin{center}\vspace{-6pt}
+\vspace{-10pt}\begin{center}\vspace{-6pt}
 \begin{tikzpicture}[x=0.5cm,y=0.5cm]
 \coordinate (A) at (0,0); \coordinate (B) at (9,0); \coordinate (C) at (5.8333,3.8696);
 \draw[soft] (A) ++(22:7) arc (22:46:7);
@@ -38,7 +38,7 @@ Draw a triangle with sides 9 cm, 7 cm, and 5 cm.
 \node[above left] at ($(A)!0.5!(C)$) {7 cm};
 \node[above right] at ($(B)!0.5!(C)$) {5 cm};
 \end{tikzpicture}
-\end{center}
+\end{center}\vspace{-24pt}
 The arcs cross at only two points, one above the line and one below, and those two triangles are mirror images. So three sides allow only one triangle.
 \end{minipage}\sep
 \col{5.6in}

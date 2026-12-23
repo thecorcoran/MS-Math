@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -43,6 +44,9 @@ About twenty days. Plates 4, 7 and 10 may each take three. Plate 4 asks the stud
 
 The 28 practice problems can be spread across the decad (1 after plate 1; 2--3 after plate 2; 4--6 after plate 3; 7--11 after plate 4; 12--15 after plate 5; 16--18 after plate 6; 19--22 after plate 7; 23--25 after plate 8; 26--28 after plate 9) or saved for review.
 
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
+
 \subsection*{What to have on hand}
 \begin{itemize}
 \item Two-colored counters or chips: thirty of each color, or buttons, or squares of card marked $+$ and $-$. (Red for plus and black for minus follows Liu Hui; any two colors will do, if they are kept the same all decad.)
@@ -77,13 +81,18 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \begin{enumerate}
 \item $4 + (-4) = 0$. On the line: right 4, then left 4, back where she started. She weighs what she did a year ago.
 \item Six plus chips over six minus chips, a line joining each pair. Nothing is left: $6 + (-6) = 0$ and $(-6) + 6 = 0$.
+\pfig{0.75}{\begin{scope}[river]\chips{0}{0}{6}{+}\chips{0}{1.5}{6}{-}\foreach \i in {1,...,6}{\draw[thick] ({0+(\i-1)*0.85},{-0-0.36})--({0+(\i-1)*0.85},{-1.5+0.36});}\end{scope}}
 \item $+3$ and one of the $-3$s. (Either $-3$ will do; there is only one $+3$, so only one pair of that size.)
 \item $2 + (-3) + 1 + 3 + (-3)$. Cancel $+3$ with a $-3$: left $2 + (-3) + 1 = 0$. The total change is 0, so the last morning was the same temperature as the first.
 \item \emph{Look back, Grade 6, Decad V, plate 5.} 10\% of 45 is 4.5; 20\% is twice that, 9. Or $0.2 \times 45 = 9$.
 \item Three plus chips, three minus chips, paired off: $3 + (-3) = 0$.
+\pfig{0.7}{\begin{scope}[river]\chips{0}{0}{3}{+}\chips{0}{1.5}{3}{-}\foreach \i in {1,...,3}{\draw[thick] ({0+(\i-1)*0.85},{-0-0.36})--({0+(\i-1)*0.85},{-1.5+0.36});}\end{scope}}
 \item From 0, a hop left 7 to $-7$, then a hop right 7 back to 0: $(-7) + 7 = 0$.
+\pfig{0.62}{\axisline{0}{0}{-10}{10}{0.5900}{2}\hop{0}{0}{-10}{0.5900}{0}{-7}{1}{$-7$}\hop{0}{0}{-10}{0.5900}{-7}{0}{2.6}{$+7$}}
 \item 12: $(-12) + 12 = 0$. The opposite of $-12$.
+\pfig{0.62}{\axisline{0}{0}{-15}{15}{0.3933}{5}\hop{0}{0}{-15}{0.3933}{0}{-12}{1}{$-12$}\hop{0}{0}{-15}{0.3933}{-12}{0}{2.6}{$+12$}}
 \item $+2.4$ ft, a rise of 2.4 ft. A fall and an equal rise make a zero pair.
+\pfig{0.62}{\axisline{0}{0}{-5}{5}{1.1800}{1}\hop{0}{0}{-5}{1.1800}{0}{-2.4}{1}{$-2.4$}\hop{0}{0}{-5}{1.1800}{-2.4}{0}{2.6}{$+2.4$}}
 \item \emph{Why must a number and its opposite always add to zero?} The answer must say that a number and its opposite are the same distance from zero on opposite sides. Adding the number is a move that distance one way; adding its opposite is a move the same distance back. Out and back the same distance ends where you began, at 0. A drawing of two equal hops, out and back, is a full answer.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The woodbox held 30 sticks. We burned 12 on Monday and brought in 12 on Tuesday: $(-12) + 12 = 0$, the woodbox is where it started.'' Look for a real gain and an equal real loss, written as an addition that makes 0.
 \end{enumerate}
@@ -101,12 +110,17 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item $(-22) + (-8) = -30$: the jar is \$30 lower.
 \item \emph{Look back, Grade 6, Decad V, plate 6.} $\tfrac{18}{30} = \tfrac{6}{10} = 60\%$.
 \item $12 + 8 = 20$, both losses: $-20$.
+\pfig{0.62}{\axisline{0}{0}{-25}{5}{0.3933}{5}\hop{0}{0}{-25}{0.3933}{0}{-12}{1.4}{$-12$}\hop{0}{0}{-25}{0.3933}{-12}{-20}{1.4}{$-8$}}
 \item $2.5 + 1.5 = 4$: $-4$.
+\pfig{0.62}{\axisline{0}{0}{-5}{5}{1.1800}{1}\hop{0}{0}{-5}{1.1800}{0}{-2.5}{1.4}{$-2.5$}\hop{0}{0}{-5}{1.1800}{-2.5}{-4}{1.4}{$-1.5$}}
 \item $15 + 35 + 50 = 100$: $-100$.
+\pfig{0.62}{\axisline{0}{0}{-100}{20}{0.0983}{20}\hop{0}{0}{-100}{0.0983}{0}{-15}{1.4}{$-15$}\hop{0}{0}{-100}{0.0983}{-15}{-50}{1.4}{$-35$}\hop{0}{0}{-100}{0.0983}{-50}{-100}{1.4}{$-50$}}
 \item $(-12) + (-9) = -21$: 21 ft below the surface.
+\pfig{0.62}{\axisline{0}{0}{-25}{5}{0.3933}{5}\hop{0}{0}{-25}{0.3933}{0}{-12}{1.4}{$-12$}\hop{0}{0}{-25}{0.3933}{-12}{-21}{1.4}{$-9$}}
 \item \emph{Why can two negatives added never make a positive?} The answer must say that each negative number is a move to the left; starting at 0 and moving left twice, you can only end to the left of 0, farther than either move alone. In chips: all minus chips, nothing to pair with, so the answer is all minus.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``I spent \$4 on a book and \$3 on seeds: $(-4) + (-3) = -7$.'' Two real losses, written with their signs, and a negative sum.
 \end{enumerate}
+\textit{To think about.} Yes. Adding a number below zero makes the total smaller: $10 + (-3) = 7$. ``Adding makes more'' was true of every number your student knew until Grade 6. It stays true for positive numbers; adding a negative is putting in a loss.
 
 %==================================================
 \plate{3}{How do you add when the signs differ?}
@@ -121,12 +135,17 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item $3 + (-7) = -4$: the water is 4 ft lower.
 \item \emph{Look back, Grade 6, Decad V, plate 7.} 30\% is 9, so 10\% is 3, and 100\% is 30. Check: 30\% of 30 is 9.
 \item 9 pairs vanish; $-5$ is left.
+\pfig{0.62}{\axisline{0}{0}{-15}{15}{0.3933}{5}\hop{0}{0}{-15}{0.3933}{0}{-14}{1}{$-14$}\hop{0}{0}{-15}{0.3933}{-14}{-5}{-1}{$+9$}}
 \item 25 pairs vanish; $-15$ is left.
+\pfig{0.62}{\axisline{0}{0}{-40}{30}{0.1686}{10}\hop{0}{0}{-40}{0.1686}{0}{25}{1}{$25$}\hop{0}{0}{-40}{0.1686}{25}{-15}{-1}{$-40$}}
 \item Gather the pluses: $5 + 4 = 9$, the minuses $(-3) + (-6) = -9$; $9 + (-9) = 0$. Or in order: 2, $-4$, 0.
+\pfig{0.62}{\axisline{0}{0}{-10}{10}{0.5900}{2}\hop{0}{0}{-10}{0.5900}{0}{-3}{0.9}{$-3$}\hop{0}{0}{-10}{0.5900}{-3}{2}{-0.9}{$+5$}\hop{0}{0}{-10}{0.5900}{2}{-4}{2.6}{$-6$}\hop{0}{0}{-10}{0.5900}{-4}{0}{-0.9}{$+4$}}
 \item $-1.5 + 9.2$: signs differ, $9.2 - 1.5 = 7.7$, the larger is positive: 7.7 ft.
+\pfig{0.62}{\axisline{0}{0}{-2}{10}{0.9833}{2}\hop{0}{0}{-2}{0.9833}{-1.5}{7.7}{1.6}{$+9.2$}}
 \item \emph{Why is the size the difference of the sizes?} The answer must say that the smaller amount pairs off, one for one, with part of the larger; those pairs make zero and vanish; what is left is the part of the larger that had no partner, which is the larger size minus the smaller. And it is of the larger kind, because that is the kind left over.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``I have \$20 saved and owe my brother \$8: $20 + (-8) = 12$, I am worth \$12.'' Look for one of each kind and the sign of the larger.
 \end{enumerate}
+\textit{To think about.} Let your student argue it. You cannot hold a debt in your hand, but it is real enough that someone may ask you to pay it, and it changes what you can truly call yours. A fair answer: a debt is not a thing but a real duty, and the number keeps an honest record of it.
 
 %==================================================
 \plate{4}{What does subtracting a negative do?}
@@ -141,12 +160,17 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item New minus old: $9 - (-4) = 9 + 4 = 13$\textdegree{}. On the line: 4 up to 0, then 9 more.
 \item \emph{Look back, Grade 6, Decad VI, plate 2.} $2n - 5$. ``Less 5'' comes after ``twice a number,'' so the 5 is taken from $2n$.
 \item $10 + 4 = 14$.
+\pfig{0.62}{\axisline{0}{0}{-5}{15}{0.5900}{5}\hop{0}{0}{-5}{0.5900}{0}{10}{1.4}{$10$}\hop{0}{0}{-5}{0.5900}{10}{14}{1.4}{$+4$}}
 \item $(-8) + 3 = -5$.
+\pfig{0.62}{\axisline{0}{0}{-10}{10}{0.5900}{2}\hop{0}{0}{-10}{0.5900}{0}{-8}{1}{$-8$}\hop{0}{0}{-10}{0.5900}{-8}{-5}{-1}{$+3$}}
 \item $(-6) + (-6) = -12$.
+\pfig{0.62}{\axisline{0}{0}{-15}{5}{0.5900}{5}\hop{0}{0}{-15}{0.5900}{0}{-6}{1.4}{$-6$}\hop{0}{0}{-15}{0.5900}{-6}{-12}{1.4}{$-6$}}
 \item $0 + 7 = 7$. (Taking a debt of 7 from nothing leaves you 7 better off.)
+\pfig{0.62}{\axisline{0}{0}{-10}{10}{0.5900}{2}\hop{0}{0}{-10}{0.5900}{0}{7}{1.4}{$+7$}}
 \item \emph{Why does taking away a negative give the same as adding the positive?} The answer must use zero pairs: to take away minus chips that are not there, put in zero pairs, which changes nothing; then take the minuses away; the plus chips that came with them are left, exactly as if they had been added. Example: $5 - (-3)$: put in 3 zero pairs, take out 3 minuses, 8 pluses remain, which is $5 + 3$.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``I owed \$10 for the seed order, so I was worth $-\$10$; the store took \$4 off the bill. $-10 - (-4) = -10 + 4 = -6$: now I owe \$6.'' Look for the subtraction and the addition both written, and the same answer.
 \end{enumerate}
+\textit{To think about.} No. $(-2) + (-3) = -5$: two losses are a larger loss. The saying is true of \emph{taking away} a negative, which this plate shows, and of \emph{multiplying} two negatives, which comes in Decad II. A rule said without its operation is only half a rule.
 
 %==================================================
 \plate{5}{How far apart are two numbers?}
@@ -161,12 +185,17 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item $0.8 - (-1.3) = 2.1$ ft.
 \item \emph{Look back, Grade 6, Decad VI, plate 3.} Divide first: $6 \div 3 = 2$. Then left to right: $18 - 2 + 1 = 17$.
 \item $4 - (-15) = 19$.
+\pfig{0.62}{\axisline{0}{0}{-20}{10}{0.3933}{5}\hop{0}{0}{-20}{0.3933}{-15}{0}{1.4}{15}\hop{0}{0}{-20}{0.3933}{0}{4}{1.4}{4}}
 \item $3.5 - (-1.5) = 5$.
+\pfig{0.62}{\axisline{0}{0}{-5}{5}{1.1800}{1}\hop{0}{0}{-5}{1.1800}{3.5}{0}{1.4}{3.5}\hop{0}{0}{-5}{1.1800}{0}{-1.5}{1.4}{1.5}}
 \item $21 - (-18) = 39$\textdegree{}.
+\pfig{0.62}{\axisline{0}{0}{-20}{30}{0.2360}{10}\hop{0}{0}{-20}{0.2360}{-18}{0}{1.4}{18}\hop{0}{0}{-20}{0.2360}{0}{21}{1.4}{21}}
 \item The second numbers are both 2, so the points are on one level line; the distance is $|5 - (-3)| = 8$ units.
+\pfig{0.62}{\axisline{0}{0}{-5}{5}{1.1800}{1}\hop{0}{0}{-5}{1.1800}{-3}{0}{1.4}{3}\hop{0}{0}{-5}{1.1800}{0}{5}{1.4}{5}}
 \item \emph{Why does $|a - b|$ always equal $|b - a|$?} The answer must say that $b - a$ is the opposite of $a - b$ (one measures from $a$ to $b$, the other back from $b$ to $a$, the same length the other way), and opposites have the same size, the same distance from zero. With numbers: $3 - (-5) = 8$ and $-5 - 3 = -8$.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``This morning the bird bath was $-2$\textdegree{} C; the kitchen was 19\textdegree{} C. $19 - (-2) = 21$\textdegree{}\ apart.'' Look for one reading below zero and a positive distance.
 \end{enumerate}
+\textit{To think about.} $a - b$ tells which way as well as how far, so it may point below zero. A distance tells only how far. The least it can be is 0, when the two places are the same; no place is nearer to you than where you stand.
 
 %==================================================
 \plate{6}{How much did it change?}
@@ -187,6 +216,7 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item \emph{Why must the changes add up to last minus first?} The answer must show the cancelling. With readings $A, B, C, D$: $(B - A) + (C - B) + (D - C)$; each middle reading is added once (as new) and taken away once (as old), so they make zero pairs and only $D - A$ is left. A student may say it with words: ``every step up or down is counted once, so together they are the whole trip.''
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Firewood in the box, five evenings: 24, 15, 30, 21, 12. Changes $-9$, $+15$, $-9$, $-9$; sum $-12 = 12 - 24$.''
 \end{enumerate}
+\textit{To think about.} Everything between. The first and last readings give the whole change, but not the storm in the middle, the highest and lowest days, or whether the change came slowly or all at once. That is why the record is kept every day.
 
 %==================================================
 \plate{7}{What about fractions and decimals?}
@@ -207,6 +237,7 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item \emph{Why do the sign rules work for fractions too?} The answer must say that $-\tfrac34$ is three steps of $-\tfrac14$ just as $-3$ is three steps of $-1$; quarter-steps pair off and combine exactly as whole steps do, so the rules, which are about moves and pairs, not about the size of a step, still hold.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``The fence board was meant to be 48 in; I cut it at $48\tfrac14$. Error $+\tfrac14$ in, a quarter over.''
 \end{enumerate}
+\textit{To think about.} As many, in this sense: every number between 0 and 1 has its opposite between $-1$ and 0, and no two share one. Neither side can be counted to an end, for between any two fractions there is always another; but the matching shows that neither side has a number left without a partner.
 
 %==================================================
 \plate{8}{Does the order matter?}
@@ -247,6 +278,7 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item \emph{Why must the last running total equal the start plus the whole change?} The answer must say that each running total is the one before plus one more change, so the last one is the start with every change added once; and the whole change is those same changes added; so the two are the same sum.
 \item \emph{Your own.} Made-up figures to show the shape of an answer: ``Eggs in the fridge, starting 18: Mon $+5$, Tue $-6$, Wed $+4$, Thu $-12$. Running totals 23, 17, 21, 9.''
 \end{enumerate}
+\textit{To think about.} Both, for different reasons. The total says whether there is enough hay for tomorrow. The change says whether there will be enough in March. A good answer names a decision that each one helps with.
 
 %==================================================
 \plate{10}{One month of egg money}
@@ -300,5 +332,6 @@ Its tools return all year. Decad II multiplies and divides signed numbers, where
 \item $36 - 29 - 9 = -2$; $25 - 2 = \$23$.
 \item $(-6) + (-6) = -12$ ft; $12 \div 30 = 0.4 = 40\%$ lost.
 \end{enumerate}
+\textit{To think about.} The question asks for a judgment, and the ledger is the evidence. Accept ``yes'' or ``no'' if your student points to a line: more came in than went out, or one large cost swallowed the gains. Then ask what one entry your student would change, and what the last total would be if it were changed.
 
 \end{document}

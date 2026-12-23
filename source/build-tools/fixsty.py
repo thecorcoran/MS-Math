@@ -45,6 +45,17 @@ for f in ('river.sty','riverx.sty'):
     p=f'{sys.argv[1]}/{f}';s=open(p).read()
     if 'providecommand{\\kpic}' not in s: open(p,'w').write(s+KP)
 
+AX=r'''% number lines: a tick for every one, or for every five when ones would run together
+\providecommand{\axmin}{0.18}
+\renewcommand{\axisline}[6]{\draw[thick] (#1,-#2) -- ({#1+(#4-#3)*#5},-#2);
+ \pgfmathtruncatemacro{\axs}{#5>=\axmin ? 1 : (mod(#6,5)==0 ? 5 : #6)}\pgfmathtruncatemacro{\dpa}{#3+\axs}
+ \foreach \k in {#3,\dpa,...,#4}{\draw ({#1+(\k-#3)*#5},{-#2-0.1}) -- ({#1+(\k-#3)*#5},{-#2+0.1});}
+ \pgfmathtruncatemacro{\dpa}{#3+#6}\foreach \k in {#3,\dpa,...,#4}{\node[below] at ({#1+(\k-#3)*#5},{-#2-0.1}) {$\k$};}}
+'''
+for f in ('river.sty','riverx.sty'):
+    p=f'{sys.argv[1]}/{f}';s=open(p).read()
+    if r'\newcommand{\axisline}' in s and 'axmin' not in s: open(p,'w').write(s+AX)
+
 # riverfig.sty: the drawing macros alone, for the letter-size notes
 s=open(f'{sys.argv[1]}/riverx.sty').read()
 i=s.index(r'% a fraction bar:');body=s[i:]
@@ -54,7 +65,7 @@ head=r"""\NeedsTeXFormat{LaTeX2e}\ProvidesPackage{riverfig}
 % drawing macros for the teacher's notes, made from riverx.sty by the print-ready build; do not edit by hand
 \RequirePackage{tikz}\RequirePackage{xcolor}
 \definecolor{river}{HTML}{2F4F5F}\definecolor{soft}{HTML}{6B6B6B}\definecolor{groupfill}{HTML}{DCE6EA}
-\newif\ifkey\keytrue\def\backfloor{23.25}\def\qlabforce{1}\usetikzlibrary{backgrounds}
+\newif\ifkey\keytrue\def\backfloor{23.25}\def\qlabforce{1}\def\axmin{0.34}\usetikzlibrary{backgrounds}
 """
 tail=r"""
 % drawing on squared paper, cut to size: scale, code (one unit a square)

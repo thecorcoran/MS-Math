@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -42,6 +43,9 @@ The question to keep is answered in two steps. Plate 2: a straight ruler can mea
 About twenty days. Plates 2, 8 and 10 may each take three. Plate 2 asks for a careful compass drawing and fractions with sevenths and seventy-firsts. Plate 8 asks the student to see a shape as pieces, and the edges (problems 2 and 9 of the plate) are easy to get wrong. Plate 10 uses everything and ends with a scale drawing. Plates 1 and 3 are lighter; plate 1 is best done with string and real round things.
 
 The 28 practice problems can be spread across the decad (1--8 and 12 after plate 3; 9--11 after plate 2; 13--16 after plate 4; 17--18 after plate 5; 19--20 after plate 6; 21--23 after plate 7; 24--25 after plate 8; 26--28 after plate 9) or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -85,6 +89,7 @@ Decad II's decimals of fractions appear in $\frac{22}{7} = 3.\overline{142857}$.
 \item \emph{Why must around $\div$ across be the same for every circle?} The answer must say that all circles are the same shape, so any circle is a scaled copy of any other (Decad III). Scaling multiplies every length by the same factor, the way around and the way across together, so their quotient does not change. A strong answer gives an example: double a circle 5 across; it is 10 across and twice as far around, and $2C \div 2d = C \div d$.
 \item Three real measurements. Made-up figures to show the shape of an answer: ``Can: 26.5 cm around, 8.5 cm across, 3.12. Bucket: 94 cm around, 30 cm across, 3.13. Plate: 82 cm around, 26 cm across, 3.15.'' Results from 3.0 to 3.3 are honest string measurements; a result near 2 or 4 means the string slipped or the width was not through the center.
 \end{enumerate}
+\textit{To think about.} Because every circle is every other circle, drawn larger or smaller. A square and a long rectangle differ in shape; two circles can differ only in size. Make a circle three times as wide and it is three times as far around, so the comparison of the two cannot change.
 
 %==================================================
 \plate{2}{How did Archimedes pin down $\pi$?}
@@ -101,12 +106,14 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item $3.14 \times 14 = 43.96$ in.
 \item \emph{Look back, Decad II, plate 7.} $-\frac{2}{3} \times \frac{9}{10} = -\frac{18}{30} = -\frac{3}{5}$.
 \item 6 steps. The hexagon's way around is $6 \times 4 = 24$ cm; the circle's is $3.14 \times 8 = 25.12$ cm. A good drawing closes up: the sixth step lands on the first point (within a millimetre or two).
+\pfig{.5}{\draw[river,thick] (0,0) circle (4);\draw[river] (0:4)--(60:4)--(120:4)--(180:4)--(240:4)--(300:4)--cycle;\draw[river,<->] (0,0)--(0:4);\node[river,above] at (2,0) {4 cm};}
 \item $\frac{22}{7} - 3.14159 = 3.14286 - 3.14159 = 0.00127$; $3.14159 - 3.14 = 0.00159$. So $\frac{22}{7}$ is closer, by a little.
 \item $\frac{1}{7} - \frac{10}{71} = \frac{71}{497} - \frac{70}{497} = \frac{1}{497}$, about 0.002.
 \item The square's sides each equal the diameter: $4 \times 10 = 40$ in. The circle: $3.14 \times 10 = 31.4$ in.
 \item \emph{Why must the hexagon inside have a shorter way around than the circle?} The answer must say that each side of the hexagon and the arc beside it join the same two points, and a straight line is the shortest way between two points. So each side is shorter than its arc, and six sides together are shorter than six arcs, which make the whole circle.
 \item Made-up figures to show the shape of an answer: ``Soup can: string 23.5 cm, across 7.5 cm: $23.5 \div 7.5 = 3.13$.'' Look for the division done and a word on how close: here within 0.01.
 \end{enumerate}
+\textit{To think about.} Yes. He knew, and could prove, that it is greater than $3\frac{10}{71}$ and less than $3\frac17$. To say ``it is certainly between these'' is not a failed answer; it is a true statement about $\pi$ that will never need correcting.
 
 %==================================================
 \plate{3}{How do you use the way around?}
@@ -127,6 +134,7 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item \emph{Why does adding 1 ft to a diameter always add 3.14 ft to the way around?} The answer must use $C = \pi d$: the way around is $\pi$ times the diameter, so each foot of diameter brings $\pi$ feet of way around with it. $\pi(d + 1) = \pi d + \pi$, whatever $d$ is. A good answer may add that this is a proportion (Decad III), so equal steps in $d$ make equal steps in $C$.
 \item Made-up figures to show the shape of an answer: ``Wagon wheel 25 cm across. One turn rolled 79 cm. $3.14 \times 25 = 78.5$ cm. Off by half a centimetre.'' Look for a chalk mark on the wheel and the floor, one full turn, and the check.
 \end{enumerate}
+\textit{To think about.} A wheel carries its own length with it and lays it down again at every turn, over hills and around bends, with one person to push it. A long cord stretches, sags and tangles. All you need is the way around the wheel and an honest count of the turns.
 
 %==================================================
 \plate{4}{How much space is inside a circle?}
@@ -140,13 +148,15 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item Radius 2: $3.14 \times 4 = 12.56$ sq ft.
 \item The square is $4 \times 4 = 16$ sq ft. $12.56 \div 16 = 0.785$: about 79\%. (This is $\pi \div 4$, the same for every circle in its square.)
 \item \emph{Look back, Decad III, plate 6.} $4.5 \times 3 = 13.5$ ft.
-\item With the center on a corner of the squares, careful counting gives 32 whole squares and 28 part squares: $32 + 14 = 46$. The key says ``about 46 to 50''; anything from about 44 to 54 shows honest counting, depending on where the center sits. A good answer shows the whole squares marked and the part squares counted separately.
+\item With the center on a corner of the squares, careful counting gives 32 whole squares and 28 part squares: $32 + 14 = 46$. The key says ``about 46 to 54''; anything near that shows honest counting, depending on where the center sits. A good answer shows the whole squares marked and the part squares counted separately.
+\gfig{.45}{\draw[river,very thick] (4,4.5) circle (4);\node[river,fill=white,font=\itshape] at (4,4.5) {about 46 to 54};}
 \item $3.14 \times 6.25 = 19.625$ sq cm.
 \item Radius 6: $3.14 \times 36 = 113.04$ sq in.
 \item $3.14 \times 16 = 50.24$ squares. The count is close, a little high or low depending on where the center sits; most students land within 5.
 \item \emph{Why does the rearranged circle have area $\pi r \times r$?} The answer must say: the slices' curved edges make the long sides of the shape, half of them along the top and half along the bottom, so each long side is half the way around, $\frac{1}{2} \times 2\pi r = \pi r$; and each slice is a radius long, so the height is $r$. The more slices, the straighter the edges, so the shape is as close to a $\pi r$ by $r$ rectangle as we like.
 \item Made-up figures to show the shape of an answer: ``Circle radius 10 cm, 16 slices. The shape was about 31 cm long and 10 cm high: 310 sq cm. $\pi r^2 = 314$.'' Look for a length near $\pi r$ and a height near $r$.
 \end{enumerate}
+\textit{To think about.} By finding a straight-sided shape that covers the same ground. The slices are moved, none is added or lost, and the more slices there are, the nearer they come to a rectangle, which we know how to count. The count need not come out whole: a circle of radius 1 covers $\pi$ squares, a little more than 3.
 
 %==================================================
 \plate{5}{How do you use the area of a circle?}
@@ -167,6 +177,7 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item \emph{Why does a circle cover less than the square around it, but more than the hexagon inside it?} The answer must say that the circle lies wholly inside the square, which also covers its four corners, and the hexagon lies wholly inside the circle, which also covers the six thin pieces between each side and its arc. A part is less than the whole. A strong answer adds numbers for radius 1: square 4, circle 3.14, hexagon about 2.6.
 \item Made-up figures to show the shape of an answer: ``Our kitchen table is 42 in across: radius 21, $3.14 \times 441 = 1{,}384.74$ sq in.'' Look for the radius used.
 \end{enumerate}
+\textit{To think about.} Because it grows across and up at the same time. A 16-inch pizza is twice as wide as an 8-inch one, and holds four times as much: $64\pi$ square inches against $16\pi$. Area goes by the radius times itself.
 
 %==================================================
 \plate{6}{What happens when a circle grows?}
@@ -187,7 +198,7 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item \emph{Why does doubling the radius multiply the area by 4?} The answer must say that the bigger circle is the smaller scaled by 2, and an area scaled by 2 grows by $2 \times 2$ (Decad III, plate 8), because it is stretched both ways. Or with the rule: $\pi(2r)(2r) = 4\pi r^2$. A good picture: the near-rectangle of plate 4 becomes twice as long and twice as high, so four of the old ones fit in it.
 \item Made-up figures to show the shape of an answer: ``Saucer 6 in, dinner plate 10 in. Widths: $10 \div 6 = 1.67$ times. Areas: $1.67 \times 1.67 \approx 2.8$ times.'' Look for the area ratio found as the square of the width ratio, or from both areas.
 \end{enumerate}
-\textbf{To think about.} The cut end grows faster than the width: a ring added at the outside of a wide trunk is long, so the same width of growth adds more area each year as the tree gets bigger.
+\textit{To think about.} The cut end grows faster than the width: a ring added at the outside of a wide trunk is long, so the same width of growth adds more area each year as the tree gets bigger.
 
 %==================================================
 \plate{7}{How much is one slice?}
@@ -208,6 +219,7 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item \emph{Why is a sector's share of the area the same as its share of 360\textdegree?} The answer must say that equal angles at the center cut equal slices (one can be turned onto another), so the circle is 360 equal one-degree slices, and $a$ of them make $\frac{a}{360}$ of the area. The same holds for the arc.
 \item Made-up figures to show the shape of an answer: ``Pie 9 in across, cut in 8: each slice 45\textdegree. Area $3.14 \times 4.5 \times 4.5 = 63.585$; one slice about 7.9 sq in.'' Look for $360 \div$ slices for the angle.
 \end{enumerate}
+\textit{To think about.} It is a custom that came to us from Babylon, by way of the Greeks, and no one knows for certain why it began. It has a good reason to last: 360 can be shared evenly by 2, 3, 4, 5, 6, 8, 9, 10, 12 and many more, so the angles we use most come out whole. A third of 100 does not. People have tried dividing the right angle into 100 parts; it did not take hold.
 
 %==================================================
 \plate{8}{What about shapes made of pieces?}
@@ -228,6 +240,7 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item \emph{Why can you find a ring's area by taking the small circle from the big one?} The answer must say that the big circle is made of two parts that do not overlap, the ring and the hole, so big $=$ ring $+$ hole, and ring $=$ big $-$ hole.
 \item Made-up figures to show the shape of an answer: ``Our front window: a rectangle 3 by 5 ft with a half circle 3 ft across on top. $15 + 3.53 = 18.53$ sq ft.'' Look for the pieces named and the right radius.
 \end{enumerate}
+\textit{To think about.} Because we have rules for a few simple shapes and none for most others. Cutting does not change how much there is: the pieces together make the whole. This is the same trust that let the circle be cut into slices, and it will serve for solids in Decad IX.
 
 %==================================================
 \plate{9}{Which is the better buy, and how big must it be?}
@@ -248,7 +261,7 @@ Why each hexagon side equals the radius: join the center to two neighbouring cor
 \item \emph{Why does a circle 10\% wider have 21\% more area?} The answer must say that 10\% wider is a scale factor of 1.1 on every length, and area grows by the square of the factor (plate 6): $1.1 \times 1.1 = 1.21$, which is 21\% more. A strong answer says why it is more than 20\%: the extra 10\% is also taken of the extra 10\%.
 \item Made-up figures to show the shape of an answer: ``Tortillas: 8 in, 10 for \$3.00; 10 in, 10 for \$4.00. Per square inch: $3.00 \div 502.4 = \$0.0060$; $4.00 \div 785 = \$0.0051$. The 10 in.'' Look for areas, not widths, compared.
 \end{enumerate}
-\textbf{To think about.} Not always: a bigger size is no bargain if half of it goes to waste.
+\textit{To think about.} Not always: a bigger size is no bargain if half of it goes to waste.
 
 %==================================================
 \plate{10}{Building a fire ring}
@@ -264,13 +277,14 @@ Radii: fire 1.5 ft, stone ring 2.5 ft, apron 4.5 ft. Squares: 2.25, 6.25, 20.25.
 \item $3.14 \times 2.25 = 7.065$: about 7.07 sq ft.
 \item \emph{Look back, Decad VI, plate 7.} $50 \div 6 = 8.33$: 8 full pieces (2 ft left over).
 \item Three circles about one center, radii 1.5, 2.5 and 4.5 cm, the ring between 1.5 and 2.5 shaded. The whole drawing is 9 cm across. Look for one center (the compass point not moved) and true radii.
+\pfig{.5}{\fill[groupfill,even odd rule] (0,0) circle (2.5) (0,0) circle (1.5);\draw[river,thick] (0,0) circle (1.5);\draw[river,thick] (0,0) circle (2.5);\draw[river,thick] (0,0) circle (4.5);\node[river] at (0,0) {fire};\node[river] at (0,2) {stone};\node[river] at (0,3.5) {gravel};}
 \item Apron to 11 ft: radius 5.5, $3.14 \times (30.25 - 6.25) = 3.14 \times 24 = 75.36$. More: $75.36 - 43.96 = 31.4$ sq ft.
 \item $28.26 \div 10 = 2.8$: 3 lengths.
 \item Fire $3.14 \times 2.25$, whole $3.14 \times 20.25$; $2.25 \div 20.25 = \frac{1}{9}$, about 11\%. (Or by scaling: the fire is $\frac{1}{3}$ as wide, so $\frac{1}{9}$ the area.)
 \item \emph{Why does a ring's area depend on the squares of the two radii, and not just on their difference?} The answer must say that the ring is the big circle less the small one, and each circle's area goes by its own radius times itself: $\pi R^2 - \pi r^2$. A strong answer shows that the difference alone is not enough: the stone ring (2.5 and 1.5) and a ring from 4.5 to 3.5 both are 1 ft wide, but their areas are $3.14 \times 4 = 12.56$ and $3.14 \times 8 = 25.12$. A ring farther out is longer, so the same width holds more.
 \item Made-up figures to show the shape of an answer: ``A round herb bed 6 ft across with a path ring out to 10 ft. Edging around the outside: $3.14 \times 10 = 31.4$ ft. Bed $3.14 \times 9 = 28.26$ sq ft; path $3.14 \times (25 - 9) = 50.24$ sq ft.'' Look for radii, not widths, squared, and an edge measured on the outside.
 \end{enumerate}
-\textbf{To think about.} A circle keeps every part of the fire the same distance from the stones, so it heats evenly and has no corners for ash to pile in; and for a given length of stone, a circle holds the most ground.
+\textit{To think about.} A circle keeps every part of the fire the same distance from the stones, so it heats evenly and has no corners for ash to pile in; and for a given length of stone, a circle holds the most ground.
 
 %==================================================
 \section*{The 28 practice problems}

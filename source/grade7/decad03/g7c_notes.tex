@@ -4,6 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage{enumitem}
+\usepackage{riverfig}
 \DeclareMathSizes{10.95}{10.95}{10}{10}
 \DeclareMathSizes{12}{12}{10}{10}
 \DeclareMathSizes{14.4}{14.4}{10.5}{10}
@@ -44,6 +45,9 @@ The question to keep is answered piece by piece: plate 1 (dividing in every row)
 About twenty days. Plates 4, 8 and 10 may each take three. Plate 4 has three careful graphs on the back and asks for the scales on the axes to be read correctly. Plate 8 has three pairs of drawings and the first idea of the year that surprises most students: area goes as the square. Plate 10 is a whole plan, drawn and costed. Plates 1, 2 and 6 are lighter.
 
 The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--6 after plate 2; 7--9 after plate 3; 10--12 after plate 4; 13--15 after plate 5; 16--18 after plate 6; 19--21 after plate 7; 22--24 after plate 8; 25, 26 and 28 after plate 9; 27 after plate 10) or saved for review.
+
+\subsection*{Where the answers are}
+Every answer is in these notes, with its drawing where the problem asks for one. Drawings here are reduced. The answer key, on full-size plates, is there if you would like to lay a drawing over your student's own.
 
 \subsection*{What to have on hand}
 \begin{itemize}
@@ -141,8 +145,11 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item $k = 2 \div 5 = 0.4$.
 \item \emph{Look back to Grade 7, Decad I, plate 4.} $7 - (-5) = 7 + 5 = 12$.
 \item \emph{Graph.} Points $(0, 0)$, $(1, 1.5)$, $(2, 3)$, $(3, 4.5)$, $(4, 6)$, $(5, 7.5)$, $(6, 9)$, joined by one straight line from the corner to the top right of the grid; $(1, 1.5)$ marked.
+\pfig{.55}{\ggrid{0}{0}{1.75}{0.9}{6}{9}{1}{1}\begin{scope}[shift={(0,-8.1)}]\draw[river,thick] (0,0)--(10.5,8.1);\fill[river] (1.75,1.35) circle (2.5pt);\node[river,right] at (1.75,1.35) {$(1, 1.5)$};\end{scope}}
 \item \emph{Graph.} $y = 3x$ through $(0, 0)$, $(1, 3)$, $(4, 12)$, reaching the top right corner; $y = 0.5x$ through $(0, 0)$, $(2, 1)$, $(4, 2)$, low across the grid. $y = 3x$ is steeper: it rises 3 for each 1 across.
+\pfig{.55}{\ggrid{0}{0}{2.6}{0.75}{4}{12}{1}{1}\begin{scope}[shift={(0,-9)}]\draw[river,thick] (0,0)--(10.4,9);\draw[river,thick] (0,0)--(10.4,1.5);\node[river,left,fill=white,inner sep=2pt] at (7.4,6.75) {$3x$, steeper};\node[river,above,fill=white,inner sep=1pt] at (7.8,1.3) {$0.5x$};\end{scope}}
 \item \emph{Graph.} The vertical scale counts by 2. The first three points lie on one line through $(0, 0)$, $k = 4$; $(4, 15)$ sits just below it (it should be $(4, 16)$). Not proportional; $(4, 15)$ is off.
+\pfig{.55}{\ggrid{0}{0}{2.1}{0.95}{5}{8}{1}{2}\begin{scope}[shift={(0,-7.6)}]\foreach \p/\q in {1/4,2/8,3/12,4/15}{\fill[river] (2.1*\p,0.475*\q) circle (3pt);}\draw[river,dashed] (0,0)--(8.4,7.6);\node[river,anchor=north west,fill=white,inner sep=2pt] at (7.035,6.46) {off: $(4, 15)$};\end{scope}}
 \item $1.5 \times 3.5 = 5.25$: \$5.25. On the graph, up from 3.5 to the line and across: a little above 5.
 \item \emph{Why through $(1, k)$?} The answer must use the equation: every point fits $y = kx$, and when $x = 1$, $y = k \times 1 = k$. In words: the height above 1 is the amount for one, which is $k$.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Milk at \$4 a gallon, 0 to 5 gallons; line from $(0, 0)$ to $(5, 20)$; $(1, 4)$ marked.'' Look for evenly spaced scales, labelled axes, the line through $(0, 0)$, and $(1, k)$ marked.
@@ -162,6 +169,7 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item Yes: $e = 3b$. No batches, no eggs; twice the batches, twice the eggs.
 \item \emph{Look back to Grade 7, Decad I, plate 5.} $9 - (-6) = 15$.
 \item \emph{Graph.} The grid runs 0 to 5 posts across and 0 to 90 dollars up, by tens. $12p + 25$: from $(0, 25)$ through $(1, 37)$, $(2, 49)$, $(3, 61)$, $(4, 73)$ to $(5, 85)$. $17p$: from $(0, 0)$ through $(2, 34)$, $(4, 68)$ to $(5, 85)$. They meet at 5 posts, \$85.
+\pfig{.5}{\ggrid{0}{0}{4.4}{0.95}{5}{9}{1}{10}\begin{scope}[shift={(0,-8.55)}]\draw[river,thick] (0,2.375)--(22,8.075);\draw[river,thick] (0,0)--(22,8.075);\fill[river] (22,8.075) circle (3pt);\node[river,above left] at (21.6,8.1) {meet at 5 posts, \$85};\node[river,above left] at (11,5.225) {$12p + 25$};\node[river,below right] at (13.2,4.845) {$17p$};\end{scope}}
 \item $17 \times 3 = 51$ against $12 \times 3 + 25 = 61$: $17p$ is cheaper, \$51.
 \item $17 \times 8 = 136$ against $96 + 25 = 121$: $12p + 25$ is cheaper, \$121. Past 5 posts the fee is paid back.
 \item $7 \div 1 = 7$, $12 \div 2 = 6$: not proportional. Each step adds 5, and $5 \times 1 = 5$ is 2 short of 7: $y = 5x + 2$. Check: $5 \times 3 + 2 = 17$.
@@ -183,8 +191,11 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item $30 \div 4 = 7\tfrac12$ in.
 \item \emph{Look back to Grade 7, Decad I, plate 6.} $2 - 5 = -3$, and $-1 - 2 = -3$.
 \item \emph{Drawing.} A rectangle 8 squares by 4.
+\gfig{0.45}{\begin{scope}[shift={(-0.55,11.35)}]\draw[river,very thick] (1.55,-3.35) rectangle +(8,-4);\end{scope}}
 \item \emph{Drawing.} $20 \div 2 = 10$ squares by $15 \div 2 = 7\tfrac12$ squares. The half square is the point of the problem.
+\gfig{0.45}{\begin{scope}[shift={(-14.10,11.35)}]\draw[river,very thick] (15.1,-3.35) rectangle +(10,-7.5);\end{scope}}
 \item \emph{Drawing.} $48 \div 4 = 12$ squares by $36 \div 4 = 9$ squares, filling most of the grid.
+\gfig{0.45}{\begin{scope}[shift={(-27.65,11.35)}]\draw[river,very thick] (27.65,-2.35) rectangle +(12,-9);\end{scope}}
 \item 12 squares, because each square stands for 4 ft and $48 \div 4 = 12$.
 \item \emph{Why the same factor for every length?} The answer must say that otherwise the shape changes: a plan that shrank lengths by 2 and widths by 4 would show a square room as a long rectangle, and slanted lines and diagonals would point the wrong way. A good answer gives an example like that.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``Our kitchen is 14 ft by 11 ft. At 1 square $=$ 1 ft it is 14 squares by 11.'' Look for the scale written on the drawing, and measured lengths divided by it.
@@ -204,8 +215,11 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item $4 \div 10 = 0.4$.
 \item \emph{Look back to Grade 7, Decad I, plate 7.} $-1.2 + 3.45 = 2.25$.
 \item \emph{Drawing.} $20 \div 2.5 = 8$ squares by $15 \div 2.5 = 6$ squares. (From plate 6's drawing, $2 \div 2.5 = 0.8$: $10 \times 0.8 = 8$, $7.5 \times 0.8 = 6$.)
+\gfig{0.45}{\begin{scope}[shift={(-0.55,11.35)}]\draw[river,very thick] (1.55,-3.35) rectangle +(8,-6);\end{scope}}
 \item \emph{Drawing.} $48 \div 6 = 8$ squares by $36 \div 6 = 6$ squares.
+\gfig{0.45}{\begin{scope}[shift={(-14.10,11.35)}]\draw[river,very thick] (15.1,-3.35) rectangle +(8,-6);\end{scope}}
 \item \emph{Drawing.} At 1 square $=$ 2 ft: 5 by 3 squares. At 1 square $=$ 1 ft: 10 by 6 squares.
+\gfig{0.45}{\begin{scope}[shift={(-27.65,11.35)}]\draw[river,very thick] (27.65,-2.35) rectangle +(5,-3);\draw[river,very thick] (27.65,-5.35) rectangle +(10,-6);\end{scope}}
 \item 2 times as long: old $k \div$ new $k = 2 \div 1 = 2$ ($10 \div 5 = 2$).
 \item \emph{Why old $k \div$ new $k$?} The answer must name the two steps: plan $\times$ old $k$ is the real length; real $\div$ new $k$ is the new plan; so the plan is multiplied by old $k$ and divided by new $k$, which is one multiplication by old $k \div$ new $k$.
 \item \emph{Your own.} ``Twice as large'' means half the feet to a square. Sample, with made-up figures to show the shape of an answer: ``The kitchen at 1 square $=$ 1 ft was 14 by 11 squares; at 1 square $=$ 6 in it is 28 by 22.'' (A larger sheet may be needed.)
@@ -225,8 +239,11 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item $3 \times 2^2 = 12$ square miles.
 \item \emph{Look back to Grade 7, Decad I, plate 8.} $31 + (-31) = 0$; $-14 + 6 = -8$.
 \item \emph{Drawing.} 2 by 3: 6 squares. Scaled by 3: 6 by 9, 54 squares. $54 = 6 \times 9$.
+\gfig{0.45}{\begin{scope}[shift={(-0.55,11.35)}]\draw[river,very thick] (1.55,-3.35) rectangle +(2,-3);\draw[river,very thick] (4.55,-2.35) rectangle +(6,-9);\node[river,fill=white] at (2.55,-7) {6};\node[river,fill=white] at (7.55,-7) {54};\end{scope}}
 \item \emph{Drawing.} Legs 2 and 4: area $\tfrac12 \times 2 \times 4 = 4$. Scaled by 2: legs 4 and 8, area 16. Four times.
+\gfig{0.45}{\begin{scope}[shift={(-14.10,11.35)}]\draw[river,very thick] (15.1,-10.35)--(17.1,-10.35)--(15.1,-6.35)--cycle;\draw[river,very thick] (19.1,-10.35)--(23.1,-10.35)--(19.1,-2.35)--cycle;\node[river,fill=white] at (17,-3.5) {4 and 16};\end{scope}}
 \item \emph{Drawing.} 4 by 4: 16. Scaled by $\tfrac12$: 2 by 2, area 4. A quarter: $(\tfrac12)^2 = \tfrac14$.
+\gfig{0.45}{\begin{scope}[shift={(-27.65,11.35)}]\draw[river,very thick] (28.65,-3.35) rectangle +(4,-4);\draw[river,very thick] (34.65,-3.35) rectangle +(2,-2);\node[river,fill=white] at (34,-9) {16 and 4};\end{scope}}
 \item $15 \times 4^2 = 240$ sq ft.
 \item \emph{Why $r^2$ and not $r$?} The answer must say that area is a length times a width and both are multiplied by $r$, so the area is multiplied by $r \times r$; or, with a picture, that each unit square becomes an $r$ by $r$ square holding $r^2$ unit squares. Plate 8's front grid (2 by 1 becoming 6 by 3) is a good drawing to copy.
 \item \emph{Your own.} Sample, with made-up figures to show the shape of an answer: ``A 4 by 6 photo and its 8 by 12 print: lengths times 2, areas 24 and 96 sq in, times 4.'' Toy and real tractor, small and large pizza pan, half-size and full-size baking sheet all work.
@@ -246,6 +263,7 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item Height $= 1 \times$ shadow, so the height \emph{is} the shadow: measure the shadow and you have measured the height.
 \item \emph{Look back to Grade 6, Decad X, plate 5.} In order: 1, 3, 5, 7, 9; the median is 5.
 \item \emph{Drawing.} The worked example's: a stick 4 squares up with a shadow 3 squares along, and a dashed ray from the top of the stick to the tip of the shadow. The tree at 1 square $=$ 4 ft: $36 \div 4 = 9$ squares up, shadow $27 \div 4 = 6\tfrac34$ squares. The two triangles have the same shape. (Another pair from the plate, drawn to sensible scales, is also acceptable.)
+\gfig{0.45}{\begin{scope}[shift={(-0.55,11.35)}]\draw[river,very thick] (1.55,-6.35)--(1.55,-2.35);\draw[river,very thick] (1.55,-6.35)--(4.55,-6.35);\draw[river,dashed] (1.55,-2.35)--(4.55,-6.35);\draw[river,very thick] (5.55,-11.35)--(5.55,-2.35);\draw[river,very thick] (5.55,-11.35)--(12.3,-11.35);\draw[river,dashed] (5.55,-2.35)--(12.3,-11.35);\node[river,fill=white,align=left] at (11.6,-4.2) {9 squares $= 36$ ft;\\shadow $6\frac{3}{4}$ squares};\end{scope}}
 \item \emph{Your own measurement.} Sample, with made-up figures to show the shape of an answer: ``3:10 pm: stick 4 ft, shadow 5 ft 6 in $= 5.5$ ft. Fir's shadow 66 ft. $66 \times \tfrac{4}{5.5} = 48$ ft.'' Look for both shadows taken within a few minutes, the stick checked upright, and the ratio set up height over shadow.
 \item $k = 6 \div 4.5 = \tfrac43$; $18 \times \tfrac43 = 24$ ft.
 \item $k = 45 \div 30 = 1.5$; the man's shadow is $6 \div 1.5 = 4$ ft.
@@ -267,6 +285,7 @@ The 28 practice problems can be spread across the decad (1--2 after plate 1; 3--
 \item $384 \times 0.40 = 153.60$: \$153.60.
 \item \emph{Look back to Grade 6, Decad X, plate 6.} Mean $28 \div 4 = 7$; distances 3, 1, 1, 3; MAD $8 \div 4 = 2$.
 \item \emph{Drawing.} The garden 12 squares by 8, a gap of 2 squares (the path), then the run 10 by 6, its long side along the top marked ``barn wall''. Look for the labels and the scale written on the plan.
+\gfig{.42}{\begin{scope}[shift={(-0.825,11.05)}]\draw[river,very thick] (0.825,-2.05) rectangle (12.825,-10.05);\draw[river,very thick] (14.825,-2.05) rectangle (24.825,-8.05);\draw[river,line width=3pt] (14.825,-2.05)--(24.825,-2.05);\node[river,fill=white] at (6.825,-6.05) {garden};\node[river,fill=white] at (19.825,-5.05) {run};\node[river,fill=white] at (19.825,-1.75) {barn wall};\node[river,fill=white] at (13.825,-1.4) {path};\end{scope}}
 \item 2 squares.
 \item $24 \div 4 = 6$ by $16 \div 4 = 4$: 24 squares. (Check: 24 squares $\times$ 16 sq ft $= 384$.)
 \item $44 \times 4 = 176$ sq ft.

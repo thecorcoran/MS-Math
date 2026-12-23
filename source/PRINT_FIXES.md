@@ -9,15 +9,15 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 - [ ] G9 IV notes: "48,000 ÷ 60 = 400" should be "24,000 ÷ 60 = 400"
 - [x] G6 VIII.5: place names cover axis numbers and dots
 - [x] G6 VIII.7, VIII.8 and IX.5: axis numbers covered by the figure or by each other
-- [ ] G7 I.2 box 8, I.3 box 7, II.1 box 8: number-line ticks too close together to use
-- [ ] G7 III.4 box 7: the graph's axis runs into the question
-- [ ] G7 VIII.4 key: box 6 says "about 46 to 50", box 9 says 46 to 54; the true area is 50.24
+- [x] G7 I.2 box 8, I.3 box 7, II.1 box 8: number-line ticks too close together to use
+- [x] G7 III.4 box 7: the graph's axis runs into the question
+- [x] G7 VIII.4 key: box 6 says "about 46 to 50", box 9 says 46 to 54; the true area is 50.24
 - [ ] G9 II.4: labels C and E overlap
 - [ ] G10 III.7: the 1/2 touches the line below
 - [ ] G10 IX notes, plates 4-9: titles differ from the plates
 - [ ] G10 VI-VIII notes: no history on any of the 30 plates
 - [x] G6 X.10: "To think about" is a statement, not a question
-- [ ] All plate backs: decad missing from the header (Grade 6 done)
+- [ ] All plate backs: decad missing from the header (Grades 6 and 7 done)
 
 ## Drawn answers missing from the key (255 problems on 198 plates)
 
@@ -76,32 +76,32 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 
 | Done | Plate | Problem | Kind | Asks for |
 | --- | --- | --- | --- | --- |
-| [ ] | I.1 | 6B | exact | Draw 3 plus chips and 3 minus chips. Pair them, and write the addition. |
-| [ ] | I.1 | 7B | exact | Hops on the printed number line |
-| [ ] | I.1 | 8B | exact | Hops on the printed number line |
-| [ ] | I.1 | 9B | exact | Hops on the printed number line |
-| [ ] | I.1 | 2F | exact | Draw 6 plus chips and 6 minus chips. Pair them off. What is $6 + (-6)$? What is $(-6) + 6$? |
-| [ ] | I.2 | 6B | exact | Hops on the printed number line |
-| [ ] | I.2 | 7B | exact | Hops on the printed number line |
-| [ ] | I.2 | 8B | exact | Hops on the printed number line |
-| [ ] | I.2 | 9B | exact | Hops on the printed number line |
-| [ ] | I.3 | 6B | exact | Hops on the printed number line |
-| [ ] | I.3 | 7B | exact | Hops on the printed number line |
-| [ ] | I.3 | 8B | exact | Hops on the printed number line |
-| [ ] | I.3 | 9B | exact | Hops on the printed number line |
-| [ ] | I.4 | 6B | exact | Hops on the printed number line |
-| [ ] | I.4 | 7B | exact | Hops on the printed number line |
-| [ ] | I.4 | 8B | exact | Hops on the printed number line |
-| [ ] | I.4 | 9B | exact | Hops on the printed number line |
-| [ ] | I.5 | 6B | exact | Hops on the printed number line |
-| [ ] | I.5 | 7B | exact | Hops on the printed number line |
-| [ ] | I.5 | 8B | exact | Hops on the printed number line |
-| [ ] | I.5 | 9B | exact | Hops on the printed number line |
-| [ ] | II.1 | 6B | exact | Hops on the printed number line |
-| [ ] | II.1 | 7B | exact | Hops on the printed number line |
-| [ ] | II.1 | 8B | exact | Hops on the printed number line |
-| [ ] | II.1 | 9B | exact | Hops on the printed number line |
-| [ ] | VI.9 | 2F | exact | Which readings $t$ are within 2\ of the mean, 1? Write it and draw it. |
+| [x] | I.1 | 6B | exact | Draw 3 plus chips and 3 minus chips. Pair them, and write the addition. |
+| [x] | I.1 | 7B | exact | Hops on the printed number line |
+| [x] | I.1 | 8B | exact | Hops on the printed number line |
+| [x] | I.1 | 9B | exact | Hops on the printed number line |
+| [x] | I.1 | 2F | exact | Draw 6 plus chips and 6 minus chips. Pair them off. What is $6 + (-6)$? What is $(-6) + 6$? |
+| [x] | I.2 | 6B | exact | Hops on the printed number line |
+| [x] | I.2 | 7B | exact | Hops on the printed number line |
+| [x] | I.2 | 8B | exact | Hops on the printed number line |
+| [x] | I.2 | 9B | exact | Hops on the printed number line |
+| [x] | I.3 | 6B | exact | Hops on the printed number line |
+| [x] | I.3 | 7B | exact | Hops on the printed number line |
+| [x] | I.3 | 8B | exact | Hops on the printed number line |
+| [x] | I.3 | 9B | exact | Hops on the printed number line |
+| [x] | I.4 | 6B | exact | Hops on the printed number line |
+| [x] | I.4 | 7B | exact | Hops on the printed number line |
+| [x] | I.4 | 8B | exact | Hops on the printed number line |
+| [x] | I.4 | 9B | exact | Hops on the printed number line |
+| [x] | I.5 | 6B | exact | Hops on the printed number line |
+| [x] | I.5 | 7B | exact | Hops on the printed number line |
+| [x] | I.5 | 8B | exact | Hops on the printed number line |
+| [x] | I.5 | 9B | exact | Hops on the printed number line |
+| [x] | II.1 | 6B | exact | Hops on the printed number line |
+| [x] | II.1 | 7B | exact | Hops on the printed number line |
+| [x] | II.1 | 8B | exact | Hops on the printed number line |
+| [x] | II.1 | 9B | exact | Hops on the printed number line |
+| [x] | VI.9 | 2F | exact | Which readings $t$ are within 2\ of the mean, 1? Write it and draw it. |
 
 ### Grade 8
 
@@ -309,7 +309,7 @@ Decided December 22: the letter-size teacher's notes are the one book a parent n
 Every plate's notes should end with a labeled "To think about." paragraph. These have none, or only point at the question.
 
 - **Grade 6 (67), done December 22:** I 1–10; III 1–10; IV 2, 3, 4, 5, 6, 7, 8, 9; V 1, 2; VI 1–10; VII 1, 2, 4, 5, 7, 8, 10; VIII 1, 2, 3, 5, 6, 7, 8, 9, 10; IX 1; X 1–10
-- **Grade 7 (69):** I 2, 3, 4, 5, 6, 7, 9, 10; II 1, 2, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 6, 8, 9; V 1–10; VI 1, 2, 3, 4, 6, 7, 8, 9; VII 1, 2, 3, 4, 5, 6, 7, 8, 10; VIII 1, 2, 3, 4, 5, 7, 8; X 1–10
+- **Grade 7 (69), done December 22:** I 2, 3, 4, 5, 6, 7, 9, 10; II 1, 2, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 6, 8, 9; V 1–10; VI 1, 2, 3, 4, 6, 7, 8, 9; VII 1, 2, 3, 4, 5, 6, 7, 8, 10; VIII 1, 2, 3, 4, 5, 7, 8; X 1–10
 - **Grade 8 (57):** I 1–10; III 1, 2, 3, 4, 5, 6, 7, 9, 10; V 1, 2, 3, 4, 5, 7, 9, 10; VI 1, 2; VII 1–10; VIII 6, 7, 9; IX 1, 2, 4, 5, 6; X 1–10
 - **Grade 9 (84):** I 1, 2, 3, 5, 6, 7, 8, 9, 10; II 1, 2, 3, 4, 6, 7, 8, 9, 10; III 1, 3, 4, 5, 7, 8, 9, 10; IV 1, 2, 3, 4, 5, 7, 8, 9, 10; V 2, 3, 4, 5, 6, 8, 9, 10; VI 1, 2, 7, 10; VII 1–10; VIII 1, 2, 3, 4, 5, 6, 7, 8, 10; IX 2, 3, 4, 6, 7, 8, 9, 10; X 1–10
 - **Grade 10 (90):** I 1–10; II 1; III 1–10; IV 1–10; V 1–10; VI 1–10; VII 1–10; VIII 1–10; IX 1–10; X 1, 2, 3, 5, 6, 7, 8, 9, 10

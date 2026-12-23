@@ -33,13 +33,13 @@ Why must the line be straight, and not curve?
 \panel{0}{0}{13.1}{11.9}{\textbf{6.}\enspace Graph apples at \$1.50 a pound, from 0 to 6 lb.}
 \ggrid{1.4}{1.6}{1.75}{0.9}{6}{9}{1}{1}
 \panel{13.55}{0}{13.1}{11.9}{\textbf{7.}\enspace Graph $y = 3x$ and $y = 0.5x$ on the same grid. Which is steeper?}
-\ggrid{15.0}{1.6}{2.6}{0.75}{4}{12}{1}{1}
+\ggrid{15.0}{2.2}{2.6}{0.7}{4}{12}{1}{1}
 \panel{27.1}{0}{13.1}{11.9}{\textbf{8.}\enspace Plot $(1, 4)$, $(2, 8)$, $(3, 12)$, $(4, 15)$. Are they proportional? Which point is off?}
-\ggrid{28.5}{2.1}{2.1}{1.05}{5}{8}{1}{2}
+\ggrid{28.5}{2.9}{2.1}{0.95}{5}{8}{1}{2}
 \ifkey
 \begin{scope}[shift={(1.4,-9.7)},x=1.75cm,y=0.9cm]\draw[river,thick] (0,0)--(6,9);\fill[river] (1,1.5) circle (2.5pt);\node[river,right] at (1,1.5) {$(1, 1.5)$};\end{scope}
-\begin{scope}[shift={(15.0,-10.6)},x=2.6cm,y=0.75cm]\draw[river,thick] (0,0)--(4,12);\draw[river,thick] (0,0)--(4,2);\node[river,left] at (3,9) {$3x$, steeper};\end{scope}
-\begin{scope}[shift={(28.5,-10.5)},x=2.1cm,y=0.525cm]\foreach \p/\q in {1/4,2/8,3/12,4/15}{\fill[river] (\p,\q) circle (3pt);}\draw[river,dashed] (0,0)--(4.5,18);\node[river,right] at (4,15) {off: $(4, 15)$};\end{scope}
+\begin{scope}[shift={(15.0,-10.6)},x=2.6cm,y=0.7cm]\draw[river,thick] (0,0)--(4,12);\draw[river,thick] (0,0)--(4,2);\node[river,left,fill=white,inner sep=2pt] at (2.88,9) {$3x$, steeper};\node[river,above,fill=white,inner sep=1pt] at (3,1.75) {$0.5x$};\end{scope}
+\begin{scope}[shift={(28.5,-10.5)},x=2.1cm,y=0.475cm]\foreach \p/\q in {1/4,2/8,3/12,4/15}{\fill[river] (\p,\q) circle (3pt);}\draw[river,dashed] (0,0)--(4,16);\node[river,anchor=north west,fill=white,inner sep=2pt] at (3.35,13.6) {off: $(4, 15)$};\end{scope}
 \fi
 \panel{0}{12.35}{13.1}{11.9}{\bx{9}{From your line in problem 6, what do 3.5 lb cost?}{\$5.25.}}
 \panel{13.55}{12.35}{13.1}{11.9}{\bx{10}{Why must the line of a proportional relationship pass through $(1, k)$?}{$y = kx$, and when $x = 1$, $y = k$.}}

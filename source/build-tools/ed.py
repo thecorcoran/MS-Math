@@ -55,4 +55,4 @@ class Dec:
         i=next(j for j,x in enumerate(m) if int(x[1])==k);a=m[i].start();b=m[i+1].start() if i+1<len(m) else len(t)
         seg=t[a:b];assert '{To think about.}' not in seg and '\\think' not in seg,(k,'already labeled')
         e=seg.rfind('\\end{enumerate}');assert e>0;e+=len('\\end{enumerate}')
-        open(s.path('notes'),'w').write(t[:a]+seg[:e]+'\n\\textit{To think about.} '+text.strip()+seg[e:]+t[b:])
+        open(s.path('notes'),'w').write(t[:a]+seg[:e]+'\n\\textit{To think about.} '+text.strip()+('' if seg[e:].startswith('\n\n') or not seg[e:].strip() else '\n')+seg[e:]+t[b:])
