@@ -19,7 +19,7 @@ Each plate is one 17 × 11 sheet, printed on both sides, with nothing smaller th
 
 - **The front, to read and try:** *Today*, ending with the law in symbols (*In general*); a primary source where a real one exists; one worked example; one or two problems beside it; a real setting with a **Look back** to a plate 20 to 60 plates earlier; and a question for the table.
 - **The back, to work:** fitted to the work (squared paper, number lines, a record sheet) or six bordered boxes. Box 10 asks why the law must be true. The last box is the child's own.
-- **Each problem once.** Every plate has an answer key: the same sheet with the answers in the spaces.
+- **Each problem once.** The answers are in the teacher's notes; a full-size answer key is there as an extra.
 - **Pace:** a plate is one idea, not one day. Ten plates make a decad; ten decads make a year.
 
 ## How a decad is made
@@ -29,7 +29,7 @@ Every decad has four parts:
 - **An opening sheet** (two sides): who was stuck, what they had, what had to be built, where it led, the pacing (about twenty days), the ten plates, and the question to keep; on the back, *The river so far*, a timeline of the people met so far, each with the problem that brought them in.
 - **The ten plates**, each with its answer key.
 - **A practice sheet**: 28 short problems on the skills that need repetition, with a key.
-- **Teacher's notes** (US letter): the point of each plate, its history, what to watch for, and worked steps for every problem on every plate and the practice sheet.
+- **Teacher's notes** (US letter), the one book a parent needs: the point of each plate, its history, what to watch for, worked steps for every problem, the drawings, and an answer to talk over for each *To think about*. (Drawings and discussion answers are complete for Grade 6; the other grades are being brought to the same standard.)
 
 Every decad is checked by an independent reviewer who recomputes every answer and checks the history and the look-backs.
 
